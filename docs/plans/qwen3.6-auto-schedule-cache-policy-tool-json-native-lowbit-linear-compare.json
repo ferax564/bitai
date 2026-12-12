@@ -1,0 +1,138 @@
+{
+  "artifacts": {
+    "baseline": "docs/plans/qwen3.6-auto-schedule-cache-policy-tool-json-12tok-rssguard.json",
+    "native_lowbit_linear": "docs/plans/qwen3.6-auto-schedule-cache-policy-tool-json-12tok-native-lowbit-linear.json"
+  },
+  "fidelity": {
+    "first_id_mismatch": null,
+    "generated_token_ids": [
+      90,
+      198,
+      220,
+      328,
+      2447,
+      763,
+      328,
+      57590,
+      487,
+      198,
+      220,
+      328
+    ],
+    "generated_token_texts": [
+      "{",
+      "\n",
+      " ",
+      " \"",
+      "location",
+      "\":",
+      " \"",
+      "Paris",
+      "\",",
+      "\n",
+      " ",
+      " \""
+    ],
+    "layers_compared": 1960,
+    "max_abs_score_delta": 1.9073486328125e-05,
+    "max_weight_abs_delta": 8.761882781982422e-06,
+    "mean_weight_abs_delta": 7.076709227142286e-08,
+    "route_json_exact_match": false,
+    "rows_compared": 49,
+    "score_deltas": [
+      -1.9073486328125e-06,
+      -7.62939453125e-06,
+      0.0,
+      -5.7220458984375e-06,
+      -9.5367431640625e-06,
+      -3.814697265625e-06,
+      -3.814697265625e-06,
+      -9.5367431640625e-06,
+      -1.9073486328125e-05,
+      -7.62939453125e-06,
+      -1.1444091796875e-05,
+      -1.1444091796875e-05
+    ],
+    "text_matches": true,
+    "token_ids_match": true,
+    "token_texts_match": true,
+    "top_expert_id_mismatch_layers": 0,
+    "top_expert_ids_match": true
+  },
+  "kind": "qwen3.6_tool_json_native_lowbit_linear_compare",
+  "native_stats": {
+    "compiled": true,
+    "enabled": true,
+    "expert_calls": 15680,
+    "fallback_expert_calls": 0,
+    "fused_expert_calls": 15680,
+    "linear_calls": 15190,
+    "native_linear_calls": 15190,
+    "python_expert_calls": 0,
+    "python_linear_calls": 0
+  },
+  "notes": [
+    "Exact local-source runtime optimization only; compression gate remains closed.",
+    "Baseline artifact has wall timing but no section timing; section timings are from the native-lowbit-linear run."
+  ],
+  "resource_guard": {
+    "baseline_max_rss_bytes": 4071424000,
+    "max_rss_limit_bytes": 8589934592,
+    "native_max_rss_bytes": 3700981760,
+    "native_max_rss_within_limit": true
+  },
+  "status": "accepted_exact_local_runtime_candidate",
+  "timing_s": {
+    "baseline_wall": 138.29678929201327,
+    "native_wall": 84.56088387500495,
+    "sections": {
+      "decode.feedback_step": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 17.890312372823246
+      },
+      "decode.logits": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 3.967518957098946
+      },
+      "mixer.full_attention": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 6.642539628315717
+      },
+      "mixer.linear_attention": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 26.67881876300089
+      },
+      "packed_cache_schedule.before": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 20.445817836094648
+      },
+      "prefill": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 62.399089208920486
+      },
+      "source_cache_schedule.before": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 3.3641403326764703
+      },
+      "sparse_moe": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 22.83956810378004
+      },
+      "step_token_total": {
+        "baseline": null,
+        "delta_s": null,
+        "native": 56.42091579141561
+      }
+    },
+    "wall_delta_s": -53.735905417008325,
+    "wall_speedup_pct": 38.85549743569615
+  }
+}

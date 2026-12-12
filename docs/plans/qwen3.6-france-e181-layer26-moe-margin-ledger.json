@@ -1,0 +1,299 @@
+{
+  "artifacts": {
+    "baseline": "docs/plans/qwen3.6-france-e181-layer26-contrib-baseline.json",
+    "drop": "docs/plans/qwen3.6-france-e181-layer26-contrib-drop.json"
+  },
+  "baseline_only_experts": [
+    135
+  ],
+  "component_margins": {
+    "baseline": {
+      "after_shared_margin": 1.7518768310546875,
+      "post_layer_margin": 2.341243267059326,
+      "post_mixer_margin": 2.234745979309082,
+      "routed_effect_after_shared": 0.5893664360046387,
+      "shared_effect": -0.48286914825439453,
+      "total_moe_effect": 0.10649728775024414
+    },
+    "drop": {
+      "after_shared_margin": 1.357811450958252,
+      "post_layer_margin": 1.5568575859069824,
+      "post_mixer_margin": 1.776388168334961,
+      "routed_effect_after_shared": 0.19904613494873047,
+      "shared_effect": -0.418576717376709,
+      "total_moe_effect": -0.21953058242797852
+    }
+  },
+  "context": "The capital of France is Paris, a city renowned for its",
+  "drop_minus_baseline": {
+    "post_layer_margin_delta": -0.7843856811523438,
+    "post_mixer_margin_delta": -0.4583578109741211,
+    "routed_effect_after_shared_delta": -0.3903203010559082,
+    "shared_effect_delta": 0.06429243087768555,
+    "total_moe_effect_delta": -0.32602787017822266
+  },
+  "drop_only_experts": [
+    70
+  ],
+  "expert_rows": [
+    {
+      "contrib_norm": 0.40553054213523865,
+      "direct_iconic_minus_rich": 0.01746910624206066,
+      "expert": 27,
+      "hidden_margin_after_cumulative_add": 2.1205320358276367,
+      "hidden_margin_without_this_expert": 1.9768037796020508,
+      "rank": 1,
+      "remove_this_expert_margin_delta": -0.3644394874572754,
+      "run": "baseline",
+      "weight": 0.2103239744901657
+    },
+    {
+      "contrib_norm": 0.1796984225511551,
+      "direct_iconic_minus_rich": 0.001722883083857596,
+      "expert": 104,
+      "hidden_margin_after_cumulative_add": 2.15114688873291,
+      "hidden_margin_without_this_expert": 2.3102827072143555,
+      "rank": 2,
+      "remove_this_expert_margin_delta": -0.030960559844970703,
+      "run": "baseline",
+      "weight": 0.14083610475063324
+    },
+    {
+      "contrib_norm": 0.2193833589553833,
+      "direct_iconic_minus_rich": -0.01093171164393425,
+      "expert": 152,
+      "hidden_margin_after_cumulative_add": 1.9008779525756836,
+      "hidden_margin_without_this_expert": 2.5905861854553223,
+      "rank": 3,
+      "remove_this_expert_margin_delta": 0.2493429183959961,
+      "run": "baseline",
+      "weight": 0.13190343976020813
+    },
+    {
+      "contrib_norm": 0.18233580887317657,
+      "direct_iconic_minus_rich": 0.0022052801796235144,
+      "expert": 232,
+      "hidden_margin_after_cumulative_add": 1.9553947448730469,
+      "hidden_margin_without_this_expert": 2.287294864654541,
+      "rank": 4,
+      "remove_this_expert_margin_delta": -0.053948402404785156,
+      "run": "baseline",
+      "weight": 0.1183381900191307
+    },
+    {
+      "contrib_norm": 0.17579737305641174,
+      "direct_iconic_minus_rich": 0.00442222593119368,
+      "expert": 250,
+      "hidden_margin_after_cumulative_add": 2.0588974952697754,
+      "hidden_margin_without_this_expert": 2.238802909851074,
+      "rank": 5,
+      "remove_this_expert_margin_delta": -0.10244035720825195,
+      "run": "baseline",
+      "weight": 0.1109631210565567
+    },
+    {
+      "contrib_norm": 0.1714441478252411,
+      "direct_iconic_minus_rich": 0.0033861208939924836,
+      "expert": 14,
+      "hidden_margin_after_cumulative_add": 2.1433563232421875,
+      "hidden_margin_without_this_expert": 2.2572379112243652,
+      "rank": 6,
+      "remove_this_expert_margin_delta": -0.08400535583496094,
+      "run": "baseline",
+      "weight": 0.10872411727905273
+    },
+    {
+      "contrib_norm": 0.12539678812026978,
+      "direct_iconic_minus_rich": 0.0002616369165480137,
+      "expert": 129,
+      "hidden_margin_after_cumulative_add": 2.14434814453125,
+      "hidden_margin_without_this_expert": 2.3405513763427734,
+      "rank": 7,
+      "remove_this_expert_margin_delta": -0.0006918907165527344,
+      "run": "baseline",
+      "weight": 0.09356485307216644
+    },
+    {
+      "contrib_norm": 0.12160637974739075,
+      "direct_iconic_minus_rich": 0.008600786793977022,
+      "expert": 135,
+      "hidden_margin_after_cumulative_add": 2.341243267059326,
+      "hidden_margin_without_this_expert": 2.14434814453125,
+      "rank": 8,
+      "remove_this_expert_margin_delta": -0.19689512252807617,
+      "run": "baseline",
+      "weight": 0.08534615486860275
+    },
+    {
+      "contrib_norm": 0.3663919270038605,
+      "direct_iconic_minus_rich": 0.013446398545056581,
+      "expert": 27,
+      "hidden_margin_after_cumulative_add": 1.647829532623291,
+      "hidden_margin_without_this_expert": 1.267491340637207,
+      "rank": 1,
+      "remove_this_expert_margin_delta": -0.2893662452697754,
+      "run": "drop",
+      "weight": 0.19608329236507416
+    },
+    {
+      "contrib_norm": 0.18174751102924347,
+      "direct_iconic_minus_rich": 0.0019319351995363832,
+      "expert": 104,
+      "hidden_margin_after_cumulative_add": 1.6812434196472168,
+      "hidden_margin_without_this_expert": 1.5240111351013184,
+      "rank": 2,
+      "remove_this_expert_margin_delta": -0.03284645080566406,
+      "run": "drop",
+      "weight": 0.1399189531803131
+    },
+    {
+      "contrib_norm": 0.2204713374376297,
+      "direct_iconic_minus_rich": -0.011275423225015402,
+      "expert": 152,
+      "hidden_margin_after_cumulative_add": 1.4165244102478027,
+      "hidden_margin_without_this_expert": 1.8208179473876953,
+      "rank": 3,
+      "remove_this_expert_margin_delta": 0.2639603614807129,
+      "run": "drop",
+      "weight": 0.13381226360797882
+    },
+    {
+      "contrib_norm": 0.18690741062164307,
+      "direct_iconic_minus_rich": 0.004413329355884343,
+      "expert": 250,
+      "hidden_margin_after_cumulative_add": 1.5242176055908203,
+      "hidden_margin_without_this_expert": 1.449507236480713,
+      "rank": 4,
+      "remove_this_expert_margin_delta": -0.10735034942626953,
+      "run": "drop",
+      "weight": 0.11931785941123962
+    },
+    {
+      "contrib_norm": 0.1835290491580963,
+      "direct_iconic_minus_rich": 0.0023560469271615148,
+      "expert": 232,
+      "hidden_margin_after_cumulative_add": 1.5835752487182617,
+      "hidden_margin_without_this_expert": 1.4977307319641113,
+      "rank": 5,
+      "remove_this_expert_margin_delta": -0.059126853942871094,
+      "run": "drop",
+      "weight": 0.11923877894878387
+    },
+    {
+      "contrib_norm": 0.16467346251010895,
+      "direct_iconic_minus_rich": 0.004313248209655285,
+      "expert": 14,
+      "hidden_margin_after_cumulative_add": 1.6930713653564453,
+      "hidden_margin_without_this_expert": 1.4472198486328125,
+      "rank": 6,
+      "remove_this_expert_margin_delta": -0.10963773727416992,
+      "run": "drop",
+      "weight": 0.10419401526451111
+    },
+    {
+      "contrib_norm": 0.18437699973583221,
+      "direct_iconic_minus_rich": -0.005068293074145913,
+      "expert": 70,
+      "hidden_margin_after_cumulative_add": 1.5640435218811035,
+      "hidden_margin_without_this_expert": 1.685708999633789,
+      "rank": 7,
+      "remove_this_expert_margin_delta": 0.12885141372680664,
+      "run": "drop",
+      "weight": 0.09433866292238235
+    },
+    {
+      "contrib_norm": 0.12587420642375946,
+      "direct_iconic_minus_rich": -0.00011755130253732204,
+      "expert": 129,
+      "hidden_margin_after_cumulative_add": 1.5568575859069824,
+      "hidden_margin_without_this_expert": 1.5640439987182617,
+      "rank": 8,
+      "remove_this_expert_margin_delta": 0.007186412811279297,
+      "run": "drop",
+      "weight": 0.09309613704681396
+    }
+  ],
+  "interpretation": "Layer 26 inherits a margin gap at post_mixer, then the routed MoE recovers far less iconic-rich margin after the upstream 22:181 drop. The route swap 135->70 is visible but the full loss is distributed over the routed recovery, not explained by one large direct expert projection.",
+  "kind": "qwen_france_e181_layer26_moe_margin_ledger",
+  "route_delta": [
+    {
+      "baseline_rank": 6,
+      "baseline_weight": 0.10872411727905273,
+      "drop_rank": 6,
+      "drop_weight": 0.10419401526451111,
+      "expert": 14,
+      "weight_delta_drop_minus_baseline": -0.004530102014541626
+    },
+    {
+      "baseline_rank": 1,
+      "baseline_weight": 0.2103239744901657,
+      "drop_rank": 1,
+      "drop_weight": 0.19608329236507416,
+      "expert": 27,
+      "weight_delta_drop_minus_baseline": -0.014240682125091553
+    },
+    {
+      "baseline_rank": null,
+      "baseline_weight": 0.0,
+      "drop_rank": 7,
+      "drop_weight": 0.09433866292238235,
+      "expert": 70,
+      "weight_delta_drop_minus_baseline": 0.09433866292238235
+    },
+    {
+      "baseline_rank": 2,
+      "baseline_weight": 0.14083610475063324,
+      "drop_rank": 2,
+      "drop_weight": 0.1399189531803131,
+      "expert": 104,
+      "weight_delta_drop_minus_baseline": -0.0009171515703201294
+    },
+    {
+      "baseline_rank": 7,
+      "baseline_weight": 0.09356485307216644,
+      "drop_rank": 8,
+      "drop_weight": 0.09309613704681396,
+      "expert": 129,
+      "weight_delta_drop_minus_baseline": -0.00046871602535247803
+    },
+    {
+      "baseline_rank": 8,
+      "baseline_weight": 0.08534615486860275,
+      "drop_rank": null,
+      "drop_weight": 0.0,
+      "expert": 135,
+      "weight_delta_drop_minus_baseline": -0.08534615486860275
+    },
+    {
+      "baseline_rank": 3,
+      "baseline_weight": 0.13190343976020813,
+      "drop_rank": 3,
+      "drop_weight": 0.13381226360797882,
+      "expert": 152,
+      "weight_delta_drop_minus_baseline": 0.001908823847770691
+    },
+    {
+      "baseline_rank": 4,
+      "baseline_weight": 0.1183381900191307,
+      "drop_rank": 5,
+      "drop_weight": 0.11923877894878387,
+      "expert": 232,
+      "weight_delta_drop_minus_baseline": 0.0009005889296531677
+    },
+    {
+      "baseline_rank": 5,
+      "baseline_weight": 0.1109631210565567,
+      "drop_rank": 4,
+      "drop_weight": 0.11931785941123962,
+      "expert": 250,
+      "weight_delta_drop_minus_baseline": 0.008354738354682922
+    }
+  ],
+  "rss": {
+    "baseline_max_rss_bytes": 1685110784,
+    "baseline_within_8gb": true,
+    "drop_max_rss_bytes": 1682538496,
+    "drop_within_8gb": true
+  },
+  "source_drop": "22:181 on last token only"
+}

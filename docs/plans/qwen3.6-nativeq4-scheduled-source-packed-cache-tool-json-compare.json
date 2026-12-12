@@ -1,0 +1,103 @@
+{
+  "baseline": "baseline_shared512",
+  "interpretation": "The scheduled source+packed cache path preserves the same local tool-JSON trajectory. It bounds source fallback and packed K192 residency by route-timeline schedules; this is exact cache scheduling, not pruning.",
+  "kind": "qwen_scheduled_source_packed_cache_compare",
+  "prompt_family": "tool_json_no_thinking",
+  "rows": [
+    {
+      "max_rss_bytes": 1985773568,
+      "max_rss_within_limit": true,
+      "name": "baseline_shared512",
+      "packed_cache": {
+        "enabled": false
+      },
+      "packed_cache_schedule": {
+        "enabled": false
+      },
+      "path": "docs/plans/qwen3.6-nativeq4-route-timeline-tool-json-no-thinking-12tok-q4cache512-rssguard.json",
+      "route_timeline_match_baseline": true,
+      "source_cache": {
+        "budget_bytes": 536870912,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "loaded_bytes": 1300561920,
+        "loaded_entries": 735,
+        "misses": 735,
+        "resident_bytes": 536150016,
+        "skipped_insertions": 0
+      },
+      "source_cache_schedule": {
+        "enabled": false
+      },
+      "text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris\",\n  \"",
+      "tokens_match_baseline": true,
+      "wall_s": 168.17449437489267
+    },
+    {
+      "max_rss_bytes": 4113088512,
+      "max_rss_within_limit": true,
+      "name": "scheduled_source512_packed_global2560",
+      "packed_cache": {
+        "budget_bytes": 2684354560,
+        "enabled": true,
+        "entries": 0,
+        "evictions": 3411,
+        "hits": 13555,
+        "loaded_bytes": 6035668992,
+        "loaded_entries": 3411,
+        "misses": 3411,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "packed_cache_schedule": {
+        "enabled": true,
+        "evict_misses": 0,
+        "evict_requests": 3411,
+        "evicted": 3411,
+        "load_disabled": 0,
+        "load_hits": 0,
+        "load_inserted": 3411,
+        "load_requests": 3411,
+        "load_skipped": 0,
+        "path": "docs/plans/qwen3.6-route-timeline-cache-floor-tool-summary.json",
+        "pin_loads": true,
+        "rows": 49,
+        "trace_name": "tool_json_no_thinking_12tok"
+      },
+      "path": "docs/plans/qwen3.6-nativeq4-scheduled-source-packed-cache-global2560-tool-json-12tok-rssguard.json",
+      "route_timeline_match_baseline": true,
+      "source_cache": {
+        "budget_bytes": 536870912,
+        "entries": 0,
+        "evictions": 642,
+        "hits": 2125,
+        "loaded_bytes": 1136001024,
+        "loaded_entries": 642,
+        "misses": 642,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "source_cache_schedule": {
+        "enabled": true,
+        "evict_misses": 0,
+        "evict_requests": 642,
+        "evicted": 642,
+        "load_disabled": 0,
+        "load_hits": 0,
+        "load_inserted": 642,
+        "load_requests": 642,
+        "load_skipped": 0,
+        "path": "docs/plans/qwen3.6-route-timeline-cache-floor-tool-summary.json",
+        "pin_loads": true,
+        "rows": 49,
+        "trace_name": "tool_json_no_thinking_12tok"
+      },
+      "text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris\",\n  \"",
+      "tokens_match_baseline": true,
+      "wall_s": 140.7272092079511
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Copyright 2026 BitAi Contributors
+# SPDX-License-Identifier: Apache-2.0
+# Gate-level simulation netlist: the post-route OpenROAD netlist with every sky130 cell instance replaced by its
+# Liberty function (read_liberty without -lib, i.e. the same models as sky130_cells.v) and flattened into one module.
+# All routed net names are preserved (public wires), so a SAIF of this model annotates every routed net in OpenSTA.
+# @LIB@ @ICG@ @IN@ @TOP@ @OUT@
+read_liberty -ignore_miss_func -ignore_miss_dir -ignore_miss_data_latch @LIB@
+read_verilog @ICG@
+read_verilog @IN@
+hierarchy -top @TOP@
+flatten
+opt_clean
+write_verilog -noattr @OUT@

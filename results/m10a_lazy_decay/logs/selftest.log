@@ -1,0 +1,12 @@
+gain tables B=16 NT=3: max rel err g 1.65e-02 g^-1 1.65e-02
+ok  C32: int_fwd2 i32 == m8b.int_fwd i32 bit-exact
+ok  S64: int_fwd2 i32 == m8b.int_fwd i32 bit-exact
+ok  C128: int_fwd2 i32 == m8b.int_fwd i32 bit-exact
+ok  lazy mixer (no decay, e0=0, unbounded M) == eager i32 mixer bit-exact
+ok  G2 self-test C32: i32 3072 steps, lazy 3072 steps (1087 rescales): 0 mismatches, ledger == formula, FNV equal
+ok  G2 self-test S128: i32 1024 steps, lazy 1024 steps (358 rescales): 0 mismatches, ledger == formula, FNV equal
+ok  synthetic 100%-decay trace: rel RMS err lazy 0.0189, i32 0.0000, rescales/step 0.128, max|M| 16338
+ok  GDN schedules d_k=32: v2 & LA bit-exact (y, state); rows/step v2 81.3, LA 59.8, naive 4-pass 128
+ok  GDN schedules d_k=64: v2 & LA bit-exact (y, state); rows/step v2 155.7, LA 116.5, naive 4-pass 256
+ok  all 15 arms build; QGDN exact unity/zero gates detected; GDN 16-bit vs float max |Δlogit| 1.15e-01
+SELF-TEST PASS

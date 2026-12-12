@@ -1,0 +1,14 @@
+files 105829: train 84843 (kw 30769, unk 54074), val kw 3703 + unk 463 + sil 463, testing_list 11005, stream negatives 13209
+/home/user/BitAi/fpga_kws/data_sc.py:44: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  return [wavfile.read(p)[1].astype(np.float32) / 32768.0 for p in sorted(glob.glob(f"{ROOT}/_background_noise_/*.wav"))]
+official test set: 4890 [408, 408, 419, 405, 425, 406, 412, 396, 396, 402, 411, 402]
+tr_kw_x (30769, 16000) int16
+tr_kw_y (30769,) int64
+tr_unk_x (54074, 16000) int16
+va_x (4629, 16000) int16
+va_y (4629,) int64
+neg_x (13209, 16000) int16
+neg_names (13209,) <U30
+te_x (4890, 16000) int16
+te_y (4890,) int64
+te_names (4890,) <U44

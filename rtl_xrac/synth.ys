@@ -1,0 +1,28 @@
+# Copyright 2026 BitAi Contributors
+# SPDX-License-Identifier: Apache-2.0
+# Yosys synthesis template (run_all.sh substitutes @TOP@ @L@ @LIB@ @OUT@ @DPS@).
+#   1) coarse RTL cell statistics  -> the $mul gate (counted BEFORE alumacc folds $mul into $macc)
+#   2) generic synth + sky130_fd_sc_hd (or other Liberty) mapping with ABC at the target delay
+read_verilog -sv -I. -Igen tern_lane.sv int8_lane.sv m1_post.sv xrac_tile.sv m1_tile.sv int8_tile.sv
+hierarchy -check -top @TOP@ -chparam L @L@
+proc
+flatten
+opt_expr
+opt_clean
+check -assert
+opt -nodffe -nosdff
+wreduce
+peepopt
+opt_clean
+tee -o @OUT@_coarse_stat.txt stat
+synth -top @TOP@ -flatten
+tee -o @OUT@_generic_stat.txt stat
+dfflibmap -liberty @LIB@
+abc -D @DPS@ -liberty @LIB@
+opt_clean
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+setundef -zero
+splitnets
+opt_clean
+tee -o @OUT@_mapped_stat.txt stat -liberty @LIB@
+write_verilog -noattr -noexpr @OUT@_netlist.v

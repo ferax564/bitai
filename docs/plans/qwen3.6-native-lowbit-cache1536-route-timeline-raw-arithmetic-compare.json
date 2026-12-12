@@ -1,0 +1,17 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-nativeq4-q4cache256-current.json",
+  "baseline_max_rss_bytes": 1744535552,
+  "baseline_text": "2 + 2 = 5 is a famous example of a mathematical",
+  "baseline_wall_s": 51.717312375083566,
+  "candidate": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-arithmetic-8tok-rssguard.json",
+  "candidate_max_rss_bytes": 4129226752,
+  "candidate_route_timeline_rows": 14,
+  "candidate_text": "2 + 2 = 5 is a famous example of a mathematical",
+  "candidate_wall_s": 23.82119333394803,
+  "candidate_within_rss_limit": true,
+  "interpretation": "Arithmetic preserves the known local wrong greedy trajectory under the current exact native-lowbit runtime; this is a source-quality control, not compression evidence.",
+  "kind": "qwen_arithmetic_control_trace_compare",
+  "prompt": "2 + 2 = ",
+  "text_match": true,
+  "token_ids_match": true
+}

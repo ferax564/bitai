@@ -1,0 +1,43 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache0.json",
+  "baseline_max_rss_bytes": 1428701184,
+  "baseline_max_rss_gib": 1.331,
+  "baseline_q4_cache": {
+    "enabled": false
+  },
+  "candidate": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512.json",
+  "candidate_max_rss_bytes": 1983741952,
+  "candidate_max_rss_gib": 1.848,
+  "candidate_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 432,
+    "hits": 1390,
+    "misses": 735,
+    "resident_bytes": 536150016
+  },
+  "generated_count": 12,
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "interpretation": "A 512 MiB exact q4 cache preserves the no-cache tool JSON decode exactly and converts repeated source loads into cache hits, at about 0.52 GiB extra observed RSS for this run.",
+  "kind": "qwen_sparse_cached_tool_json_q4cache_compare",
+  "max_score_delta": 0.0,
+  "rss_delta_bytes": 555040768,
+  "rss_delta_gib": 0.517,
+  "score_deltas": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "tokens_match": true,
+  "warning": "Exact cache tradeoff only; this is not lossy compression and not official teacher truth."
+}

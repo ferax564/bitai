@@ -1,0 +1,55 @@
+{
+  "accepted_block_sparse_replacement_allowed": false,
+  "compression_approved": false,
+  "interpretation": "The two probe-lead experts both keep q4 payload at 14.06% of dense dequantized fp32 and match dequantized expert output at about 1e-6 relative L2. Projection-stage timing is not stable enough here to crown one universal bottleneck: 14:104 is gate/up-heavy in this run, while 6:187 is roughly balanced with a slight down_proj lead. Use this as exact kernel/matrix evidence, not compression approval.",
+  "kind": "qwen_q4_native_stage_probe_summary",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-q4-matvec-probe-layer14-expert104-native20.json",
+      "dense_dequant_bytes": 12582912,
+      "direct_rel_l2_vs_dequant": 6.393985927388712e-07,
+      "dominant_native_stage": "gate_proj",
+      "dominant_native_stage_fraction": 0.4273724540784007,
+      "expert": 104,
+      "iters": 20,
+      "layer": 14,
+      "max_rss_bytes": 293863424,
+      "native_expert_seconds": 0.008918332983739674,
+      "native_rel_l2": 7.234870622596645e-07,
+      "native_stage_seconds": {
+        "down_proj": 0.002890540985390544,
+        "gate_proj": 0.008142958977259696,
+        "sum": 0.019053541938774288,
+        "up_proj": 0.008020041976124048
+      },
+      "native_stage_sum_over_expert": 2.1364465728644135,
+      "q4_bytes": 1769472,
+      "q4_to_dense_ratio": 0.140625,
+      "slot": "14:104"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-q4-matvec-probe-layer6-expert187-native20.json",
+      "dense_dequant_bytes": 12582912,
+      "direct_rel_l2_vs_dequant": 5.535866876016371e-07,
+      "dominant_native_stage": "down_proj",
+      "dominant_native_stage_fraction": 0.3365740256349946,
+      "expert": 187,
+      "iters": 20,
+      "layer": 6,
+      "max_rss_bytes": 285327360,
+      "native_expert_seconds": 0.00841166591271758,
+      "native_rel_l2": 7.551007001893595e-07,
+      "native_stage_seconds": {
+        "down_proj": 0.0028805829351767898,
+        "gate_proj": 0.002804917050525546,
+        "sum": 0.008558542001992464,
+        "up_proj": 0.0028730420162901282
+      },
+      "native_stage_sum_over_expert": 1.0174609989030616,
+      "q4_bytes": 1769472,
+      "q4_to_dense_ratio": 0.140625,
+      "slot": "6:187"
+    }
+  ],
+  "scope": "Native q4 per-expert stage profile for current block-sparse probe leads. Timing/matrix evidence only; no pruning or replacement approval."
+}

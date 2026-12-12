@@ -1,0 +1,1882 @@
+{
+  "cache_packed_q4": false,
+  "cache_policy_selection": {
+    "cache_budget_mib": 256,
+    "cli_args": [
+      "--q4-cache-mb",
+      "256"
+    ],
+    "kind": "qwen_cache_policy_selection",
+    "known_prompt": true,
+    "policy": "arithmetic_no_prefetch",
+    "prompt": "2 + 2 = ",
+    "q4_prefetch_budget_mib": 0,
+    "q4_prefetch_pin": false,
+    "q4_prefetch_profile": "",
+    "reason": "known prompt policy from cross-prompt summary"
+  },
+  "compression_candidate": false,
+  "compression_gate": {
+    "compression_allowed": false,
+    "golden_dir": "golden/qwen3.6-official",
+    "golden_present": false,
+    "golden_sanity": {
+      "artifact": "docs/plans/qwen3.6-golden-sanity.json",
+      "pass": false,
+      "present": false
+    },
+    "next_step": "import_official_golden",
+    "official_cache_parity": {
+      "artifact": "docs/plans/qwen3.6-official-cache-parity.json",
+      "pass": false,
+      "present": false
+    },
+    "returned_archive": {
+      "ambiguous": false,
+      "candidate_count": 0,
+      "candidates": [
+        {
+          "path": "/Users/<user>/code/BitAi/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Downloads/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Desktop/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        }
+      ],
+      "filename": "qwen3.6-official-golden-return.tar.gz",
+      "present": false,
+      "selected": null
+    },
+    "source_vs_golden": "docs/plans/qwen3.6-source-vs-golden.json",
+    "source_vs_golden_allow_incomplete": null,
+    "source_vs_golden_case_count": null,
+    "source_vs_golden_case_count_ok": false,
+    "source_vs_golden_golden_dir": null,
+    "source_vs_golden_golden_dir_ok": false,
+    "source_vs_golden_kind": null,
+    "source_vs_golden_kind_ok": false,
+    "source_vs_golden_local_dir": null,
+    "source_vs_golden_local_dir_ok": false,
+    "source_vs_golden_manifest_model_ok": false,
+    "source_vs_golden_pass": false,
+    "source_vs_golden_present": false,
+    "static_pack_generation": "frozen",
+    "status": "WAITING_FOR_GOLDEN_TEACHER"
+  },
+  "direct_q4_experts": true,
+  "generated": [
+    {
+      "last_token_routes": [
+        {
+          "layer": 0,
+          "top_experts": [
+            255,
+            168,
+            246,
+            181,
+            34,
+            206,
+            149,
+            251
+          ],
+          "weights": [
+            0.26236751675605774,
+            0.13692186772823334,
+            0.12705281376838684,
+            0.11823251098394394,
+            0.11432262510061264,
+            0.09648843854665756,
+            0.07432357221841812,
+            0.07029060274362564
+          ]
+        },
+        {
+          "layer": 1,
+          "top_experts": [
+            205,
+            103,
+            207,
+            33,
+            78,
+            248,
+            121,
+            240
+          ],
+          "weights": [
+            0.16904217004776,
+            0.13237009942531586,
+            0.13077890872955322,
+            0.1192047968506813,
+            0.11604024469852448,
+            0.1122569665312767,
+            0.11130364239215851,
+            0.10900317132472992
+          ]
+        },
+        {
+          "layer": 2,
+          "top_experts": [
+            211,
+            247,
+            177,
+            53,
+            253,
+            237,
+            236,
+            158
+          ],
+          "weights": [
+            0.1961718648672104,
+            0.15805470943450928,
+            0.1395692527294159,
+            0.12128178775310516,
+            0.10711759328842163,
+            0.09473635256290436,
+            0.09194780141115189,
+            0.09112061560153961
+          ]
+        },
+        {
+          "layer": 3,
+          "top_experts": [
+            110,
+            203,
+            199,
+            118,
+            27,
+            159,
+            223,
+            62
+          ],
+          "weights": [
+            0.1485832929611206,
+            0.13926775753498077,
+            0.13105659186840057,
+            0.12161383777856827,
+            0.12083054333925247,
+            0.11688558012247086,
+            0.11259133368730545,
+            0.10917108505964279
+          ]
+        },
+        {
+          "layer": 4,
+          "top_experts": [
+            134,
+            227,
+            187,
+            33,
+            154,
+            171,
+            129,
+            255
+          ],
+          "weights": [
+            0.213119238615036,
+            0.1624845415353775,
+            0.12866251170635223,
+            0.12570063769817352,
+            0.10121794044971466,
+            0.09554103761911392,
+            0.08694150298833847,
+            0.08633258193731308
+          ]
+        },
+        {
+          "layer": 5,
+          "top_experts": [
+            95,
+            237,
+            205,
+            230,
+            182,
+            65,
+            243,
+            4
+          ],
+          "weights": [
+            0.1789873242378235,
+            0.16580381989479065,
+            0.13816039264202118,
+            0.12299313396215439,
+            0.11410969495773315,
+            0.10549134761095047,
+            0.09347227215766907,
+            0.08098204433917999
+          ]
+        },
+        {
+          "layer": 6,
+          "top_experts": [
+            233,
+            236,
+            227,
+            15,
+            210,
+            138,
+            234,
+            196
+          ],
+          "weights": [
+            0.3857156038284302,
+            0.1718902736902237,
+            0.0873798057436943,
+            0.0780915915966034,
+            0.07768704742193222,
+            0.06769632548093796,
+            0.06623309850692749,
+            0.06530626118183136
+          ]
+        },
+        {
+          "layer": 7,
+          "top_experts": [
+            147,
+            116,
+            245,
+            191,
+            11,
+            123,
+            198,
+            184
+          ],
+          "weights": [
+            0.2419990450143814,
+            0.21417221426963806,
+            0.12580448389053345,
+            0.10418383777141571,
+            0.10321477055549622,
+            0.08315183222293854,
+            0.06496002525091171,
+            0.06251385062932968
+          ]
+        },
+        {
+          "layer": 8,
+          "top_experts": [
+            123,
+            232,
+            191,
+            110,
+            88,
+            72,
+            3,
+            23
+          ],
+          "weights": [
+            0.19173690676689148,
+            0.1520904302597046,
+            0.1372300684452057,
+            0.11667965352535248,
+            0.10779504477977753,
+            0.10675624012947083,
+            0.09915464371442795,
+            0.08855705708265305
+          ]
+        },
+        {
+          "layer": 9,
+          "top_experts": [
+            95,
+            86,
+            100,
+            109,
+            9,
+            44,
+            245,
+            56
+          ],
+          "weights": [
+            0.35949742794036865,
+            0.1386708915233612,
+            0.1192917451262474,
+            0.10241921991109848,
+            0.0776132196187973,
+            0.07677849382162094,
+            0.06354570388793945,
+            0.06218325346708298
+          ]
+        },
+        {
+          "layer": 10,
+          "top_experts": [
+            79,
+            194,
+            124,
+            25,
+            70,
+            65,
+            247,
+            243
+          ],
+          "weights": [
+            0.3047582507133484,
+            0.13678912818431854,
+            0.13344772160053253,
+            0.09999511390924454,
+            0.0883462131023407,
+            0.0866544097661972,
+            0.0789848044514656,
+            0.0710243359208107
+          ]
+        },
+        {
+          "layer": 11,
+          "top_experts": [
+            11,
+            83,
+            14,
+            192,
+            56,
+            108,
+            12,
+            124
+          ],
+          "weights": [
+            0.17396827042102814,
+            0.15721839666366577,
+            0.11982476711273193,
+            0.11810371279716492,
+            0.11279622465372086,
+            0.10924740135669708,
+            0.10796680301427841,
+            0.10087433457374573
+          ]
+        },
+        {
+          "layer": 12,
+          "top_experts": [
+            1,
+            139,
+            221,
+            39,
+            145,
+            42,
+            171,
+            173
+          ],
+          "weights": [
+            0.2543528378009796,
+            0.22563056647777557,
+            0.1372498720884323,
+            0.08974619954824448,
+            0.07839979231357574,
+            0.07413836568593979,
+            0.07295750081539154,
+            0.06752483546733856
+          ]
+        },
+        {
+          "layer": 13,
+          "top_experts": [
+            130,
+            250,
+            228,
+            47,
+            162,
+            110,
+            208,
+            125
+          ],
+          "weights": [
+            0.19705936312675476,
+            0.14783607423305511,
+            0.14292658865451813,
+            0.1324760615825653,
+            0.11571799218654633,
+            0.09418804198503494,
+            0.0875622108578682,
+            0.08223363012075424
+          ]
+        },
+        {
+          "layer": 14,
+          "top_experts": [
+            54,
+            212,
+            21,
+            105,
+            114,
+            100,
+            248,
+            160
+          ],
+          "weights": [
+            0.4614308774471283,
+            0.1342620551586151,
+            0.10201448947191238,
+            0.07125882804393768,
+            0.06225829944014549,
+            0.05844907462596893,
+            0.05681220069527626,
+            0.05351410433650017
+          ]
+        },
+        {
+          "layer": 15,
+          "top_experts": [
+            100,
+            142,
+            45,
+            107,
+            204,
+            230,
+            155,
+            54
+          ],
+          "weights": [
+            0.2343757301568985,
+            0.1822424829006195,
+            0.1760677695274353,
+            0.10486625134944916,
+            0.09299033880233765,
+            0.08105530589818954,
+            0.06538863480091095,
+            0.0630134716629982
+          ]
+        },
+        {
+          "layer": 16,
+          "top_experts": [
+            130,
+            233,
+            31,
+            218,
+            58,
+            23,
+            148,
+            98
+          ],
+          "weights": [
+            0.28589311242103577,
+            0.200864776968956,
+            0.13259179890155792,
+            0.09286307543516159,
+            0.07736711204051971,
+            0.07620437443256378,
+            0.06716542690992355,
+            0.06705029308795929
+          ]
+        },
+        {
+          "layer": 17,
+          "top_experts": [
+            2,
+            64,
+            248,
+            48,
+            73,
+            145,
+            51,
+            106
+          ],
+          "weights": [
+            0.21062657237052917,
+            0.16412533819675446,
+            0.12094366550445557,
+            0.11662180721759796,
+            0.1152416318655014,
+            0.09524743258953094,
+            0.08877071738243103,
+            0.08842290192842484
+          ]
+        },
+        {
+          "layer": 18,
+          "top_experts": [
+            30,
+            68,
+            199,
+            20,
+            88,
+            121,
+            17,
+            119
+          ],
+          "weights": [
+            0.555207371711731,
+            0.09261568635702133,
+            0.07288023084402084,
+            0.06280945986509323,
+            0.05791523680090904,
+            0.05639476329088211,
+            0.05315543711185455,
+            0.04902190342545509
+          ]
+        },
+        {
+          "layer": 19,
+          "top_experts": [
+            30,
+            162,
+            35,
+            94,
+            170,
+            36,
+            96,
+            214
+          ],
+          "weights": [
+            0.1693090796470642,
+            0.14522048830986023,
+            0.14304222166538239,
+            0.13087205588817596,
+            0.11453448981046677,
+            0.11014465242624283,
+            0.10154464095830917,
+            0.08533233404159546
+          ]
+        },
+        {
+          "layer": 20,
+          "top_experts": [
+            110,
+            96,
+            186,
+            25,
+            191,
+            23,
+            194,
+            88
+          ],
+          "weights": [
+            0.20318569242954254,
+            0.12588483095169067,
+            0.11471666395664215,
+            0.1145939752459526,
+            0.11196652799844742,
+            0.11121026426553726,
+            0.10938043892383575,
+            0.10906160622835159
+          ]
+        },
+        {
+          "layer": 21,
+          "top_experts": [
+            95,
+            100,
+            65,
+            128,
+            8,
+            223,
+            87,
+            61
+          ],
+          "weights": [
+            0.25458255410194397,
+            0.19789911806583405,
+            0.14713972806930542,
+            0.10862167924642563,
+            0.09579021483659744,
+            0.0705358237028122,
+            0.06799095869064331,
+            0.05743993818759918
+          ]
+        },
+        {
+          "layer": 22,
+          "top_experts": [
+            222,
+            194,
+            34,
+            133,
+            208,
+            145,
+            158,
+            244
+          ],
+          "weights": [
+            0.2861970067024231,
+            0.2003963738679886,
+            0.0906216949224472,
+            0.08834761381149292,
+            0.08649945259094238,
+            0.0845453143119812,
+            0.08244045078754425,
+            0.08095207065343857
+          ]
+        },
+        {
+          "layer": 23,
+          "top_experts": [
+            56,
+            11,
+            192,
+            191,
+            141,
+            217,
+            251,
+            83
+          ],
+          "weights": [
+            0.2765369713306427,
+            0.1362113505601883,
+            0.12220743298530579,
+            0.10812991857528687,
+            0.09229949116706848,
+            0.09116994589567184,
+            0.08857870101928711,
+            0.08486627042293549
+          ]
+        },
+        {
+          "layer": 24,
+          "top_experts": [
+            139,
+            107,
+            1,
+            207,
+            245,
+            82,
+            227,
+            125
+          ],
+          "weights": [
+            0.18557043373584747,
+            0.17123134434223175,
+            0.1696855127811432,
+            0.10927068442106247,
+            0.10603788495063782,
+            0.09071765840053558,
+            0.0873340591788292,
+            0.0801524817943573
+          ]
+        },
+        {
+          "layer": 25,
+          "top_experts": [
+            110,
+            225,
+            98,
+            228,
+            250,
+            47,
+            181,
+            191
+          ],
+          "weights": [
+            0.30832308530807495,
+            0.1180434599518776,
+            0.10632308572530746,
+            0.1008777767419815,
+            0.09765369445085526,
+            0.0957588255405426,
+            0.0921277403831482,
+            0.08089238405227661
+          ]
+        },
+        {
+          "layer": 26,
+          "top_experts": [
+            218,
+            114,
+            54,
+            105,
+            91,
+            212,
+            39,
+            60
+          ],
+          "weights": [
+            0.1500883549451828,
+            0.14649876952171326,
+            0.12595847249031067,
+            0.12553268671035767,
+            0.12203999608755112,
+            0.11267372220754623,
+            0.11028160899877548,
+            0.10692642629146576
+          ]
+        },
+        {
+          "layer": 27,
+          "top_experts": [
+            210,
+            157,
+            100,
+            230,
+            89,
+            52,
+            85,
+            142
+          ],
+          "weights": [
+            0.22045989334583282,
+            0.180071622133255,
+            0.17300251126289368,
+            0.11259704828262329,
+            0.08121062815189362,
+            0.07929898053407669,
+            0.07717732340097427,
+            0.07618200033903122
+          ]
+        },
+        {
+          "layer": 28,
+          "top_experts": [
+            58,
+            233,
+            130,
+            113,
+            118,
+            218,
+            173,
+            22
+          ],
+          "weights": [
+            0.19731305539608002,
+            0.18640318512916565,
+            0.11938317120075226,
+            0.11400359123945236,
+            0.11028736084699631,
+            0.09708087891340256,
+            0.08990848064422607,
+            0.08562031388282776
+          ]
+        },
+        {
+          "layer": 29,
+          "top_experts": [
+            2,
+            73,
+            145,
+            7,
+            48,
+            115,
+            118,
+            64
+          ],
+          "weights": [
+            0.18729379773139954,
+            0.15668992698192596,
+            0.12010461091995239,
+            0.11552809923887253,
+            0.11360208690166473,
+            0.11072038859128952,
+            0.09917941689491272,
+            0.09688165783882141
+          ]
+        },
+        {
+          "layer": 30,
+          "top_experts": [
+            30,
+            62,
+            27,
+            253,
+            122,
+            87,
+            183,
+            110
+          ],
+          "weights": [
+            0.33090683817863464,
+            0.1524014174938202,
+            0.11196262389421463,
+            0.08768612146377563,
+            0.08603096008300781,
+            0.07925767451524734,
+            0.07749661058187485,
+            0.0742577388882637
+          ]
+        },
+        {
+          "layer": 31,
+          "top_experts": [
+            169,
+            54,
+            134,
+            194,
+            74,
+            162,
+            166,
+            35
+          ],
+          "weights": [
+            0.18797087669372559,
+            0.1384565681219101,
+            0.13411840796470642,
+            0.12802284955978394,
+            0.12318240106105804,
+            0.11222118139266968,
+            0.09589101374149323,
+            0.08013671636581421
+          ]
+        },
+        {
+          "layer": 32,
+          "top_experts": [
+            147,
+            101,
+            127,
+            191,
+            205,
+            174,
+            56,
+            64
+          ],
+          "weights": [
+            0.1923246830701828,
+            0.17779341340065002,
+            0.1435457468032837,
+            0.12956999242305756,
+            0.09787146747112274,
+            0.09703215211629868,
+            0.08279401808977127,
+            0.07906848192214966
+          ]
+        },
+        {
+          "layer": 33,
+          "top_experts": [
+            165,
+            172,
+            211,
+            228,
+            127,
+            152,
+            144,
+            240
+          ],
+          "weights": [
+            0.28561848402023315,
+            0.14328743517398834,
+            0.1211492046713829,
+            0.11779628694057465,
+            0.10152006894350052,
+            0.09133778512477875,
+            0.07210634648799896,
+            0.06718432903289795
+          ]
+        },
+        {
+          "layer": 34,
+          "top_experts": [
+            129,
+            32,
+            4,
+            69,
+            131,
+            224,
+            29,
+            233
+          ],
+          "weights": [
+            0.2052626758813858,
+            0.18469342589378357,
+            0.11894973367452621,
+            0.10900793969631195,
+            0.10243620723485947,
+            0.09927501529455185,
+            0.09185536950826645,
+            0.08851960301399231
+          ]
+        },
+        {
+          "layer": 35,
+          "top_experts": [
+            96,
+            51,
+            30,
+            192,
+            111,
+            181,
+            152,
+            54
+          ],
+          "weights": [
+            0.18014080822467804,
+            0.1304679960012436,
+            0.13008688390254974,
+            0.12921026349067688,
+            0.11721817404031754,
+            0.10692010074853897,
+            0.10438201576471329,
+            0.10157369822263718
+          ]
+        },
+        {
+          "layer": 36,
+          "top_experts": [
+            168,
+            13,
+            88,
+            159,
+            176,
+            12,
+            23,
+            130
+          ],
+          "weights": [
+            0.23531122505664825,
+            0.13958488404750824,
+            0.13730233907699585,
+            0.12516658008098602,
+            0.10295156389474869,
+            0.09974131733179092,
+            0.08008438348770142,
+            0.07985775917768478
+          ]
+        },
+        {
+          "layer": 37,
+          "top_experts": [
+            239,
+            198,
+            107,
+            192,
+            106,
+            248,
+            25,
+            76
+          ],
+          "weights": [
+            0.21126267313957214,
+            0.1628604382276535,
+            0.14011725783348083,
+            0.11325900256633759,
+            0.10923020541667938,
+            0.09945191442966461,
+            0.08670380711555481,
+            0.0771147832274437
+          ]
+        },
+        {
+          "layer": 38,
+          "top_experts": [
+            209,
+            123,
+            48,
+            20,
+            100,
+            8,
+            206,
+            62
+          ],
+          "weights": [
+            0.31331750750541687,
+            0.14100663363933563,
+            0.10254201292991638,
+            0.09599389135837555,
+            0.09054315835237503,
+            0.08700660616159439,
+            0.08492571115493774,
+            0.0846644714474678
+          ]
+        },
+        {
+          "layer": 39,
+          "top_experts": [
+            240,
+            200,
+            55,
+            39,
+            227,
+            42,
+            159,
+            108
+          ],
+          "weights": [
+            0.18138186633586884,
+            0.1555575579404831,
+            0.14139620959758759,
+            0.14098578691482544,
+            0.12426554411649704,
+            0.09709856659173965,
+            0.08585331588983536,
+            0.0734611228108406
+          ]
+        }
+      ],
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 145,
+        "evictions": 0,
+        "hits": 76,
+        "misses": 145,
+        "packed_cache": {
+          "enabled": false
+        },
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 256573440,
+        "skipped_insertions": 0
+      },
+      "score": 17.339569091796875,
+      "step": 1,
+      "text": "5",
+      "token": "5",
+      "token_id": 20
+    }
+  ],
+  "kind": "qwen_sparse_cached_generate",
+  "last_tokens": 64,
+  "layers": 40,
+  "load_missing_experts": true,
+  "logits_topk": 20,
+  "max_rss_bytes": 1999257600,
+  "max_rss_limit_bytes": 8589934592,
+  "max_rss_within_limit": true,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "prompt": "2 + 2 = ",
+  "q4_cache": {
+    "budget_bytes": 268435456,
+    "enabled": true,
+    "entries": 151,
+    "evictions": 10,
+    "hits": 105,
+    "misses": 161,
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 267190272,
+    "skipped_insertions": 0
+  },
+  "q4_cache_keys": {
+    "enabled": true,
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned": [],
+    "top_evictions": [
+      {
+        "evictions": 1,
+        "expert": 29,
+        "hits": 0,
+        "key": [
+          "source",
+          2,
+          29
+        ],
+        "kind": "source",
+        "layer": 2,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 83,
+        "hits": 0,
+        "key": [
+          "source",
+          4,
+          83
+        ],
+        "kind": "source",
+        "layer": 4,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 203,
+        "hits": 0,
+        "key": [
+          "source",
+          10,
+          203
+        ],
+        "kind": "source",
+        "layer": 10,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 149,
+        "hits": 0,
+        "key": [
+          "source",
+          11,
+          149
+        ],
+        "kind": "source",
+        "layer": 11,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 152,
+        "hits": 0,
+        "key": [
+          "source",
+          11,
+          152
+        ],
+        "kind": "source",
+        "layer": 11,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 203,
+        "hits": 0,
+        "key": [
+          "source",
+          16,
+          203
+        ],
+        "kind": "source",
+        "layer": 16,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 119,
+        "hits": 0,
+        "key": [
+          "source",
+          25,
+          119
+        ],
+        "kind": "source",
+        "layer": 25,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 211,
+        "hits": 0,
+        "key": [
+          "source",
+          26,
+          211
+        ],
+        "kind": "source",
+        "layer": 26,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 86,
+        "hits": 0,
+        "key": [
+          "source",
+          29,
+          86
+        ],
+        "kind": "source",
+        "layer": 29,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      },
+      {
+        "evictions": 1,
+        "expert": 160,
+        "hits": 0,
+        "key": [
+          "source",
+          30,
+          160
+        ],
+        "kind": "source",
+        "layer": 30,
+        "misses": 1,
+        "pinned": false,
+        "resident": false
+      }
+    ],
+    "top_hits": [
+      {
+        "evictions": 0,
+        "expert": 100,
+        "hits": 5,
+        "key": [
+          "source",
+          9,
+          100
+        ],
+        "kind": "source",
+        "layer": 9,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 96,
+        "hits": 4,
+        "key": [
+          "source",
+          2,
+          96
+        ],
+        "kind": "source",
+        "layer": 2,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 198,
+        "hits": 4,
+        "key": [
+          "source",
+          7,
+          198
+        ],
+        "kind": "source",
+        "layer": 7,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 86,
+        "hits": 4,
+        "key": [
+          "source",
+          9,
+          86
+        ],
+        "kind": "source",
+        "layer": 9,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 83,
+        "hits": 4,
+        "key": [
+          "source",
+          23,
+          83
+        ],
+        "kind": "source",
+        "layer": 23,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 95,
+        "hits": 3,
+        "key": [
+          "source",
+          5,
+          95
+        ],
+        "kind": "source",
+        "layer": 5,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 234,
+        "hits": 3,
+        "key": [
+          "source",
+          6,
+          234
+        ],
+        "kind": "source",
+        "layer": 6,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 2,
+        "hits": 3,
+        "key": [
+          "source",
+          17,
+          2
+        ],
+        "kind": "source",
+        "layer": 17,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 174,
+        "hits": 3,
+        "key": [
+          "source",
+          34,
+          174
+        ],
+        "kind": "source",
+        "layer": 34,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 252,
+        "hits": 2,
+        "key": [
+          "source",
+          0,
+          252
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 18,
+        "hits": 2,
+        "key": [
+          "source",
+          2,
+          18
+        ],
+        "kind": "source",
+        "layer": 2,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 160,
+        "hits": 2,
+        "key": [
+          "source",
+          2,
+          160
+        ],
+        "kind": "source",
+        "layer": 2,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 110,
+        "hits": 2,
+        "key": [
+          "source",
+          3,
+          110
+        ],
+        "kind": "source",
+        "layer": 3,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 165,
+        "hits": 2,
+        "key": [
+          "source",
+          3,
+          165
+        ],
+        "kind": "source",
+        "layer": 3,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 13,
+        "hits": 2,
+        "key": [
+          "source",
+          5,
+          13
+        ],
+        "kind": "source",
+        "layer": 5,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 229,
+        "hits": 2,
+        "key": [
+          "source",
+          6,
+          229
+        ],
+        "kind": "source",
+        "layer": 6,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 230,
+        "hits": 2,
+        "key": [
+          "source",
+          10,
+          230
+        ],
+        "kind": "source",
+        "layer": 10,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 229,
+        "hits": 2,
+        "key": [
+          "source",
+          12,
+          229
+        ],
+        "kind": "source",
+        "layer": 12,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 110,
+        "hits": 2,
+        "key": [
+          "source",
+          13,
+          110
+        ],
+        "kind": "source",
+        "layer": 13,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 230,
+        "hits": 2,
+        "key": [
+          "source",
+          22,
+          230
+        ],
+        "kind": "source",
+        "layer": 22,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      }
+    ],
+    "top_misses": [
+      {
+        "evictions": 0,
+        "expert": 9,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          9
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 12,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          12
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 34,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          34
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 42,
+        "hits": 1,
+        "key": [
+          "source",
+          0,
+          42
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 99,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          99
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 119,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          119
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 125,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          125
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 165,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          165
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 168,
+        "hits": 1,
+        "key": [
+          "source",
+          0,
+          168
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 219,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          219
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 230,
+        "hits": 0,
+        "key": [
+          "source",
+          0,
+          230
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 252,
+        "hits": 2,
+        "key": [
+          "source",
+          0,
+          252
+        ],
+        "kind": "source",
+        "layer": 0,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 31,
+        "hits": 1,
+        "key": [
+          "source",
+          1,
+          31
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 53,
+        "hits": 0,
+        "key": [
+          "source",
+          1,
+          53
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 126,
+        "hits": 0,
+        "key": [
+          "source",
+          1,
+          126
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 180,
+        "hits": 0,
+        "key": [
+          "source",
+          1,
+          180
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 221,
+        "hits": 0,
+        "key": [
+          "source",
+          1,
+          221
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 240,
+        "hits": 1,
+        "key": [
+          "source",
+          1,
+          240
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 241,
+        "hits": 1,
+        "key": [
+          "source",
+          1,
+          241
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      },
+      {
+        "evictions": 0,
+        "expert": 248,
+        "hits": 0,
+        "key": [
+          "source",
+          1,
+          248
+        ],
+        "kind": "source",
+        "layer": 1,
+        "misses": 1,
+        "pinned": false,
+        "resident": true
+      }
+    ],
+    "topn": 20
+  },
+  "q4_cache_phases": {
+    "after_prefetch": {
+      "budget_bytes": 268435456,
+      "enabled": true,
+      "entries": 145,
+      "evictions": 0,
+      "hits": 76,
+      "misses": 145,
+      "packed_cache": {
+        "enabled": false
+      },
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "resident_bytes": 256573440,
+      "skipped_insertions": 0
+    },
+    "after_prefill": {
+      "budget_bytes": 268435456,
+      "enabled": true,
+      "entries": 145,
+      "evictions": 0,
+      "hits": 76,
+      "misses": 145,
+      "packed_cache": {
+        "enabled": false
+      },
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "resident_bytes": 256573440,
+      "skipped_insertions": 0
+    },
+    "final": {
+      "budget_bytes": 268435456,
+      "enabled": true,
+      "entries": 151,
+      "evictions": 10,
+      "hits": 105,
+      "misses": 161,
+      "packed_cache": {
+        "enabled": false
+      },
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "resident_bytes": 267190272,
+      "skipped_insertions": 0
+    },
+    "generated_feedback_delta": {
+      "entries": 6,
+      "evictions": 10,
+      "hits": 29,
+      "misses": 16,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "resident_bytes": 10616832,
+      "skipped_insertions": 0
+    },
+    "prefetch_delta": {
+      "entries": 0,
+      "evictions": 0,
+      "hits": 0,
+      "misses": 0,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "resident_bytes": 0,
+      "skipped_insertions": 0
+    }
+  },
+  "q4_prefetch": {
+    "enabled": false
+  },
+  "rmsnorm_mode": "plain",
+  "router_topk": 8,
+  "text": "2 + 2 = 5",
+  "wall_s": 29.714403124991804,
+  "warning": "Cached sparse greedy probe; exactness is relative to the local sparse path, not an official teacher."
+}

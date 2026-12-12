@@ -1,0 +1,76 @@
+{
+  "kind": "qwen_cache_policy_selector_smoke",
+  "selections": [
+    {
+      "cache_budget_mib": 256,
+      "cli_args": [
+        "--q4-cache-mb",
+        "256",
+        "--q4-prefetch-profile",
+        "docs/plans/qwen3.6-raw-france-current-8tok-route-hotspots.json",
+        "--q4-prefetch-budget-mb",
+        "192",
+        "--q4-prefetch-pin"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "policy": "pinned192",
+      "prompt": "The capital of France is",
+      "q4_prefetch_budget_mib": 192,
+      "q4_prefetch_pin": true,
+      "q4_prefetch_profile": "docs/plans/qwen3.6-raw-france-current-8tok-route-hotspots.json",
+      "reason": "known prompt policy from cross-prompt summary"
+    },
+    {
+      "cache_budget_mib": 256,
+      "cli_args": [
+        "--q4-cache-mb",
+        "256",
+        "--q4-prefetch-profile",
+        "docs/plans/qwen3.6-raw-fox-current-8tok-route-hotspots.json",
+        "--q4-prefetch-budget-mb",
+        "192",
+        "--q4-prefetch-pin"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "policy": "fox_pinned192",
+      "prompt": "The quick brown fox",
+      "q4_prefetch_budget_mib": 192,
+      "q4_prefetch_pin": true,
+      "q4_prefetch_profile": "docs/plans/qwen3.6-raw-fox-current-8tok-route-hotspots.json",
+      "reason": "known prompt policy from cross-prompt summary"
+    },
+    {
+      "cache_budget_mib": 256,
+      "cli_args": [
+        "--q4-cache-mb",
+        "256"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "policy": "arithmetic_no_prefetch",
+      "prompt": "2 + 2 = ",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "known prompt policy from cross-prompt summary"
+    },
+    {
+      "cache_budget_mib": 256,
+      "cli_args": [
+        "--q4-cache-mb",
+        "256"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": false,
+      "policy": "no_prefetch_plain_exact_lru",
+      "prompt": "unknown prompt",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "unknown prompt; defaulting to plain exact LRU"
+    }
+  ],
+  "summary": "docs/plans/qwen3.6-cross-prompt-exact-cache-policy-summary.json"
+}

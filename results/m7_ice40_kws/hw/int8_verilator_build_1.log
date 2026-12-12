@@ -1,0 +1,7 @@
+make: Entering directory '/home/user/BitAi/fpga_kws/build/obj_int8_1'
+g++  -I.  -MMD -I/home/user/tools/oss-cad-suite/share/verilator/include -I/home/user/tools/oss-cad-suite/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_DPI=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-int-in-bool-context -Wno-shadow -Wno-sign-compare -Wno-subobject-linkage -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable  -DVM_PREFIX_INCLUDE="<Vint8_serial_core.h>" -DVM_PREFIX=Vint8_serial_core     -Os  -c -o tb_int8.o ../../rtl/tb_int8.cpp
+g++    tb_int8.o verilated.o verilated_threads.o Vint8_serial_core__ALL.a    -pthread -lpthread -latomic   -o tb_int8
+make: Leaving directory '/home/user/BitAi/fpga_kws/build/obj_int8_1'
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-449-g0697660a6 (mod)
+- Verilator: Built from 0.000 MB sources in 0 modules, into 0.000 MB in 0 C++ files needing 0.000 MB
+- Verilator: Walltime 0.749 s (elab=0.000, cvt=0.000, bld=0.748); cpu 0.001 s on 6 threads; allocated 9.902 MB

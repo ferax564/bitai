@@ -1,0 +1,77 @@
+{
+  "compression_candidate": false,
+  "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "current_decision": "Use raw arithmetic as a local source-quality control prompt. Do not use it as compression acceptance evidence.",
+  "exact_sparse_status": "SPARSE_OK_AGAINST_LOCAL_SOURCE",
+  "interpretation": "The exact sparse runtime preserves the current local source trajectory, but that trajectory greedily prefers digit 5 over digit 4 for the raw arithmetic prompt. This is not a cache-fidelity failure and it is not a compression result.",
+  "kind": "qwen_arithmetic_source_failure_current_summary",
+  "local_source_status": "LOCAL_SOURCE_OK_UNTRUSTED",
+  "model_source": {
+    "runtime_family": "MLX q4 source tensors loaded directly by local tools",
+    "snapshot": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f"
+  },
+  "no_cache_first_token": {
+    "artifact": "docs/plans/qwen3.6-no-q4-cache-arithmetic-4-vs-5-diagnostic.json",
+    "generated_summary": "docs/plans/qwen3.6-no-q4-cache-arithmetic-failure-summary.json",
+    "generated_text": "2 + 2 = 5 is a",
+    "max_rss_bytes": 1434451968,
+    "prompt": "2 + 2 = ",
+    "score_margin_5_minus_4": 0.26421165466308594,
+    "target_4": {
+      "rank": 2,
+      "score": 17.075361251831055,
+      "token_id": 19
+    },
+    "top_5": {
+      "rank": 1,
+      "score": 17.33957290649414,
+      "token_id": 20
+    }
+  },
+  "runtime_cache_policy_decision": {
+    "artifact": "docs/plans/qwen3.6-raw-arithmetic-current-cache-policy-summary.json",
+    "recommended_policy": "arithmetic_no_prefetch",
+    "reason": "Pinned192 preserves exact tokens but increases misses, evictions, and wall time on this trace."
+  },
+  "route_hotspots": {
+    "artifact": "docs/plans/qwen3.6-raw-arithmetic-current-8tok-route-hotspots.json",
+    "k192_missing_q4_mib": 317.25,
+    "k192_missing_slots": 188,
+    "k192_resident_slot_fraction": 0.8507936507936508,
+    "k192_resident_slots": 1072,
+    "unique_layer_expert_slots": 1260
+  },
+  "sparse_cached_8tok_no_prefetch": {
+    "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-q4cache256-current.json",
+    "cache_budget_bytes": 268435456,
+    "cache_entries": 151,
+    "evictions": 131,
+    "generated_text": "2 + 2 = 5 is a famous example of a mathematical",
+    "hits": 315,
+    "max_rss_bytes": 2019508224,
+    "max_rss_within_limit": true,
+    "misses": 282,
+    "resident_bytes": 267190272,
+    "wall_s": 57.83354816690553
+  },
+  "sparse_cached_8tok_pinned192": {
+    "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-q4cache256-prefetch192-pin-current.json",
+    "cache_budget_bytes": 268435456,
+    "cache_entries": 151,
+    "evictions": 139,
+    "generated_text": "2 + 2 = 5 is a famous example of a mathematical",
+    "hits": 420,
+    "max_rss_bytes": 2022817792,
+    "max_rss_within_limit": true,
+    "misses": 290,
+    "pinned_bytes": 199950336,
+    "pinned_entries": 113,
+    "prefetch_inserted_slots": 75,
+    "wall_s": 61.02291562501341
+  },
+  "teacher_gate": {
+    "golden_present": false,
+    "next_step": "import_official_or_trusted_mlx_golden",
+    "static_pack_generation": "frozen"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "conclusion": "Exact prefetch preserves logits but top-10 and top-110 prefetch both reduce cache hits on this prompt because prefetch happens before prompt prefill. Keep the profile as an analysis/potential residency input; do not enable eager prefill-time prefetch by default.",
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "kind": "qwen3.6-tool-json-prefetch-policy-compare",
+  "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+      "label": "256-none",
+      "max_abs_score_delta_vs_256_baseline": 0.0,
+      "max_rss_bytes": 1718337536,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "misses": 1057,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "texts_match_256_baseline": true,
+      "tokens_match_256_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-shared10.json",
+      "label": "256-shared10",
+      "max_abs_score_delta_vs_256_baseline": 0.0,
+      "max_rss_bytes": 1697857536,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15539,
+        "hits": 0,
+        "misses": 15690,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 10,
+        "inserted_slots": 10,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 10,
+        "resident_bytes": 17694720
+      },
+      "texts_match_256_baseline": true,
+      "tokens_match_256_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-shared110.json",
+      "label": "256-shared110",
+      "max_abs_score_delta_vs_256_baseline": 0.0,
+      "max_rss_bytes": 1690828800,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15637,
+        "hits": 2,
+        "misses": 15788,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 110,
+        "inserted_slots": 110,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 110,
+        "resident_bytes": 194641920
+      },
+      "texts_match_256_baseline": true,
+      "tokens_match_256_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512.json",
+      "label": "512-none",
+      "max_abs_score_delta_vs_256_baseline": 0.0,
+      "max_rss_bytes": 1983741952,
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "enabled": true,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "misses": 735,
+        "resident_bytes": 536150016
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "texts_match_256_baseline": true,
+      "tokens_match_256_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512-prefetch-shared110.json",
+      "label": "512-shared110",
+      "max_abs_score_delta_vs_256_baseline": 0.0,
+      "max_rss_bytes": 1970601984,
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "enabled": true,
+        "entries": 303,
+        "evictions": 15484,
+        "hits": 3,
+        "misses": 15787,
+        "resident_bytes": 536150016
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 110,
+        "inserted_slots": 110,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 110,
+        "resident_bytes": 194641920
+      },
+      "texts_match_256_baseline": true,
+      "tokens_match_256_baseline": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+ok  chunked WY gated delta rule == sequential (max err 4.17e-07)
+ok  LMv2('XXXX', q8 off) bit-identical to r5 XRAC
+ok  q8 pow2 quantizer: float STE == integer, |x_q|<=127, minimal shift
+ok  top-8 signed trits: ||k||^2 = 8 exactly; (I - b k k^T/8) eigenvalues in [0,1]
+ok  MQAR generator (P=64, L=256; P=128, L=384): labels match bound values; curriculum stages
+ok  Q16 random-init int forward ~ STE sim: bpb 8.4408 vs 8.4409, argmax 0.994, max|acc| 9088344, max|int| 9088344, {}
+ok  I8 random-init int forward ~ STE sim: bpb 8.4462 vs 8.4464, argmax 0.848, max|acc| 2597, max|int| 712188, {}
+ok  I8R2 random-init int forward ~ STE sim: bpb 8.4960 vs 8.4963, argmax 0.840, max|acc| 2518, max|int| 690120, {}
+ok  HYB random-init int forward ~ STE sim: bpb 8.5651 vs 8.5656, argmax 0.832, max|acc| 2597, max|int| 690120, {'L1_maxS': 370085, 'L1_drift_lsb': 6.0, 'L3_maxS': 342485, 'L3_drift_lsb': 6.156}
+WARN DN4 random-init int vs sim: bpb 8.5424 vs 8.5346, argmax 0.775
+SELF-TEST PASS

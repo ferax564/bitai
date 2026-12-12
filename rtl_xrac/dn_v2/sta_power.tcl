@@ -1,0 +1,68 @@
+# Copyright 2026 BitAi Contributors
+# SPDX-License-Identifier: Apache-2.0
+# Standalone OpenSTA (3.2.0) on the routed netlists with OpenRCX SPEF and propagated clocks.
+# MODE=timing : setup/hold at 10/20/25 MHz + binary-searched post-route f_max (I/O delays track 0.2 x period)
+# MODE=power  : report_power at PERIOD_NS with SAIF (or VCD) activity; annotation coverage report
+# env: LIB NET TOP SPEF MODE [PERIOD_NS ACT ACTKIND SCOPE]
+read_liberty $env(LIB)
+read_verilog $env(NET)
+link_design $env(TOP)
+read_spef $env(SPEF)
+# M10b-route-v2: SPEF load evidence (annotated vs unannotated parasitic nets)
+report_parasitic_annotation
+proc constrain {P} {
+    foreach c [all_clocks] { delete_clock $c }
+    create_clock -name clk -period $P [get_ports clk]
+    set_clock_uncertainty 0.25 [get_clocks clk]
+    set ins [delete_from_list [all_inputs] [get_ports clk]]
+    set_input_delay [expr {0.2 * $P}] -clock clk $ins
+    set_output_delay [expr {0.2 * $P}] -clock clk [all_outputs]
+    set_driving_cell -lib_cell sky130_fd_sc_hd__buf_2 $ins
+    set_load 0.01 [all_outputs]
+    set_propagated_clock [get_clocks clk]
+}
+proc wslack {kind} {
+    # worst slack over ALL path groups (clk, asynchronous recovery/removal, I/O)
+    set w 1e9
+    foreach p [find_timing_paths -path_delay $kind -group_path_count 1 -sort_by_slack] {
+        set s [get_property $p slack]
+        if {$s < $w} { set w $s }
+    }
+    return $w
+}
+if {$env(MODE) == "timing"} {
+    foreach mhz {10 20 25} {
+        set P [expr {1000.0 / $mhz}]
+        constrain $P
+        puts [format "TIMING f=%d MHz period=%.3f ns setup_wns=%.4f hold_wns=%.4f" $mhz $P [wslack max] [wslack min]]
+    }
+    constrain 40.0
+    report_checks -path_delay max -fields {slew cap fanout} -digits 3 -sort_by_slack
+    report_checks -path_delay min -digits 3 -sort_by_slack
+    # M10b-route-v2: top-5 distinct setup / hold endpoints at 25 MHz (launch -> capture flop; Q-net RTL names are
+    # resolved by v2_analysis.py from the routed netlist)
+    puts "=== TOP5_SETUP_ENDPOINTS ==="
+    report_checks -path_delay max -group_path_count 5 -endpoint_path_count 1 -format end
+    report_checks -path_delay max -group_path_count 5 -endpoint_path_count 1 -format summary
+    puts "=== TOP5_HOLD_ENDPOINTS ==="
+    report_checks -path_delay min -group_path_count 5 -endpoint_path_count 1 -format summary
+    report_clock_skew
+    # binary search for the smallest period with setup slack >= 0 (and report hold there)
+    set lo 2.0; set hi 100.0
+    for {set i 0} {$i < 16} {incr i} {
+        set mid [expr {($lo + $hi) / 2.0}]
+        constrain $mid
+        if {[wslack max] >= 0} { set hi $mid } else { set lo $mid }
+    }
+    constrain $hi
+    puts [format "FMAX period=%.4f ns f_max=%.3f MHz setup_wns=%.4f hold_wns=%.4f" $hi [expr {1000.0 / $hi}] [wslack max] [wslack min]]
+} else {
+    constrain $env(PERIOD_NS)
+    if {$env(ACTKIND) == "saif"} { read_saif -scope $env(SCOPE) $env(ACT) } else { read_vcd -scope $env(SCOPE) $env(ACT) }
+    report_activity_annotation
+    report_activity_annotation -report_unannotated
+    report_power -digits 9
+    if {[info exists env(INST_RPT)] && $env(INST_RPT) != ""} {
+        report_power -digits 9 -instances [get_cells -hierarchical *] > $env(INST_RPT)
+    }
+}

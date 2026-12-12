@@ -1,0 +1,48 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "date": "2026-07-02",
+  "finding": "Batch10, batch50, and batch100 all preserved the 12-token greedy JSON prefix. Larger batches skipped more route mass and showed more route drift, but token-level local fidelity still held on this one prompt.",
+  "kind": "qwen_tool_json_late_lowweight_batch_ablation_summary",
+  "policy": "Useful as eviction/compression-candidate evidence only. Do not enable pre-use pruning without source/teacher fidelity gates across prompts.",
+  "rows": [
+    {
+      "ablation_max_rss_bytes": 2054520832,
+      "artifact": "docs/plans/qwen3.6-tool-json-late-lowweight10-decode-ablation-compare.json",
+      "baseline_candidate_weight_sum": null,
+      "max_abs_selected_token_score_delta": 0.2766838073730469,
+      "name": "late_lowweight10",
+      "not_selected_count": 2,
+      "requested_count": 10,
+      "skipped_count": 8,
+      "skipped_weight_sum": 0.45187151804566383,
+      "token_ids_match": true,
+      "unique_skipped_count": 8
+    },
+    {
+      "ablation_max_rss_bytes": 1980350464,
+      "artifact": "docs/plans/qwen3.6-tool-json-late-lowweight50-decode-ablation-compare.json",
+      "baseline_candidate_weight_sum": 3.3297981172800064,
+      "max_abs_selected_token_score_delta": 0.29583168029785156,
+      "name": "late_lowweight50",
+      "not_selected_count": 10,
+      "requested_count": 50,
+      "skipped_count": 42,
+      "skipped_weight_sum": 4.135275237262249,
+      "token_ids_match": true,
+      "unique_skipped_count": 40
+    },
+    {
+      "ablation_max_rss_bytes": 1983856640,
+      "artifact": "docs/plans/qwen3.6-tool-json-late-lowweight100-decode-ablation-compare.json",
+      "baseline_candidate_weight_sum": 7.463546499609947,
+      "max_abs_selected_token_score_delta": 0.2996940612792969,
+      "name": "late_lowweight100",
+      "not_selected_count": 20,
+      "requested_count": 100,
+      "skipped_count": 85,
+      "skipped_weight_sum": 9.301051881164312,
+      "token_ids_match": true,
+      "unique_skipped_count": 80
+    }
+  ]
+}

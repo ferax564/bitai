@@ -1,0 +1,83 @@
+{
+  "kind": "qwen_cache_priority_cross_prompt_summary",
+  "date": "2026-07-02",
+  "scope": "Three raw 3-token exact sparse MLX q4 comparisons at 256 MiB source q4 cache and 32 MiB packed q4 cache, with and without the current exact cache-priority preload.",
+  "inputs": {
+    "priority_plan": "docs/plans/qwen3.6-current-cache-priority-plan.json",
+    "compares": [
+      "docs/plans/qwen3.6-cache-priority-plan-3tok-cache256-32-compare.json",
+      "docs/plans/qwen3.6-cache-priority-plan-raw-fox-3tok-cache256-32-compare.json",
+      "docs/plans/qwen3.6-cache-priority-plan-raw-arithmetic-3tok-cache256-32-compare.json"
+    ]
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "row_count": 3,
+  "outputs_preserved": true,
+  "all_under_8gib": true,
+  "priority_faster_count": 2,
+  "priority_slower_count": 1,
+  "max_priority_rss_bytes": 1754120192,
+  "max_rss_delta_bytes": 95944704,
+  "total_source_miss_delta": 21,
+  "total_source_eviction_delta": 13,
+  "total_packed_miss_delta": 6,
+  "total_packed_eviction_delta": 6,
+  "rows": [
+    {
+      "name": "raw_france",
+      "artifact": "docs/plans/qwen3.6-cache-priority-plan-3tok-cache256-32-compare.json",
+      "output_preserved": true,
+      "priority_text": "The capital of France is Paris, a",
+      "baseline_max_rss_bytes": 1638645760,
+      "priority_max_rss_bytes": 1734590464,
+      "rss_delta_bytes": 95944704,
+      "wall_delta_s": -4.711237750132568,
+      "priority_faster": true,
+      "source_miss_delta": 3,
+      "source_eviction_delta": 3,
+      "packed_miss_delta": 2,
+      "packed_eviction_delta": 2,
+      "pinned_source_entries": 8,
+      "pinned_packed_entries": 2,
+      "compression_allowed": false
+    },
+    {
+      "name": "raw_fox",
+      "artifact": "docs/plans/qwen3.6-cache-priority-plan-raw-fox-3tok-cache256-32-compare.json",
+      "output_preserved": true,
+      "priority_text": "The quick brown fox jumps over the",
+      "baseline_max_rss_bytes": 1618509824,
+      "priority_max_rss_bytes": 1648508928,
+      "rss_delta_bytes": 29999104,
+      "wall_delta_s": -3.653036040952429,
+      "priority_faster": true,
+      "source_miss_delta": 8,
+      "source_eviction_delta": 0,
+      "packed_miss_delta": 2,
+      "packed_eviction_delta": 2,
+      "pinned_source_entries": 8,
+      "pinned_packed_entries": 2,
+      "compression_allowed": false
+    },
+    {
+      "name": "raw_arithmetic",
+      "artifact": "docs/plans/qwen3.6-cache-priority-plan-raw-arithmetic-3tok-cache256-32-compare.json",
+      "output_preserved": true,
+      "priority_text": "2 + 2 = 5 is",
+      "baseline_max_rss_bytes": 1667284992,
+      "priority_max_rss_bytes": 1754120192,
+      "rss_delta_bytes": 86835200,
+      "wall_delta_s": 1.1412580829346552,
+      "priority_faster": false,
+      "source_miss_delta": 10,
+      "source_eviction_delta": 10,
+      "packed_miss_delta": 2,
+      "packed_eviction_delta": 2,
+      "pinned_source_entries": 8,
+      "pinned_packed_entries": 2,
+      "compression_allowed": false
+    }
+  ],
+  "decision": "Keep the current cache-priority plan as exact protected-slot pinning and prompt/profile-gated cache guidance. It preserved outputs and stayed under 8 GiB on all three checks, but timing is mixed and cache pressure rises in every case, so it is not an automatic runtime policy and not compression evidence."
+}

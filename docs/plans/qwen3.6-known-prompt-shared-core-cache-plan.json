@@ -1,0 +1,548 @@
+{
+  "budget_ladder": [
+    {
+      "budget_mib": 64,
+      "complete_shared_core": false,
+      "resident_mib": 62.4375,
+      "resident_slots": 37,
+      "shared_use_coverage": 0.2982456140350877,
+      "shared_weight_coverage": 0.36108905538266756,
+      "union_use_coverage": 0.049622252747252744,
+      "union_weight_coverage": 0.06820036695204339
+    },
+    {
+      "budget_mib": 128,
+      "complete_shared_core": false,
+      "resident_mib": 126.5625,
+      "resident_slots": 75,
+      "shared_use_coverage": 0.4439628482972136,
+      "shared_weight_coverage": 0.5529100718891866,
+      "union_use_coverage": 0.07386675824175824,
+      "union_weight_coverage": 0.10443038699791413
+    },
+    {
+      "budget_mib": 192,
+      "complete_shared_core": false,
+      "resident_mib": 190.6875,
+      "resident_slots": 113,
+      "shared_use_coverage": 0.5746130030959752,
+      "shared_weight_coverage": 0.69595788162702,
+      "union_use_coverage": 0.0956043956043956,
+      "union_weight_coverage": 0.1314484119709153
+    },
+    {
+      "budget_mib": 256,
+      "complete_shared_core": false,
+      "resident_mib": 254.8125,
+      "resident_slots": 151,
+      "shared_use_coverage": 0.6835913312693499,
+      "shared_weight_coverage": 0.79903439993096,
+      "union_use_coverage": 0.11373626373626373,
+      "union_weight_coverage": 0.15091689562522537
+    },
+    {
+      "budget_mib": 384,
+      "complete_shared_core": false,
+      "resident_mib": 383.0625,
+      "resident_slots": 227,
+      "shared_use_coverage": 0.8307533539731682,
+      "shared_weight_coverage": 0.9181783833628397,
+      "union_use_coverage": 0.13822115384615385,
+      "union_weight_coverage": 0.17342010714342307
+    },
+    {
+      "budget_mib": 512,
+      "complete_shared_core": false,
+      "resident_mib": 511.3125,
+      "resident_slots": 303,
+      "shared_use_coverage": 0.9337461300309597,
+      "shared_weight_coverage": 0.9793152895143172,
+      "union_use_coverage": 0.15535714285714286,
+      "union_weight_coverage": 0.18496728469336202
+    },
+    {
+      "budget_mib": 640,
+      "complete_shared_core": true,
+      "resident_mib": 615.9375,
+      "resident_slots": 365,
+      "shared_use_coverage": 1.0,
+      "shared_weight_coverage": 1.0,
+      "union_use_coverage": 0.1663804945054945,
+      "union_weight_coverage": 0.18887409057515575
+    }
+  ],
+  "compression_candidate": false,
+  "interpretation": "Shared-core cache sizing only. This is exact resident-cache planning, not pruning or compression acceptance.",
+  "kind": "qwen3.6_known_prompt_shared_core_cache_plan",
+  "prompt_names": [
+    "raw_france_8tok",
+    "tool_json_no_thinking_12tok",
+    "raw_fox_8tok",
+    "raw_code_add_8tok"
+  ],
+  "q4_bytes_per_expert_slot": 1769472,
+  "runtime_note": "A protected shared core can reduce repeated schedule loads, but exact prompt-local schedules must still load prompt-specific selected top-8 experts. Do not drop non-core experts in exact mode.",
+  "source": "docs/plans/qwen3.6-route-timeline-cache-floor-cross-prompt-v3-summary.json",
+  "summary": {
+    "shared_all_mib": 615.9375,
+    "shared_all_slots": 365,
+    "shared_all_uses": 4845,
+    "shared_all_weight": 687.5016893940046,
+    "shared_packed_slots": 351,
+    "shared_source_slots": 14,
+    "union_mib": 9878.625,
+    "union_slots": 5854,
+    "union_uses": 29120,
+    "union_weight": 3639.9999984139577
+  },
+  "top_shared_anchors": [
+    {
+      "expert": 209,
+      "kind": "packed",
+      "layer": 38,
+      "summed_weight": 16.39487811550498,
+      "uses": 71
+    },
+    {
+      "expert": 95,
+      "kind": "packed",
+      "layer": 21,
+      "summed_weight": 14.899630840867758,
+      "uses": 67
+    },
+    {
+      "expert": 127,
+      "kind": "packed",
+      "layer": 33,
+      "summed_weight": 14.068090032786131,
+      "uses": 68
+    },
+    {
+      "expert": 130,
+      "kind": "packed",
+      "layer": 16,
+      "summed_weight": 11.88822012860328,
+      "uses": 65
+    },
+    {
+      "expert": 245,
+      "kind": "packed",
+      "layer": 7,
+      "summed_weight": 11.110772877931595,
+      "uses": 54
+    },
+    {
+      "expert": 95,
+      "kind": "packed",
+      "layer": 9,
+      "summed_weight": 10.870844189077616,
+      "uses": 70
+    },
+    {
+      "expert": 72,
+      "kind": "packed",
+      "layer": 8,
+      "summed_weight": 9.232401009649038,
+      "uses": 58
+    },
+    {
+      "expert": 1,
+      "kind": "packed",
+      "layer": 24,
+      "summed_weight": 7.825625941157341,
+      "uses": 46
+    },
+    {
+      "expert": 72,
+      "kind": "packed",
+      "layer": 20,
+      "summed_weight": 7.392687929794192,
+      "uses": 49
+    },
+    {
+      "expert": 248,
+      "kind": "packed",
+      "layer": 17,
+      "summed_weight": 7.36843504011631,
+      "uses": 40
+    },
+    {
+      "expert": 72,
+      "kind": "packed",
+      "layer": 37,
+      "summed_weight": 7.185503788292408,
+      "uses": 31
+    },
+    {
+      "expert": 225,
+      "kind": "packed",
+      "layer": 14,
+      "summed_weight": 6.38055893778801,
+      "uses": 36
+    },
+    {
+      "expert": 130,
+      "kind": "packed",
+      "layer": 28,
+      "summed_weight": 6.33334344252944,
+      "uses": 44
+    },
+    {
+      "expert": 202,
+      "kind": "packed",
+      "layer": 25,
+      "summed_weight": 6.211222518235445,
+      "uses": 44
+    },
+    {
+      "expert": 202,
+      "kind": "packed",
+      "layer": 13,
+      "summed_weight": 6.177393671125174,
+      "uses": 39
+    },
+    {
+      "expert": 221,
+      "kind": "packed",
+      "layer": 24,
+      "summed_weight": 6.001724720001221,
+      "uses": 39
+    },
+    {
+      "expert": 172,
+      "kind": "packed",
+      "layer": 20,
+      "summed_weight": 5.765837654471397,
+      "uses": 31
+    },
+    {
+      "expert": 173,
+      "kind": "packed",
+      "layer": 38,
+      "summed_weight": 5.443226881325245,
+      "uses": 36
+    },
+    {
+      "expert": 221,
+      "kind": "packed",
+      "layer": 12,
+      "summed_weight": 5.418964698910713,
+      "uses": 38
+    },
+    {
+      "expert": 73,
+      "kind": "packed",
+      "layer": 36,
+      "summed_weight": 5.254069464281201,
+      "uses": 34
+    },
+    {
+      "expert": 162,
+      "kind": "packed",
+      "layer": 31,
+      "summed_weight": 5.1152750961482525,
+      "uses": 40
+    },
+    {
+      "expert": 41,
+      "kind": "packed",
+      "layer": 19,
+      "summed_weight": 4.9641709588468075,
+      "uses": 19
+    },
+    {
+      "expert": 60,
+      "kind": "packed",
+      "layer": 12,
+      "summed_weight": 4.913343783468008,
+      "uses": 36
+    },
+    {
+      "expert": 248,
+      "kind": "packed",
+      "layer": 29,
+      "summed_weight": 4.890651196241379,
+      "uses": 30
+    },
+    {
+      "expert": 12,
+      "kind": "packed",
+      "layer": 26,
+      "summed_weight": 4.863222569227219,
+      "uses": 29
+    },
+    {
+      "expert": 172,
+      "kind": "packed",
+      "layer": 31,
+      "summed_weight": 4.861074469983578,
+      "uses": 32
+    },
+    {
+      "expert": 138,
+      "kind": "packed",
+      "layer": 6,
+      "summed_weight": 4.860083516687155,
+      "uses": 30
+    },
+    {
+      "expert": 64,
+      "kind": "packed",
+      "layer": 17,
+      "summed_weight": 4.652379006147385,
+      "uses": 36
+    },
+    {
+      "expert": 47,
+      "kind": "packed",
+      "layer": 13,
+      "summed_weight": 4.38883088901639,
+      "uses": 27
+    },
+    {
+      "expert": 64,
+      "kind": "packed",
+      "layer": 29,
+      "summed_weight": 4.2914764024317265,
+      "uses": 30
+    },
+    {
+      "expert": 215,
+      "kind": "packed",
+      "layer": 31,
+      "summed_weight": 4.276951499283314,
+      "uses": 31
+    },
+    {
+      "expert": 63,
+      "kind": "packed",
+      "layer": 34,
+      "summed_weight": 4.268598277121782,
+      "uses": 23
+    },
+    {
+      "expert": 89,
+      "kind": "packed",
+      "layer": 16,
+      "summed_weight": 4.226422034204006,
+      "uses": 10
+    },
+    {
+      "expert": 201,
+      "kind": "packed",
+      "layer": 36,
+      "summed_weight": 4.146027570590377,
+      "uses": 24
+    },
+    {
+      "expert": 123,
+      "kind": "packed",
+      "layer": 8,
+      "summed_weight": 4.141094911843538,
+      "uses": 29
+    },
+    {
+      "expert": 217,
+      "kind": "packed",
+      "layer": 2,
+      "summed_weight": 4.116037901490927,
+      "uses": 25
+    },
+    {
+      "expert": 225,
+      "kind": "packed",
+      "layer": 26,
+      "summed_weight": 4.0502636320889,
+      "uses": 34
+    },
+    {
+      "expert": 114,
+      "kind": "packed",
+      "layer": 19,
+      "summed_weight": 4.034456878900528,
+      "uses": 26
+    },
+    {
+      "expert": 158,
+      "kind": "packed",
+      "layer": 2,
+      "summed_weight": 4.013294603675604,
+      "uses": 30
+    },
+    {
+      "expert": 229,
+      "kind": "packed",
+      "layer": 15,
+      "summed_weight": 4.010588280856609,
+      "uses": 27
+    },
+    {
+      "expert": 35,
+      "kind": "packed",
+      "layer": 31,
+      "summed_weight": 3.9993903785943985,
+      "uses": 24
+    },
+    {
+      "expert": 225,
+      "kind": "packed",
+      "layer": 3,
+      "summed_weight": 3.9692946448922157,
+      "uses": 34
+    },
+    {
+      "expert": 96,
+      "kind": "packed",
+      "layer": 17,
+      "summed_weight": 3.9354664012789726,
+      "uses": 11
+    },
+    {
+      "expert": 182,
+      "kind": "source",
+      "layer": 18,
+      "summed_weight": 3.9352355897426605,
+      "uses": 31
+    },
+    {
+      "expert": 45,
+      "kind": "packed",
+      "layer": 36,
+      "summed_weight": 3.8385790586471558,
+      "uses": 19
+    },
+    {
+      "expert": 144,
+      "kind": "packed",
+      "layer": 17,
+      "summed_weight": 3.804205510765314,
+      "uses": 22
+    },
+    {
+      "expert": 53,
+      "kind": "packed",
+      "layer": 24,
+      "summed_weight": 3.7805175706744194,
+      "uses": 8
+    },
+    {
+      "expert": 112,
+      "kind": "packed",
+      "layer": 1,
+      "summed_weight": 3.7786532156169415,
+      "uses": 22
+    },
+    {
+      "expert": 16,
+      "kind": "packed",
+      "layer": 12,
+      "summed_weight": 3.7457946240901947,
+      "uses": 21
+    },
+    {
+      "expert": 180,
+      "kind": "packed",
+      "layer": 23,
+      "summed_weight": 3.7365263551473618,
+      "uses": 7
+    },
+    {
+      "expert": 167,
+      "kind": "packed",
+      "layer": 25,
+      "summed_weight": 3.63667562790215,
+      "uses": 8
+    },
+    {
+      "expert": 81,
+      "kind": "packed",
+      "layer": 0,
+      "summed_weight": 3.62563219666481,
+      "uses": 19
+    },
+    {
+      "expert": 85,
+      "kind": "packed",
+      "layer": 27,
+      "summed_weight": 3.532023448497057,
+      "uses": 23
+    },
+    {
+      "expert": 182,
+      "kind": "packed",
+      "layer": 25,
+      "summed_weight": 3.494152210652828,
+      "uses": 21
+    },
+    {
+      "expert": 138,
+      "kind": "source",
+      "layer": 27,
+      "summed_weight": 3.4328921511769295,
+      "uses": 20
+    },
+    {
+      "expert": 54,
+      "kind": "packed",
+      "layer": 26,
+      "summed_weight": 3.4025011211633682,
+      "uses": 26
+    },
+    {
+      "expert": 85,
+      "kind": "packed",
+      "layer": 34,
+      "summed_weight": 3.385086964815855,
+      "uses": 23
+    },
+    {
+      "expert": 233,
+      "kind": "packed",
+      "layer": 16,
+      "summed_weight": 3.381899069994688,
+      "uses": 35
+    },
+    {
+      "expert": 31,
+      "kind": "packed",
+      "layer": 30,
+      "summed_weight": 3.374888524413109,
+      "uses": 6
+    },
+    {
+      "expert": 1,
+      "kind": "packed",
+      "layer": 12,
+      "summed_weight": 3.3615387603640556,
+      "uses": 23
+    },
+    {
+      "expert": 88,
+      "kind": "packed",
+      "layer": 4,
+      "summed_weight": 3.3272539526224136,
+      "uses": 19
+    },
+    {
+      "expert": 180,
+      "kind": "packed",
+      "layer": 11,
+      "summed_weight": 3.3080656230449677,
+      "uses": 8
+    },
+    {
+      "expert": 158,
+      "kind": "packed",
+      "layer": 28,
+      "summed_weight": 3.307581953704357,
+      "uses": 7
+    },
+    {
+      "expert": 72,
+      "kind": "packed",
+      "layer": 21,
+      "summed_weight": 3.1692437157034874,
+      "uses": 6
+    }
+  ]
+}

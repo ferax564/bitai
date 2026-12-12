@@ -1,0 +1,71 @@
+{
+  "candidate_count": 4,
+  "compression_gate": "closed_until_official_teacher_parity",
+  "kind": "qwen_policy_check",
+  "ledger_kind": "qwen_current_expert_policy_ledger",
+  "pruning_allowed": false,
+  "rows": [
+    {
+      "compression_action": "do_not_prune_or_approximate_without_prompt_specific_fidelity_gate",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-circuit-summary.json",
+        "docs/plans/qwen3.6-france-e181-margin-propagation-ledger.json",
+        "docs/plans/qwen3.6-protected-expert-matrix-card.json",
+        "docs/plans/qwen3.6-protected-expert-circuit-card.json"
+      ],
+      "policy": "protect_exact_when_selected",
+      "pruning_allowed": false,
+      "reason": "Rank-1 on the France adjective context; dropping it flips iconic to rich through downstream amplification.",
+      "slot": "22:181"
+    },
+    {
+      "compression_action": "do_not_global_prune; may be prompt-local ablation experiment only",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-france-layer31-e8-rescue-ablation-summary.json",
+        "docs/plans/qwen3.6-layer31-e8-cross-prompt-route-presence.json",
+        "docs/plans/qwen3.6-protected-expert-matrix-card.json",
+        "docs/plans/qwen3.6-protected-expert-circuit-card.json"
+      ],
+      "policy": "prompt_local_causal_cache_only",
+      "pruning_allowed": false,
+      "reason": "Dropping it rescues the France 22:181 ablation, but it appears across saved raw-France, tool, and chat traces, including top-1 uses.",
+      "slot": "31:8"
+    },
+    {
+      "compression_action": "not protected by current Paris top-token probe, but still no pruning before teacher/source fidelity gates",
+      "decision": "prompt_or_teacher_gated_only",
+      "evidence": [
+        "docs/plans/qwen3.6-answer-paris-layer39-ablation-summary.json",
+        "docs/plans/qwen3.6-gated-candidate-expert-matrix-card.json",
+        "docs/plans/qwen3.6-gated-candidate-compression-rank.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r256.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r128.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r64.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r32.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r16.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-rank-ladder-summary.json"
+      ],
+      "policy": "low_priority_pruning_candidate_only_after_teacher_gate",
+      "pruning_allowed": false,
+      "reason": "Dropping keeps Paris top with score loss; rank-256, rank-128, rank-64, rank-32, and rank-16 low-rank replacements also keep Paris top but still move the score and remain one local untrusted prompt only.",
+      "slot": "39:110"
+    },
+    {
+      "compression_action": "candidate only after per-prompt gate; not pre-use prune globally",
+      "decision": "prompt_or_teacher_gated_only",
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-late-lowweight100-ablation-gate.json",
+        "docs/plans/qwen3.6-gated-candidate-expert-matrix-card.json",
+        "docs/plans/qwen3.6-gated-candidate-compression-rank.json",
+        "docs/plans/qwen3.6-tool-json-layer26-expert61-candidate-card.json"
+      ],
+      "policy": "post_use_eviction_hint",
+      "pruning_allowed": false,
+      "reason": "Low score movement on one structured prompt, but matrix stats do not support low-rank replacement and general low-weight batch policy fails cross-prompt.",
+      "slot": "26:61"
+    }
+  ]
+}

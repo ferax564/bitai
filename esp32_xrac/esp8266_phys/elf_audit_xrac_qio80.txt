@@ -1,0 +1,12 @@
+=== ELF Section Sizes (xtensa-lx106-elf-size -A) ===
+XRAC-LUT81 QIO 80 MHz + IRAM             .irom0.text=369344  .text1(IRAM)=27377  .data=1496  .rodata=1536  .bss=41712
+INT8-GRU d=76 QIO 80 MHz + IRAM          .irom0.text=368816  .text1(IRAM)=27021  .data=1496  .rodata=2188  .bss=30320
+INT8-GRU d=128 QIO 80 MHz + IRAM         .irom0.text=576016  .text1(IRAM)=27021  .data=1496  .rodata=2172  .bss=30320
+INT8-GRU d=128 QIO 80 MHz + 28KB DRAM    .irom0.text=576512  .text1(IRAM)=27081  .data=1500  .rodata=2244  .bss=30520
+
+=== XRAC-LUT81 QIO 80 MHz ELF disassembly audit (xtensa-lx106-elf-objdump -d -C) ===
+xrac_step       : instrs= 347  hw_mul_div_rem=0  soft_mul_div_calls=0  callees=[]
+xr_lin          : instrs= 184  hw_mul_div_rem=0  soft_mul_div_calls=0  callees=[]
+xr_norm         : instrs= 174  hw_mul_div_rem=1  soft_mul_div_calls=0  callees=[]
+  NOTE: 4020114b:	f27c00               	rems	a7, a12, a0
+xr_build_lut81  : instrs=  67  hw_mul_div_rem=0  soft_mul_div_calls=0  callees=[]

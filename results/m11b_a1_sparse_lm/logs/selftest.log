@@ -1,0 +1,18 @@
+ok  corpus: 6 prep.json fields == M8A; sha256 prefixes == M9 {'val': '2a1cfa7b6e66d8b0', 'test': '56e1c1476e1669bc', 'long_test': '1038b77eee00f4d3', 'train': '429cfbfdf1ca4117', 'bpe4096.json': 'cdb95b2130835931'}
+ok  params within 1.0% of 4.21M: {'FPGDN': 4205088, 'FPTF': 4204800, 'A1': 4217120, 'A1_shift': 4204832, 'A1_swiglu': 4217120, 'A1_ogate': 4217120, 'A1_topk8_dk64': 4217120, 'A1_topk8_dk256': 4210952} {'FPGDN': -0.117, 'FPTF': -0.124, 'A1': 0.169, 'A1_shift': -0.123, 'A1_swiglu': 0.169, 'A1_ogate': 0.169, 'A1_topk8_dk64': 0.169, 'A1_topk8_dk256': 0.023}
+ok  GLM(A1 cfg) == m9.CLM A1 bit-exact (state_dict + logits, seeds 0,1)
+ok  variant tensor diffs vs A1: {'A1_shift': ['conv.w'], 'A1_swiglu': ['w1.weight (384, 256)->(512, 256)', 'w2.weight (256, 384)->(256, 256)'], 'A1_ogate': [], 'A1_topk8_dk64': [], 'A1_topk8_dk256': ['wa.bias (4,)->(1,)', 'wa.weight (4, 256)->(1, 256)', 'wb.bias (4,)->(1,)', 'wb.weight (4, 256)->(1, 256)']}
+ok  causality: perturbing tokens >= 41 leaves logits <= 40 unchanged for all 8 arms
+  step 0 loss 8.5031  2s
+  step 19 loss 7.2777  32s
+  step 0 loss 8.5001  1s
+  step 19 loss 7.2300  34s
+ok  sparse q/k: nnz == 8 at every head-step (init + 20 trained steps), real-valued, unit L2: {'A1_topk8_dk64': {'H': 4, 'd_k': 64, 'K': 8, 'head_steps_checked_per_tensor': 16384, 'density_pct': 12.5}, 'A1_topk8_dk256': {'H': 1, 'd_k': 256, 'K': 8, 'head_steps_checked_per_tensor': 4096, 'density_pct': 3.125}}
+ok  STE mask: unselected coordinates receive nonzero gradient
+ok  8000-step window streams (seeds 0,1,2): non-overlapping, each window used once
+  step 0 loss 8.5425  1s
+  step 200 loss 6.1811  253s
+  step 299 loss 5.2409  373s
+{"arm": "DN4", "lr": 0.003, "steps": 300, "val": {"bpb": 2.1156, "ppl": 175.832, "tokens": 49920, "chars": 175985}, "curve": [[0, 8.5425], [200, 6.1811], [299, 5.2409]], "train_s": 373.0}
+ok  M8A DN4 300-step repro: val BPB 2.1156 == 2.1156
+SELF-TEST PASS

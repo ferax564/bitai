@@ -1,0 +1,441 @@
+{
+ "preregistered": {
+  "G_SPEED": "PASS iff S_real >= 1.30 (or S_inf >= 1.30 and s_real plausibly closes it) on >= 1 primary checkpoint at 4T batch-1; KILL if S_inf < 1.30 or S_real < 1.20 on BOTH primaries",
+  "G_CAP": "PASS iff INT16/INT8 state gives >= 1.5x concurrent sessions in 12 GiB vs BF16/FP16 state on >= 1 primary; KILL if even the upper bound is < 1.5x vs BF16/FP16",
+  "G_L1_ANAT": "PASS iff K tap mass peaks at lag 1 relative to V in >= 70% of layers AND K-lag-1 projection <= +3.0% PPL while K-lag-0 control degrades materially more; KILL if no relative K-vs-V lag-1 structure"
+ },
+ "speed": {
+  "qwen35_2b_q8_0_4T": {
+   "t_production_ms": 37.36916695317336,
+   "t_noskip_ms": 36.69601085084267,
+   "noskip_over_production": 0.993746679500378,
+   "sampling_ms_per_tok": 0.209453125,
+   "f_state": 0.014384449147930023,
+   "f_state_incl_sampling": 0.014302811701848604,
+   "S_inf": 1.0145103505129633,
+   "S_real_s_real_fma_on_4T_real_layers": 0.994897920410562,
+   "s_real_fma_on_4T_real_layers": 0.73608,
+   "S_real_s_opt_fma_on_4T_max_over_sizes": 1.0068574854891306,
+   "s_opt_fma_on_4T_max_over_sizes": 1.90907,
+   "f_attn": 0.04848966582269604,
+   "f_head": 0.2331671271869159,
+   "f_proj": 0.6612065261332845,
+   "f_gdn": 0.023761896344677735
+  },
+  "qwen35_2b_q8_0_1T": {
+   "t_production_ms": 84.81228150723547,
+   "t_noskip_ms": 83.41282481066068,
+   "noskip_over_production": 0.9810042348256155,
+   "sampling_ms_per_tok": 0.22203125,
+   "f_state": 0.03611434799368174,
+   "f_state_incl_sampling": 0.03601847273059578,
+   "S_inf": 1.037364276919935,
+   "S_real_s_real_fma_on_4T_real_layers": 0.987250303274621,
+   "s_real_fma_on_4T_real_layers": 0.73608,
+   "S_real_s_opt_fma_on_4T_max_over_sizes": 1.0174507527032224,
+   "s_opt_fma_on_4T_max_over_sizes": 1.90907,
+   "f_head": 0.22144096639160454
+  },
+  "qwen35_2b_bf16_4T": {
+   "t_production_ms": 59.6652672297636,
+   "t_noskip_ms": 62.10478560811279,
+   "noskip_over_production": 1.00618797596506,
+   "sampling_ms_per_tok": 0.209453125,
+   "f_state": -0.010832773857468836,
+   "f_state_incl_sampling": -0.01079636230237333,
+   "S_inf": 0.9893189541385156,
+   "S_real_s_real_fma_on_4T_real_layers": 1.0038860569176182,
+   "s_real_fma_on_4T_real_layers": 0.73608,
+   "S_real_s_opt_fma_on_4T_max_over_sizes": 0.9948852323755192,
+   "s_opt_fma_on_4T_max_over_sizes": 1.90907
+  },
+  "qwen35_2b_bf16_1T": {
+   "t_production_ms": 105.59580580951459,
+   "t_noskip_ms": 101.3106350177109,
+   "noskip_over_production": 0.9742450721698172,
+   "sampling_ms_per_tok": 0.22203125,
+   "f_state": 0.01419814706157646,
+   "f_state_incl_sampling": 0.014167098607363177,
+   "S_inf": 1.014370689583752,
+   "S_real_s_real_fma_on_4T_real_layers": 0.9949460871345892,
+   "s_real_fma_on_4T_real_layers": 0.73608,
+   "S_real_s_opt_fma_on_4T_max_over_sizes": 1.0067919758850108,
+   "s_opt_fma_on_4T_max_over_sizes": 1.90907
+  },
+  "gdn_pure_1p3b_composed_q8_0_4T": {
+   "t_state_ms_hot_real_shape": 0.30939,
+   "t_state_ms_cold_scaled": 1.0681425,
+   "t_state_ms_used": 1.0681425,
+   "t_nonstate_ms_scaled_from_qwen": 24.797055516245432,
+   "f_state": 0.041296513536417556,
+   "S_inf": 1.0430753764010499,
+   "S_real_s_real": 0.9911661091427397,
+   "S_real_s_opt": 1.0232625399759487,
+   "s_real": 0.82249,
+   "s_opt": 2.22469,
+   "params_gdn_total": 1466344000.0,
+   "params_gdn_streamed_per_token": 1400808000.0,
+   "params_qwen": 1942653248,
+   "f_attn_qwen_removed": 0.04848966582269604,
+   "label": "OPTIMISTIC composed bound (no llama.cpp loader for fla GatedDeltaNet): state time = max(hot real-shape, cold-scaled) M12-style FP32 C kernel at 24x8x256x256; non-state = Qwen3.5 Q8_0 measured non-state, non-attention ms scaled by weight params streamed per token"
+  },
+  "gdn_pure_1p3b_composed_q8_0_1T": {
+   "t_state_ms_hot_real_shape": 1.40777,
+   "t_state_ms_cold_scaled": 2.0396925,
+   "t_state_ms_used": 2.0396925,
+   "t_nonstate_ms_scaled_from_qwen": 55.058599164489486,
+   "f_state": 0.035722478563549105,
+   "S_inf": 1.0370458480773612,
+   "S_real_s_real": 0.9923493493530003,
+   "S_real_s_opt": 1.020059672185163,
+   "s_real": 0.82249,
+   "s_opt": 2.22469,
+   "params_gdn_total": 1466344000.0,
+   "params_gdn_streamed_per_token": 1400808000.0,
+   "params_qwen": 1942653248,
+   "f_attn_qwen_removed": 0.04848966582269604,
+   "label": "OPTIMISTIC composed bound (no llama.cpp loader for fla GatedDeltaNet): state time = max(hot real-shape, cold-scaled) M12-style FP32 C kernel at 24x8x256x256; non-state = Qwen3.5 Q8_0 measured non-state, non-attention ms scaled by weight params streamed per token"
+  },
+  "gdn_pure_1p3b_torch_fp32_4T": {
+   "f_state": 0.09310868002234685,
+   "S_inf": 1.1026679580797412,
+   "ms_per_tok": 234.53121824999812,
+   "S_real_s_real": 0.9803011052549752,
+   "S_real_s_opt": 1.0540253900970271,
+   "label": "PyTorch FP32 instrumented decode (non-production runtime)"
+  },
+  "gdn_pure_1p3b_torch_fp32_1T": {
+   "f_state": 0.11970549395446456,
+   "S_inf": 1.1359834613670445,
+   "ms_per_tok": 233.94574167187443,
+   "S_real_s_real": 0.9748157615205787,
+   "S_real_s_opt": 1.0705466418914056,
+   "label": "PyTorch FP32 instrumented decode (non-production runtime)"
+  }
+ },
+ "G_SPEED": {
+  "verdict": "KILL",
+  "qwen_q8_0_4T": {
+   "S_inf": 1.0145103505129633,
+   "S_real_best": 1.0068574854891306
+  },
+  "gdn_composed_4T": {
+   "S_inf": 1.0430753764010499,
+   "S_real_best": 1.0232625399759487
+  },
+  "torch_fp32_gdn_4T_supporting": {
+   "f_state": 0.09310868002234685,
+   "S_inf": 1.1026679580797412,
+   "ms_per_tok": 234.53121824999812,
+   "S_real_s_real": 0.9803011052549752,
+   "S_real_s_opt": 1.0540253900970271,
+   "label": "PyTorch FP32 instrumented decode (non-production runtime)"
+  }
+ },
+ "capacity": {
+  "assumptions": {
+   "budget_bytes": 12884901888,
+   "kv_dtype": "F16 (llama.cpp default)",
+   "kv_bytes_per_token": 12288,
+   "qwen_state_fp32_bytes": 18874368,
+   "qwen_conv_state_fp32_bytes": 1327104,
+   "int_exponent_metadata": "1 byte per (layer, head, row of d_v) = 1/(d_k*bytes) of state; plus 64 B alignment, negligible",
+   "upper_bound": "weights/runtime shared across sessions; state, conv state, KV, per-sequence logits/output buffer per session; allocator slack taken from measured slope"
+  },
+  "measured": {
+   "rss_N1_P2048": 2219991040,
+   "rss_N16_P2048": 2949017600,
+   "slope_bytes_per_session": 48601770.666666664,
+   "known_per_session_bytes": 45760512,
+   "other_per_session_bytes": 2841258.666666664,
+   "fixed_bytes": 2171389269.3333335
+  },
+  "qwen35_2b": {
+   "2048": {
+    "FP32": {
+     "per_session_MiB": 45.975260416666664,
+     "state_MiB": 18.0,
+     "N": 222
+    },
+    "BF16": {
+     "per_session_MiB": 36.975260416666664,
+     "state_MiB": 9.0,
+     "N": 276
+    },
+    "INT16": {
+     "per_session_MiB": 37.010416666666664,
+     "state_MiB": 9.03515625,
+     "N": 276
+    },
+    "INT8": {
+     "per_session_MiB": 32.492838541666664,
+     "state_MiB": 4.517578125,
+     "N": 314
+    },
+    "ratio_INT16_vs_BF16": 1.0,
+    "ratio_INT8_vs_BF16": 1.1376811594202898,
+    "arXiv_2612_02307_9p17x": {
+     "state_MiB": 1.9629225736095965,
+     "N": 341,
+     "ratio_vs_BF16": 1.2355072463768115
+    }
+   },
+   "4096": {
+    "FP32": {
+     "per_session_MiB": 69.97526041666666,
+     "state_MiB": 18.0,
+     "N": 146
+    },
+    "BF16": {
+     "per_session_MiB": 60.975260416666664,
+     "state_MiB": 9.0,
+     "N": 167
+    },
+    "INT16": {
+     "per_session_MiB": 61.010416666666664,
+     "state_MiB": 9.03515625,
+     "N": 167
+    },
+    "INT8": {
+     "per_session_MiB": 56.492838541666664,
+     "state_MiB": 4.517578125,
+     "N": 180
+    },
+    "ratio_INT16_vs_BF16": 1.0,
+    "ratio_INT8_vs_BF16": 1.0778443113772456,
+    "arXiv_2612_02307_9p17x": {
+     "state_MiB": 1.9629225736095965,
+     "N": 189,
+     "ratio_vs_BF16": 1.1317365269461077
+    }
+   },
+   "8192": {
+    "FP32": {
+     "per_session_MiB": 117.97526041666666,
+     "state_MiB": 18.0,
+     "N": 86
+    },
+    "BF16": {
+     "per_session_MiB": 108.97526041666666,
+     "state_MiB": 9.0,
+     "N": 93
+    },
+    "INT16": {
+     "per_session_MiB": 109.01041666666666,
+     "state_MiB": 9.03515625,
+     "N": 93
+    },
+    "INT8": {
+     "per_session_MiB": 104.49283854166666,
+     "state_MiB": 4.517578125,
+     "N": 97
+    },
+    "ratio_INT16_vs_BF16": 1.0,
+    "ratio_INT8_vs_BF16": 1.043010752688172,
+    "arXiv_2612_02307_9p17x": {
+     "state_MiB": 1.9629225736095965,
+     "N": 100,
+     "ratio_vs_BF16": 1.075268817204301
+    }
+   },
+   "16384": {
+    "FP32": {
+     "per_session_MiB": 213.97526041666666,
+     "state_MiB": 18.0,
+     "N": 47
+    },
+    "BF16": {
+     "per_session_MiB": 204.97526041666666,
+     "state_MiB": 9.0,
+     "N": 49
+    },
+    "INT16": {
+     "per_session_MiB": 205.01041666666666,
+     "state_MiB": 9.03515625,
+     "N": 49
+    },
+    "INT8": {
+     "per_session_MiB": 200.49283854166666,
+     "state_MiB": 4.517578125,
+     "N": 50
+    },
+    "ratio_INT16_vs_BF16": 1.0,
+    "ratio_INT8_vs_BF16": 1.0204081632653061,
+    "arXiv_2612_02307_9p17x": {
+     "state_MiB": 1.9629225736095965,
+     "N": 51,
+     "ratio_vs_BF16": 1.0408163265306123
+    }
+   }
+  },
+  "gdn_pure_1p3b": {
+   "2048": {
+    "FP32": {
+     "per_session_MiB": 51.571940104166664,
+     "state_MiB": 48.0,
+     "N": 207
+    },
+    "BF16": {
+     "per_session_MiB": 27.571940104166664,
+     "state_MiB": 24.0,
+     "N": 388
+    },
+    "INT16": {
+     "per_session_MiB": 27.618815104166664,
+     "state_MiB": 24.046875,
+     "N": 387
+    },
+    "INT8": {
+     "per_session_MiB": 15.595377604166664,
+     "state_MiB": 12.0234375,
+     "N": 686
+    },
+    "ratio_INT16_vs_BF16": 0.9974226804123711,
+    "ratio_INT8_vs_BF16": 1.768041237113402,
+    "arXiv_2612_02307_9p17x": {
+     "state_MiB": 5.2344601962922575,
+     "N": 1215,
+     "ratio_vs_BF16": 3.131443298969072
+    }
+   },
+   "note": "no llama.cpp loader: fixed = Qwen-measured runtime overhead + Q8_0-equivalent GDN weights"
+  }
+ },
+ "G_CAP": {
+  "verdict": "PASS",
+  "best_ratio_vs_BF16_qwen": 1.1376811594202898,
+  "best_ratio_vs_BF16_gdn": 1.768041237113402,
+  "best_INT16_ratio_vs_BF16": 1.0
+ },
+ "L1_anatomy": {
+  "qwen35_2b": {
+   "frac_layers_K_lag1_rel_V_primary": 0.3333333333333333,
+   "frac_layers_secondary": 0.0,
+   "best_K1_arm": "K1_dc",
+   "K1_rel_ppl": 0.5865443326914583,
+   "matched_K0_rel_ppl": 1.8197703529911897,
+   "L1proj_raw_rel_ppl": 219.05671985042787,
+   "L1proj_dc_rel_ppl": 697.3045000858134,
+   "orig_ppl": 10.132209215053338,
+   "observation_non_gate": {
+    "frac_layers_domK_eq_domQ_plus1": 0.9444444444444444,
+    "frac_layers_domK_eq_1": 0.9444444444444444,
+    "frac_layers_domV_eq_1": 0.6111111111111112,
+    "mean_energy_lag1": {
+     "Q": 0.13677515813873875,
+     "K": 0.6390109343661202,
+     "V": 0.5808358482188649
+    },
+    "mean_energy_lag0": {
+     "Q": 0.7980527099635866,
+     "K": 0.25789498165249825,
+     "V": 0.3248794571393066
+    },
+    "mean_meanlag": {
+     "Q": 0.2879448721392287,
+     "K": 0.8575834815079967,
+     "V": 0.7787980723401738
+    }
+   },
+   "arms_completed": [
+    "K0_dc",
+    "K0_raw",
+    "K1_dc",
+    "K1_raw",
+    "L1proj_dc",
+    "L1proj_raw",
+    "orig"
+   ],
+   "pass": false
+  },
+  "gdn_pure_1p3b": {
+   "frac_layers_K_lag1_rel_V_primary": 0.0,
+   "frac_layers_secondary": 0.0,
+   "best_K1_arm": "K1_raw",
+   "K1_rel_ppl": 0.6861974249411535,
+   "matched_K0_rel_ppl": 7.779249635488084,
+   "L1proj_raw_rel_ppl": 39.94950604635945,
+   "L1proj_dc_rel_ppl": 19.027102098173216,
+   "orig_ppl": 10.366840789329398,
+   "observation_non_gate": {
+    "frac_layers_domK_eq_domQ_plus1": 0.9166666666666666,
+    "frac_layers_domK_eq_1": 1.0,
+    "frac_layers_domV_eq_1": 1.0,
+    "mean_energy_lag1": {
+     "Q": 0.15775852759058276,
+     "K": 0.5969271150728067,
+     "V": 0.7395686035354933
+    },
+    "mean_energy_lag0": {
+     "Q": 0.7783451949556669,
+     "K": 0.2339977640658617,
+     "V": 0.1691153021529317
+    },
+    "mean_meanlag": {
+     "Q": 0.304274254226281,
+     "K": 0.9733940982647861,
+     "V": 0.9341427467685813
+    }
+   },
+   "arms_completed": [
+    "K0_dc",
+    "K0_raw",
+    "K1_dc",
+    "K1_raw",
+    "L1proj_dc",
+    "L1proj_raw",
+    "orig"
+   ],
+   "pass": false
+  },
+  "deltanet_1p3b": {
+   "frac_layers_K_lag1_rel_V_primary": 0.20833333333333334,
+   "frac_layers_secondary": 0.125,
+   "best_K1_arm": "K1_raw",
+   "K1_rel_ppl": 827.3011172397261,
+   "matched_K0_rel_ppl": 11.661046070613615,
+   "L1proj_raw_rel_ppl": 501.4689779397882,
+   "L1proj_dc_rel_ppl": 163285.70473866508,
+   "orig_ppl": 10.234489661419136,
+   "observation_non_gate": {
+    "frac_layers_domK_eq_domQ_plus1": 0.7083333333333334,
+    "frac_layers_domK_eq_1": 0.7916666666666666,
+    "frac_layers_domV_eq_1": 0.8333333333333334,
+    "mean_energy_lag1": {
+     "Q": 0.2580134353290002,
+     "K": 0.36590102314949036,
+     "V": 0.4358360208570957
+    },
+    "mean_energy_lag0": {
+     "Q": 0.6055724831918875,
+     "K": 0.22837208987524113,
+     "V": 0.29746004566550255
+    },
+    "mean_meanlag": {
+     "Q": 0.5713330259701858,
+     "K": 1.3237853470879297,
+     "V": 1.0534112723156188
+    }
+   },
+   "arms_completed": [
+    "K0_dc",
+    "K0_raw",
+    "K1_dc",
+    "K1_raw",
+    "L1proj_dc",
+    "L1proj_raw",
+    "orig"
+   ],
+   "pass": false
+  }
+ },
+ "G_L1_ANAT": {
+  "verdict": "KILL",
+  "per_model_pass": {
+   "qwen35_2b": false,
+   "gdn_pure_1p3b": false,
+   "deltanet_1p3b": false
+  },
+  "materially_more_threshold": "K0 control rel PPL > K1 rel PPL + 1.0 pp"
+ }
+}

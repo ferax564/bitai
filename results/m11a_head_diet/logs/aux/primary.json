@@ -1,0 +1,22 @@
+{
+ "sidecar": "shortlist_cal_r128.gguf",
+ "M": 2048,
+ "rule": "min head bytes/tok s.t. train-tail top-40 recall >= 0.99 (else max recall)",
+ "pick": {
+  "cal": "cal_",
+  "r": 128,
+  "M": 2048,
+  "recall": {
+   "1": 0.998046875,
+   "10": 0.9951416015625,
+   "40": 0.991839599609375
+  },
+  "final_agree": {
+   "1": 0.98583984375,
+   "10": 0.9846923828125,
+   "40": 0.9838134765625
+  },
+  "head_bytes_per_tok": 23668736
+ },
+ "n_meeting_99": 8
+}

@@ -1,0 +1,74 @@
+{
+ "source": "https://github.com/VLSIDA/sky130_sram_macros",
+ "commit": "965df150c754fe2b3f93a0bd1f9883eb114279b2",
+ "corner": "TT 1.8 V 25 C",
+ "macros": {
+  "sky130_sram_2kbyte_1rw1r_32x512_8": {
+   "views_sha256": {
+    "sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib": "8656384775f5e10b44bed97b7193dd3188ce8cd60b7c8e02a5a4ad9e35ed03ba",
+    "sky130_sram_2kbyte_1rw1r_32x512_8.lef": "e35072ac14a991285619477f13c80fd3837e76ef7ed354ae6ab80d9232ce7a2e",
+    "sky130_sram_2kbyte_1rw1r_32x512_8.gds": "d32efcfe8079379f94070bcbcedad7f1239e27f8996eb184141840e31c9302b2",
+    "sky130_sram_2kbyte_1rw1r_32x512_8.v": "2712357fbc3d1ee3343c4bcb7d630de92ca87d869fb5d50d1d3cea967f288208",
+    "sky130_sram_2kbyte_1rw1r_32x512_8.log": "f41dd46ab8a6bf6fdabbeeab9e8bebd2629de7de2923f7ecb192e6ead638bd12",
+    "sky130_sram_2kbyte_1rw1r_32x512_8.sp": "5d1de14e203f07b4a16470819d9d5ba28e5d7f79283cef23eec5462a12285e76"
+   },
+   "lib_area_um2": 284538.474,
+   "cell_leakage_power_mW": 0.017726,
+   "clk0_internal_power_by_when": {
+    "!csb0 & !web0": 13.8084,
+    "csb0 & !web0": 13.8084,
+    "!csb0 & web0": 13.8084,
+    "csb0 & web0": 13.8084
+   },
+   "distinct_clk0_internal_power_values": [
+    13.8084
+   ],
+   "read_write_deselected_identical": true,
+   "clk_to_dout_delay_table_ns": "0.383, 0.412, 0.529",
+   "openram_log_characterization_disabled": true,
+   "openram_log_analytical_model": true,
+   "openram_log_dynamic_power_line": "Dynamic Power: 13.80839947776003 mW",
+   "openram_log_leakage_power_line": "Leakage Power: 0.017726 mW"
+  },
+  "sky130_sram_1kbyte_1rw1r_32x256_8": {
+   "views_sha256": {
+    "sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib": "f36f91f35700d936c1c82aeaffed0084b938aceed60551588ae9a02cbd706f56",
+    "sky130_sram_1kbyte_1rw1r_32x256_8.lef": "f5389fa908c5876ef034c487b4363e755b3e13bf88ba924815c6fcea17965b92",
+    "sky130_sram_1kbyte_1rw1r_32x256_8.gds": "f05100d51cca469d8832f6494680e30ee9df3e38baca0e086deda4fb2b8edf21",
+    "sky130_sram_1kbyte_1rw1r_32x256_8.v": "88eaee9f0c480065545479143bfef1e3186a5d97e4a7f79b8c57ad57637cdfeb",
+    "sky130_sram_1kbyte_1rw1r_32x256_8.log": "136e0697123bfad1b8865dcacc85c76d9f23d2e2b601cddc315fb3835cdd22c2",
+    "sky130_sram_1kbyte_1rw1r_32x256_8.sp": "b9f28703cbf83dec696fecc4be95a5fc804d33853893ddb3246d0c3a245b089a"
+   },
+   "lib_area_um2": 190712.55,
+   "cell_leakage_power_mW": 0.009516,
+   "clk0_internal_power_by_when": {
+    "!csb0 & !web0": 9.589466,
+    "csb0 & !web0": 9.589466,
+    "!csb0 & web0": 9.589466,
+    "csb0 & web0": 9.589466
+   },
+   "distinct_clk0_internal_power_values": [
+    9.589466
+   ],
+   "read_write_deselected_identical": true,
+   "clk_to_dout_delay_table_ns": "0.339, 0.368, 0.484",
+   "openram_log_characterization_disabled": true,
+   "openram_log_analytical_model": true,
+   "openram_log_dynamic_power_line": "Dynamic Power: 9.589465848384007 mW",
+   "openram_log_leakage_power_line": "Leakage Power: 0.009516 mW"
+  }
+ },
+ "findings": [
+  "Both Liberty views were written by OpenRAM with SPICE characterization DISABLED (log: Characterization is disabled, using analytical delay models; Analytical model enabled).",
+  "clk0 internal_power is ONE scalar repeated for read (!csb0 & web0), write (!csb0 & !web0) AND deselected (csb0) conditions: no read/write/idle distinction, deselected == active.",
+  "The scalar equals the OpenRAM analytical Dynamic Power figure printed in mW but is stored in an internal_power (energy) table: unit semantics are inconsistent.",
+  "cell_leakage_power is the analytical estimate (0.017726 mW per 2 KiB macro, 0.009516 mW per 1 KiB), not a characterized value.",
+  "clk0->dout delay tables (0.38-0.53 ns) are analytical Elmore values, not credible for a 2 KiB sky130 macro."
+ ],
+ "decision": {
+  "rule": "pre-registered: use the macro as primary memory only if its Liberty power is genuinely characterized and physically credible",
+  "macro_power_credible": false,
+  "primary_memory": "banked latch array (latch_bank_slice: 32 b x 64 words; initially targeted 256 words and substituted with 64 words after 256-word global-route non-convergence; per-word ICG + D-latches, slice-level clock gating, registered read) routed and characterized in the SAME Sky130HD flow and charged identically to DN and GDN",
+  "macro_role": "reported only as a labelled sensitivity (analytical OpenRAM numbers), never the primary memory term"
+ }
+}

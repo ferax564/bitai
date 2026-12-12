@@ -1,0 +1,72 @@
+{
+  "cache_observation": "Cached decode preserves recompute greedy tokens for this no-thinking chat prompt while staying under the 8 GiB RAM target.",
+  "cached_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-chat-3tok-q4cache4096.json",
+  "cached_max_rss_bytes": 3901210624,
+  "cached_max_rss_gib": 3.6332855224609375,
+  "cached_q4_cache": {
+    "budget_bytes": 4294967296,
+    "enabled": true,
+    "entries": 2427,
+    "evictions": 61,
+    "hits": 4552,
+    "misses": 2488,
+    "resident_bytes": 4294508544
+  },
+  "cached_text": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of",
+  "cached_under_8gib": true,
+  "generated": [
+    {
+      "abs_score_delta": 1.9073486328125e-06,
+      "cached_score": 28.876333236694336,
+      "cached_text": "The",
+      "cached_token_id": 760,
+      "recompute_score": 28.876331329345703,
+      "recompute_text": "The",
+      "recompute_token_id": 760,
+      "score_delta": 1.9073486328125e-06,
+      "step": 1,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 1.33514404296875e-05,
+      "cached_score": 31.517763137817383,
+      "cached_text": " capital",
+      "cached_token_id": 6511,
+      "recompute_score": 31.517749786376953,
+      "recompute_text": " capital",
+      "recompute_token_id": 6511,
+      "score_delta": 1.33514404296875e-05,
+      "step": 2,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 3.814697265625e-06,
+      "cached_score": 34.173221588134766,
+      "cached_text": " of",
+      "cached_token_id": 314,
+      "recompute_score": 34.1732177734375,
+      "recompute_text": " of",
+      "recompute_token_id": 314,
+      "score_delta": 3.814697265625e-06,
+      "step": 3,
+      "token_match": true
+    }
+  ],
+  "kind": "qwen_sparse_cached_vs_recompute_generate_compare",
+  "max_abs_score_delta": 1.33514404296875e-05,
+  "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "recompute_artifact": "docs/plans/qwen3.6-sparse-recompute-greedy-chat-3tok-q4cache4096-for-cached-compare.json",
+  "recompute_q4_cache": {
+    "budget_bytes": 4294967296,
+    "enabled": true,
+    "entries": 2427,
+    "evictions": 102,
+    "hits": 15173,
+    "misses": 2529,
+    "resident_bytes": 4294508544
+  },
+  "recompute_text": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of",
+  "text_match": true,
+  "token_match": true,
+  "warning": "This compares cached sparse decode to the local sparse recompute path. It is not an official teacher-quality proof."
+}

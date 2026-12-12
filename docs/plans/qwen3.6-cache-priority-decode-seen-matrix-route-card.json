@@ -1,0 +1,331 @@
+{
+  "kind": "qwen_cache_priority_decode_seen_matrix_route_card",
+  "date": "2026-07-02",
+  "scope": "Interpretability and exact-cache card for the reduced 5-slot decode-seen priority plan. Uses existing q4 matrix cards and logged route artifacts; no tensor reread.",
+  "inputs": {
+    "decode_seen_plan": "docs/plans/qwen3.6-cache-priority-decode-seen-plan.json",
+    "slot_use_summary": "docs/plans/qwen3.6-cache-priority-slot-use-summary.json",
+    "protected_matrix_card": "docs/plans/qwen3.6-protected-expert-matrix-card.json",
+    "hot_missing_matrix_card": "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+    "action_gate": "docs/plans/qwen3.6-current-candidate-action-gate.json",
+    "cross_prompt_runtime": "docs/plans/qwen3.6-cache-priority-decode-seen-cross-prompt-summary.json",
+    "longer_runtime": "docs/plans/qwen3.6-cache-priority-decode-seen-nativeq4-raw-france-8tok-compare.json",
+    "circuit_ledger": "docs/plans/qwen3.6-current-circuit-ledger.json"
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "selected_slot_count": 5,
+  "selected_exact_mib": 8.4375,
+  "runtime_evidence": {
+    "three_prompt_outputs_preserved": true,
+    "three_prompt_faster_than_baseline_count": 3,
+    "three_prompt_faster_than_full_count": 3,
+    "three_prompt_total_wall_delta_vs_baseline_s": -16.819603,
+    "eight_token_output_preserved": true,
+    "eight_token_wall_delta_vs_baseline_s": -0.631427,
+    "eight_token_rss_delta_vs_baseline_bytes": 77971456
+  },
+  "matrix_readout": {
+    "q4_entropy": "All selected experts keep high q4-code entropy around 3.70-3.72 bits, so they are not sparse by code occupancy.",
+    "lowrank": "Rank-128 energy is only about 0.43-0.57 across projections; rank-256 is about 0.71-0.80. This is weak low-rank evidence for accepted replacement.",
+    "block_sparse": "Layer 5 expert 102 and layer 14 expert 104 have low-RMS down/up block hints, but gate projections remain dense-looking; test per-matrix block-sparse only under fidelity gates."
+  },
+  "rows": [
+    {
+      "slot": "22:181",
+      "layer": 22,
+      "expert": 181,
+      "runtime_role": "protected exact route when selected",
+      "ledger_policy": "protect_exact_when_selected",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "logged_decode_use": {
+        "selected_in_logged_routes": 2,
+        "top1_in_logged_routes": 0,
+        "summed_logged_weight": 0.19746292,
+        "cases_seen": [
+          "raw_france"
+        ]
+      },
+      "coverage_use": {
+        "total_uses_in_coverage": 11,
+        "total_summed_router_weight_in_coverage": 1.82454005,
+        "source_schedule_count": 1,
+        "packed_schedule_count": 0
+      },
+      "matrix": {
+        "q4_payload_bytes": 1769472,
+        "projection_summaries": {
+          "down_proj": {
+            "q_entropy_bits": 3.719174,
+            "q_zero_code_fraction": 0.018932,
+            "rank128_energy_fraction": 0.531143,
+            "rank256_energy_fraction": 0.778343,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.042969,
+            "weight_std": 0.01053068
+          },
+          "gate_proj": {
+            "q_entropy_bits": 3.698376,
+            "q_zero_code_fraction": 0.018744,
+            "rank128_energy_fraction": 0.535253,
+            "rank256_energy_fraction": 0.779669,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.0,
+            "weight_std": 0.01086608
+          },
+          "up_proj": {
+            "q_entropy_bits": 3.694625,
+            "q_zero_code_fraction": 0.018691,
+            "rank128_energy_fraction": 0.502617,
+            "rank256_energy_fraction": 0.761797,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.007812,
+            "weight_std": 0.01061134
+          }
+        },
+        "avg_q_entropy_bits": 3.704058,
+        "avg_rank128_energy_fraction": 0.523004,
+        "avg_rank256_energy_fraction": 0.77327,
+        "max_block32x64_low_rms_lt_1e_2_fraction": 0.042969,
+        "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact for accepted runtime"
+      },
+      "reason": "Causal France trace: dropping this top route flips the local adjective path from iconic to rich through downstream amplification.",
+      "compression_hint": "protect exact; causal/prompt-local circuit evidence dominates matrix hints"
+    },
+    {
+      "slot": "31:8",
+      "layer": 31,
+      "expert": 8,
+      "runtime_role": "exact when selected; prompt-local causal diagnostic",
+      "ledger_policy": "prompt_local_causal_cache_only",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "logged_decode_use": {
+        "selected_in_logged_routes": 2,
+        "top1_in_logged_routes": 0,
+        "summed_logged_weight": 0.20371531,
+        "cases_seen": [
+          "raw_france"
+        ]
+      },
+      "coverage_use": {
+        "total_uses_in_coverage": 11,
+        "total_summed_router_weight_in_coverage": 1.44206795,
+        "source_schedule_count": 2,
+        "packed_schedule_count": 0
+      },
+      "matrix": {
+        "q4_payload_bytes": 1769472,
+        "projection_summaries": {
+          "down_proj": {
+            "q_entropy_bits": 3.71625,
+            "q_zero_code_fraction": 0.018966,
+            "rank128_energy_fraction": 0.526971,
+            "rank256_energy_fraction": 0.780577,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.025391,
+            "weight_std": 0.01067654
+          },
+          "gate_proj": {
+            "q_entropy_bits": 3.705944,
+            "q_zero_code_fraction": 0.018738,
+            "rank128_energy_fraction": 0.567733,
+            "rank256_energy_fraction": 0.799166,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.0,
+            "weight_std": 0.01149049
+          },
+          "up_proj": {
+            "q_entropy_bits": 3.704913,
+            "q_zero_code_fraction": 0.018678,
+            "rank128_energy_fraction": 0.502189,
+            "rank256_energy_fraction": 0.762109,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.001953,
+            "weight_std": 0.01055597
+          }
+        },
+        "avg_q_entropy_bits": 3.709036,
+        "avg_rank128_energy_fraction": 0.532298,
+        "avg_rank256_energy_fraction": 0.780617,
+        "max_block32x64_low_rms_lt_1e_2_fraction": 0.025391,
+        "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact for accepted runtime"
+      },
+      "reason": "It rescues one France ablation but also appears across saved traces, including top-1 uses, so it is not globally prunable.",
+      "compression_hint": "protect exact; causal/prompt-local circuit evidence dominates matrix hints"
+    },
+    {
+      "slot": "20:183",
+      "layer": 20,
+      "expert": 183,
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "logged_decode_use": {
+        "selected_in_logged_routes": 3,
+        "top1_in_logged_routes": 0,
+        "summed_logged_weight": 0.42414301,
+        "cases_seen": [
+          "raw_france"
+        ]
+      },
+      "coverage_use": {
+        "total_uses_in_coverage": 30,
+        "total_summed_router_weight_in_coverage": 6.66545724,
+        "source_schedule_count": 2,
+        "packed_schedule_count": 0
+      },
+      "matrix": {
+        "q4_payload_bytes": 1769472,
+        "projection_summaries": {
+          "down_proj": {
+            "q_entropy_bits": 3.719828,
+            "q_zero_code_fraction": 0.018961,
+            "rank128_energy_fraction": 0.476613,
+            "rank256_energy_fraction": 0.744867,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.056641,
+            "weight_std": 0.01044912
+          },
+          "gate_proj": {
+            "q_entropy_bits": 3.716745,
+            "q_zero_code_fraction": 0.018892,
+            "rank128_energy_fraction": 0.519418,
+            "rank256_energy_fraction": 0.767847,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.0,
+            "weight_std": 0.01122172
+          },
+          "up_proj": {
+            "q_entropy_bits": 3.711419,
+            "q_zero_code_fraction": 0.018915,
+            "rank128_energy_fraction": 0.467391,
+            "rank256_energy_fraction": 0.740029,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.148438,
+            "weight_std": 0.01022337
+          }
+        },
+        "avg_q_entropy_bits": 3.715997,
+        "avg_rank128_energy_fraction": 0.487807,
+        "avg_rank256_energy_fraction": 0.750914,
+        "max_block32x64_low_rms_lt_1e_2_fraction": 0.148438,
+        "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact for accepted runtime"
+      },
+      "reason": "High K192-missing decode mass across saved traces; decode ablation moved selected-token scores, so matrix stats only support exact fallback/cache use.",
+      "compression_hint": "cache/prefetch only; low-rank and pruning not supported"
+    },
+    {
+      "slot": "5:102",
+      "layer": 5,
+      "expert": 102,
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "logged_decode_use": {
+        "selected_in_logged_routes": 1,
+        "top1_in_logged_routes": 0,
+        "summed_logged_weight": 0.08289111,
+        "cases_seen": [
+          "raw_france"
+        ]
+      },
+      "coverage_use": {
+        "total_uses_in_coverage": 18,
+        "total_summed_router_weight_in_coverage": 5.53962589,
+        "source_schedule_count": 2,
+        "packed_schedule_count": 0
+      },
+      "matrix": {
+        "q4_payload_bytes": 1769472,
+        "projection_summaries": {
+          "down_proj": {
+            "q_entropy_bits": 3.721668,
+            "q_zero_code_fraction": 0.01895,
+            "rank128_energy_fraction": 0.456427,
+            "rank256_energy_fraction": 0.729781,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.626953,
+            "weight_std": 0.00993479
+          },
+          "gate_proj": {
+            "q_entropy_bits": 3.719032,
+            "q_zero_code_fraction": 0.018963,
+            "rank128_energy_fraction": 0.436975,
+            "rank256_energy_fraction": 0.716402,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.017578,
+            "weight_std": 0.01034249
+          },
+          "up_proj": {
+            "q_entropy_bits": 3.7184,
+            "q_zero_code_fraction": 0.018826,
+            "rank128_energy_fraction": 0.433595,
+            "rank256_energy_fraction": 0.714704,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.367188,
+            "weight_std": 0.01005868
+          }
+        },
+        "avg_q_entropy_bits": 3.7197,
+        "avg_rank128_energy_fraction": 0.442332,
+        "avg_rank256_energy_fraction": 0.720296,
+        "max_block32x64_low_rms_lt_1e_2_fraction": 0.626953,
+        "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact for accepted runtime"
+      },
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation moved selected-token scores, so matrix stats only support exact fallback/cache use.",
+      "compression_hint": "possible future per-matrix block-sparse probe, but expert remains exact until fidelity gates pass"
+    },
+    {
+      "slot": "14:104",
+      "layer": 14,
+      "expert": 104,
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "logged_decode_use": {
+        "selected_in_logged_routes": 2,
+        "top1_in_logged_routes": 1,
+        "summed_logged_weight": 0.73843035,
+        "cases_seen": [
+          "raw_france"
+        ]
+      },
+      "coverage_use": {
+        "total_uses_in_coverage": 14,
+        "total_summed_router_weight_in_coverage": 4.04251742,
+        "source_schedule_count": 2,
+        "packed_schedule_count": 0
+      },
+      "matrix": {
+        "q4_payload_bytes": 1769472,
+        "projection_summaries": {
+          "down_proj": {
+            "q_entropy_bits": 3.722732,
+            "q_zero_code_fraction": 0.018984,
+            "rank128_energy_fraction": 0.458203,
+            "rank256_energy_fraction": 0.729361,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.875,
+            "weight_std": 0.0097667
+          },
+          "gate_proj": {
+            "q_entropy_bits": 3.717706,
+            "q_zero_code_fraction": 0.018917,
+            "rank128_energy_fraction": 0.44049,
+            "rank256_energy_fraction": 0.719708,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.037109,
+            "weight_std": 0.01035184
+          },
+          "up_proj": {
+            "q_entropy_bits": 3.716411,
+            "q_zero_code_fraction": 0.018842,
+            "rank128_energy_fraction": 0.435818,
+            "rank256_energy_fraction": 0.716649,
+            "block32x64_low_rms_lt_1e_2_fraction": 0.576172,
+            "weight_std": 0.00997499
+          }
+        },
+        "avg_q_entropy_bits": 3.71895,
+        "avg_rank128_energy_fraction": 0.444837,
+        "avg_rank256_energy_fraction": 0.721906,
+        "max_block32x64_low_rms_lt_1e_2_fraction": 0.875,
+        "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact for accepted runtime"
+      },
+      "reason": "High K192-missing decode mass in saved traces; decode ablation preserved the prefix but matrix stats and the closed teacher gate only support exact fallback/cache use.",
+      "compression_hint": "possible future per-matrix block-sparse probe, but expert remains exact until fidelity gates pass"
+    }
+  ],
+  "decision": "Keep these 5 slots as exact prompt/profile-gated pinning hints. Matrix stats do not justify pruning or low-rank replacement; at most they suggest later block-sparse probes for specific projections after teacher/source fidelity is solved."
+}

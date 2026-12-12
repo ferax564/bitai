@@ -1,0 +1,41 @@
+{
+ "note": "fla GatedDeltaNet-pure 1.3B in PyTorch CPU (FP32 weights; fla Triton kernels replaced by fla's own naive PyTorch reference ops). Recurrence op (incl. L2 norm, gate, beta) and short-conv are timed with perf_counter inside the patched functions; f_state = (t_op + t_conv) / t_token. Not a production runtime: framework overhead inflates non-state time per op, Python per-op cost inflates state.",
+ "runs": {
+  "gdn_pure_1p3b_4T": {
+   "rounds": [
+    {
+     "ms_per_tok": 242.06919403124516,
+     "op_ms_per_tok": 11.143229218944839,
+     "conv_ms_per_tok": 11.357476749580542,
+     "f_state": 0.09295154659630542
+    },
+    {
+     "ms_per_tok": 226.99324246875108,
+     "op_ms_per_tok": 10.229120796935831,
+     "conv_ms_per_tok": 10.94158860919947,
+     "f_state": 0.09326581344838826
+    }
+   ],
+   "f_state_median": 0.09310868002234685,
+   "ms_per_tok_median": 234.53121824999812
+  },
+  "gdn_pure_1p3b_1T": {
+   "rounds": [
+    {
+     "ms_per_tok": 226.80418687500037,
+     "op_ms_per_tok": 17.40689404658724,
+     "conv_ms_per_tok": 9.222675312514639,
+     "f_state": 0.11741215947560243
+    },
+    {
+     "ms_per_tok": 241.0872964687485,
+     "op_ms_per_tok": 19.38465625003971,
+     "conv_ms_per_tok": 10.0277114693057,
+     "f_state": 0.12199882843332667
+    }
+   ],
+   "f_state_median": 0.11970549395446456,
+   "ms_per_tok_median": 233.94574167187443
+  }
+ }
+}

@@ -1,0 +1,428 @@
+Info: constrained 'led_done' to bel 'X8/Y0/io0'
+Info: constrained 'led_busy' to bel 'X9/Y0/io1'
+Info: constrained 'led_data' to bel 'X9/Y0/io0'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     1224 LCs used as LUT4 only
+Info:      396 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      336 LCs used as DFF only
+Info: Packing carries..
+Info:      148 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:       75 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info:   constrained ICESTORM_HFOSC 'u_osc_OSC' to X0/Y31/hfosc_1
+Info:     Derived frequency constraint of 12.0 MHz for net clk
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting por_SB_DFFE_Q_E [reset] (fanout 86)
+Info: promoting am_SB_DFFE_Q_E_SB_LUT4_O_I3[0] [cen] (fanout 108)
+Info: promoting u.last_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_DFFER_Q_E_SB_LUT4_O_I3_SB_DFFR_Q_D_SB_LUT4_I3_O[2] [cen] (fanout 48)
+Info: promoting $PACKER_GND_NET (fanout 2)
+Info: Constraining chains...
+Info:       38 LCs used to legalise carry chains.
+Info: Checksum: 0xf2fbe63c
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    2070/   5280    39%
+Info: 	        ICESTORM_RAM:       2/     30     6%
+Info: 	               SB_IO:       3/     39     7%
+Info: 	               SB_GB:       5/      8    62%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       1/      1   100%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: 	      SB_FILTER_50NS:       0/      2     0%
+
+Info: Placed 5 cells based on constraints.
+Info: Creating initial analytic placement for 1478 cells, random placement wirelen = 49819.
+Info:     at initial placer iter 0, wirelen = 594
+Info:     at initial placer iter 1, wirelen = 654
+Info:     at initial placer iter 2, wirelen = 705
+Info:     at initial placer iter 3, wirelen = 708
+Info: Running main analytical placer, max placement attempts per cell = 543403.
+Info:     at iteration #1, type ALL: wirelen solved = 705, spread = 13944, legal = 15112; time = 0.02s
+Info:     at iteration #2, type ALL: wirelen solved = 757, spread = 12598, legal = 15117; time = 0.03s
+Info:     at iteration #3, type ALL: wirelen solved = 1111, spread = 12334, legal = 14839; time = 0.04s
+Info:     at iteration #4, type ALL: wirelen solved = 1553, spread = 10559, legal = 13231; time = 0.03s
+Info:     at iteration #5, type ALL: wirelen solved = 1713, spread = 10300, legal = 12980; time = 0.04s
+Info:     at iteration #6, type ALL: wirelen solved = 2074, spread = 9838, legal = 14915; time = 0.04s
+Info:     at iteration #7, type ALL: wirelen solved = 2387, spread = 9751, legal = 12209; time = 0.03s
+Info:     at iteration #8, type ALL: wirelen solved = 2409, spread = 9486, legal = 11956; time = 0.02s
+Info:     at iteration #9, type ALL: wirelen solved = 2609, spread = 8740, legal = 11509; time = 0.03s
+Info:     at iteration #10, type ALL: wirelen solved = 2579, spread = 8778, legal = 11751; time = 0.02s
+Info:     at iteration #11, type ALL: wirelen solved = 2787, spread = 8509, legal = 11887; time = 0.02s
+Info:     at iteration #12, type ALL: wirelen solved = 2863, spread = 8776, legal = 11644; time = 0.03s
+Info:     at iteration #13, type ALL: wirelen solved = 3029, spread = 8322, legal = 11674; time = 0.03s
+Info:     at iteration #14, type ALL: wirelen solved = 3099, spread = 8343, legal = 11400; time = 0.02s
+Info:     at iteration #15, type ALL: wirelen solved = 3154, spread = 8447, legal = 11486; time = 0.02s
+Info:     at iteration #16, type ALL: wirelen solved = 3264, spread = 9089, legal = 11516; time = 0.02s
+Info:     at iteration #17, type ALL: wirelen solved = 3532, spread = 9199, legal = 11784; time = 0.03s
+Info:     at iteration #18, type ALL: wirelen solved = 3705, spread = 8746, legal = 11756; time = 0.03s
+Info:     at iteration #19, type ALL: wirelen solved = 3651, spread = 8673, legal = 11693; time = 0.03s
+Info: HeAP Placer Time: 1.06s
+Info:   of which solving equations: 0.47s
+Info:   of which spreading cells: 0.04s
+Info:   of which strict legalisation: 0.11s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 819, wirelen = 11400
+Info:   at iteration #5: temp = 0.000000, timing cost = 857, wirelen = 9346
+Info:   at iteration #10: temp = 0.000000, timing cost = 781, wirelen = 8546
+Info:   at iteration #15: temp = 0.000000, timing cost = 777, wirelen = 8260
+Info:   at iteration #20: temp = 0.000000, timing cost = 756, wirelen = 8066
+Info:   at iteration #25: temp = 0.000000, timing cost = 763, wirelen = 7994
+Info:   at iteration #30: temp = 0.000000, timing cost = 761, wirelen = 7960
+Info:   at iteration #31: temp = 0.000000, timing cost = 759, wirelen = 7956 
+Info: SA placement time 1.93s
+
+Info: Max frequency for clock 'clk': 25.28 MHz (PASS at 12.00 MHz)
+
+Info: Clock '$PACKER_GND_NET_$glb_clk' has no interior paths
+
+Info: Max delay posedge clk -> <async>: 9.33 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 6 endpoint(s)
+Info:          + represents [1,6) endpoint(s)
+Info: [ 43769,  45585) |***+
+Info: [ 45585,  47401) |*+
+Info: [ 47401,  49217) | 
+Info: [ 49217,  51033) | 
+Info: [ 51033,  52849) |+
+Info: [ 52849,  54665) |+
+Info: [ 54665,  56481) |********+
+Info: [ 56481,  58297) |***+
+Info: [ 58297,  60113) |********+
+Info: [ 60113,  61929) |*********************+
+Info: [ 61929,  63745) |****************+
+Info: [ 63745,  65561) |**********+
+Info: [ 65561,  67377) |****************************+
+Info: [ 67377,  69193) |*************************+
+Info: [ 69193,  71009) |**************************************+
+Info: [ 71009,  72825) |****************************+
+Info: [ 72825,  74641) |**************************************+
+Info: [ 74641,  76457) |*******************************+
+Info: [ 76457,  78273) |************************************************************ 
+Info: [ 78273,  80089) |********************************************************+
+Info: Checksum: 0xc855ab06
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 6265 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       78        881 |   78   881 |      5382|       0.38       0.38|
+Info:       2000 |      645       1314 |  567   433 |      5015|       0.13       0.51|
+Info:       3000 |     1097       1809 |  452   495 |      4567|       0.17       0.68|
+Info:       4000 |     1320       2522 |  223   713 |      3865|       0.20       0.88|
+Info:       5000 |     1618       3147 |  298   625 |      3211|       0.17       1.04|
+Info:       6000 |     1865       3810 |  247   663 |      2541|       0.23       1.27|
+Info:       7000 |     2128       4437 |  263   627 |      1903|       0.22       1.49|
+Info:       8000 |     2332       5168 |  204   731 |      1183|       0.19       1.69|
+Info:       9000 |     2618       5869 |  286   701 |       614|       0.18       1.87|
+Info:       9874 |     2811       6542 |  193   673 |         0|       0.22       2.10|
+Info: Routing complete.
+Info: Router1 time 2.10s
+Info: Checksum: 0xd16807d9
+
+Info: Critical path report for clock 'clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source u.PRE_SB_DFFE_Q_4_DFFLC.O
+Info:    routing  2.85  4.24 Net u.PRE[0] (7,11) -> (3,11)
+Info:                          Sink u.last_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I2_O_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:38.16-38.19
+Info:      logic  1.21  5.44 Source u.last_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I2_O_SB_LUT4_O_LC.O
+Info:    routing  3.60  9.04 Net u.last_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I2_O[0] (3,11) -> (8,5)
+Info:                          Sink u.last_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I2_O_SB_LUT4_I2_LC.I1
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.23  10.27 Source u.last_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I2_O_SB_LUT4_I2_LC.O
+Info:    routing  1.76  12.03 Net u.last_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_DFFER_D_Q_SB_LUT4_I2_O_SB_LUT4_I2_O[2] (8,5) -> (8,5)
+Info:                          Sink u.acc_SB_DFFE_Q_16_D_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_1_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  13.24 Source u.acc_SB_DFFE_Q_16_D_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_LUT4_O_1_LC.O
+Info:    routing  2.85  16.09 Net u.acc_SB_DFFE_Q_16_D_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I2[1] (8,5) -> (4,5)
+Info:                          Sink u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  17.29 Source u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  19.05 Net u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3[2] (4,5) -> (4,6)
+Info:                          Sink u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  20.26 Source u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  2.41  22.67 Net u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_I3[2] (4,6) -> (4,6)
+Info:                          Sink u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  23.54 Source u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  2.85  26.39 Net u.acc_SB_DFFE_Q_28_D_SB_LUT4_O_I2[2] (4,6) -> (8,6)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.I1
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.68  27.06 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.COUT
+Info:    routing  0.00  27.06 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (8,6) -> (8,6)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  27.34 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.COUT
+Info:    routing  0.00  27.34 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (8,6) -> (8,6)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  27.62 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.COUT
+Info:    routing  0.00  27.62 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (8,6) -> (8,6)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  27.90 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI_SB_CARRY_CO$CARRY.COUT
+Info:    routing  0.00  27.90 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO_CI (8,6) -> (8,6)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  28.17 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI_SB_CARRY_CO$CARRY.COUT
+Info:    routing  0.56  28.73 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CI (8,6) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  29.01 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0$CARRY.COUT
+Info:    routing  0.00  29.01 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO (8,7) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  29.29 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  29.29 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO (8,7) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  29.56 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  29.56 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,7) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  29.84 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  29.84 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,7) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  30.12 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  30.12 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,7) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  30.40 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  30.40 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,7) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  30.68 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  30.68 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,7) -> (8,7)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  30.95 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.56  31.51 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,7) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  31.79 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  31.79 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  32.07 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  32.07 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  32.34 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  32.34 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  32.62 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  32.62 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  32.90 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  32.90 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  33.18 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  33.18 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  33.46 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  33.46 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,8)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  33.73 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.56  34.29 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,8) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  34.57 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  34.57 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,9) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  34.85 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  34.85 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,9) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  35.12 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  35.12 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,9) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  35.40 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  35.40 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,9) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  35.68 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  35.68 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,9) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  35.96 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.00  35.96 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,9) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.CIN
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  36.24 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI$CARRY.COUT
+Info:    routing  0.66  36.90 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (8,9) -> (8,9)
+Info:                          Sink u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:176.18-176.44
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.87  37.77 Source u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.O
+Info:    routing  2.95  40.72 Net u.acc_SB_DFFE_Q_23_D_SB_LUT4_O_I3_SB_CARRY_I0_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O[3] (8,9) -> (5,11)
+Info:                          Sink u.ma_SB_DFFE_Q_1_D_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      setup  0.82  41.55 Source u.ma_SB_DFFE_Q_1_D_SB_LUT4_O_LC.I3
+Info: 18.19 ns logic, 23.35 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source led_done_SB_LUT4_O_I2_SB_DFFR_Q_D_SB_LUT4_O_LC.O
+Info:    routing  2.95  4.34 Net led_done_SB_LUT4_O_I2[2] (20,3) -> (18,1)
+Info:                          Sink led_done_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  5.55 Source led_done_SB_LUT4_O_LC.O
+Info:    routing  4.54  10.09 Net led_done$SB_IO_OUT (18,1) -> (8,0)
+Info:                          Sink led_done$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               ../rtl/int8_serial_core.sv:204.36-204.44
+Info: 2.60 ns logic, 7.49 ns routing
+
+Info: Max frequency for clock 'clk': 24.07 MHz (PASS at 12.00 MHz)
+
+Info: Clock '$PACKER_GND_NET_$glb_clk' has no interior paths
+
+Info: Max delay posedge clk -> <async>: 10.09 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 9 endpoint(s)
+Info:          + represents [1,9) endpoint(s)
+Info: [ 41785,  43700) |**+
+Info: [ 43700,  45615) |*+
+Info: [ 45615,  47530) | 
+Info: [ 47530,  49445) |+
+Info: [ 49445,  51360) |+
+Info: [ 51360,  53275) |+
+Info: [ 53275,  55190) |+
+Info: [ 55190,  57105) |**+
+Info: [ 57105,  59020) |*******+
+Info: [ 59020,  60935) |****************************+
+Info: [ 60935,  62850) |******+
+Info: [ 62850,  64765) |*******+
+Info: [ 64765,  66680) |***********+
+Info: [ 66680,  68595) |************+
+Info: [ 68595,  70510) |*************************+
+Info: [ 70510,  72425) |*********************+
+Info: [ 72425,  74340) |********************************+
+Info: [ 74340,  76255) |*******************************+
+Info: [ 76255,  78170) |************************************************************ 
+Info: [ 78170,  80085) |***************************+
+
+Info: Program finished normally.

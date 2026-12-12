@@ -1,0 +1,1926 @@
+{
+ "protocol": {
+  "depth": 2048,
+  "decoded": 256,
+  "rounds": 8,
+  "flash_attn": true,
+  "mmap": "default (on)",
+  "note": "llama-bench tg at depth 2048 (2K prompt prefilled, cached across reps), batch 1, warm weights (llama-bench warmup run + page cache). Each paired round runs every variant once in rotated order; variants: production build (full) and T2A_SKIP builds where the named ggml ops are not executed (timing-only)."
+ },
+ "runs": {
+  "q8_0_4T": {
+   "summary": {
+    "full": {
+     "ms_per_tok_median": 37.36916695317336,
+     "ms_per_tok_all": [
+      36.70761474506708,
+      35.117553199932516,
+      35.68118631666467,
+      35.90819509755467,
+      38.3553840353922,
+      39.764299500568356,
+      38.03071916127965,
+      38.7610120035102
+     ],
+     "tok_s_median": 26.76002923086517,
+     "peak_rss_bytes_max": 2264760320
+    },
+    "noskip": {
+     "ms_per_tok_median": 36.69601085084267,
+     "ms_per_tok_all": [
+      36.403086719651604,
+      35.70756249037681,
+      35.63082305633504,
+      35.831503358737635,
+      37.888696346953765,
+      39.19547524298157,
+      36.98893498203373,
+      38.59780504318149
+     ],
+     "tok_s_median": 27.250918473527662,
+     "peak_rss_bytes_max": 2264981504
+    },
+    "skip_state": {
+     "ms_per_tok_median": 36.23560570063772,
+     "ms_per_tok_all": [
+      36.004490912160456,
+      34.52426392888333,
+      35.67452263653701,
+      34.561136126845454,
+      39.550093951248186,
+      38.62123131128272,
+      36.46672048911499,
+      36.611427832505356
+     ],
+     "tok_s_median": 27.597165292655802,
+     "peak_rss_bytes_max": 2264756224,
+     "paired_speedup_median": 1.0145944553616393,
+     "paired_speedups": [
+      1.0110707247177468,
+      1.034274403762263,
+      0.9987750479341462,
+      1.0367571027535005,
+      0.9579925750279542,
+      1.014868607556049,
+      1.0143203031672294,
+      1.0542556608216338
+     ],
+     "fraction_of_decode_median": 0.014384449147930023,
+     "fraction_vs_production_median": 0.023950402320262965
+    },
+    "skip_gdn": {
+     "ms_per_tok_median": 35.91514675994094,
+     "ms_per_tok_all": [
+      34.77002859695772,
+      35.598837413167765,
+      34.916497371119455,
+      34.98713802831803,
+      36.98092464737209,
+      38.05959691385385,
+      36.231456106714106,
+      37.574659439256074
+     ],
+     "tok_s_median": 27.84340564397695,
+     "peak_rss_bytes_max": 2264719360,
+     "paired_speedup_median": 1.0243403089684522,
+     "paired_speedups": [
+      1.0469674080980413,
+      1.0030541749424893,
+      1.0204581140434328,
+      1.0241335924572108,
+      1.0245470254796936,
+      1.0298447283006893,
+      1.020906663896935,
+      1.0272296707194233
+     ],
+     "fraction_of_decode_median": 0.023761896344677735,
+     "fraction_vs_production_median": 0.03322085048956269
+    },
+    "skip_attn": {
+     "ms_per_tok_median": 34.64801000698601,
+     "ms_per_tok_all": [
+      34.654703308609285,
+      33.95964541375837,
+      34.25990033178316,
+      34.283978928655145,
+      34.64131670536275,
+      36.356753699645076,
+      35.34298868441203,
+      36.13008100942243
+     ],
+     "tok_s_median": 28.861686422925064,
+     "peak_rss_bytes_max": 2264809472,
+     "paired_speedup_median": 1.0509609817633976,
+     "paired_speedups": [
+      1.0504515475279792,
+      1.0514704159988162,
+      1.0400153739875322,
+      1.0451384138726396,
+      1.0937429621746537,
+      1.0780796208261083,
+      1.0465706596665847,
+      1.0683010932944073
+     ],
+     "fraction_of_decode_median": 0.04848966582269604,
+     "fraction_vs_production_median": 0.06190087093262486
+    },
+    "skip_head": {
+     "ms_per_tok_median": 28.032426460619597,
+     "ms_per_tok_all": [
+      27.857683674274703,
+      27.416566043299863,
+      27.28812794791941,
+      27.810144923949128,
+      28.207169246964487,
+      30.79435991443972,
+      29.699985595506984,
+      28.58903533304582
+     ],
+     "tok_s_median": 35.672973276316846,
+     "peak_rss_bytes_max": 2264879104,
+     "paired_speedup_median": 1.3040672274089284,
+     "paired_speedups": [
+      1.3067521027696998,
+      1.3024082751276258,
+      1.3057261796902313,
+      1.288432816755327,
+      1.343229305118278,
+      1.272813442197982,
+      1.245419290291825,
+      1.3500912008236463
+     ],
+     "fraction_of_decode_median": 0.2331671271869159,
+     "fraction_vs_production_median": 0.23040067237183154
+    },
+    "skip_proj": {
+     "ms_per_tok_median": 12.37857711677106,
+     "ms_per_tok_all": [
+      12.318985292080123,
+      12.327921174581647,
+      12.265092659524793,
+      12.422363643378883,
+      12.615837357028498,
+      13.294399001899066,
+      12.334790590163237,
+      12.529357380661661
+     ],
+     "tok_s_median": 80.78472917902288,
+     "peak_rss_bytes_max": 2246631424,
+     "paired_speedup_median": 2.9516545983189326,
+     "paired_speedups": [
+      2.9550393848635528,
+      2.896478812989211,
+      2.905059427224543,
+      2.884435232085306,
+      3.003264490077254,
+      2.948269811774313,
+      2.9987485163738175,
+      3.08058936069259
+     ],
+     "fraction_of_decode_median": 0.6612065261332845,
+     "fraction_vs_production_median": 0.6650362194218262
+    },
+    "noskip_over_full_paired_median": 0.993746679500378
+   },
+   "raw": {
+    "full": [
+     {
+      "ts_avg": 27.242304,
+      "samples_ts": [
+       27.2423
+      ],
+      "ms_per_tok": 36.70761474506708,
+      "peak_rss_bytes": 2264576000,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.475788,
+      "samples_ts": [
+       28.4758
+      ],
+      "ms_per_tok": 35.117553199932516,
+      "peak_rss_bytes": 2264760320,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.025974,
+      "samples_ts": [
+       28.026
+      ],
+      "ms_per_tok": 35.68118631666467,
+      "peak_rss_bytes": 2264489984,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.848796,
+      "samples_ts": [
+       27.8488
+      ],
+      "ms_per_tok": 35.90819509755467,
+      "peak_rss_bytes": 2264621056,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 26.071959,
+      "samples_ts": [
+       26.072
+      ],
+      "ms_per_tok": 38.3553840353922,
+      "peak_rss_bytes": 2264707072,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 25.148186,
+      "samples_ts": [
+       25.1482
+      ],
+      "ms_per_tok": 39.764299500568356,
+      "peak_rss_bytes": 2264465408,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 26.294533,
+      "samples_ts": [
+       26.2945
+      ],
+      "ms_per_tok": 38.03071916127965,
+      "peak_rss_bytes": 2264694784,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 25.79912,
+      "samples_ts": [
+       25.7991
+      ],
+      "ms_per_tok": 38.7610120035102,
+      "peak_rss_bytes": 2264530944,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "noskip": [
+     {
+      "ts_avg": 27.470198,
+      "samples_ts": [
+       27.4702
+      ],
+      "ms_per_tok": 36.403086719651604,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.005272,
+      "samples_ts": [
+       28.0053
+      ],
+      "ms_per_tok": 35.70756249037681,
+      "peak_rss_bytes": 2264748032,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.065588,
+      "samples_ts": [
+       28.0656
+      ],
+      "ms_per_tok": 35.63082305633504,
+      "peak_rss_bytes": 2264854528,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.908402,
+      "samples_ts": [
+       27.9084
+      ],
+      "ms_per_tok": 35.831503358737635,
+      "peak_rss_bytes": 2264981504,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 26.393096,
+      "samples_ts": [
+       26.3931
+      ],
+      "ms_per_tok": 37.888696346953765,
+      "peak_rss_bytes": 2264772608,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 25.513149,
+      "samples_ts": [
+       25.5131
+      ],
+      "ms_per_tok": 39.19547524298157,
+      "peak_rss_bytes": 2264395776,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.035112,
+      "samples_ts": [
+       27.0351
+      ],
+      "ms_per_tok": 36.98893498203373,
+      "peak_rss_bytes": 2264653824,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 25.908209,
+      "samples_ts": [
+       25.9082
+      ],
+      "ms_per_tok": 38.59780504318149,
+      "peak_rss_bytes": 2264518656,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_state": [
+     {
+      "ts_avg": 27.774313,
+      "samples_ts": [
+       27.7743
+      ],
+      "ms_per_tok": 36.004490912160456,
+      "peak_rss_bytes": 2264412160,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.965136,
+      "samples_ts": [
+       28.9651
+      ],
+      "ms_per_tok": 34.52426392888333,
+      "peak_rss_bytes": 2264285184,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.031209,
+      "samples_ts": [
+       28.0312
+      ],
+      "ms_per_tok": 35.67452263653701,
+      "peak_rss_bytes": 2264551424,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.934234,
+      "samples_ts": [
+       28.9342
+      ],
+      "ms_per_tok": 34.561136126845454,
+      "peak_rss_bytes": 2264719360,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 25.28439,
+      "samples_ts": [
+       25.2844
+      ],
+      "ms_per_tok": 39.550093951248186,
+      "peak_rss_bytes": 2264723456,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 25.892494,
+      "samples_ts": [
+       25.8925
+      ],
+      "ms_per_tok": 38.62123131128272,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.422263,
+      "samples_ts": [
+       27.4223
+      ],
+      "ms_per_tok": 36.46672048911499,
+      "peak_rss_bytes": 2264641536,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.313876,
+      "samples_ts": [
+       27.3139
+      ],
+      "ms_per_tok": 36.611427832505356,
+      "peak_rss_bytes": 2264756224,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_gdn": [
+     {
+      "ts_avg": 28.760402,
+      "samples_ts": [
+       28.7604
+      ],
+      "ms_per_tok": 34.77002859695772,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.090805,
+      "samples_ts": [
+       28.0908
+      ],
+      "ms_per_tok": 35.598837413167765,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.639757,
+      "samples_ts": [
+       28.6398
+      ],
+      "ms_per_tok": 34.916497371119455,
+      "peak_rss_bytes": 2264592384,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.581932,
+      "samples_ts": [
+       28.5819
+      ],
+      "ms_per_tok": 34.98713802831803,
+      "peak_rss_bytes": 2264592384,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.040968,
+      "samples_ts": [
+       27.041
+      ],
+      "ms_per_tok": 36.98092464737209,
+      "peak_rss_bytes": 2264719360,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 26.274582,
+      "samples_ts": [
+       26.2746
+      ],
+      "ms_per_tok": 38.05959691385385,
+      "peak_rss_bytes": 2264719360,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.600326,
+      "samples_ts": [
+       27.6003
+      ],
+      "ms_per_tok": 36.231456106714106,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 26.613681,
+      "samples_ts": [
+       26.6137
+      ],
+      "ms_per_tok": 37.574659439256074,
+      "peak_rss_bytes": 2264457216,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_attn": [
+     {
+      "ts_avg": 28.856112,
+      "samples_ts": [
+       28.8561
+      ],
+      "ms_per_tok": 34.654703308609285,
+      "peak_rss_bytes": 2264719360,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 29.446715,
+      "samples_ts": [
+       29.4467
+      ],
+      "ms_per_tok": 33.95964541375837,
+      "peak_rss_bytes": 2264584192,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 29.188643,
+      "samples_ts": [
+       29.1886
+      ],
+      "ms_per_tok": 34.25990033178316,
+      "peak_rss_bytes": 2264715264,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 29.168143,
+      "samples_ts": [
+       29.1681
+      ],
+      "ms_per_tok": 34.283978928655145,
+      "peak_rss_bytes": 2264518656,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.867263,
+      "samples_ts": [
+       28.8673
+      ],
+      "ms_per_tok": 34.64131670536275,
+      "peak_rss_bytes": 2264453120,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.505206,
+      "samples_ts": [
+       27.5052
+      ],
+      "ms_per_tok": 36.356753699645076,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 28.294155,
+      "samples_ts": [
+       28.2942
+      ],
+      "ms_per_tok": 35.34298868441203,
+      "peak_rss_bytes": 2264809472,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 27.677768,
+      "samples_ts": [
+       27.6778
+      ],
+      "ms_per_tok": 36.13008100942243,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_head": [
+     {
+      "ts_avg": 35.896739,
+      "samples_ts": [
+       35.8967
+      ],
+      "ms_per_tok": 27.857683674274703,
+      "peak_rss_bytes": 2264432640,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 36.474298,
+      "samples_ts": [
+       36.4743
+      ],
+      "ms_per_tok": 27.416566043299863,
+      "peak_rss_bytes": 2264633344,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 36.645973,
+      "samples_ts": [
+       36.646
+      ],
+      "ms_per_tok": 27.28812794791941,
+      "peak_rss_bytes": 2264739840,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 35.958101,
+      "samples_ts": [
+       35.9581
+      ],
+      "ms_per_tok": 27.810144923949128,
+      "peak_rss_bytes": 2264588288,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 35.45198,
+      "samples_ts": [
+       35.452
+      ],
+      "ms_per_tok": 28.207169246964487,
+      "peak_rss_bytes": 2264715264,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 32.473479,
+      "samples_ts": [
+       32.4735
+      ],
+      "ms_per_tok": 30.79435991443972,
+      "peak_rss_bytes": 2264879104,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 33.67005,
+      "samples_ts": [
+       33.67
+      ],
+      "ms_per_tok": 29.699985595506984,
+      "peak_rss_bytes": 2264555520,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 34.978445,
+      "samples_ts": [
+       34.9784
+      ],
+      "ms_per_tok": 28.58903533304582,
+      "peak_rss_bytes": 2264551424,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_proj": [
+     {
+      "ts_avg": 81.175517,
+      "samples_ts": [
+       81.1755
+      ],
+      "ms_per_tok": 12.318985292080123,
+      "peak_rss_bytes": 2246627328,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 81.116677,
+      "samples_ts": [
+       81.1167
+      ],
+      "ms_per_tok": 12.327921174581647,
+      "peak_rss_bytes": 2246619136,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 81.532201,
+      "samples_ts": [
+       81.5322
+      ],
+      "ms_per_tok": 12.265092659524793,
+      "peak_rss_bytes": 2246496256,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 80.499978,
+      "samples_ts": [
+       80.5
+      ],
+      "ms_per_tok": 12.422363643378883,
+      "peak_rss_bytes": 2246627328,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 79.265448,
+      "samples_ts": [
+       79.2654
+      ],
+      "ms_per_tok": 12.615837357028498,
+      "peak_rss_bytes": 2246606848,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 75.219647,
+      "samples_ts": [
+       75.2196
+      ],
+      "ms_per_tok": 13.294399001899066,
+      "peak_rss_bytes": 2246598656,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 81.071502,
+      "samples_ts": [
+       81.0715
+      ],
+      "ms_per_tok": 12.334790590163237,
+      "peak_rss_bytes": 2246586368,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 79.812553,
+      "samples_ts": [
+       79.8126
+      ],
+      "ms_per_tok": 12.529357380661661,
+      "peak_rss_bytes": 2246631424,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ]
+   },
+   "meta": {
+    "model_size": 2065712384,
+    "model_n_params": 1942653248,
+    "build_commit": "0a069810e",
+    "cpu_info": "AMD EPYC"
+   }
+  },
+  "q8_0_1T": {
+   "summary": {
+    "full": {
+     "ms_per_tok_median": 84.81228150723547,
+     "ms_per_tok_all": [
+      84.86646728138844,
+      85.68021436504193,
+      81.84510960328775,
+      82.8976302966301,
+      84.75809573308251,
+      85.46366473834999,
+      82.3446960504931,
+      87.27857208066705
+     ],
+     "tok_s_median": 11.790745187236691,
+     "peak_rss_bytes_max": 2264424448
+    },
+    "noskip": {
+     "ms_per_tok_median": 83.41282481066068,
+     "ms_per_tok_all": [
+      88.01746125603381,
+      86.56244432952799,
+      80.0979116872465,
+      81.51788918229894,
+      80.965307256459,
+      82.62157599664754,
+      84.20407362467382,
+      84.49163621517688
+     ],
+     "tok_s_median": 11.988564135909634,
+     "peak_rss_bytes_max": 2264395776
+    },
+    "skip_state": {
+     "ms_per_tok_median": 80.26042403883763,
+     "ms_per_tok_all": [
+      79.8700737536235,
+      79.53584155442303,
+      81.45561841757147,
+      78.95341874619444,
+      80.86379351139217,
+      79.25311861021731,
+      80.65077432405175,
+      83.30670295728798
+     ],
+     "tok_s_median": 12.459440776391922,
+     "peak_rss_bytes_max": 2264326144,
+     "paired_speedup_median": 1.0374916622775932,
+     "paired_speedups": [
+      1.1020080127576029,
+      1.0883451113080505,
+      0.9833319449695308,
+      1.032480802944687,
+      1.0012553670890114,
+      1.0425025216104993,
+      1.0440578448304172,
+      1.0142237444986442
+     ],
+     "fraction_of_decode_median": 0.03611434799368174,
+     "fraction_vs_production_median": 0.04676269183547832
+    },
+    "skip_head": {
+     "ms_per_tok_median": 64.13925755274472,
+     "ms_per_tok_all": [
+      68.05453454849695,
+      67.09862524981656,
+      63.635139527679634,
+      62.69119639440361,
+      63.670839080422446,
+      64.60767602506701,
+      63.550457283670426,
+      68.78001043805438
+     ],
+     "tok_s_median": 15.591075390569543,
+     "peak_rss_bytes_max": 2264354816,
+     "paired_speedup_median": 1.2844487863903309,
+     "paired_speedups": [
+      1.293337201407364,
+      1.2900777625062392,
+      1.2587056818254634,
+      1.3003083984783543,
+      1.271623060506427,
+      1.2788198102744224,
+      1.3249955582351165,
+      1.228433024029168
+     ],
+     "fraction_of_decode_median": 0.22144096639160454,
+     "fraction_vs_production_median": 0.22536584107574487
+    },
+    "noskip_over_full_paired_median": 0.9810042348256155
+   },
+   "raw": {
+    "full": [
+     {
+      "ts_avg": 11.783217,
+      "samples_ts": [
+       11.7832
+      ],
+      "ms_per_tok": 84.86646728138844,
+      "peak_rss_bytes": 2264317952,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 11.671306,
+      "samples_ts": [
+       11.6713
+      ],
+      "ms_per_tok": 85.68021436504193,
+      "peak_rss_bytes": 2264358912,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.218201,
+      "samples_ts": [
+       12.2182
+      ],
+      "ms_per_tok": 81.84510960328775,
+      "peak_rss_bytes": 2264317952,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.063071,
+      "samples_ts": [
+       12.0631
+      ],
+      "ms_per_tok": 82.8976302966301,
+      "peak_rss_bytes": 2264424448,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 11.798283,
+      "samples_ts": [
+       11.7983
+      ],
+      "ms_per_tok": 84.75809573308251,
+      "peak_rss_bytes": 2264358912,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 11.700879,
+      "samples_ts": [
+       11.7009
+      ],
+      "ms_per_tok": 85.46366473834999,
+      "peak_rss_bytes": 2264141824,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.144073,
+      "samples_ts": [
+       12.1441
+      ],
+      "ms_per_tok": 82.3446960504931,
+      "peak_rss_bytes": 2264219648,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 11.457566,
+      "samples_ts": [
+       11.4576
+      ],
+      "ms_per_tok": 87.27857208066705,
+      "peak_rss_bytes": 2264358912,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "noskip": [
+     {
+      "ts_avg": 11.361382,
+      "samples_ts": [
+       11.3614
+      ],
+      "ms_per_tok": 88.01746125603381,
+      "peak_rss_bytes": 2264330240,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 11.552354,
+      "samples_ts": [
+       11.5524
+      ],
+      "ms_per_tok": 86.56244432952799,
+      "peak_rss_bytes": 2264244224,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.48472,
+      "samples_ts": [
+       12.4847
+      ],
+      "ms_per_tok": 80.0979116872465,
+      "peak_rss_bytes": 2264395776,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.267246,
+      "samples_ts": [
+       12.2672
+      ],
+      "ms_per_tok": 81.51788918229894,
+      "peak_rss_bytes": 2264391680,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.350969,
+      "samples_ts": [
+       12.351
+      ],
+      "ms_per_tok": 80.965307256459,
+      "peak_rss_bytes": 2264178688,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.103376,
+      "samples_ts": [
+       12.1034
+      ],
+      "ms_per_tok": 82.62157599664754,
+      "peak_rss_bytes": 2264162304,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 11.87591,
+      "samples_ts": [
+       11.8759
+      ],
+      "ms_per_tok": 84.20407362467382,
+      "peak_rss_bytes": 2264190976,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 11.835491,
+      "samples_ts": [
+       11.8355
+      ],
+      "ms_per_tok": 84.49163621517688,
+      "peak_rss_bytes": 2264248320,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_state": [
+     {
+      "ts_avg": 12.520334,
+      "samples_ts": [
+       12.5203
+      ],
+      "ms_per_tok": 79.8700737536235,
+      "peak_rss_bytes": 2264182784,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.572948,
+      "samples_ts": [
+       12.5729
+      ],
+      "ms_per_tok": 79.53584155442303,
+      "peak_rss_bytes": 2264166400,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.276624,
+      "samples_ts": [
+       12.2766
+      ],
+      "ms_per_tok": 81.45561841757147,
+      "peak_rss_bytes": 2264309760,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.665696,
+      "samples_ts": [
+       12.6657
+      ],
+      "ms_per_tok": 78.95341874619444,
+      "peak_rss_bytes": 2264133632,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.366474,
+      "samples_ts": [
+       12.3665
+      ],
+      "ms_per_tok": 80.86379351139217,
+      "peak_rss_bytes": 2264322048,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.6178,
+      "samples_ts": [
+       12.6178
+      ],
+      "ms_per_tok": 79.25311861021731,
+      "peak_rss_bytes": 2264326144,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.399137,
+      "samples_ts": [
+       12.3991
+      ],
+      "ms_per_tok": 80.65077432405175,
+      "peak_rss_bytes": 2264162304,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 12.003836,
+      "samples_ts": [
+       12.0038
+      ],
+      "ms_per_tok": 83.30670295728798,
+      "peak_rss_bytes": 2264322048,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_head": [
+     {
+      "ts_avg": 14.694098,
+      "samples_ts": [
+       14.6941
+      ],
+      "ms_per_tok": 68.05453454849695,
+      "peak_rss_bytes": 2264322048,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 14.903435,
+      "samples_ts": [
+       14.9034
+      ],
+      "ms_per_tok": 67.09862524981656,
+      "peak_rss_bytes": 2264092672,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 15.714588,
+      "samples_ts": [
+       15.7146
+      ],
+      "ms_per_tok": 63.635139527679634,
+      "peak_rss_bytes": 2264301568,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 15.951203,
+      "samples_ts": [
+       15.9512
+      ],
+      "ms_per_tok": 62.69119639440361,
+      "peak_rss_bytes": 2264305664,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 15.705777,
+      "samples_ts": [
+       15.7058
+      ],
+      "ms_per_tok": 63.670839080422446,
+      "peak_rss_bytes": 2264326144,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 15.478037,
+      "samples_ts": [
+       15.478
+      ],
+      "ms_per_tok": 64.60767602506701,
+      "peak_rss_bytes": 2264326144,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 15.735528,
+      "samples_ts": [
+       15.7355
+      ],
+      "ms_per_tok": 63.550457283670426,
+      "peak_rss_bytes": 2264354816,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 14.539108,
+      "samples_ts": [
+       14.5391
+      ],
+      "ms_per_tok": 68.78001043805438,
+      "peak_rss_bytes": 2264162304,
+      "model_size": 2065712384,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ]
+   },
+   "meta": {
+    "model_size": 2065712384,
+    "model_n_params": 1942653248,
+    "build_commit": "0a069810e",
+    "cpu_info": "AMD EPYC"
+   }
+  },
+  "bf16_4T": {
+   "summary": {
+    "full": {
+     "ms_per_tok_median": 59.6652672297636,
+     "ms_per_tok_all": [
+      65.2793584449099,
+      60.91564127875333,
+      56.766527503524486,
+      58.41489318077388
+     ],
+     "tok_s_median": 16.760169633517656,
+     "peak_rss_bytes_max": 4031197184
+    },
+    "noskip": {
+     "ms_per_tok_median": 62.10478560811279,
+     "ms_per_tok_all": [
+      65.22062539666369,
+      61.724337258075316,
+      55.996029657513155,
+      62.48523395815027
+     ],
+     "tok_s_median": 16.101818727949514,
+     "peak_rss_bytes_max": 4031066112
+    },
+    "skip_state": {
+     "ms_per_tok_median": 61.90091954398859,
+     "ms_per_tok_all": [
+      62.4423734945612,
+      61.35946559341598,
+      59.280607303738364,
+      64.20838033654309
+     ],
+     "tok_s_median": 16.154848867622572,
+     "peak_rss_bytes_max": 4031295488,
+     "paired_speedup_median": 0.9895548388972099,
+     "paired_speedups": [
+      1.0444930541012263,
+      1.0059464609271056,
+      0.9445927125983057,
+      0.9731632168673141
+     ],
+     "fraction_of_decode_median": -0.010832773857468836,
+     "fraction_vs_production_median": -0.025786975887896246
+    },
+    "noskip_over_full_paired_median": 1.00618797596506
+   },
+   "raw": {
+    "full": [
+     {
+      "ts_avg": 15.318778,
+      "samples_ts": [
+       15.3188
+      ],
+      "ms_per_tok": 65.2793584449099,
+      "peak_rss_bytes": 4031016960,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 16.416145,
+      "samples_ts": [
+       16.4161
+      ],
+      "ms_per_tok": 60.91564127875333,
+      "peak_rss_bytes": 4031070208,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 17.616015,
+      "samples_ts": [
+       17.616
+      ],
+      "ms_per_tok": 56.766527503524486,
+      "peak_rss_bytes": 4031197184,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 17.118922,
+      "samples_ts": [
+       17.1189
+      ],
+      "ms_per_tok": 58.41489318077388,
+      "peak_rss_bytes": 4031098880,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "noskip": [
+     {
+      "ts_avg": 15.332573,
+      "samples_ts": [
+       15.3326
+      ],
+      "ms_per_tok": 65.22062539666369,
+      "peak_rss_bytes": 4030832640,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 16.201065,
+      "samples_ts": [
+       16.2011
+      ],
+      "ms_per_tok": 61.724337258075316,
+      "peak_rss_bytes": 4030803968,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 17.858409,
+      "samples_ts": [
+       17.8584
+      ],
+      "ms_per_tok": 55.996029657513155,
+      "peak_rss_bytes": 4031066112,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 16.003781,
+      "samples_ts": [
+       16.0038
+      ],
+      "ms_per_tok": 62.48523395815027,
+      "peak_rss_bytes": 4031041536,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_state": [
+     {
+      "ts_avg": 16.014766,
+      "samples_ts": [
+       16.0148
+      ],
+      "ms_per_tok": 62.4423734945612,
+      "peak_rss_bytes": 4031143936,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 16.297404,
+      "samples_ts": [
+       16.2974
+      ],
+      "ms_per_tok": 61.35946559341598,
+      "peak_rss_bytes": 4031164416,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 16.868923,
+      "samples_ts": [
+       16.8689
+      ],
+      "ms_per_tok": 59.280607303738364,
+      "peak_rss_bytes": 4031090688,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 15.574291,
+      "samples_ts": [
+       15.5743
+      ],
+      "ms_per_tok": 64.20838033654309,
+      "peak_rss_bytes": 4031295488,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ]
+   },
+   "meta": {
+    "model_size": 3886425344,
+    "model_n_params": 1942653248,
+    "build_commit": "0a069810e",
+    "cpu_info": "AMD EPYC"
+   }
+  },
+  "bf16_1T": {
+   "summary": {
+    "full": {
+     "ms_per_tok_median": 105.59580580951459,
+     "ms_per_tok_all": [
+      110.43983326235734,
+      98.5586487530409,
+      109.8058610415613,
+      101.38575057746789
+     ],
+     "tok_s_median": 9.470073099341755,
+     "peak_rss_bytes_max": 4030992384
+    },
+    "noskip": {
+     "ms_per_tok_median": 101.3106350177109,
+     "ms_per_tok_all": [
+      99.68504510000653,
+      99.0940229854532,
+      103.55330748228565,
+      102.93622493541524
+     ],
+     "tok_s_median": 9.870632040014183,
+     "peak_rss_bytes_max": 4030902272
+    },
+    "skip_state": {
+     "ms_per_tok_median": 98.48370515667054,
+     "ms_per_tok_all": [
+      100.01485220555253,
+      95.98920620574059,
+      103.85731251548123,
+      96.95255810778856
+     ],
+     "tok_s_median": 10.153964033026305,
+     "peak_rss_bytes_max": 4030971904,
+     "paired_speedup_median": 1.014709168444063,
+     "paired_speedups": [
+      0.9967024187080917,
+      1.0323454782307275,
+      0.9970728586573983,
+      1.0617174723845269
+     ],
+     "fraction_of_decode_median": 0.01419814706157646,
+     "fraction_vs_production_median": 0.0489496579349914
+    },
+    "noskip_over_full_paired_median": 0.9742450721698172
+   },
+   "raw": {
+    "full": [
+     {
+      "ts_avg": 9.054704,
+      "samples_ts": [
+       9.0547
+      ],
+      "ms_per_tok": 110.43983326235734,
+      "peak_rss_bytes": 4030898176,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 10.146243,
+      "samples_ts": [
+       10.1462
+      ],
+      "ms_per_tok": 98.5586487530409,
+      "peak_rss_bytes": 4030844928,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 9.106982,
+      "samples_ts": [
+       9.10698
+      ],
+      "ms_per_tok": 109.8058610415613,
+      "peak_rss_bytes": 4030992384,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 9.863319,
+      "samples_ts": [
+       9.86332
+      ],
+      "ms_per_tok": 101.38575057746789,
+      "peak_rss_bytes": 4030861312,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "noskip": [
+     {
+      "ts_avg": 10.031595,
+      "samples_ts": [
+       10.0316
+      ],
+      "ms_per_tok": 99.68504510000653,
+      "peak_rss_bytes": 4030898176,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 10.091426,
+      "samples_ts": [
+       10.0914
+      ],
+      "ms_per_tok": 99.0940229854532,
+      "peak_rss_bytes": 4030902272,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 9.656862,
+      "samples_ts": [
+       9.65686
+      ],
+      "ms_per_tok": 103.55330748228565,
+      "peak_rss_bytes": 4030877696,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 9.714753,
+      "samples_ts": [
+       9.71475
+      ],
+      "ms_per_tok": 102.93622493541524,
+      "peak_rss_bytes": 4030889984,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ],
+    "skip_state": [
+     {
+      "ts_avg": 9.998515,
+      "samples_ts": [
+       9.99851
+      ],
+      "ms_per_tok": 100.01485220555253,
+      "peak_rss_bytes": 4030963712,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 10.417838,
+      "samples_ts": [
+       10.4178
+      ],
+      "ms_per_tok": 95.98920620574059,
+      "peak_rss_bytes": 4030844928,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 9.628595,
+      "samples_ts": [
+       9.6286
+      ],
+      "ms_per_tok": 103.85731251548123,
+      "peak_rss_bytes": 4030971904,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     },
+     {
+      "ts_avg": 10.314323,
+      "samples_ts": [
+       10.3143
+      ],
+      "ms_per_tok": 96.95255810778856,
+      "peak_rss_bytes": 4030889984,
+      "model_size": 3886425344,
+      "model_n_params": 1942653248,
+      "build_commit": "0a069810e",
+      "cpu_info": "AMD EPYC",
+      "rc": 0
+     }
+    ]
+   },
+   "meta": {
+    "model_size": 3886425344,
+    "model_n_params": 1942653248,
+    "build_commit": "0a069810e",
+    "cpu_info": "AMD EPYC"
+   }
+  }
+ },
+ "sampling_llama_completion_q8_0": {
+  "4T": {
+   "sampling": {
+    "ms": 53.62,
+    "n": 256
+   },
+   "prompt": {
+    "ms": 14235.77,
+    "n": 2746
+   },
+   "eval": {
+    "ms": 10323.51,
+    "n": 255
+   },
+   "rc": 0
+  },
+  "1T": {
+   "sampling": {
+    "ms": 56.84,
+    "n": 256
+   },
+   "prompt": {
+    "ms": 57120.35,
+    "n": 2746
+   },
+   "eval": {
+    "ms": 22519.64,
+    "n": 255
+   },
+   "rc": 0
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "lm",
+ "arm": "A1_wht_diag_mlp",
+ "seed": 0,
+ "steps": 2500,
+ "tokens_seen": 10240000,
+ "lr": 0.003,
+ "params": 3434784,
+ "train_s": 5733.2,
+ "body_ledger": {
+  "per_layer_tern_ops": 328704,
+  "per_layer_wht_adds": 12288,
+  "per_layer_total_ops": 340992,
+  "per_layer_body_weights": 328704,
+  "effective_layers": 4,
+  "body_op_ratio_vs_base": 0.6504,
+  "body_weight_ratio_vs_base": 0.627,
+  "est_body_uJ_per_tok_C128": 57.82
+ },
+ "val": {
+  "ppl": 78.115,
+  "tokens": 49920
+ },
+ "test": {
+  "ppl": 83.022,
+  "tokens": 49920
+ }
+}

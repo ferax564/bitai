@@ -1,0 +1,30 @@
+{
+ "H1_q8_0": {
+  "speedup_4T_d128": 1.2700448262718882,
+  "speedup_4T_d128_sequential_matrix": 1.3394917802479485,
+  "ppl_rel_pct": 0.014879084793961717,
+  "max_downstream_drop_pp": -0.0,
+  "pass": true,
+  "astra_min_1p15": true,
+  "kill_cond": false
+ },
+ "H1_q4_0": {
+  "speedup_4T_d128": 1.494159720116567,
+  "speedup_4T_d128_sequential_matrix": 1.3639913242796937,
+  "ppl_rel_pct": 3.570850967205197,
+  "max_downstream_drop_pp": 0.1,
+  "pass": false,
+  "astra_min_1p15": true,
+  "kill_cond": true
+ },
+ "H1": "PASS",
+ "H2": {
+  "config": "shortlist_cal_r128.gguf M=2048",
+  "speedup_4T_d128": 1.605766174003644,
+  "speedup_4T_d128_sequential_matrix": 1.5431853695807558,
+  "top40_recall_test": 0.9897216796874999,
+  "max_downstream_drop_pp": 3.2,
+  "ppl_rel_pct": 23.636655336998345,
+  "verdict": "NEITHER (no PASS, no KILL)"
+ }
+}

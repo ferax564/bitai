@@ -1,0 +1,2692 @@
+{
+ "source": {
+  "name": "AMI Meeting Corpus, manual annotations v1.6.2 (segments/*.segments.xml)",
+  "url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+  "bytes": 22887865,
+  "sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+  "local_path": "~/app_wearable/data/ami_manual.zip",
+  "license": "CC BY 4.0 (AMI corpus)",
+  "fields_used": "transcriber_start / transcriber_end per speaker segment"
+ },
+ "provenance_boundary": {
+  "REAL_measured": "utterance onset/offset times per speaker (AMI manual segments) -> room-VAD / own-voice ticks, utterance durations, inter-utterance gaps, event tick = utterance end",
+  "STRUCTURED_synthetic": "event TYPE and CONTENT: WRITE(key,val)/NOISE/QUERY(key) assignment, K=32/64 keys, NV=64 values, NN=32 distractors, TTL=3000 ticks, query distance 10-200 events",
+  "MODELED": "all-day duty cycle (real meetings embedded in a 16 h silent day); long silent gaps injected into training windows; frontend VAD/ASR/slot-extractor energy (excluded from every family)"
+ },
+ "tick_s": 0.1,
+ "n_meetings": 171,
+ "split_counts": {
+  "train": 125,
+  "val": 18,
+  "test": 28
+ },
+ "meeting_hours_total": 98.06358333333334,
+ "room_vad_silent_frac": {
+  "p10": 0.073298185041758,
+  "p50": 0.12786729576545297,
+  "p90": 0.24679056402650967,
+  "p99": 0.3203370496283261,
+  "mean": 0.14232753949180557,
+  "n": 171
+ },
+ "own_voice_silent_frac": {
+  "p10": 0.5652510775949285,
+  "p50": 0.7477770548687921,
+  "p90": 0.8810863940514674,
+  "p99": 0.9670629221615139,
+  "mean": 0.7326954084726768,
+  "n": 687
+ },
+ "memory_head_silent_frac": {
+  "p10": 0.9635499207606973,
+  "p50": 0.9739459971577451,
+  "p90": 0.9814170116672939,
+  "p99": 0.9858856118255366,
+  "mean": 0.9733761400688258,
+  "n": 171
+ },
+ "events_per_min": {
+  "p10": 11.149792999623637,
+  "p50": 15.632401705352915,
+  "p90": 21.870047543581613,
+  "p99": 27.354042256393242,
+  "mean": 15.97431595870461,
+  "n": 171
+ },
+ "utterance_duration_s": {
+  "p10": 0.46399999999999864,
+  "p50": 1.6420000000000528,
+  "p90": 10.136799999999965,
+  "p99": 32.896660000000224,
+  "mean": 4.013089720724088,
+  "n": 93635
+ },
+ "inter_event_gap_s": {
+  "p10": 0.4,
+  "p50": 2.3000000000000003,
+  "p90": 8.4,
+  "p99": 23.700000000000003,
+  "p99.9": 44.5,
+  "mean": 3.7187077377385944,
+  "n": 93464
+ },
+ "room_silent_run_s": {
+  "p10": 0.2,
+  "p50": 1.0,
+  "p90": 3.2,
+  "p99": 12.3,
+  "p99.9": 30.828000000002795,
+  "mean": 1.5822275880571848,
+  "n": 26091
+ },
+ "meeting_skip_ceiling_x_memory_head": 3.000829417357965,
+ "meeting_skip_ceiling_x_room_vad_ticks": 1.0980227101082725,
+ "all_day_duty_cycle_MODELED": {
+  "0.5h_meetings_per_16h_day": {
+   "room_vad_silent_frac": 0.972823073054359,
+   "own_voice_silent_frac": 0.9916467315147711,
+   "memory_head_silent_frac": 0.9991711461157996,
+   "skip_ceiling_x_memory_head_events": 3.1681471005024417,
+   "skip_ceiling_x_if_waking_on_every_room_vad_tick": 2.9968132937800527
+  },
+  "1h_meetings_per_16h_day": {
+   "room_vad_silent_frac": 0.945646146108718,
+   "own_voice_silent_frac": 0.9832934630295423,
+   "memory_head_silent_frac": 0.9983422922315992,
+   "skip_ceiling_x_memory_head_events": 3.1624641999436323,
+   "skip_ceiling_x_if_waking_on_every_room_vad_tick": 2.8384733250250296
+  },
+  "2h_meetings_per_16h_day": {
+   "room_vad_silent_frac": 0.891292292217436,
+   "own_voice_silent_frac": 0.9665869260590846,
+   "memory_head_silent_frac": 0.9966845844631983,
+   "skip_ceiling_x_memory_head_events": 3.151147535249503,
+   "skip_ceiling_x_if_waking_on_every_room_vad_tick": 2.567192386013459
+  },
+  "4h_meetings_per_16h_day": {
+   "room_vad_silent_frac": 0.782584584434872,
+   "own_voice_silent_frac": 0.9331738521181692,
+   "memory_head_silent_frac": 0.9933691689263967,
+   "skip_ceiling_x_memory_head_events": 3.1287554548000034,
+   "skip_ceiling_x_if_waking_on_every_room_vad_tick": 2.155229588067304
+  },
+  "8h_meetings_per_16h_day": {
+   "room_vad_silent_frac": 0.5651691688697441,
+   "own_voice_silent_frac": 0.8663477042363384,
+   "memory_head_silent_frac": 0.9867383378527933,
+   "skip_ceiling_x_memory_head_events": 3.084923941927344,
+   "skip_ceiling_x_if_waking_on_every_room_vad_tick": 1.6315857344505023
+  }
+ },
+ "note": "Room VAD in AMI meetings is mostly ACTIVE (overlapping talkers); the high silence fractions belong to the memory head (one event per utterance) and to own-voice VAD. All-day figures are a modeled composition.",
+ "per_meeting": {
+  "EN2001a": {
+   "split": "train",
+   "ticks": 51329,
+   "minutes": 85.54833333333335,
+   "utterances": 1014,
+   "room_vad_silent_frac": 0.09517037152486896,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.9468721385571509,
+    "B": 0.8611895809386507,
+    "C": 0.9218765220440687,
+    "D": 0.7882873229558339,
+    "E": 0.457285355257262
+   },
+   "memory_head_silent_frac": 0.9802450856241112,
+   "events_per_min": 11.852948625533323
+  },
+  "EN2001b": {
+   "split": "train",
+   "ticks": 34423,
+   "minutes": 57.37166666666667,
+   "utterances": 666,
+   "room_vad_silent_frac": 0.1256427388664556,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7504575429218836,
+    "B": 0.4947564128634925,
+    "C": 0.8017604508613427,
+    "D": 0.9623217035121866
+   },
+   "memory_head_silent_frac": 0.9806524707317782,
+   "events_per_min": 11.608517560933096
+  },
+  "EN2001d": {
+   "split": "train",
+   "ticks": 33699,
+   "minutes": 56.165,
+   "utterances": 689,
+   "room_vad_silent_frac": 0.12786729576545297,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.9024896881213093,
+    "B": 0.5025965162170984,
+    "C": 0.9457253924448796,
+    "D": 0.7134633075165435,
+    "E": 0.9003531262055254
+   },
+   "memory_head_silent_frac": 0.9795542894447906,
+   "events_per_min": 12.267426333125613
+  },
+  "EN2001e": {
+   "split": "train",
+   "ticks": 39639,
+   "minutes": 66.065,
+   "utterances": 811,
+   "room_vad_silent_frac": 0.08249451297964128,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8005499634198643,
+    "B": 0.48343802820454607,
+    "C": 0.9558515603319963,
+    "D": 0.7139685663109564,
+    "E": 0.9472489215166882
+   },
+   "memory_head_silent_frac": 0.9795403516738566,
+   "events_per_min": 12.275788995686067
+  },
+  "EN2002a": {
+   "split": "train",
+   "ticks": 21430,
+   "minutes": 35.71666666666667,
+   "utterances": 825,
+   "room_vad_silent_frac": 0.08469435370975265,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.667895473635091,
+    "B": 0.6836210919272048,
+    "C": 0.5390573961735885,
+    "D": 0.7134391040597294
+   },
+   "memory_head_silent_frac": 0.961502566495567,
+   "events_per_min": 23.09846010265982
+  },
+  "EN2002b": {
+   "split": "train",
+   "ticks": 17871,
+   "minutes": 29.785000000000004,
+   "utterances": 550,
+   "room_vad_silent_frac": 0.14229757708018576,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.796206144032231,
+    "B": 0.7493145319232275,
+    "C": 0.6941413463152594,
+    "D": 0.5126741648480779
+   },
+   "memory_head_silent_frac": 0.9692238822673606,
+   "events_per_min": 18.46567063958368
+  },
+  "EN2002c": {
+   "split": "train",
+   "ticks": 28901,
+   "minutes": 48.16833333333334,
+   "utterances": 677,
+   "room_vad_silent_frac": 0.07781737656136467,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5987336078336389,
+    "B": 0.5521608248849521,
+    "C": 0.596484550707588,
+    "D": 1.0
+   },
+   "memory_head_silent_frac": 0.9765752050102072,
+   "events_per_min": 14.054876993875643
+  },
+  "EN2002d": {
+   "split": "train",
+   "ticks": 22085,
+   "minutes": 36.80833333333333,
+   "utterances": 801,
+   "room_vad_silent_frac": 0.09748698211455742,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7620104143083541,
+    "B": 0.6289336653837446,
+    "C": 0.6640253565768621,
+    "D": 0.5316278016753453
+   },
+   "memory_head_silent_frac": 0.9637310391668553,
+   "events_per_min": 21.761376499886804
+  },
+  "EN2003a": {
+   "split": "train",
+   "ticks": 22405,
+   "minutes": 37.34166666666667,
+   "utterances": 487,
+   "room_vad_silent_frac": 0.14635126087926797,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.35670609239009154,
+    "B": 0.8381164918544968,
+    "C": 0.8319125195268913,
+    "D": 1.0
+   },
+   "memory_head_silent_frac": 0.9782637804061594,
+   "events_per_min": 13.041731756304396
+  },
+  "EN2004a": {
+   "split": "test",
+   "ticks": 34459,
+   "minutes": 57.431666666666665,
+   "utterances": 1005,
+   "room_vad_silent_frac": 0.07893438579181056,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7927101773121681,
+    "B": 0.31512812327693784,
+    "C": 0.7572187237006297,
+    "D": 0.8810760614063089
+   },
+   "memory_head_silent_frac": 0.970834905249717,
+   "events_per_min": 17.49905685016977
+  },
+  "EN2005a": {
+   "split": "train",
+   "ticks": 52982,
+   "minutes": 88.30333333333334,
+   "utterances": 759,
+   "room_vad_silent_frac": 0.040560945226680745,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7085613982107131,
+    "B": 0.6079423200332188,
+    "C": 0.9753501189083085,
+    "D": 0.6128307727152618
+   },
+   "memory_head_silent_frac": 0.9856743799781058,
+   "events_per_min": 8.595372013136537
+  },
+  "EN2006a": {
+   "split": "train",
+   "ticks": 35220,
+   "minutes": 58.7,
+   "utterances": 1251,
+   "room_vad_silent_frac": 0.26851220897217487,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.872572402044293,
+    "B": 0.5843838727995457,
+    "C": 0.6606189664963089,
+    "D": 0.939977285633163
+   },
+   "memory_head_silent_frac": 0.9644804088586031,
+   "events_per_min": 21.31175468483816
+  },
+  "EN2006b": {
+   "split": "train",
+   "ticks": 29904,
+   "minutes": 49.84,
+   "utterances": 1060,
+   "room_vad_silent_frac": 0.27183654360620657,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8919208132691279,
+    "B": 0.5386570358480471,
+    "C": 0.6351993044408775,
+    "D": 0.9505751738897806
+   },
+   "memory_head_silent_frac": 0.9645532370251472,
+   "events_per_min": 21.268057784911715
+  },
+  "EN2009b": {
+   "split": "val",
+   "ticks": 22309,
+   "minutes": 37.181666666666665,
+   "utterances": 470,
+   "room_vad_silent_frac": 0.03447039311488642,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7025864001075799,
+    "B": 0.4817338293962078,
+    "C": 0.5472679187771752,
+    "D": 1.0
+   },
+   "memory_head_silent_frac": 0.9789322694876508,
+   "events_per_min": 12.640638307409565
+  },
+  "EN2009c": {
+   "split": "val",
+   "ticks": 29539,
+   "minutes": 49.23166666666667,
+   "utterances": 618,
+   "room_vad_silent_frac": 0.05182978435288943,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.714309895392532,
+    "B": 0.5085818748095738,
+    "C": 0.6202308812078947,
+    "D": 1.0
+   },
+   "memory_head_silent_frac": 0.979078506381394,
+   "events_per_min": 12.552896171163546
+  },
+  "EN2009d": {
+   "split": "val",
+   "ticks": 51225,
+   "minutes": 85.375,
+   "utterances": 1251,
+   "room_vad_silent_frac": 0.07625183016105419,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6392581747193753,
+    "B": 0.5217764763299171,
+    "C": 0.79933626159102,
+    "D": 0.871683748169839
+   },
+   "memory_head_silent_frac": 0.9755783308931186,
+   "events_per_min": 14.653001464128844
+  },
+  "ES2002a": {
+   "split": "test",
+   "ticks": 11105,
+   "minutes": 18.508333333333333,
+   "utterances": 277,
+   "room_vad_silent_frac": 0.21584871679423678,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.910130571814498,
+    "B": 0.5487618190004502,
+    "C": 0.9584871679423683,
+    "D": 0.6430436740207114
+   },
+   "memory_head_silent_frac": 0.975056280954525,
+   "events_per_min": 14.966231427285008
+  },
+  "ES2002b": {
+   "split": "test",
+   "ticks": 21664,
+   "minutes": 36.10666666666667,
+   "utterances": 459,
+   "room_vad_silent_frac": 0.083364106351551,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7109028803545052,
+    "B": 0.6398172082717872,
+    "C": 0.9015417282127031,
+    "D": 0.6413404726735599
+   },
+   "memory_head_silent_frac": 0.978812776957164,
+   "events_per_min": 12.712333825701624
+  },
+  "ES2002c": {
+   "split": "test",
+   "ticks": 24065,
+   "minutes": 40.108333333333334,
+   "utterances": 542,
+   "room_vad_silent_frac": 0.1107001869935591,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7119468107209641,
+    "B": 0.7215458134219821,
+    "C": 0.8882609599002701,
+    "D": 0.6271763972574278
+   },
+   "memory_head_silent_frac": 0.9774776646582173,
+   "events_per_min": 13.513401205069602
+  },
+  "ES2002d": {
+   "split": "test",
+   "ticks": 24011,
+   "minutes": 40.01833333333333,
+   "utterances": 831,
+   "room_vad_silent_frac": 0.10116196743159389,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7251676315022282,
+    "B": 0.6407479905043522,
+    "C": 0.639082087376619,
+    "D": 0.9057931781266919
+   },
+   "memory_head_silent_frac": 0.9653908625213444,
+   "events_per_min": 20.76548248719337
+  },
+  "ES2003a": {
+   "split": "train",
+   "ticks": 11270,
+   "minutes": 18.783333333333335,
+   "utterances": 134,
+   "room_vad_silent_frac": 0.3640638864241349,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8271517302573204,
+    "B": 0.6976929902395741,
+    "C": 0.8613132209405501,
+    "D": 0.9357586512866016
+   },
+   "memory_head_silent_frac": 0.9881100266193434,
+   "events_per_min": 7.133984028393965
+  },
+  "ES2003b": {
+   "split": "train",
+   "ticks": 21007,
+   "minutes": 35.01166666666667,
+   "utterances": 297,
+   "room_vad_silent_frac": 0.08425762840957773,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7544151949350216,
+    "B": 0.5924691769410196,
+    "C": 0.7535583376969581,
+    "D": 0.9022230685009759
+   },
+   "memory_head_silent_frac": 0.9858618555719522,
+   "events_per_min": 8.482886656828676
+  },
+  "ES2003c": {
+   "split": "train",
+   "ticks": 22520,
+   "minutes": 37.53333333333333,
+   "utterances": 364,
+   "room_vad_silent_frac": 0.07966252220248671,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.691651865008881,
+    "B": 0.6615008880994672,
+    "C": 0.7949378330373001,
+    "D": 0.8405861456483126
+   },
+   "memory_head_silent_frac": 0.9838365896980462,
+   "events_per_min": 9.698046181172291
+  },
+  "ES2003d": {
+   "split": "train",
+   "ticks": 23457,
+   "minutes": 39.095000000000006,
+   "utterances": 520,
+   "room_vad_silent_frac": 0.10802745449119666,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.771880462122181,
+    "B": 0.5832374131389351,
+    "C": 0.7069957795114465,
+    "D": 0.9142686618067102
+   },
+   "memory_head_silent_frac": 0.9778317772946242,
+   "events_per_min": 13.300933623225474
+  },
+  "ES2004a": {
+   "split": "train",
+   "ticks": 10495,
+   "minutes": 17.491666666666667,
+   "utterances": 283,
+   "room_vad_silent_frac": 0.2032396379228204,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8700333492139114,
+    "B": 0.5797999047165316,
+    "C": 0.8116245831348261,
+    "D": 0.709671272034302
+   },
+   "memory_head_silent_frac": 0.9730347784659361,
+   "events_per_min": 16.179132920438303
+  },
+  "ES2004b": {
+   "split": "train",
+   "ticks": 23425,
+   "minutes": 39.041666666666664,
+   "utterances": 487,
+   "room_vad_silent_frac": 0.11073639274279612,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.847726787620064,
+    "B": 0.6553255069370331,
+    "C": 0.7397225186766275,
+    "D": 0.7106510138740662
+   },
+   "memory_head_silent_frac": 0.9792102454642476,
+   "events_per_min": 12.473852721451442
+  },
+  "ES2004c": {
+   "split": "train",
+   "ticks": 23321,
+   "minutes": 38.86833333333333,
+   "utterances": 521,
+   "room_vad_silent_frac": 0.10878607263839457,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8192616097079886,
+    "B": 0.7060160370481541,
+    "C": 0.626516873204408,
+    "D": 0.7803267441361863
+   },
+   "memory_head_silent_frac": 0.977659620084902,
+   "events_per_min": 13.40422794905879
+  },
+  "ES2004d": {
+   "split": "train",
+   "ticks": 22225,
+   "minutes": 37.041666666666664,
+   "utterances": 667,
+   "room_vad_silent_frac": 0.17822272215973,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8730258717660293,
+    "B": 0.7191901012373454,
+    "C": 0.6817997750281215,
+    "D": 0.6801349831271091
+   },
+   "memory_head_silent_frac": 0.9699887514060742,
+   "events_per_min": 18.006749156355458
+  },
+  "ES2005a": {
+   "split": "train",
+   "ticks": 3069,
+   "minutes": 5.115,
+   "utterances": 91,
+   "room_vad_silent_frac": 0.11208862821766052,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8344737699576409,
+    "B": 0.7777777777777778,
+    "C": 0.4962528510915608,
+    "D": 0.7790811339198436
+   },
+   "memory_head_silent_frac": 0.9703486477680026,
+   "events_per_min": 17.790811339198434
+  },
+  "ES2005b": {
+   "split": "train",
+   "ticks": 23061,
+   "minutes": 38.434999999999995,
+   "utterances": 598,
+   "room_vad_silent_frac": 0.07263345041411906,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7461515112094012,
+    "B": 0.7842678114565718,
+    "C": 0.5665409132301288,
+    "D": 0.7627162742292182
+   },
+   "memory_head_silent_frac": 0.97406877412081,
+   "events_per_min": 15.558735527513987
+  },
+  "ES2005c": {
+   "split": "train",
+   "ticks": 22962,
+   "minutes": 38.27,
+   "utterances": 691,
+   "room_vad_silent_frac": 0.07590802194930757,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.771927532444909,
+    "B": 0.7481055657172719,
+    "C": 0.6207211915338385,
+    "D": 0.6513369915512586
+   },
+   "memory_head_silent_frac": 0.9699068025433325,
+   "events_per_min": 18.05591847400052
+  },
+  "ES2005d": {
+   "split": "train",
+   "ticks": 16652,
+   "minutes": 27.753333333333334,
+   "utterances": 485,
+   "room_vad_silent_frac": 0.17397309632476576,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.846805188565938,
+    "B": 0.6393826567379294,
+    "C": 0.6776963728080712,
+    "D": 0.7416526543358155
+   },
+   "memory_head_silent_frac": 0.9708743694451117,
+   "events_per_min": 17.47537833293298
+  },
+  "ES2006a": {
+   "split": "test",
+   "ticks": 12825,
+   "minutes": 21.375,
+   "utterances": 288,
+   "room_vad_silent_frac": 0.1619493177387914,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7950097465886939,
+    "B": 0.8037426900584795,
+    "C": 0.5698245614035088,
+    "D": 0.8038206627680312
+   },
+   "memory_head_silent_frac": 0.9775438596491228,
+   "events_per_min": 13.473684210526315
+  },
+  "ES2006b": {
+   "split": "test",
+   "ticks": 21802,
+   "minutes": 36.33666666666667,
+   "utterances": 449,
+   "room_vad_silent_frac": 0.0829740390789836,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6916796624162921,
+    "B": 0.7368590037611229,
+    "C": 0.7019998165305935,
+    "D": 0.7730483441886066
+   },
+   "memory_head_silent_frac": 0.9794055591230162,
+   "events_per_min": 12.356664526190256
+  },
+  "ES2006c": {
+   "split": "test",
+   "ticks": 21819,
+   "minutes": 36.365,
+   "utterances": 531,
+   "room_vad_silent_frac": 0.09170906091021591,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5675787157981576,
+    "B": 0.7572299372106879,
+    "C": 0.7679087034236216,
+    "D": 0.7690544937898163
+   },
+   "memory_head_silent_frac": 0.9756634126220267,
+   "events_per_min": 14.601952426783996
+  },
+  "ES2006d": {
+   "split": "test",
+   "ticks": 19677,
+   "minutes": 32.795,
+   "utterances": 765,
+   "room_vad_silent_frac": 0.10977283122427195,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7284647049855161,
+    "B": 0.6657010723179346,
+    "C": 0.584489505514052,
+    "D": 0.7250088936321594
+   },
+   "memory_head_silent_frac": 0.961122122274737,
+   "events_per_min": 23.326726635157797
+  },
+  "ES2007a": {
+   "split": "train",
+   "ticks": 12066,
+   "minutes": 20.110000000000003,
+   "utterances": 346,
+   "room_vad_silent_frac": 0.25443394662688545,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5872700149179513,
+    "B": 0.8787502071937676,
+    "C": 0.8272003978120338,
+    "D": 0.8126968340792309
+   },
+   "memory_head_silent_frac": 0.9713243825625725,
+   "events_per_min": 17.205370462456486
+  },
+  "ES2007b": {
+   "split": "train",
+   "ticks": 16832,
+   "minutes": 28.053333333333335,
+   "utterances": 363,
+   "room_vad_silent_frac": 0.15821055133079853,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5704016159695817,
+    "B": 0.8524239543726235,
+    "C": 0.7789329847908746,
+    "D": 0.7949144486692015
+   },
+   "memory_head_silent_frac": 0.9784339353612167,
+   "events_per_min": 12.939638783269961
+  },
+  "ES2007c": {
+   "split": "train",
+   "ticks": 23777,
+   "minutes": 39.62833333333334,
+   "utterances": 583,
+   "room_vad_silent_frac": 0.15414055599949528,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6360348235689952,
+    "B": 0.798586869663961,
+    "C": 0.7492534802540269,
+    "D": 0.7903436093703999
+   },
+   "memory_head_silent_frac": 0.9754805063717038,
+   "events_per_min": 14.71169617697775
+  },
+  "ES2007d": {
+   "split": "train",
+   "ticks": 12481,
+   "minutes": 20.80166666666667,
+   "utterances": 406,
+   "room_vad_silent_frac": 0.12507010656197415,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5185481932537457,
+    "B": 0.9258072269850173,
+    "C": 0.7177309510455894,
+    "D": 0.723499719573752
+   },
+   "memory_head_silent_frac": 0.9674705552439709,
+   "events_per_min": 19.517666853617495
+  },
+  "ES2008a": {
+   "split": "train",
+   "ticks": 10418,
+   "minutes": 17.363333333333333,
+   "utterances": 194,
+   "room_vad_silent_frac": 0.2089652524476867,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6177769245536571,
+    "B": 0.7909387598387406,
+    "C": 0.8614897293146477,
+    "D": 0.8674409675561529
+   },
+   "memory_head_silent_frac": 0.9813783835669034,
+   "events_per_min": 11.172969859857938
+  },
+  "ES2008b": {
+   "split": "train",
+   "ticks": 22297,
+   "minutes": 37.16166666666667,
+   "utterances": 474,
+   "room_vad_silent_frac": 0.1852715611965735,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7376777144907387,
+    "B": 0.7877741400188366,
+    "C": 0.7887608198412343,
+    "D": 0.7775485491321703
+   },
+   "memory_head_silent_frac": 0.9787415347356146,
+   "events_per_min": 12.755079158631204
+  },
+  "ES2008c": {
+   "split": "train",
+   "ticks": 20986,
+   "minutes": 34.97666666666667,
+   "utterances": 431,
+   "room_vad_silent_frac": 0.1361860287810922,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7679881825979225,
+    "B": 0.6268464690746212,
+    "C": 0.7343467073286953,
+    "D": 0.8154483941675402
+   },
+   "memory_head_silent_frac": 0.9794624988087296,
+   "events_per_min": 12.322500714762223
+  },
+  "ES2008d": {
+   "split": "train",
+   "ticks": 26230,
+   "minutes": 43.71666666666667,
+   "utterances": 860,
+   "room_vad_silent_frac": 0.1420129622569577,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6725886389630195,
+    "B": 0.6590545177277927,
+    "C": 0.8661075104841784,
+    "D": 0.7547845977887915
+   },
+   "memory_head_silent_frac": 0.9672131147540983,
+   "events_per_min": 19.672131147540984
+  },
+  "ES2009a": {
+   "split": "train",
+   "ticks": 13990,
+   "minutes": 23.316666666666666,
+   "utterances": 414,
+   "room_vad_silent_frac": 0.08627591136526092,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.3526804860614725,
+    "B": 0.8897784131522516,
+    "C": 0.8503931379556826,
+    "D": 0.7812723373838456
+   },
+   "memory_head_silent_frac": 0.9704074338813438,
+   "events_per_min": 17.75553967119371
+  },
+  "ES2009b": {
+   "split": "train",
+   "ticks": 14300,
+   "minutes": 23.833333333333332,
+   "utterances": 282,
+   "room_vad_silent_frac": 0.10041958041958043,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5515384615384615,
+    "B": 0.7757342657342657,
+    "C": 0.8300699300699301,
+    "D": 0.8053846153846154
+   },
+   "memory_head_silent_frac": 0.9802797202797203,
+   "events_per_min": 11.832167832167833
+  },
+  "ES2009c": {
+   "split": "train",
+   "ticks": 19534,
+   "minutes": 32.556666666666665,
+   "utterances": 453,
+   "room_vad_silent_frac": 0.06378621890037883,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6145182758267635,
+    "B": 0.7260673697143443,
+    "C": 0.7912357940002048,
+    "D": 0.7666120610218081
+   },
+   "memory_head_silent_frac": 0.9768096651991399,
+   "events_per_min": 13.914200880516024
+  },
+  "ES2009d": {
+   "split": "train",
+   "ticks": 21152,
+   "minutes": 35.25333333333334,
+   "utterances": 694,
+   "room_vad_silent_frac": 0.08670574886535554,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5992813918305597,
+    "B": 0.7525056732223903,
+    "C": 0.7310419818456884,
+    "D": 0.6841906202723147
+   },
+   "memory_head_silent_frac": 0.9671898638426626,
+   "events_per_min": 19.686081694402418
+  },
+  "ES2010a": {
+   "split": "train",
+   "ticks": 6414,
+   "minutes": 10.690000000000001,
+   "utterances": 136,
+   "room_vad_silent_frac": 0.21016526348612408,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.41690053009042716,
+    "B": 0.899282818833801,
+    "C": 0.8702837542874962,
+    "D": 0.8776114748986592
+   },
+   "memory_head_silent_frac": 0.9787963829123791,
+   "events_per_min": 12.722170252572496
+  },
+  "ES2010b": {
+   "split": "train",
+   "ticks": 17522,
+   "minutes": 29.203333333333333,
+   "utterances": 394,
+   "room_vad_silent_frac": 0.17144161625385235,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6261271544344253,
+    "B": 0.8451090058212533,
+    "C": 0.7957424951489556,
+    "D": 0.7846136285812122
+   },
+   "memory_head_silent_frac": 0.977513982422098,
+   "events_per_min": 13.49161054674124
+  },
+  "ES2010c": {
+   "split": "train",
+   "ticks": 18328,
+   "minutes": 30.54666666666667,
+   "utterances": 436,
+   "room_vad_silent_frac": 0.1330205150589262,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7549650807507639,
+    "B": 0.7036774334351812,
+    "C": 0.7206460061108686,
+    "D": 0.7833915320820602
+   },
+   "memory_head_silent_frac": 0.9762112614578786,
+   "events_per_min": 14.273243125272804
+  },
+  "ES2010d": {
+   "split": "train",
+   "ticks": 9695,
+   "minutes": 16.158333333333335,
+   "utterances": 371,
+   "room_vad_silent_frac": 0.14069107787519342,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5469829809179989,
+    "B": 0.7781330582774626,
+    "C": 0.7658586900464157,
+    "D": 0.7051057246003094
+   },
+   "memory_head_silent_frac": 0.9617328519855596,
+   "events_per_min": 22.960288808664256
+  },
+  "ES2011a": {
+   "split": "train",
+   "ticks": 11141,
+   "minutes": 18.568333333333335,
+   "utterances": 263,
+   "room_vad_silent_frac": 0.21147114262633515,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5333453011399336,
+    "B": 0.9285521945965354,
+    "C": 0.7495736468898663,
+    "D": 0.7869132034826317
+   },
+   "memory_head_silent_frac": 0.9763935014810161,
+   "events_per_min": 14.163899111390359
+  },
+  "ES2011b": {
+   "split": "train",
+   "ticks": 15790,
+   "minutes": 26.316666666666666,
+   "utterances": 358,
+   "room_vad_silent_frac": 0.1614312856238126,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7366687777074097,
+    "B": 0.8033565547815072,
+    "C": 0.7129195693476884,
+    "D": 0.7191893603546549
+   },
+   "memory_head_silent_frac": 0.9773274224192527,
+   "events_per_min": 13.603546548448385
+  },
+  "ES2011c": {
+   "split": "train",
+   "ticks": 16123,
+   "minutes": 26.87166666666667,
+   "utterances": 447,
+   "room_vad_silent_frac": 0.1406686100601625,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7173602927494883,
+    "B": 0.7704521491037648,
+    "C": 0.6441729206723315,
+    "D": 0.7117782050486883
+   },
+   "memory_head_silent_frac": 0.9722756310860262,
+   "events_per_min": 16.634621348384293
+  },
+  "ES2011d": {
+   "split": "train",
+   "ticks": 19777,
+   "minutes": 32.961666666666666,
+   "utterances": 563,
+   "room_vad_silent_frac": 0.22197502148960913,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.636193558173636,
+    "B": 0.7853061637255397,
+    "C": 0.7971380897001568,
+    "D": 0.7513778631743945
+   },
+   "memory_head_silent_frac": 0.9715325883602164,
+   "events_per_min": 17.080446983870154
+  },
+  "ES2012a": {
+   "split": "train",
+   "ticks": 11025,
+   "minutes": 18.375,
+   "utterances": 155,
+   "room_vad_silent_frac": 0.0973242630385488,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.44662131519274373,
+    "B": 0.8938775510204082,
+    "C": 0.866031746031746,
+    "D": 0.7941043083900227
+   },
+   "memory_head_silent_frac": 0.9859410430839002,
+   "events_per_min": 8.435374149659864
+  },
+  "ES2012b": {
+   "split": "train",
+   "ticks": 22373,
+   "minutes": 37.288333333333334,
+   "utterances": 396,
+   "room_vad_silent_frac": 0.16233853305323376,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5215661735127162,
+    "B": 0.8587136280337907,
+    "C": 0.8744021812005542,
+    "D": 0.787645823090332
+   },
+   "memory_head_silent_frac": 0.9823000938631387,
+   "events_per_min": 10.619943682116837
+  },
+  "ES2012c": {
+   "split": "train",
+   "ticks": 22056,
+   "minutes": 36.76,
+   "utterances": 478,
+   "room_vad_silent_frac": 0.13869241929633658,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.481728327892637,
+    "B": 0.7665034457743924,
+    "C": 0.8292074718897352,
+    "D": 0.8673376858904607
+   },
+   "memory_head_silent_frac": 0.9783278926369242,
+   "events_per_min": 13.003264417845484
+  },
+  "ES2012d": {
+   "split": "train",
+   "ticks": 9484,
+   "minutes": 15.806666666666668,
+   "utterances": 268,
+   "room_vad_silent_frac": 0.14192323913960359,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.3955082243778997,
+    "B": 0.7768873892872206,
+    "C": 0.8767397722479966,
+    "D": 0.8306621678616617
+   },
+   "memory_head_silent_frac": 0.9717418810628426,
+   "events_per_min": 16.954871362294387
+  },
+  "ES2013a": {
+   "split": "train",
+   "ticks": 8227,
+   "minutes": 13.711666666666668,
+   "utterances": 156,
+   "room_vad_silent_frac": 0.2784733195575544,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.49617114379482197,
+    "B": 0.8701835419958672,
+    "C": 0.9124832867387869,
+    "D": 0.8792998662939103
+   },
+   "memory_head_silent_frac": 0.9810380454600705,
+   "events_per_min": 11.377172723957699
+  },
+  "ES2013b": {
+   "split": "train",
+   "ticks": 21256,
+   "minutes": 35.42666666666666,
+   "utterances": 395,
+   "room_vad_silent_frac": 0.15242754986827245,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6866296575084683,
+    "B": 0.8388219796763267,
+    "C": 0.8195803537824614,
+    "D": 0.6933101242002258
+   },
+   "memory_head_silent_frac": 0.9814170116672939,
+   "events_per_min": 11.149792999623637
+  },
+  "ES2013c": {
+   "split": "train",
+   "ticks": 23584,
+   "minutes": 39.306666666666665,
+   "utterances": 437,
+   "room_vad_silent_frac": 0.1349219810040706,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7496607869742198,
+    "B": 0.7528409090909091,
+    "C": 0.7263398914518318,
+    "D": 0.7619996607869742
+   },
+   "memory_head_silent_frac": 0.9814704884667571,
+   "events_per_min": 11.117706919945727
+  },
+  "ES2013d": {
+   "split": "train",
+   "ticks": 18988,
+   "minutes": 31.64666666666667,
+   "utterances": 416,
+   "room_vad_silent_frac": 0.20644617653254682,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7016536760058985,
+    "B": 0.8773962502633242,
+    "C": 0.7238255740467664,
+    "D": 0.7886033284179481
+   },
+   "memory_head_silent_frac": 0.978091426163893,
+   "events_per_min": 13.145144301664208
+  },
+  "ES2014a": {
+   "split": "val",
+   "ticks": 11493,
+   "minutes": 19.154999999999998,
+   "utterances": 221,
+   "room_vad_silent_frac": 0.20969285652136083,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.44183415992343167,
+    "B": 0.875837466283825,
+    "C": 0.8928913251544418,
+    "D": 0.8382493691812407
+   },
+   "memory_head_silent_frac": 0.9807709040285391,
+   "events_per_min": 11.537457582876534
+  },
+  "ES2014b": {
+   "split": "val",
+   "ticks": 23185,
+   "minutes": 38.641666666666666,
+   "utterances": 501,
+   "room_vad_silent_frac": 0.16657321544101789,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6090575803321112,
+    "B": 0.7549708863489325,
+    "C": 0.853094673280138,
+    "D": 0.8156998059089928
+   },
+   "memory_head_silent_frac": 0.9783912012076774,
+   "events_per_min": 12.965279275393573
+  },
+  "ES2014c": {
+   "split": "val",
+   "ticks": 22738,
+   "minutes": 37.89666666666667,
+   "utterances": 531,
+   "room_vad_silent_frac": 0.1527399067640074,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6366435042659865,
+    "B": 0.7192804996041868,
+    "C": 0.7703843785733134,
+    "D": 0.8448852141789076
+   },
+   "memory_head_silent_frac": 0.9766470226053303,
+   "events_per_min": 14.01178643680183
+  },
+  "ES2014d": {
+   "split": "val",
+   "ticks": 29116,
+   "minutes": 48.52666666666667,
+   "utterances": 772,
+   "room_vad_silent_frac": 0.1521843659843385,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5545748042313505,
+    "B": 0.8226748179695014,
+    "C": 0.8870724000549526,
+    "D": 0.7115331776342904
+   },
+   "memory_head_silent_frac": 0.9734853688693502,
+   "events_per_min": 15.908778678389888
+  },
+  "ES2015a": {
+   "split": "train",
+   "ticks": 11417,
+   "minutes": 19.028333333333332,
+   "utterances": 251,
+   "room_vad_silent_frac": 0.19908907769116235,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5057370587720067,
+    "B": 0.7762109135499693,
+    "C": 0.8235963913462381,
+    "D": 0.8017868091442586
+   },
+   "memory_head_silent_frac": 0.9780152404309364,
+   "events_per_min": 13.190855741438206
+  },
+  "ES2015b": {
+   "split": "train",
+   "ticks": 22912,
+   "minutes": 38.186666666666675,
+   "utterances": 530,
+   "room_vad_silent_frac": 0.08956005586592175,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6688634776536313,
+    "B": 0.6577775837988826,
+    "C": 0.8074807960893855,
+    "D": 0.6986295391061452
+   },
+   "memory_head_silent_frac": 0.9768680167597765,
+   "events_per_min": 13.879189944134076
+  },
+  "ES2015c": {
+   "split": "train",
+   "ticks": 21361,
+   "minutes": 35.60166666666667,
+   "utterances": 578,
+   "room_vad_silent_frac": 0.11502270492954447,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6862506436964562,
+    "B": 0.5633163241421282,
+    "C": 0.7707972473198821,
+    "D": 0.8170965778755677
+   },
+   "memory_head_silent_frac": 0.972941341697486,
+   "events_per_min": 16.235194981508357
+  },
+  "ES2015d": {
+   "split": "train",
+   "ticks": 19311,
+   "minutes": 32.185,
+   "utterances": 779,
+   "room_vad_silent_frac": 0.12780280669048727,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6522707265289214,
+    "B": 0.6303143286209932,
+    "C": 0.6795608720418415,
+    "D": 0.678318057065921
+   },
+   "memory_head_silent_frac": 0.9596602972399151,
+   "events_per_min": 24.203821656050955
+  },
+  "ES2016a": {
+   "split": "train",
+   "ticks": 13820,
+   "minutes": 23.033333333333335,
+   "utterances": 266,
+   "room_vad_silent_frac": 0.2181620839363242,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6164978292329957,
+    "B": 0.788205499276411,
+    "C": 0.8129522431259045,
+    "D": 0.8850217076700434
+   },
+   "memory_head_silent_frac": 0.9807525325615051,
+   "events_per_min": 11.54848046309696
+  },
+  "ES2016b": {
+   "split": "train",
+   "ticks": 24065,
+   "minutes": 40.108333333333334,
+   "utterances": 392,
+   "room_vad_silent_frac": 0.21666320382297943,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6444213588198628,
+    "B": 0.8108456264284231,
+    "C": 0.8281736962393518,
+    "D": 0.846374402659464
+   },
+   "memory_head_silent_frac": 0.9837107832952421,
+   "events_per_min": 9.773530022854768
+  },
+  "ES2016c": {
+   "split": "train",
+   "ticks": 23055,
+   "minutes": 38.425,
+   "utterances": 353,
+   "room_vad_silent_frac": 0.1968770331815225,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7477770548687921,
+    "B": 0.656213402732596,
+    "C": 0.82121014964216,
+    "D": 0.8579917588375623
+   },
+   "memory_head_silent_frac": 0.9846887876816309,
+   "events_per_min": 9.18672739102147
+  },
+  "ES2016d": {
+   "split": "train",
+   "ticks": 15170,
+   "minutes": 25.283333333333335,
+   "utterances": 501,
+   "room_vad_silent_frac": 0.17046802900461433,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5758075148319051,
+    "B": 0.7433750823994727,
+    "C": 0.7886618325642716,
+    "D": 0.7906394199077126
+   },
+   "memory_head_silent_frac": 0.9669742913645353,
+   "events_per_min": 19.81542518127884
+  },
+  "IB4001": {
+   "split": "train",
+   "ticks": 17652,
+   "minutes": 29.42,
+   "utterances": 571,
+   "room_vad_silent_frac": 0.19867437117607067,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6647971901200997,
+    "B": 0.5359166100158622,
+    "C": 0.8961590754588715,
+    "D": 0.8848289145705869
+   },
+   "memory_head_silent_frac": 0.9676523906639474,
+   "events_per_min": 19.40856560163154
+  },
+  "IB4002": {
+   "split": "train",
+   "ticks": 18635,
+   "minutes": 31.058333333333334,
+   "utterances": 653,
+   "room_vad_silent_frac": 0.26401931848671856,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8943386101422055,
+    "B": 0.7826133619533137,
+    "C": 0.622699221894285,
+    "D": 0.654950362221626
+   },
+   "memory_head_silent_frac": 0.9649584115910921,
+   "events_per_min": 21.02495304534478
+  },
+  "IB4003": {
+   "split": "val",
+   "ticks": 19844,
+   "minutes": 33.07333333333334,
+   "utterances": 422,
+   "room_vad_silent_frac": 0.04595847611368675,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.45847611368675667,
+    "B": 0.9375629913323926,
+    "C": 0.8257407780689378,
+    "D": 0.6134347913727072
+   },
+   "memory_head_silent_frac": 0.978734126184237,
+   "events_per_min": 12.759524289457769
+  },
+  "IB4004": {
+   "split": "val",
+   "ticks": 23862,
+   "minutes": 39.77,
+   "utterances": 625,
+   "room_vad_silent_frac": 0.05523426368284301,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.3962366943257062,
+    "B": 0.9129997485541865,
+    "C": 0.8645126141983069,
+    "D": 0.5951303327466264
+   },
+   "memory_head_silent_frac": 0.9738077277679993,
+   "events_per_min": 15.715363339200401
+  },
+  "IB4005": {
+   "split": "train",
+   "ticks": 20134,
+   "minutes": 33.556666666666665,
+   "utterances": 580,
+   "room_vad_silent_frac": 0.05930267209695039,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.633803516439853,
+    "B": 0.8277043806496474,
+    "C": 0.49801331081752265,
+    "D": 0.8965431608224893
+   },
+   "memory_head_silent_frac": 0.9711930068540777,
+   "events_per_min": 17.284195887553395
+  },
+  "IB4010": {
+   "split": "train",
+   "ticks": 29385,
+   "minutes": 48.975,
+   "utterances": 1007,
+   "room_vad_silent_frac": 0.07762463842096312,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.727786285519823,
+    "B": 0.6241279564403608,
+    "C": 0.753581759401055,
+    "D": 0.6697634847711418
+   },
+   "memory_head_silent_frac": 0.9657308150416879,
+   "events_per_min": 20.56151097498724
+  },
+  "IB4011": {
+   "split": "test",
+   "ticks": 23868,
+   "minutes": 39.78,
+   "utterances": 785,
+   "room_vad_silent_frac": 0.07662979721803254,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7515082956259427,
+    "B": 0.6701022289257583,
+    "C": 0.7239819004524887,
+    "D": 0.6741662476956595
+   },
+   "memory_head_silent_frac": 0.9671107759343054,
+   "events_per_min": 19.733534439416793
+  },
+  "IN1001": {
+   "split": "train",
+   "ticks": 34434,
+   "minutes": 57.39,
+   "utterances": 775,
+   "room_vad_silent_frac": 0.0917988035081605,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.57001800545972,
+    "B": 0.46671894058198293,
+    "C": 0.7886100946738689,
+    "D": 1.0
+   },
+   "memory_head_silent_frac": 0.9774931753499448,
+   "events_per_min": 13.504094790033106
+  },
+  "IN1002": {
+   "split": "val",
+   "ticks": 24550,
+   "minutes": 40.916666666666664,
+   "utterances": 658,
+   "room_vad_silent_frac": 0.04529531568228107,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6979226069246436,
+    "B": 0.6143788187372708,
+    "C": 0.7253767820773931,
+    "D": 0.7391853360488798
+   },
+   "memory_head_silent_frac": 0.9731975560081466,
+   "events_per_min": 16.081466395112017
+  },
+  "IN1005": {
+   "split": "train",
+   "ticks": 27696,
+   "minutes": 46.160000000000004,
+   "utterances": 467,
+   "room_vad_silent_frac": 0.038886481802426376,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8943168688619295,
+    "B": 0.4625938763720393,
+    "C": 0.5881715771230502,
+    "D": 0.9224797804737146
+   },
+   "memory_head_silent_frac": 0.9831383593298672,
+   "events_per_min": 10.116984402079721
+  },
+  "IN1007": {
+   "split": "val",
+   "ticks": 23756,
+   "minutes": 39.593333333333334,
+   "utterances": 667,
+   "room_vad_silent_frac": 0.024078127630914326,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5103973732951675,
+    "B": 0.6990654992422967,
+    "C": 0.8415979121064152,
+    "D": 0.5724027614076443
+   },
+   "memory_head_silent_frac": 0.9719228826401751,
+   "events_per_min": 16.84627041589493
+  },
+  "IN1008": {
+   "split": "train",
+   "ticks": 33887,
+   "minutes": 56.47833333333334,
+   "utterances": 775,
+   "room_vad_silent_frac": 0.06571841709210025,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7687903915955971,
+    "B": 0.8886298580576623,
+    "C": 0.6822085165402662,
+    "D": 0.5676513117124561
+   },
+   "memory_head_silent_frac": 0.977129872812583,
+   "events_per_min": 13.7220763124502
+  },
+  "IN1009": {
+   "split": "train",
+   "ticks": 12011,
+   "minutes": 20.018333333333334,
+   "utterances": 290,
+   "room_vad_silent_frac": 0.0938306552327034,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7611356256764632,
+    "B": 0.8279910082424444,
+    "C": 0.8041795021230539,
+    "D": 0.4945466655565731
+   },
+   "memory_head_silent_frac": 0.9758554658229955,
+   "events_per_min": 14.486720506202646
+  },
+  "IN1012": {
+   "split": "val",
+   "ticks": 30734,
+   "minutes": 51.223333333333336,
+   "utterances": 823,
+   "room_vad_silent_frac": 0.023036376651265678,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.3662068067937789,
+    "B": 0.7316652567189432,
+    "C": 0.6344439383093643,
+    "D": 0.8440814732869135
+   },
+   "memory_head_silent_frac": 0.9732218390056615,
+   "events_per_min": 16.066896596603108
+  },
+  "IN1013": {
+   "split": "val",
+   "ticks": 30667,
+   "minutes": 51.11166666666667,
+   "utterances": 851,
+   "room_vad_silent_frac": 0.028597515244399463,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5572765513418332,
+    "B": 0.7098509798806535,
+    "C": 0.949065771024228,
+    "D": 0.3906153193987022
+   },
+   "memory_head_silent_frac": 0.9722503016271562,
+   "events_per_min": 16.64981902370626
+  },
+  "IN1014": {
+   "split": "val",
+   "ticks": 36868,
+   "minutes": 61.44666666666667,
+   "utterances": 647,
+   "room_vad_silent_frac": 0.07727568623196268,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.746935011391993,
+    "B": 0.6505641748942173,
+    "C": 0.7325322773136596,
+    "D": 0.7530378648150158
+   },
+   "memory_head_silent_frac": 0.9824509059346859,
+   "events_per_min": 10.529456439188456
+  },
+  "IN1016": {
+   "split": "train",
+   "ticks": 35555,
+   "minutes": 59.25833333333333,
+   "utterances": 848,
+   "room_vad_silent_frac": 0.02140345942905353,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7916186190409225,
+    "B": 0.5491773308957952,
+    "C": 0.6644072563633807,
+    "D": 0.6976796512445507
+   },
+   "memory_head_silent_frac": 0.9761496273379272,
+   "events_per_min": 14.310223597243708
+  },
+  "IS1000a": {
+   "split": "test",
+   "ticks": 15150,
+   "minutes": 25.25,
+   "utterances": 429,
+   "room_vad_silent_frac": 0.27683168316831686,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.880924092409241,
+    "B": 0.5441584158415842,
+    "C": 0.8432343234323432,
+    "D": 0.8543234323432343
+   },
+   "memory_head_silent_frac": 0.9716831683168317,
+   "events_per_min": 16.99009900990099
+  },
+  "IS1000b": {
+   "split": "test",
+   "ticks": 23099,
+   "minutes": 38.498333333333335,
+   "utterances": 544,
+   "room_vad_silent_frac": 0.15775574700203476,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7972639508203818,
+    "B": 0.7257457032771981,
+    "C": 0.715442226936231,
+    "D": 0.7725875579029395
+   },
+   "memory_head_silent_frac": 0.9764491969349323,
+   "events_per_min": 14.13048183904065
+  },
+  "IS1000c": {
+   "split": "test",
+   "ticks": 20974,
+   "minutes": 34.95666666666667,
+   "utterances": 477,
+   "room_vad_silent_frac": 0.1194812625154954,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7843997330027653,
+    "B": 0.7885477257556975,
+    "C": 0.6725946409840755,
+    "D": 0.730809573757986
+   },
+   "memory_head_silent_frac": 0.9772575569753028,
+   "events_per_min": 13.645465814818346
+  },
+  "IS1000d": {
+   "split": "test",
+   "ticks": 25718,
+   "minutes": 42.86333333333334,
+   "utterances": 943,
+   "room_vad_silent_frac": 0.13725795162920906,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.753207869974337,
+    "B": 0.6968271249708375,
+    "C": 0.7375379111906057,
+    "D": 0.7569406641262929
+   },
+   "memory_head_silent_frac": 0.9633330741115173,
+   "events_per_min": 22.000155533089664
+  },
+  "IS1001a": {
+   "split": "train",
+   "ticks": 9032,
+   "minutes": 15.053333333333335,
+   "utterances": 244,
+   "room_vad_silent_frac": 0.1904340124003543,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.3967006200177148,
+    "B": 0.7987156775907883,
+    "C": 0.8933790965456156,
+    "D": 0.9138618246235607
+   },
+   "memory_head_silent_frac": 0.9729849424269265,
+   "events_per_min": 16.20903454384411
+  },
+  "IS1001b": {
+   "split": "train",
+   "ticks": 21110,
+   "minutes": 35.18333333333333,
+   "utterances": 550,
+   "room_vad_silent_frac": 0.13154902889625775,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5941733775461866,
+    "B": 0.7556134533396495,
+    "C": 0.8186641402179062,
+    "D": 0.8138323069635244
+   },
+   "memory_head_silent_frac": 0.9739459971577451,
+   "events_per_min": 15.632401705352915
+  },
+  "IS1001c": {
+   "split": "train",
+   "ticks": 14262,
+   "minutes": 23.77,
+   "utterances": 385,
+   "room_vad_silent_frac": 0.16154816996213717,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6031412144159305,
+    "B": 0.81426167437947,
+    "C": 0.7301220025241901,
+    "D": 0.8923713364184547
+   },
+   "memory_head_silent_frac": 0.9730051886130977,
+   "events_per_min": 16.196886832141356
+  },
+  "IS1001d": {
+   "split": "train",
+   "ticks": 7522,
+   "minutes": 12.536666666666667,
+   "utterances": 267,
+   "room_vad_silent_frac": 0.1466365328370114,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.47354427014091993,
+    "B": 0.9052113799521404,
+    "C": 0.8469821855889391,
+    "D": 0.6877160329699548
+   },
+   "memory_head_silent_frac": 0.9645041212443499,
+   "events_per_min": 21.297527253390054
+  },
+  "IS1002b": {
+   "split": "test",
+   "ticks": 23392,
+   "minutes": 38.98666666666667,
+   "utterances": 426,
+   "room_vad_silent_frac": 0.08755129958960328,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7261456908344733,
+    "B": 0.7311474008207934,
+    "C": 0.9005215458276334,
+    "D": 0.6297024623803009
+   },
+   "memory_head_silent_frac": 0.9817886456908345,
+   "events_per_min": 10.926812585499315
+  },
+  "IS1002c": {
+   "split": "test",
+   "ticks": 20570,
+   "minutes": 34.28333333333333,
+   "utterances": 502,
+   "room_vad_silent_frac": 0.09236752552260574,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6992221682061255,
+    "B": 0.6455517744287798,
+    "C": 0.8687894992707828,
+    "D": 0.7168692270296548
+   },
+   "memory_head_silent_frac": 0.9755955274671853,
+   "events_per_min": 14.642683519688868
+  },
+  "IS1002d": {
+   "split": "test",
+   "ticks": 12508,
+   "minutes": 20.84666666666667,
+   "utterances": 355,
+   "room_vad_silent_frac": 0.1313559322033898,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6445474896066518,
+    "B": 0.7756635753118004,
+    "C": 0.8137991685321394,
+    "D": 0.6638151582986889
+   },
+   "memory_head_silent_frac": 0.9716181643748001,
+   "events_per_min": 17.029101375119918
+  },
+  "IS1003a": {
+   "split": "test",
+   "ticks": 8203,
+   "minutes": 13.671666666666669,
+   "utterances": 299,
+   "room_vad_silent_frac": 0.30159697671583563,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.611117883701085,
+    "B": 0.8299402657564305,
+    "C": 0.7720346214799464,
+    "D": 0.8788248201877362
+   },
+   "memory_head_silent_frac": 0.9635499207606973,
+   "events_per_min": 21.870047543581613
+  },
+  "IS1003b": {
+   "split": "test",
+   "ticks": 16137,
+   "minutes": 26.895,
+   "utterances": 454,
+   "room_vad_silent_frac": 0.19885976327694121,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8207845324409742,
+    "B": 0.7687302472578547,
+    "C": 0.6425605750759125,
+    "D": 0.8248125426039536
+   },
+   "memory_head_silent_frac": 0.9718658982462663,
+   "events_per_min": 16.880461052240193
+  },
+  "IS1003c": {
+   "split": "test",
+   "ticks": 18369,
+   "minutes": 30.615000000000002,
+   "utterances": 551,
+   "room_vad_silent_frac": 0.12570090914039955,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6715117861614677,
+    "B": 0.7065708530676684,
+    "C": 0.7624258261200936,
+    "D": 0.8009690238989602
+   },
+   "memory_head_silent_frac": 0.970003810768142,
+   "events_per_min": 17.997713539114812
+  },
+  "IS1003d": {
+   "split": "test",
+   "ticks": 20864,
+   "minutes": 34.77333333333333,
+   "utterances": 896,
+   "room_vad_silent_frac": 0.09902223926380371,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.560103527607362,
+    "B": 0.5984470858895705,
+    "C": 0.6614743098159509,
+    "D": 0.7326495398773006
+   },
+   "memory_head_silent_frac": 0.9570552147239264,
+   "events_per_min": 25.766871165644172
+  },
+  "IS1004a": {
+   "split": "train",
+   "ticks": 7672,
+   "minutes": 12.786666666666667,
+   "utterances": 112,
+   "room_vad_silent_frac": 0.18143899895724713,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6220020855057351,
+    "B": 0.8025286757038582,
+    "C": 0.7986183524504693,
+    "D": 0.8854275286757038
+   },
+   "memory_head_silent_frac": 0.9854014598540146,
+   "events_per_min": 8.75912408759124
+  },
+  "IS1004b": {
+   "split": "train",
+   "ticks": 21433,
+   "minutes": 35.72166666666667,
+   "utterances": 373,
+   "room_vad_silent_frac": 0.073298185041758,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6978024541594737,
+    "B": 0.6114403023375169,
+    "C": 0.8180842625857323,
+    "D": 0.8161713245929174
+   },
+   "memory_head_silent_frac": 0.9825969299678067,
+   "events_per_min": 10.441842019316006
+  },
+  "IS1004c": {
+   "split": "train",
+   "ticks": 22510,
+   "minutes": 37.516666666666666,
+   "utterances": 596,
+   "room_vad_silent_frac": 0.10039982230119948,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7431808085295424,
+    "B": 0.5961794757885384,
+    "C": 0.7896046201688138,
+    "D": 0.7728565082185695
+   },
+   "memory_head_silent_frac": 0.9735228787205686,
+   "events_per_min": 15.886272767658818
+  },
+  "IS1004d": {
+   "split": "train",
+   "ticks": 19363,
+   "minutes": 32.27166666666667,
+   "utterances": 707,
+   "room_vad_silent_frac": 0.1605639621959407,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6278469245468161,
+    "B": 0.6811960956463359,
+    "C": 0.786861540050612,
+    "D": 0.8110313484480711
+   },
+   "memory_head_silent_frac": 0.9634870629551205,
+   "events_per_min": 21.907762226927645
+  },
+  "IS1005a": {
+   "split": "test",
+   "ticks": 9881,
+   "minutes": 16.468333333333334,
+   "utterances": 212,
+   "room_vad_silent_frac": 0.29055763586681504,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6220018216779678,
+    "B": 0.7746179536484161,
+    "C": 0.8738994028944439,
+    "D": 0.860945248456634
+   },
+   "memory_head_silent_frac": 0.9785446817123773,
+   "events_per_min": 12.873190972573626
+  },
+  "IS1005b": {
+   "split": "test",
+   "ticks": 21531,
+   "minutes": 35.885,
+   "utterances": 424,
+   "room_vad_silent_frac": 0.1142538665180437,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.744925920765408,
+    "B": 0.6885421020853653,
+    "C": 0.803492638521202,
+    "D": 0.7230040406855232
+   },
+   "memory_head_silent_frac": 0.9803074636570526,
+   "events_per_min": 11.815521805768428
+  },
+  "IS1005c": {
+   "split": "test",
+   "ticks": 20072,
+   "minutes": 33.45333333333333,
+   "utterances": 406,
+   "room_vad_silent_frac": 0.12176165803108807,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.695795137504982,
+    "B": 0.6916600239139099,
+    "C": 0.7445695496213631,
+    "D": 0.8391291351135911
+   },
+   "memory_head_silent_frac": 0.9797728178557195,
+   "events_per_min": 12.136309286568354
+  },
+  "IS1006a": {
+   "split": "train",
+   "ticks": 8209,
+   "minutes": 13.681666666666668,
+   "utterances": 338,
+   "room_vad_silent_frac": 0.1336338165428188,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5592642221951516,
+    "B": 0.8008283591180412,
+    "C": 0.7298087464977463,
+    "D": 0.5752223169691801
+   },
+   "memory_head_silent_frac": 0.9588256791326593,
+   "events_per_min": 24.704592520404432
+  },
+  "IS1006b": {
+   "split": "train",
+   "ticks": 21366,
+   "minutes": 35.61,
+   "utterances": 551,
+   "room_vad_silent_frac": 0.10240569128521948,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7730506412056538,
+    "B": 0.7620050547598989,
+    "C": 0.7087896658242067,
+    "D": 0.6110175044463166
+   },
+   "memory_head_silent_frac": 0.974211363849106,
+   "events_per_min": 15.473181690536366
+  },
+  "IS1006c": {
+   "split": "train",
+   "ticks": 19217,
+   "minutes": 32.028333333333336,
+   "utterances": 567,
+   "room_vad_silent_frac": 0.09611281677681216,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7597439766873081,
+    "B": 0.790029661237446,
+    "C": 0.6447936722693448,
+    "D": 0.5835978560649425
+   },
+   "memory_head_silent_frac": 0.9704948743300204,
+   "events_per_min": 17.70307540198782
+  },
+  "IS1006d": {
+   "split": "train",
+   "ticks": 18103,
+   "minutes": 30.17166666666667,
+   "utterances": 948,
+   "room_vad_silent_frac": 0.08849361984201509,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5838258852123958,
+    "B": 0.7421421863779485,
+    "C": 0.6173009998342815,
+    "D": 0.475998453295034
+   },
+   "memory_head_silent_frac": 0.9476329890073468,
+   "events_per_min": 31.420206595591885
+  },
+  "IS1007a": {
+   "split": "train",
+   "ticks": 9222,
+   "minutes": 15.370000000000001,
+   "utterances": 273,
+   "room_vad_silent_frac": 0.1870527000650618,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7669702884406853,
+    "B": 0.5522663196703534,
+    "C": 0.7556929082628497,
+    "D": 0.8796356538711776
+   },
+   "memory_head_silent_frac": 0.9703968770331816,
+   "events_per_min": 17.761873780091086
+  },
+  "IS1007b": {
+   "split": "train",
+   "ticks": 12627,
+   "minutes": 21.045,
+   "utterances": 372,
+   "room_vad_silent_frac": 0.13003880573374516,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8270373010216203,
+    "B": 0.6524114991684485,
+    "C": 0.5690979646788628,
+    "D": 0.7794408806525699
+   },
+   "memory_head_silent_frac": 0.9705393205036826,
+   "events_per_min": 17.67640769779045
+  },
+  "IS1007c": {
+   "split": "train",
+   "ticks": 20675,
+   "minutes": 34.458333333333336,
+   "utterances": 465,
+   "room_vad_silent_frac": 0.12116082224909308,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8634582829504232,
+    "B": 0.6189117291414752,
+    "C": 0.6561547762998791,
+    "D": 0.7688996372430472
+   },
+   "memory_head_silent_frac": 0.9775090689238211,
+   "events_per_min": 13.494558645707375
+  },
+  "IS1007d": {
+   "split": "train",
+   "ticks": 19925,
+   "minutes": 33.208333333333336,
+   "utterances": 584,
+   "room_vad_silent_frac": 0.08642409033877041,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8472772898368883,
+    "B": 0.4997741530740276,
+    "C": 0.6515934755332498,
+    "D": 0.7300878293601003
+   },
+   "memory_head_silent_frac": 0.9706900878293601,
+   "events_per_min": 17.58594730238394
+  },
+  "IS1008a": {
+   "split": "train",
+   "ticks": 9041,
+   "minutes": 15.068333333333333,
+   "utterances": 176,
+   "room_vad_silent_frac": 0.11204512775135489,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.49518858533348076,
+    "B": 0.9000110607233713,
+    "C": 0.813626811193452,
+    "D": 0.8306603251852671
+   },
+   "memory_head_silent_frac": 0.9805331268664971,
+   "events_per_min": 11.680123880101759
+  },
+  "IS1008b": {
+   "split": "train",
+   "ticks": 17369,
+   "minutes": 28.948333333333334,
+   "utterances": 354,
+   "room_vad_silent_frac": 0.1429558408659105,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7124186769531924,
+    "B": 0.7203638666589902,
+    "C": 0.7980309747250849,
+    "D": 0.8288905521331107
+   },
+   "memory_head_silent_frac": 0.9796188611894755,
+   "events_per_min": 12.228683286314698
+  },
+  "IS1008c": {
+   "split": "train",
+   "ticks": 15159,
+   "minutes": 25.265,
+   "utterances": 372,
+   "room_vad_silent_frac": 0.11524506893594566,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8317830991490204,
+    "B": 0.7198364008179959,
+    "C": 0.613430965103239,
+    "D": 0.780460452536447
+   },
+   "memory_head_silent_frac": 0.9754601226993865,
+   "events_per_min": 14.723926380368098
+  },
+  "IS1008d": {
+   "split": "train",
+   "ticks": 14408,
+   "minutes": 24.013333333333335,
+   "utterances": 386,
+   "room_vad_silent_frac": 0.12014158800666297,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6961410327595781,
+    "B": 0.7600638534147696,
+    "C": 0.7291088284286508,
+    "D": 0.7489589117157135
+   },
+   "memory_head_silent_frac": 0.9732093281510272,
+   "events_per_min": 16.074403109383674
+  },
+  "IS1009a": {
+   "split": "train",
+   "ticks": 8060,
+   "minutes": 13.433333333333334,
+   "utterances": 222,
+   "room_vad_silent_frac": 0.21253101736972702,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.4473945409429281,
+    "B": 0.8930521091811414,
+    "C": 0.8853598014888338,
+    "D": 0.7895781637717122
+   },
+   "memory_head_silent_frac": 0.9724565756823821,
+   "events_per_min": 16.52605459057072
+  },
+  "IS1009b": {
+   "split": "train",
+   "ticks": 20275,
+   "minutes": 33.791666666666664,
+   "utterances": 409,
+   "room_vad_silent_frac": 0.10870530209617757,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7208877928483354,
+    "B": 0.8171639950678176,
+    "C": 0.7208384710234279,
+    "D": 0.6984956843403206
+   },
+   "memory_head_silent_frac": 0.9798273736128237,
+   "events_per_min": 12.103575832305797
+  },
+  "IS1009c": {
+   "split": "train",
+   "ticks": 17896,
+   "minutes": 29.826666666666668,
+   "utterances": 333,
+   "room_vad_silent_frac": 0.13382878855610192,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7350245864997764,
+    "B": 0.7915735359856951,
+    "C": 0.6649530621367903,
+    "D": 0.8517545820295038
+   },
+   "memory_head_silent_frac": 0.9813924899418864,
+   "events_per_min": 11.164506034868127
+  },
+  "IS1009d": {
+   "split": "train",
+   "ticks": 19263,
+   "minutes": 32.105000000000004,
+   "utterances": 537,
+   "room_vad_silent_frac": 0.16041115091107305,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6039557701292634,
+    "B": 0.8655453460001038,
+    "C": 0.8749935108757723,
+    "D": 0.6460052951253699
+   },
+   "memory_head_silent_frac": 0.972122722317396,
+   "events_per_min": 16.726366609562373
+  },
+  "TS3003a": {
+   "split": "train",
+   "ticks": 14767,
+   "minutes": 24.611666666666668,
+   "utterances": 309,
+   "room_vad_silent_frac": 0.27751066567346105,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.3789530710367712,
+    "B": 0.9372926119049232,
+    "C": 0.9661407191711248,
+    "D": 0.8792578045642311
+   },
+   "memory_head_silent_frac": 0.9790749644477551,
+   "events_per_min": 12.555021331346921
+  },
+  "TS3003b": {
+   "split": "train",
+   "ticks": 21670,
+   "minutes": 36.11666666666667,
+   "utterances": 439,
+   "room_vad_silent_frac": 0.14333179510844485,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6139824642362713,
+    "B": 0.8310567604983848,
+    "C": 0.9137517305029995,
+    "D": 0.6938163359483156
+   },
+   "memory_head_silent_frac": 0.9797415782187355,
+   "events_per_min": 12.155053068758653
+  },
+  "TS3003c": {
+   "split": "train",
+   "ticks": 22809,
+   "minutes": 38.015,
+   "utterances": 416,
+   "room_vad_silent_frac": 0.15989302468323907,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6539523872155728,
+    "B": 0.7405410145118155,
+    "C": 0.892849313867333,
+    "D": 0.7807882853259678
+   },
+   "memory_head_silent_frac": 0.9817615853391205,
+   "events_per_min": 10.943048796527686
+  },
+  "TS3003d": {
+   "split": "train",
+   "ticks": 25921,
+   "minutes": 43.201666666666675,
+   "utterances": 771,
+   "room_vad_silent_frac": 0.22032328999652795,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5324640253076656,
+    "B": 0.83631032753366,
+    "C": 0.8748119285521392,
+    "D": 0.8047914818101154
+   },
+   "memory_head_silent_frac": 0.9702557771690907,
+   "events_per_min": 17.846533698545578
+  },
+  "TS3004a": {
+   "split": "train",
+   "ticks": 13296,
+   "minutes": 22.160000000000004,
+   "utterances": 404,
+   "room_vad_silent_frac": 0.2738417569193743,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6146961492178098,
+    "B": 0.8270156438026475,
+    "C": 0.8704121540312876,
+    "D": 0.7671480144404332
+   },
+   "memory_head_silent_frac": 0.9696149217809867,
+   "events_per_min": 18.23104693140794
+  },
+  "TS3004b": {
+   "split": "train",
+   "ticks": 22369,
+   "minutes": 37.281666666666666,
+   "utterances": 607,
+   "room_vad_silent_frac": 0.11457821091689391,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7395055657382985,
+    "B": 0.7139791675980152,
+    "C": 0.7475524162904019,
+    "D": 0.7129509589163574
+   },
+   "memory_head_silent_frac": 0.9728642317492959,
+   "events_per_min": 16.28146095042246
+  },
+  "TS3004c": {
+   "split": "train",
+   "ticks": 24531,
+   "minutes": 40.885,
+   "utterances": 764,
+   "room_vad_silent_frac": 0.1602054543231014,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7508051037462802,
+    "B": 0.6893726305491011,
+    "C": 0.7194162488280136,
+    "D": 0.7963393257510905
+   },
+   "memory_head_silent_frac": 0.9688557335616159,
+   "events_per_min": 18.686559863030453
+  },
+  "TS3004d": {
+   "split": "train",
+   "ticks": 27409,
+   "minutes": 45.681666666666665,
+   "utterances": 919,
+   "room_vad_silent_frac": 0.2734868109015287,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8067423109197709,
+    "B": 0.7365099055054909,
+    "C": 0.8088948885402605,
+    "D": 0.7293224853150425
+   },
+   "memory_head_silent_frac": 0.9664708672333905,
+   "events_per_min": 20.117479659965706
+  },
+  "TS3005a": {
+   "split": "test",
+   "ticks": 12765,
+   "minutes": 21.275,
+   "utterances": 362,
+   "room_vad_silent_frac": 0.20916568742655695,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5842538190364277,
+    "B": 0.8318840579710145,
+    "C": 0.7674892283587935,
+    "D": 0.8325891108499804
+   },
+   "memory_head_silent_frac": 0.9716412064238151,
+   "events_per_min": 17.015276145710928
+  },
+  "TS3005b": {
+   "split": "test",
+   "ticks": 24056,
+   "minutes": 40.093333333333334,
+   "utterances": 749,
+   "room_vad_silent_frac": 0.10167941469903563,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8234536082474226,
+    "B": 0.7185733288992351,
+    "C": 0.7005736614566013,
+    "D": 0.6331892251413369
+   },
+   "memory_head_silent_frac": 0.9688643165946126,
+   "events_per_min": 18.681410043232457
+  },
+  "TS3005c": {
+   "split": "test",
+   "ticks": 23701,
+   "minutes": 39.501666666666665,
+   "utterances": 698,
+   "room_vad_silent_frac": 0.18746044470697443,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8574743681701193,
+    "B": 0.7296738534239062,
+    "C": 0.6550356525041138,
+    "D": 0.7286612379224505
+   },
+   "memory_head_silent_frac": 0.9705497658326653,
+   "events_per_min": 17.670140500400827
+  },
+  "TS3005d": {
+   "split": "test",
+   "ticks": 26562,
+   "minutes": 44.27,
+   "utterances": 1318,
+   "room_vad_silent_frac": 0.10639259091935849,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6980649047511482,
+    "B": 0.6285294782019426,
+    "C": 0.6779233491453958,
+    "D": 0.6846622995256382
+   },
+   "memory_head_silent_frac": 0.9503802424516227,
+   "events_per_min": 29.771854529026427
+  },
+  "TS3006a": {
+   "split": "train",
+   "ticks": 12274,
+   "minutes": 20.456666666666667,
+   "utterances": 441,
+   "room_vad_silent_frac": 0.17573733094345767,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.572348052794525,
+    "B": 0.8337135408179892,
+    "C": 0.7585954049209711,
+    "D": 0.7312204660257455
+   },
+   "memory_head_silent_frac": 0.9640703927000163,
+   "events_per_min": 21.55776437999022
+  },
+  "TS3006b": {
+   "split": "train",
+   "ticks": 23468,
+   "minutes": 39.11333333333334,
+   "utterances": 871,
+   "room_vad_silent_frac": 0.06805011078915968,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6499488665416737,
+    "B": 0.7872848133628771,
+    "C": 0.7623146412135674,
+    "D": 0.5100988580194308
+   },
+   "memory_head_silent_frac": 0.9628856314982104,
+   "events_per_min": 22.2686211010738
+  },
+  "TS3006c": {
+   "split": "train",
+   "ticks": 25845,
+   "minutes": 43.075,
+   "utterances": 932,
+   "room_vad_silent_frac": 0.09181659895531047,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7376281679241633,
+    "B": 0.767305088024763,
+    "C": 0.5769394467014897,
+    "D": 0.6599342232540143
+   },
+   "memory_head_silent_frac": 0.9639388663184368,
+   "events_per_min": 21.636680208937896
+  },
+  "TS3006d": {
+   "split": "train",
+   "ticks": 29500,
+   "minutes": 49.166666666666664,
+   "utterances": 1263,
+   "room_vad_silent_frac": 0.09945762711864403,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6449830508474577,
+    "B": 0.8132881355932203,
+    "C": 0.7127796610169492,
+    "D": 0.521593220338983
+   },
+   "memory_head_silent_frac": 0.9571864406779661,
+   "events_per_min": 25.68813559322034
+  },
+  "TS3007a": {
+   "split": "train",
+   "ticks": 15707,
+   "minutes": 26.178333333333335,
+   "utterances": 472,
+   "room_vad_silent_frac": 0.2241039027185331,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.4998408352963647,
+    "B": 0.8796078181702426,
+    "C": 0.9162793658878208,
+    "D": 0.7542496975870631
+   },
+   "memory_head_silent_frac": 0.9699497039536512,
+   "events_per_min": 18.030177627809255
+  },
+  "TS3007b": {
+   "split": "train",
+   "ticks": 25705,
+   "minutes": 42.84166666666667,
+   "utterances": 517,
+   "room_vad_silent_frac": 0.11631978214355188,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.8120988134604162,
+    "B": 0.7382221357712507,
+    "C": 0.7523828049017701,
+    "D": 0.6982299163586851
+   },
+   "memory_head_silent_frac": 0.9798871814822019,
+   "events_per_min": 12.067691110678856
+  },
+  "TS3007c": {
+   "split": "train",
+   "ticks": 24304,
+   "minutes": 40.50666666666667,
+   "utterances": 699,
+   "room_vad_silent_frac": 0.07122284397630019,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6842495062541145,
+    "B": 0.7230497037524688,
+    "C": 0.6577929558920342,
+    "D": 0.7109940750493746
+   },
+   "memory_head_silent_frac": 0.9712393021724819,
+   "events_per_min": 17.256418696510863
+  },
+  "TS3007d": {
+   "split": "train",
+   "ticks": 27588,
+   "minutes": 45.980000000000004,
+   "utterances": 1065,
+   "room_vad_silent_frac": 0.14296070755400903,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6131288966217197,
+    "B": 0.7221255618384805,
+    "C": 0.7989343192692475,
+    "D": 0.728940118892272
+   },
+   "memory_head_silent_frac": 0.9613962592431492,
+   "events_per_min": 23.162244454110482
+  },
+  "TS3008a": {
+   "split": "val",
+   "ticks": 13384,
+   "minutes": 22.30666666666667,
+   "utterances": 413,
+   "room_vad_silent_frac": 0.2774208009563658,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5213687985654513,
+    "B": 0.8323371189479976,
+    "C": 0.9325313807531381,
+    "D": 0.7698744769874477
+   },
+   "memory_head_silent_frac": 0.9691422594142259,
+   "events_per_min": 18.514644351464433
+  },
+  "TS3008b": {
+   "split": "val",
+   "ticks": 23022,
+   "minutes": 38.370000000000005,
+   "utterances": 598,
+   "room_vad_silent_frac": 0.09534358439753277,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.46229693336808275,
+    "B": 0.8253409781947703,
+    "C": 0.8930153765962991,
+    "D": 0.7265224567804709
+   },
+   "memory_head_silent_frac": 0.9740248457996699,
+   "events_per_min": 15.585092520198069
+  },
+  "TS3008c": {
+   "split": "val",
+   "ticks": 23297,
+   "minutes": 38.82833333333334,
+   "utterances": 747,
+   "room_vad_silent_frac": 0.12542387431858182,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6117955101515217,
+    "B": 0.7771386873846418,
+    "C": 0.687127097909602,
+    "D": 0.7359745890028759
+   },
+   "memory_head_silent_frac": 0.9679357857234837,
+   "events_per_min": 19.23852856590977
+  },
+  "TS3008d": {
+   "split": "val",
+   "ticks": 27673,
+   "minutes": 46.12166666666667,
+   "utterances": 965,
+   "room_vad_silent_frac": 0.16572109998915907,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5628591045423337,
+    "B": 0.8594297690890037,
+    "C": 0.7345426950457123,
+    "D": 0.749286307953601
+   },
+   "memory_head_silent_frac": 0.9651284645683518,
+   "events_per_min": 20.922921258988904
+  },
+  "TS3009a": {
+   "split": "train",
+   "ticks": 14999,
+   "minutes": 24.998333333333335,
+   "utterances": 579,
+   "room_vad_silent_frac": 0.11387425828388564,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.3940929395293019,
+    "B": 0.8591239415961064,
+    "C": 0.7418494566304421,
+    "D": 0.781652110140676
+   },
+   "memory_head_silent_frac": 0.9613974264950996,
+   "events_per_min": 23.161544102940194
+  },
+  "TS3009b": {
+   "split": "train",
+   "ticks": 24509,
+   "minutes": 40.848333333333336,
+   "utterances": 810,
+   "room_vad_silent_frac": 0.09967766942755718,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5997796727732669,
+    "B": 0.8108041943775756,
+    "C": 0.7026398465869681,
+    "D": 0.6647354033212289
+   },
+   "memory_head_silent_frac": 0.9669509159900445,
+   "events_per_min": 19.829450405973315
+  },
+  "TS3009c": {
+   "split": "train",
+   "ticks": 24602,
+   "minutes": 41.00333333333334,
+   "utterances": 925,
+   "room_vad_silent_frac": 0.10499146410860904,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6375904398016421,
+    "B": 0.7219331761645394,
+    "C": 0.6316153158279815,
+    "D": 0.7062433948459474
+   },
+   "memory_head_silent_frac": 0.9624014307779856,
+   "events_per_min": 22.55914153320868
+  },
+  "TS3009d": {
+   "split": "train",
+   "ticks": 20564,
+   "minutes": 34.27333333333333,
+   "utterances": 902,
+   "room_vad_silent_frac": 0.09419373662711539,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5830577708617001,
+    "B": 0.7927446022174675,
+    "C": 0.562293328146275,
+    "D": 0.7619626531803151
+   },
+   "memory_head_silent_frac": 0.9561369383388446,
+   "events_per_min": 26.31783699669325
+  },
+  "TS3010a": {
+   "split": "train",
+   "ticks": 9453,
+   "minutes": 15.755,
+   "utterances": 187,
+   "room_vad_silent_frac": 0.4338305299904792,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6898339151592088,
+    "B": 0.9146302761028245,
+    "C": 0.8443880249656194,
+    "D": 0.9056384216650799
+   },
+   "memory_head_silent_frac": 0.9802179202369619,
+   "events_per_min": 11.869247857822913
+  },
+  "TS3010b": {
+   "split": "train",
+   "ticks": 19582,
+   "minutes": 32.63666666666667,
+   "utterances": 349,
+   "room_vad_silent_frac": 0.24987233173322443,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7554897354713512,
+    "B": 0.9133387805127158,
+    "C": 0.772597283219283,
+    "D": 0.7609028699826371
+   },
+   "memory_head_silent_frac": 0.9821775099581248,
+   "events_per_min": 10.693494025125114
+  },
+  "TS3010c": {
+   "split": "train",
+   "ticks": 20520,
+   "minutes": 34.2,
+   "utterances": 512,
+   "room_vad_silent_frac": 0.25838206627680316,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7333333333333334,
+    "B": 0.8750487329434697,
+    "C": 0.6519980506822611,
+    "D": 0.8569200779727095
+   },
+   "memory_head_silent_frac": 0.9750487329434698,
+   "events_per_min": 14.970760233918128
+  },
+  "TS3010d": {
+   "split": "train",
+   "ticks": 17818,
+   "minutes": 29.69666666666667,
+   "utterances": 474,
+   "room_vad_silent_frac": 0.27837018745089237,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.7146144348411718,
+    "B": 0.9280502862274105,
+    "C": 0.810416432820743,
+    "D": 0.7238186103939837
+   },
+   "memory_head_silent_frac": 0.9733976877315075,
+   "events_per_min": 15.96138736109552
+  },
+  "TS3011a": {
+   "split": "train",
+   "ticks": 14887,
+   "minutes": 24.811666666666667,
+   "utterances": 274,
+   "room_vad_silent_frac": 0.1655807080002687,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5197151877476993,
+    "B": 0.7874655739907301,
+    "C": 0.7669107274803519,
+    "D": 0.972727883388191
+   },
+   "memory_head_silent_frac": 0.9815946799220797,
+   "events_per_min": 11.0431920467522
+  },
+  "TS3011b": {
+   "split": "train",
+   "ticks": 21817,
+   "minutes": 36.36166666666667,
+   "utterances": 544,
+   "room_vad_silent_frac": 0.0994178851354448,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6580648118439749,
+    "B": 0.7863592611266443,
+    "C": 0.6014117431360866,
+    "D": 0.8811018930192052
+   },
+   "memory_head_silent_frac": 0.9750653160379521,
+   "events_per_min": 14.960810377228764
+  },
+  "TS3011c": {
+   "split": "train",
+   "ticks": 23167,
+   "minutes": 38.61166666666667,
+   "utterances": 561,
+   "room_vad_silent_frac": 0.11486165666681059,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6466525661501273,
+    "B": 0.7821038546207968,
+    "C": 0.6048689946907239,
+    "D": 0.9217852980532655
+   },
+   "memory_head_silent_frac": 0.9757845210860275,
+   "events_per_min": 14.529287348383475
+  },
+  "TS3011d": {
+   "split": "train",
+   "ticks": 21577,
+   "minutes": 35.96166666666667,
+   "utterances": 627,
+   "room_vad_silent_frac": 0.24679056402650967,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.6341474718450202,
+    "B": 0.8198544746721046,
+    "C": 0.6831348194837095,
+    "D": 0.907076980117718
+   },
+   "memory_head_silent_frac": 0.9709412800667377,
+   "events_per_min": 17.43523195995736
+  },
+  "TS3012a": {
+   "split": "train",
+   "ticks": 8521,
+   "minutes": 14.201666666666666,
+   "utterances": 201,
+   "room_vad_silent_frac": 0.22626452294331656,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.5209482455110903,
+    "B": 0.8271329656143644,
+    "C": 0.8811172397605915,
+    "D": 0.8672690998709072
+   },
+   "memory_head_silent_frac": 0.976411219340453,
+   "events_per_min": 14.153268395728201
+  },
+  "TS3012b": {
+   "split": "train",
+   "ticks": 24570,
+   "minutes": 40.95,
+   "utterances": 751,
+   "room_vad_silent_frac": 0.0838420838420838,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.4798534798534798,
+    "B": 0.806023606023606,
+    "C": 0.7744810744810745,
+    "D": 0.784045584045584
+   },
+   "memory_head_silent_frac": 0.9694342694342695,
+   "events_per_min": 18.33943833943834
+  },
+  "TS3012c": {
+   "split": "train",
+   "ticks": 23767,
+   "minutes": 39.61166666666667,
+   "utterances": 890,
+   "room_vad_silent_frac": 0.11145706231329156,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.48058232002356205,
+    "B": 0.7609290192283418,
+    "C": 0.7742247654310599,
+    "D": 0.8420078259771953
+   },
+   "memory_head_silent_frac": 0.9625531198720916,
+   "events_per_min": 22.468128076745064
+  },
+  "TS3012d": {
+   "split": "train",
+   "ticks": 23247,
+   "minutes": 38.745000000000005,
+   "utterances": 769,
+   "room_vad_silent_frac": 0.18535725039790085,
+   "own_voice_silent_frac_by_speaker": {
+    "A": 0.4586828407966619,
+    "B": 0.8438508194605756,
+    "C": 0.8400653847808319,
+    "D": 0.8165784832451499
+   },
+   "memory_head_silent_frac": 0.9669204628554222,
+   "events_per_min": 19.847722286746674
+  }
+ }
+}

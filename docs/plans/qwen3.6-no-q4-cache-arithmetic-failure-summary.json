@@ -1,0 +1,188 @@
+{
+  "diagnostic_artifact": "docs/plans/qwen3.6-no-q4-cache-arithmetic-4-vs-5-diagnostic.json",
+  "exact_sparse_load_stats": {
+    "fallback_expert_uses_sum": 221,
+    "fallback_unique_layer_experts_sum": 145,
+    "packed_q4_entries_sum_across_layers": 986,
+    "packed_q4_hits_sum_across_layers": 713,
+    "packed_q4_misses_sum_across_layers": 986,
+    "top_fallback_layers": [
+      {
+        "fallback_expert_count": 13,
+        "fallback_unique_expert_count": 11,
+        "layer": 0,
+        "packed_q4_cache_entries": 25
+      },
+      {
+        "fallback_expert_count": 18,
+        "fallback_unique_expert_count": 10,
+        "layer": 2,
+        "packed_q4_cache_entries": 23
+      },
+      {
+        "fallback_expert_count": 9,
+        "fallback_unique_expert_count": 8,
+        "layer": 4,
+        "packed_q4_cache_entries": 23
+      },
+      {
+        "fallback_expert_count": 12,
+        "fallback_unique_expert_count": 7,
+        "layer": 3,
+        "packed_q4_cache_entries": 27
+      },
+      {
+        "fallback_expert_count": 8,
+        "fallback_unique_expert_count": 7,
+        "layer": 27,
+        "packed_q4_cache_entries": 25
+      },
+      {
+        "fallback_expert_count": 7,
+        "fallback_unique_expert_count": 6,
+        "layer": 1,
+        "packed_q4_cache_entries": 26
+      },
+      {
+        "fallback_expert_count": 6,
+        "fallback_unique_expert_count": 6,
+        "layer": 28,
+        "packed_q4_cache_entries": 23
+      },
+      {
+        "fallback_expert_count": 6,
+        "fallback_unique_expert_count": 6,
+        "layer": 29,
+        "packed_q4_cache_entries": 22
+      }
+    ]
+  },
+  "final_top_logits": [
+    {
+      "score": 17.33957290649414,
+      "text": "5",
+      "token": "5",
+      "token_id": 20
+    },
+    {
+      "score": 17.075361251831055,
+      "text": "4",
+      "token": "4",
+      "token_id": 19
+    },
+    {
+      "score": 14.69930648803711,
+      "text": "2",
+      "token": "2",
+      "token_id": 17
+    },
+    {
+      "score": 14.572185516357422,
+      "text": "1",
+      "token": "1",
+      "token_id": 16
+    },
+    {
+      "score": 13.873311996459961,
+      "text": "6",
+      "token": "6",
+      "token_id": 21
+    },
+    {
+      "score": 13.593406677246094,
+      "text": "3",
+      "token": "3",
+      "token_id": 18
+    },
+    {
+      "score": 13.148158073425293,
+      "text": "8",
+      "token": "8",
+      "token_id": 23
+    },
+    {
+      "score": 13.09904956817627,
+      "text": "7",
+      "token": "7",
+      "token_id": 22
+    },
+    {
+      "score": 13.052718162536621,
+      "text": "\uff1f",
+      "token": "\u00ef\u00bc\u0141",
+      "token_id": 10992
+    },
+    {
+      "score": 13.035489082336426,
+      "text": "0",
+      "token": "0",
+      "token_id": 15
+    }
+  ],
+  "generated_text": "2 + 2 = 5 is a",
+  "generated_tokens": [
+    {
+      "score": 17.339569091796875,
+      "step": 1,
+      "text": "5",
+      "token_id": 20
+    },
+    {
+      "score": 14.261737823486328,
+      "step": 2,
+      "text": " is",
+      "token_id": 369
+    },
+    {
+      "score": 18.56222915649414,
+      "step": 3,
+      "text": " a",
+      "token_id": 264
+    }
+  ],
+  "generation_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-3tok-q4cache0.json",
+  "generation_max_rss_bytes": 1434451968,
+  "generation_max_rss_gib": 1.3359375,
+  "interpretation": "The no-cache exact sparse path preserves mechanics, but the local greedy/source trajectory prefers digit 5 over digit 4 by about 0.264 logit. This is a model/source-quality issue, not a cache-fidelity issue.",
+  "kind": "qwen_no_q4_cache_arithmetic_failure_summary",
+  "layer39_route": {
+    "fallback_experts": [],
+    "missing_experts": [],
+    "top_experts": [
+      240,
+      200,
+      55,
+      39,
+      227,
+      42,
+      159,
+      108
+    ],
+    "weights": [
+      0.18138177692890167,
+      0.1555580347776413,
+      0.14139589667320251,
+      0.14098547399044037,
+      0.124265655875206,
+      0.097098708152771,
+      0.08585315197706223,
+      0.07346127182245255
+    ]
+  },
+  "prompt": "2 + 2 = ",
+  "q4_cache": {
+    "enabled": false
+  },
+  "score_margin_5_minus_4": 0.26421165466308594,
+  "target_scores": {
+    "4": {
+      "rank": 2,
+      "score": 17.075361251831055
+    },
+    "5": {
+      "rank": 1,
+      "score": 17.33957290649414
+    }
+  },
+  "warning": "Derived from local Unsloth MLX q4 execution. Official teacher comparison is still required before treating this as model-truth."
+}

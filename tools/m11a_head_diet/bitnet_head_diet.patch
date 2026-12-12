@@ -1,0 +1,158 @@
+diff --git a/src/models/bitnet.cpp b/src/models/bitnet.cpp
+index 985c8d6fc..26cab769c 100644
+--- a/src/models/bitnet.cpp
++++ b/src/models/bitnet.cpp
+@@ -1,5 +1,135 @@
+ #include "models.h"
+ 
++#include "ggml-alloc.h"
++#include "ggml-backend.h"
++#include "ggml-cpu.h"
++#include "gguf.h"
++
++#include <algorithm>
++#include <cmath>
++#include <cstdio>
++#include <cstdlib>
++#include <cstring>
++#include <functional>
++#include <mutex>
++#include <vector>
++
++// M11a: two-stage low-rank INT8 shortlist lm_head. Opt-in via env M11A_SHORTLIST=<sidecar.gguf> (written by
++// tools/m11a_head_diet/gguf_repack_head.py sketch); without it the graph is byte-for-byte the stock one.
++//   stage 1: z = V_r^T h ; s = Q8_0(U_r S_r) . z over all n_vocab rows (r-dim) ; top-M of s (nth_element)
++//   stage 2: exact vec_dot(tok_embd row, h) only on the M shortlisted rows, written in place over s.
++//   Rows outside the shortlist keep their stage-1 score (M11A_FILL=approx, default) or get -inf (M11A_FILL=ninf).
++//   M11A_M=<M> (default 2048). M11A_DUMP=<file>: per output column, h (n_embd f32) then the shortlist (M i32).
++namespace {
++struct m11a_shortlist {
++    ggml_tensor * v  = nullptr; // F16  [n_embd, r]
++    ggml_tensor * sk = nullptr; // Q8_0 [r, n_vocab]
++    int64_t M    = 2048;
++    bool    ninf = false;
++    FILE *  dump = nullptr;
++};
++
++m11a_shortlist * m11a_get() {
++    static m11a_shortlist * s = nullptr;
++    static std::once_flag once;
++    std::call_once(once, [] {
++        const char * path = getenv("M11A_SHORTLIST");
++        if (!path || !*path) {
++            return;
++        }
++        ggml_context * ctx = nullptr;
++        gguf_init_params ip = { /*.no_alloc =*/ true, /*.ctx =*/ &ctx };
++        gguf_context * g = gguf_init_from_file(path, ip);
++        GGML_ASSERT(g && "M11A_SHORTLIST: cannot read sidecar gguf");
++        ggml_backend_buffer_t buf = ggml_backend_alloc_ctx_tensors_from_buft(ctx, ggml_backend_cpu_buffer_type());
++        GGML_ASSERT(buf);
++        ggml_backend_buffer_set_usage(buf, GGML_BACKEND_BUFFER_USAGE_WEIGHTS);
++        FILE * f = fopen(path, "rb");
++        GGML_ASSERT(f);
++        for (int64_t i = 0; i < gguf_get_n_tensors(g); ++i) {
++            ggml_tensor * t = ggml_get_tensor(ctx, gguf_get_tensor_name(g, i));
++            GGML_ASSERT(fseeko(f, (off_t) (gguf_get_data_offset(g) + gguf_get_tensor_offset(g, i)), SEEK_SET) == 0);
++            GGML_ASSERT(fread(t->data, 1, ggml_nbytes(t), f) == ggml_nbytes(t));
++        }
++        fclose(f);
++        s = new m11a_shortlist();
++        s->v  = ggml_get_tensor(ctx, "m11a.v");
++        s->sk = ggml_get_tensor(ctx, "m11a.sketch");
++        GGML_ASSERT(s->v && s->sk && s->sk->type == GGML_TYPE_Q8_0 && s->v->ne[1] == s->sk->ne[0]);
++        if (const char * m = getenv("M11A_M"))    { s->M = atoll(m); }
++        if (const char * x = getenv("M11A_FILL")) { s->ninf = strcmp(x, "ninf") == 0; }
++        if (const char * d = getenv("M11A_DUMP")) { s->dump = fopen(d, "wb"); GGML_ASSERT(s->dump); }
++        GGML_ASSERT(s->M > 0 && s->M <= s->sk->ne[1]);
++        fprintf(stderr, "m11a: shortlist lm_head r=%lld M=%lld fill=%s sidecar=%.2f MB\n", (long long) s->v->ne[1],
++                (long long) s->M, s->ninf ? "ninf" : "approx", ggml_backend_buffer_get_size(buf) / 1e6);
++    });
++    return s;
++}
++
++// dst I32 [M, T]: ascending indices of the M largest stage-1 scores of each column of src[0]
++void m11a_topk(ggml_tensor * dst, int ith, int nth, void *) {
++    const ggml_tensor * s = dst->src[0];
++    const int64_t V = s->ne[0], M = dst->ne[0];
++    thread_local std::vector<float> tmp;
++    for (int64_t j = ith; j < s->ne[1]; j += nth) {
++        const float * sc  = (const float *) ((const char *) s->data + j * s->nb[1]);
++        int32_t *     out = (int32_t *) ((char *) dst->data + j * dst->nb[1]);
++        tmp.assign(sc, sc + V);
++        std::nth_element(tmp.begin(), tmp.begin() + (M - 1), tmp.end(), std::greater<float>());
++        const float thr = tmp[M - 1];
++        int64_t n = 0;
++        for (int64_t i = 0; i < V; ++i) {
++            if (sc[i] > thr) { out[n++] = (int32_t) i; }
++        }
++        for (int64_t i = 0; i < V && n < M; ++i) { // ties at the threshold, lowest index first
++            if (sc[i] == thr) { out[n++] = (int32_t) i; }
++        }
++        GGML_ASSERT(n == M);
++        std::sort(out, out + n);
++    }
++}
++
++// in place over src[0] (stage-1 scores [n_vocab, T]); src[1] shortlist, src[2] h [n_embd, T], src[3] tok_embd.
++// Each thread owns a contiguous vocab range, so the in-place writes never race.
++void m11a_rerank(ggml_tensor * dst, int ith, int nth, void * ud) {
++    const auto *        sl  = (const m11a_shortlist *) ud;
++    const ggml_tensor * idx = dst->src[1];
++    const ggml_tensor * h   = dst->src[2];
++    const ggml_tensor * E   = dst->src[3];
++    const auto * tE = ggml_get_type_traits_cpu(E->type);
++    const auto * tq = ggml_get_type_traits_cpu(tE->vec_dot_type);
++    const int64_t V = dst->ne[0], M = idx->ne[0], n_embd = h->ne[0];
++    const int32_t v0 = (int32_t) (V * ith / nth), v1 = (int32_t) (V * (ith + 1) / nth);
++    thread_local std::vector<char> hq;
++    hq.resize(ggml_row_size(tE->vec_dot_type, n_embd));
++    for (int64_t j = 0; j < dst->ne[1]; ++j) {
++        float *         out = (float *) ((char *) dst->data + j * dst->nb[1]);
++        const int32_t * id  = (const int32_t *) ((const char *) idx->data + j * idx->nb[1]);
++        const float *   hj  = (const float *) ((const char *) h->data + j * h->nb[1]);
++        const int32_t * b   = std::lower_bound(id, id + M, v0);
++        const int32_t * e   = std::lower_bound(b, id + M, v1);
++        if (sl->ninf) {
++            int32_t k = v0;
++            for (const int32_t * p = b; p <= e; ++p) {
++                const int32_t stop = p < e ? *p : v1;
++                for (; k < stop; ++k) { out[k] = -INFINITY; }
++                k = stop + 1;
++            }
++        }
++        if (b < e) {
++            tq->from_float(hj, hq.data(), n_embd); // same activation quantization as ggml_mul_mat
++            for (const int32_t * p = b; p < e; ++p) {
++                tE->vec_dot((int) n_embd, out + *p, 0, (const char *) E->data + (int64_t) *p * E->nb[1], 0, hq.data(), 0, 1);
++            }
++        }
++        if (sl->dump && ith == 0) {
++            fwrite(hj, sizeof(float), n_embd, sl->dump);
++            fwrite(id, sizeof(int32_t), M, sl->dump);
++        }
++    }
++}
++} // namespace
++
+ void llama_model_bitnet::load_arch_hparams(llama_model_loader & ml) {
+     ml.get_key(LLM_KV_ATTENTION_LAYERNORM_RMS_EPS, hparams.f_norm_rms_eps);
+ 
+@@ -162,7 +292,16 @@ llama_model_bitnet::graph::graph(const llama_model & model, const llm_graph_para
+ 
+     // lm_head
+     // FIXME: do not use model.tok_embd directly, duplicate as model.output
+-    cur = build_lora_mm(model.tok_embd, cur);
++    if (m11a_shortlist * sl = m11a_get()) {
++        ggml_tensor * z     = ggml_mul_mat(ctx0, sl->v, cur);  // [r, T]
++        ggml_tensor * s1    = ggml_mul_mat(ctx0, sl->sk, z);   // [n_vocab, T] stage-1 scores
++        ggml_tensor * a1[1] = { s1 };
++        ggml_tensor * idx   = ggml_custom_4d(ctx0, GGML_TYPE_I32, sl->M, s1->ne[1], 1, 1, a1, 1, m11a_topk, GGML_N_TASKS_MAX, sl);
++        ggml_tensor * a2[3] = { idx, cur, model.tok_embd };
++        cur = ggml_custom_inplace(ctx0, s1, a2, 3, m11a_rerank, GGML_N_TASKS_MAX, sl);
++    } else {
++        cur = build_lora_mm(model.tok_embd, cur);
++    }
+ 
+     cb(cur, "result_output", -1);
+     res->t_logits = cur;

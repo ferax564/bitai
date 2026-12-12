@@ -1,0 +1,51 @@
+{
+ "L1": {
+  "A1_vs_FPGDN_pooled_rel_ppl_pct": -10.323,
+  "ci95_pct": [
+   -11.455,
+   -9.194
+  ],
+  "per_seed_pct": {
+   "0": -9.922,
+   "1": -9.421,
+   "2": -11.611
+  },
+  "improves_on_all_3_seeds": true,
+  "stretch_5pct": true,
+  "fable_kill_threshold_2pct_hit": false,
+  "verdict": "PASS"
+ },
+ "L2": {
+  "dk64_vs_A1_pooled_rel_ppl_pct": 21.543,
+  "dk64_ci95_pct": [
+   19.798,
+   23.418
+  ],
+  "dk64_per_seed_pct": {
+   "0": 19.991,
+   "1": 20.942,
+   "2": 23.728
+  },
+  "dk256_vs_A1_pooled_rel_ppl_pct": 30.866,
+  "dk256_ci95_pct": [
+   28.563,
+   33.407
+  ],
+  "dk256_per_seed_pct": {
+   "0": 32.245,
+   "1": 30.057,
+   "2": 30.306
+  },
+  "dk64_pass_le_3pct": false,
+  "dk256_pass_le_0pct": false,
+  "dk64_all_seeds_le_3pct": false,
+  "dk256_all_seeds_le_0pct": false,
+  "verdict": "KILL",
+  "rule": "pooled = geometric mean over 3 paired seeds of per-seed PPL ratios (window-averaged NLL difference)"
+ },
+ "L3": {
+  "metric": "full-minus-alt suffix NLL on [1024,2048), nats/token, negative = distant context helps; 95% doc-bootstrap",
+  "verdict": "REPORTED"
+ }
+}
+REPORT OK

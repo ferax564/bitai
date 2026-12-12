@@ -1,0 +1,97 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache0-rssguard.json",
+  "generated_count": 12,
+  "interpretation": "Native q4 preserves the exact 12-token no-thinking tool JSON trajectory with no resident q4 cache. This compares local sparse runtime mechanics only.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache0-rssguard.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1427783680,
+      "max_rss_gib": 1.33,
+      "miss_delta_vs_baseline": 0,
+      "name": "tool_json_no_cache",
+      "native_q4_experts": null,
+      "q4_cache": {
+        "budget_bytes": null,
+        "entries": null,
+        "evictions": null,
+        "hits": null,
+        "loaded_bytes": null,
+        "misses": null,
+        "native_q4": null,
+        "resident_bytes": null
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 0.0,
+      "wall_s": null
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache0-rssguard.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1430290432,
+      "max_rss_gib": 1.332,
+      "miss_delta_vs_baseline": 0,
+      "name": "tool_json_nativeq4_no_cache",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": null,
+        "entries": null,
+        "evictions": null,
+        "hits": null,
+        "loaded_bytes": null,
+        "misses": null,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true
+        },
+        "resident_bytes": null
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 2506752,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 179.51700883405283,
+      "wall_s": 179.51700883405283
+    }
+  ],
+  "warning": "Compression and teacher gates remain closed."
+}

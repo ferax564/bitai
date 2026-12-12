@@ -1,0 +1,120 @@
+{
+ "prep_fields_match_m8a": {
+  "val": {
+   "tokens": 50000,
+   "bytes": 176294,
+   "bytes_per_token": 3.5259
+  },
+  "test": {
+   "tokens": 50000,
+   "bytes": 169592,
+   "bytes_per_token": 3.3918
+  },
+  "long_test": {
+   "tokens": 32784,
+   "bytes": 113803,
+   "bytes_per_token": 3.4713
+  },
+  "train": {
+   "tokens": 86521468,
+   "bytes": 297122651,
+   "bytes_per_token": 3.4341
+  },
+  "bytes": 300000061,
+  "tok_train_bytes": 20032114
+ },
+ "corpus_sha256_prefix": {
+  "val": "2a1cfa7b6e66d8b0",
+  "test": "56e1c1476e1669bc",
+  "long_test": "1038b77eee00f4d3",
+  "train": "429cfbfdf1ca4117",
+  "bpe4096.json": "cdb95b2130835931"
+ },
+ "params": {
+  "FPGDN": 4205088,
+  "FPTF": 4204800,
+  "A1": 4217120,
+  "A1_shift": 4204832,
+  "A1_swiglu": 4217120,
+  "A1_ogate": 4217120,
+  "A1_topk8_dk64": 4217120,
+  "A1_topk8_dk256": 4210952
+ },
+ "params_pct_vs_4.21M": {
+  "FPGDN": -0.117,
+  "FPTF": -0.124,
+  "A1": 0.169,
+  "A1_shift": -0.123,
+  "A1_swiglu": 0.169,
+  "A1_ogate": 0.169,
+  "A1_topk8_dk64": 0.169,
+  "A1_topk8_dk256": 0.023
+ },
+ "glm_a1_bit_exact_vs_m9": true,
+ "variant_tensor_diffs_vs_A1": {
+  "A1_shift": [
+   "conv.w"
+  ],
+  "A1_swiglu": [
+   "w1.weight (384, 256)->(512, 256)",
+   "w2.weight (256, 384)->(256, 256)"
+  ],
+  "A1_ogate": [],
+  "A1_topk8_dk64": [],
+  "A1_topk8_dk256": [
+   "wa.bias (4,)->(1,)",
+   "wa.weight (4, 256)->(1, 256)",
+   "wb.bias (4,)->(1,)",
+   "wb.weight (4, 256)->(1, 256)"
+  ]
+ },
+ "causality_arms": [
+  "FPGDN",
+  "FPTF",
+  "A1",
+  "A1_shift",
+  "A1_swiglu",
+  "A1_ogate",
+  "A1_topk8_dk64",
+  "A1_topk8_dk256"
+ ],
+ "topk_nnz_exact": {
+  "A1_topk8_dk64": {
+   "H": 4,
+   "d_k": 64,
+   "K": 8,
+   "head_steps_checked_per_tensor": 16384,
+   "density_pct": 12.5
+  },
+  "A1_topk8_dk256": {
+   "H": 1,
+   "d_k": 256,
+   "K": 8,
+   "head_steps_checked_per_tensor": 4096,
+   "density_pct": 3.125
+  }
+ },
+ "ste_grad_unselected_nonzero": true,
+ "window_streams": {
+  "0": "128000 non-overlapping windows, each used once",
+  "1": "128000 non-overlapping windows, each used once",
+  "2": "128000 non-overlapping windows, each used once"
+ },
+ "eval_shapes": {
+  "test_windows_T256": 195,
+  "long_docs": 16,
+  "long_T": 2048,
+  "suffix_targets": "[1024,2048)"
+ },
+ "m8a_dn4_repro": {
+  "val_bpb": 2.1156,
+  "expected": 2.1156,
+  "lr": 0.003,
+  "steps": 300
+ },
+ "pass": true,
+ "selftest_s": 448.9,
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.5",
+ "threads": 2
+}

@@ -1,0 +1,320 @@
+{
+  "ablation": "drop layer 39 shared expert contribution for final token only",
+  "baseline": {
+    "layer39": {
+      "avg_renorm_top1_weight": 0.26546599519880193,
+      "last_token_route": {
+        "expert_out_norms": [
+          30.45261001586914,
+          31.986284255981445,
+          30.36094093322754,
+          27.7391357421875,
+          22.423343658447266,
+          40.598533630371094,
+          29.550527572631836,
+          16.1706485748291
+        ],
+        "token_index": 18,
+        "top_experts": [
+          209,
+          19,
+          142,
+          98,
+          221,
+          238,
+          83,
+          231
+        ],
+        "weights": [
+          0.1877988576889038,
+          0.1357685774564743,
+          0.12213147431612015,
+          0.11553026735782623,
+          0.11466649919748306,
+          0.11411136388778687,
+          0.10804318636655807,
+          0.1019497811794281
+        ]
+      },
+      "layer": 39,
+      "prompt_effective_mass_experts": 32.313980025249755,
+      "prompt_top1_unique_experts": 12,
+      "prompt_unique_experts": 78,
+      "source_topk": 8
+    },
+    "scored_texts": [
+      {
+        "text": ".",
+        "tokens": [
+          {
+            "rank": 2,
+            "score": 17.533004760742188,
+            "text": ".",
+            "token": ".",
+            "token_id": 13
+          }
+        ]
+      },
+      {
+        "text": " Paris",
+        "tokens": [
+          {
+            "rank": 115551,
+            "score": -1.243373155593872,
+            "text": " Paris",
+            "token": "\u0120Paris",
+            "token_id": 11751
+          }
+        ]
+      },
+      {
+        "text": "Paris",
+        "tokens": [
+          {
+            "rank": 122994,
+            "score": -1.4688079357147217,
+            "text": "Paris",
+            "token": "Paris",
+            "token_id": 57590
+          }
+        ]
+      },
+      {
+        "text": "The",
+        "tokens": [
+          {
+            "rank": 326,
+            "score": 8.509652137756348,
+            "text": "The",
+            "token": "The",
+            "token_id": 760
+          }
+        ]
+      }
+    ],
+    "top_logits": [
+      {
+        "score": 17.53300666809082,
+        "text": ".",
+        "token": ".",
+        "token_id": 13
+      },
+      {
+        "score": 14.326560974121094,
+        "text": ".:",
+        "token": ".:",
+        "token_id": 17918
+      },
+      {
+        "score": 14.296571731567383,
+        "text": "\u3002",
+        "token": "\u00e3\u0122\u0124",
+        "token_id": 1710
+      },
+      {
+        "score": 13.955862998962402,
+        "text": "et",
+        "token": "et",
+        "token_id": 294
+      },
+      {
+        "score": 13.655195236206055,
+        "text": "Y",
+        "token": "Y",
+        "token_id": 56
+      },
+      {
+        "score": 13.473526000976562,
+        "text": ".,",
+        "token": ".,",
+        "token_id": 2487
+      },
+      {
+        "score": 13.298747062683105,
+        "text": ";",
+        "token": ";",
+        "token_id": 26
+      },
+      {
+        "score": 13.297529220581055,
+        "text": ".;",
+        "token": ".;",
+        "token_id": 15183
+      },
+      {
+        "score": 13.219985008239746,
+        "text": "ice",
+        "token": "ice",
+        "token_id": 543
+      },
+      {
+        "score": 13.09013843536377,
+        "text": "I",
+        "token": "I",
+        "token_id": 40
+      }
+    ]
+  },
+  "context_tokens": 19,
+  "drop_shared_layer39": {
+    "layer39": {
+      "avg_renorm_top1_weight": 0.26546599519880193,
+      "dropped_last_token_shared_expert": {
+        "contrib_norm": 19.25638771057129,
+        "layer": 39
+      },
+      "last_token_route": {
+        "expert_out_norms": [
+          30.45261001586914,
+          31.986284255981445,
+          30.36094093322754,
+          27.7391357421875,
+          22.423343658447266,
+          40.598533630371094,
+          29.550527572631836,
+          16.1706485748291
+        ],
+        "token_index": 18,
+        "top_experts": [
+          209,
+          19,
+          142,
+          98,
+          221,
+          238,
+          83,
+          231
+        ],
+        "weights": [
+          0.1877988576889038,
+          0.1357685774564743,
+          0.12213147431612015,
+          0.11553026735782623,
+          0.11466649919748306,
+          0.11411136388778687,
+          0.10804318636655807,
+          0.1019497811794281
+        ]
+      },
+      "layer": 39,
+      "prompt_effective_mass_experts": 32.313980025249755,
+      "prompt_top1_unique_experts": 12,
+      "prompt_unique_experts": 78,
+      "source_topk": 8
+    },
+    "scored_texts": [
+      {
+        "text": ".",
+        "tokens": [
+          {
+            "rank": 15,
+            "score": 11.554269790649414,
+            "text": ".",
+            "token": ".",
+            "token_id": 13
+          }
+        ]
+      },
+      {
+        "text": " Paris",
+        "tokens": [
+          {
+            "rank": 85850,
+            "score": 0.9252111911773682,
+            "text": " Paris",
+            "token": "\u0120Paris",
+            "token_id": 11751
+          }
+        ]
+      },
+      {
+        "text": "Paris",
+        "tokens": [
+          {
+            "rank": 124147,
+            "score": -0.1927727460861206,
+            "text": "Paris",
+            "token": "Paris",
+            "token_id": 57590
+          }
+        ]
+      },
+      {
+        "text": "The",
+        "tokens": [
+          {
+            "rank": 1528,
+            "score": 7.14107084274292,
+            "text": "The",
+            "token": "The",
+            "token_id": 760
+          }
+        ]
+      }
+    ],
+    "top_logits": [
+      {
+        "score": 13.565488815307617,
+        "text": "uff",
+        "token": "uff",
+        "token_id": 1314
+      },
+      {
+        "score": 13.177734375,
+        "text": "\u5b9e\u7528",
+        "token": "\u00e5\u00ae\u0140\u00e7\u0136\u00a8",
+        "token_id": 100717
+      },
+      {
+        "score": 13.067998886108398,
+        "text": "uce",
+        "token": "uce",
+        "token_id": 10208
+      },
+      {
+        "score": 12.873517990112305,
+        "text": "evel",
+        "token": "evel",
+        "token_id": 194686
+      },
+      {
+        "score": 12.784150123596191,
+        "text": "iple",
+        "token": "iple",
+        "token_id": 3650
+      },
+      {
+        "score": 12.47482967376709,
+        "text": "\u7af9\u5b50",
+        "token": "\u00e7\u00ab\u00b9\u00e5\u0143\u0132",
+        "token_id": 122385
+      },
+      {
+        "score": 12.156949996948242,
+        "text": "\u5b9e\u7528\u7684",
+        "token": "\u00e5\u00ae\u0140\u00e7\u0136\u00a8\u00e7\u013c\u0126",
+        "token_id": 113426
+      },
+      {
+        "score": 12.090768814086914,
+        "text": "et",
+        "token": "et",
+        "token_id": 294
+      },
+      {
+        "score": 11.890056610107422,
+        "text": " duct",
+        "token": "\u0120duct",
+        "token_id": 42769
+      },
+      {
+        "score": 11.759812355041504,
+        "text": "irect",
+        "token": "irect",
+        "token_id": 1184
+      }
+    ]
+  },
+  "kind": "qwen3.6-chat-layer39-shared-ablation",
+  "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+}

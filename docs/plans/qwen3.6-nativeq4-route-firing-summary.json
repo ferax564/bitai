@@ -1,0 +1,671 @@
+{
+  "kind": "qwen_nativeq4_route_firing_summary",
+  "date": "2026-07-02",
+  "scope": "Existing native-q4 8-token exact sparse generation traces; no new model run.",
+  "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "interpretation": "Routes are highly prompt-local: each checked prompt touches about a thousand unique layer/expert slots over 8 generated tokens, while cross-prompt unique-slot Jaccard remains low. Exact sparse execution must keep loading missing top-8 experts rather than assuming a static global keep set.",
+  "aggregate": {
+    "case_count": 3,
+    "union_unique_layer_expert_slots": 2834,
+    "intersection_unique_layer_expert_slots": 170,
+    "intersection_over_union": 0.059986,
+    "mean_unique_layer_expert_slots_per_case": 1261.666667,
+    "mean_unique_slot_ratio_per_case": 0.492839
+  },
+  "cases": [
+    {
+      "name": "raw_france_pinned192",
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-8tok-nativeq4-q4cache256-prefetch192-pin-current.json",
+      "prompt": "The capital of France is",
+      "generated_text": "The capital of France is Paris, a city renowned for its iconic",
+      "generated_count": 8,
+      "route_calls": 320,
+      "selected_expert_slots_total": 2560,
+      "unique_layer_expert_slots": 1264,
+      "unique_slot_ratio": 0.49375,
+      "per_layer_unique_experts": {
+        "mean": 31.6,
+        "min": 20,
+        "max": 58,
+        "top_layers": [
+          [
+            "0",
+            58
+          ],
+          [
+            "1",
+            53
+          ],
+          [
+            "2",
+            46
+          ],
+          [
+            "34",
+            44
+          ],
+          [
+            "11",
+            41
+          ]
+        ],
+        "bottom_layers": [
+          [
+            "31",
+            20
+          ],
+          [
+            "14",
+            21
+          ],
+          [
+            "21",
+            22
+          ],
+          [
+            "15",
+            23
+          ],
+          [
+            "27",
+            24
+          ]
+        ]
+      },
+      "top1_stability": {
+        "mean": 0.375,
+        "max": 0.75,
+        "most_stable_layers": [
+          [
+            "28",
+            0.75
+          ],
+          [
+            "12",
+            0.625
+          ],
+          [
+            "19",
+            0.625
+          ],
+          [
+            "29",
+            0.625
+          ],
+          [
+            "30",
+            0.625
+          ]
+        ],
+        "least_stable_layers": [
+          [
+            "0",
+            0.125
+          ],
+          [
+            "1",
+            0.125
+          ],
+          [
+            "23",
+            0.125
+          ],
+          [
+            "33",
+            0.125
+          ],
+          [
+            "34",
+            0.125
+          ]
+        ]
+      },
+      "router_weight_shape": {
+        "avg_top1_weight_mean_layer": 0.228996,
+        "avg_normalized_entropy_mean_layer": 0.957261,
+        "lowest_entropy_layers": [
+          [
+            "14",
+            0.89254
+          ],
+          [
+            "27",
+            0.901812
+          ],
+          [
+            "15",
+            0.913462
+          ],
+          [
+            "3",
+            0.925185
+          ],
+          [
+            "4",
+            0.92583
+          ]
+        ],
+        "highest_entropy_layers": [
+          [
+            "37",
+            0.990712
+          ],
+          [
+            "39",
+            0.986053
+          ],
+          [
+            "36",
+            0.983014
+          ],
+          [
+            "38",
+            0.978719
+          ],
+          [
+            "33",
+            0.976881
+          ]
+        ]
+      },
+      "q4_cache": {
+        "hits": 660,
+        "misses": 341,
+        "evictions": 190,
+        "resident_bytes": 267190272,
+        "loaded_bytes": 603389952
+      },
+      "max_rss_bytes": 1701216256,
+      "wall_s": 51.17908304196317
+    },
+    {
+      "name": "raw_fox_pinned192",
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-nativeq4-q4cache256-prefetch192-pin-current.json",
+      "prompt": "The quick brown fox",
+      "generated_text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "generated_count": 8,
+      "route_calls": 320,
+      "selected_expert_slots_total": 2560,
+      "unique_layer_expert_slots": 1261,
+      "unique_slot_ratio": 0.492578,
+      "per_layer_unique_experts": {
+        "mean": 31.525,
+        "min": 21,
+        "max": 52,
+        "top_layers": [
+          [
+            "0",
+            52
+          ],
+          [
+            "2",
+            52
+          ],
+          [
+            "1",
+            45
+          ],
+          [
+            "3",
+            42
+          ],
+          [
+            "39",
+            42
+          ]
+        ],
+        "bottom_layers": [
+          [
+            "16",
+            21
+          ],
+          [
+            "18",
+            21
+          ],
+          [
+            "7",
+            23
+          ],
+          [
+            "8",
+            23
+          ],
+          [
+            "17",
+            24
+          ]
+        ]
+      },
+      "top1_stability": {
+        "mean": 0.44375,
+        "max": 0.875,
+        "most_stable_layers": [
+          [
+            "21",
+            0.875
+          ],
+          [
+            "7",
+            0.75
+          ],
+          [
+            "8",
+            0.75
+          ],
+          [
+            "38",
+            0.75
+          ],
+          [
+            "11",
+            0.625
+          ]
+        ],
+        "least_stable_layers": [
+          [
+            "0",
+            0.125
+          ],
+          [
+            "23",
+            0.125
+          ],
+          [
+            "39",
+            0.125
+          ],
+          [
+            "1",
+            0.25
+          ],
+          [
+            "2",
+            0.25
+          ]
+        ]
+      },
+      "router_weight_shape": {
+        "avg_top1_weight_mean_layer": 0.254672,
+        "avg_normalized_entropy_mean_layer": 0.945302,
+        "lowest_entropy_layers": [
+          [
+            "13",
+            0.817188
+          ],
+          [
+            "2",
+            0.858834
+          ],
+          [
+            "3",
+            0.874951
+          ],
+          [
+            "21",
+            0.885544
+          ],
+          [
+            "25",
+            0.886397
+          ]
+        ],
+        "highest_entropy_layers": [
+          [
+            "35",
+            0.982836
+          ],
+          [
+            "8",
+            0.981626
+          ],
+          [
+            "39",
+            0.981501
+          ],
+          [
+            "23",
+            0.980404
+          ],
+          [
+            "36",
+            0.97906
+          ]
+        ]
+      },
+      "q4_cache": {
+        "hits": 252,
+        "misses": 184,
+        "evictions": 33,
+        "resident_bytes": 267190272,
+        "loaded_bytes": 325582848
+      },
+      "max_rss_bytes": 1748238336,
+      "wall_s": 46.40399616700597
+    },
+    {
+      "name": "raw_arithmetic_no_prefetch",
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-nativeq4-q4cache256-current.json",
+      "prompt": "2 + 2 = ",
+      "generated_text": "2 + 2 = 5 is a famous example of a mathematical",
+      "generated_count": 8,
+      "route_calls": 320,
+      "selected_expert_slots_total": 2560,
+      "unique_layer_expert_slots": 1260,
+      "unique_slot_ratio": 0.492188,
+      "per_layer_unique_experts": {
+        "mean": 31.5,
+        "min": 22,
+        "max": 54,
+        "top_layers": [
+          [
+            "0",
+            54
+          ],
+          [
+            "1",
+            45
+          ],
+          [
+            "2",
+            41
+          ],
+          [
+            "3",
+            39
+          ],
+          [
+            "11",
+            39
+          ]
+        ],
+        "bottom_layers": [
+          [
+            "7",
+            22
+          ],
+          [
+            "15",
+            23
+          ],
+          [
+            "24",
+            23
+          ],
+          [
+            "26",
+            23
+          ],
+          [
+            "19",
+            24
+          ]
+        ]
+      },
+      "top1_stability": {
+        "mean": 0.409375,
+        "max": 0.875,
+        "most_stable_layers": [
+          [
+            "18",
+            0.875
+          ],
+          [
+            "23",
+            0.875
+          ],
+          [
+            "38",
+            0.875
+          ],
+          [
+            "36",
+            0.75
+          ],
+          [
+            "4",
+            0.625
+          ]
+        ],
+        "least_stable_layers": [
+          [
+            "0",
+            0.125
+          ],
+          [
+            "1",
+            0.125
+          ],
+          [
+            "3",
+            0.125
+          ],
+          [
+            "2",
+            0.25
+          ],
+          [
+            "5",
+            0.25
+          ]
+        ]
+      },
+      "router_weight_shape": {
+        "avg_top1_weight_mean_layer": 0.247299,
+        "avg_normalized_entropy_mean_layer": 0.949782,
+        "lowest_entropy_layers": [
+          [
+            "6",
+            0.860999
+          ],
+          [
+            "18",
+            0.877884
+          ],
+          [
+            "15",
+            0.887257
+          ],
+          [
+            "2",
+            0.919967
+          ],
+          [
+            "17",
+            0.923213
+          ]
+        ],
+        "highest_entropy_layers": [
+          [
+            "35",
+            0.989958
+          ],
+          [
+            "37",
+            0.987804
+          ],
+          [
+            "39",
+            0.9865
+          ],
+          [
+            "28",
+            0.979673
+          ],
+          [
+            "33",
+            0.973461
+          ]
+        ]
+      },
+      "q4_cache": {
+        "hits": 315,
+        "misses": 282,
+        "evictions": 131,
+        "resident_bytes": 267190272,
+        "loaded_bytes": 498991104
+      },
+      "max_rss_bytes": 1744535552,
+      "wall_s": 51.717312375083566
+    }
+  ],
+  "pairwise_overlap": [
+    {
+      "a": "raw_france_pinned192",
+      "b": "raw_fox_pinned192",
+      "unique_slot_jaccard": 0.15455,
+      "shared_unique_slots": 338,
+      "union_unique_slots": 2187,
+      "mean_per_layer_jaccard": 0.154139,
+      "lowest_overlap_layers": [
+        [
+          "15",
+          0.076923
+        ],
+        [
+          "4",
+          0.090909
+        ],
+        [
+          "16",
+          0.090909
+        ],
+        [
+          "6",
+          0.096154
+        ],
+        [
+          "17",
+          0.108696
+        ]
+      ],
+      "highest_overlap_layers": [
+        [
+          "38",
+          0.294118
+        ],
+        [
+          "25",
+          0.255319
+        ],
+        [
+          "3",
+          0.242424
+        ],
+        [
+          "39",
+          0.220339
+        ],
+        [
+          "37",
+          0.215686
+        ]
+      ]
+    },
+    {
+      "a": "raw_france_pinned192",
+      "b": "raw_arithmetic_no_prefetch",
+      "unique_slot_jaccard": 0.222868,
+      "shared_unique_slots": 460,
+      "union_unique_slots": 2064,
+      "mean_per_layer_jaccard": 0.221028,
+      "lowest_overlap_layers": [
+        [
+          "14",
+          0.066667
+        ],
+        [
+          "15",
+          0.121951
+        ],
+        [
+          "27",
+          0.130435
+        ],
+        [
+          "6",
+          0.133333
+        ],
+        [
+          "13",
+          0.142857
+        ]
+      ],
+      "highest_overlap_layers": [
+        [
+          "39",
+          0.340426
+        ],
+        [
+          "33",
+          0.321429
+        ],
+        [
+          "18",
+          0.311111
+        ],
+        [
+          "8",
+          0.309524
+        ],
+        [
+          "30",
+          0.292683
+        ]
+      ]
+    },
+    {
+      "a": "raw_fox_pinned192",
+      "b": "raw_arithmetic_no_prefetch",
+      "unique_slot_jaccard": 0.146952,
+      "shared_unique_slots": 323,
+      "union_unique_slots": 2198,
+      "mean_per_layer_jaccard": 0.151202,
+      "lowest_overlap_layers": [
+        [
+          "5",
+          0.058824
+        ],
+        [
+          "34",
+          0.069444
+        ],
+        [
+          "3",
+          0.094595
+        ],
+        [
+          "29",
+          0.096154
+        ],
+        [
+          "6",
+          0.098039
+        ]
+      ],
+      "highest_overlap_layers": [
+        [
+          "39",
+          0.271186
+        ],
+        [
+          "8",
+          0.232558
+        ],
+        [
+          "24",
+          0.227273
+        ],
+        [
+          "25",
+          0.227273
+        ],
+        [
+          "19",
+          0.219512
+        ]
+      ]
+    }
+  ],
+  "caveat": "This explains local sparse routing mechanics only. The local source is still untrusted until matched against a golden teacher."
+}

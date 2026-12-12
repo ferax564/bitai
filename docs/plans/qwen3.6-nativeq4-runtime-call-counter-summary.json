@@ -1,0 +1,24 @@
+{
+  "compression_candidate": false,
+  "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+  "expected_calls_for_6_tokens_40_layers_top8": 1920,
+  "fused_call_fraction": 1.0,
+  "generated_token_texts": [
+    " Paris"
+  ],
+  "interpretation": "Exact sparse cached generation for the raw-France one-token path used native fused q4 for every q4 expert call. This validates the runtime wiring; it is still exact local mechanics, not compression or teacher evidence.",
+  "kind": "qwen_nativeq4_runtime_call_counter_summary",
+  "max_rss_bytes": 1594179584,
+  "max_rss_within_limit": true,
+  "native_q4": {
+    "compiled": true,
+    "enabled": true,
+    "expert_calls": 1920,
+    "fallback_expert_calls": 0,
+    "fused_expert_calls": 1920,
+    "python_expert_calls": 0
+  },
+  "prompt": "The capital of France is",
+  "source_artifact": "docs/plans/qwen3.6-nativeq4-call-counter-raw-france-1tok-rssguard.json",
+  "text": "The capital of France is Paris"
+}

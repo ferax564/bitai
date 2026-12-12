@@ -1,0 +1,189 @@
+{
+  "closed_loop_effect": {
+    "baseline_token_score_delta_at_step8": -0.3223247528076172,
+    "first_token_diff_step": 8,
+    "max_hidden_rel_l2": 0.05859999111604349,
+    "skipped_feedback_count": 8,
+    "skipped_feedback_mass": 1.3180757761001587
+  },
+  "context": "The capital of France is Paris, a city renowned for its",
+  "contribution_probe": "docs/plans/qwen3.6-france-layer22-e181-contrib-probe.json",
+  "direct_contribution_projection": {
+    "iconic_minus_rich": 0.011826823465526104,
+    "iconic_rank": 31161,
+    "iconic_score": 0.006148280575871468,
+    "rich_rank": 191908,
+    "rich_score": -0.005678542889654636,
+    "top_negative_tokens": [
+      {
+        "score": -0.031929366290569305,
+        "text": "\u57ce\u5357",
+        "token": "\u00e5\u0141\u0130\u00e5\u012f\u0139",
+        "token_id": 119000
+      },
+      {
+        "score": -0.03157453238964081,
+        "text": "\u0444\u0430\u0440",
+        "token": "\u00d1\u0126\u00d0\u00b0\u00d1\u0122",
+        "token_id": 194393
+      },
+      {
+        "score": -0.02962159924209118,
+        "text": "/rest",
+        "token": "/rest",
+        "token_id": 43756
+      },
+      {
+        "score": -0.028906144201755524,
+        "text": "SWEP",
+        "token": "SWEP",
+        "token_id": 79836
+      },
+      {
+        "score": -0.028409443795681,
+        "text": "rompt",
+        "token": "rompt",
+        "token_id": 14322
+      },
+      {
+        "score": -0.028098706156015396,
+        "text": " PROFE",
+        "token": "\u0120PROFE",
+        "token_id": 219010
+      },
+      {
+        "score": -0.02779211290180683,
+        "text": "\u6177",
+        "token": "\u00e6\u0127\u00b7",
+        "token_id": 103554
+      },
+      {
+        "score": -0.027538198977708817,
+        "text": "TestFixture",
+        "token": "TestFixture",
+        "token_id": 67009
+      },
+      {
+        "score": -0.027406634762883186,
+        "text": "\u6ef4\u6ef4",
+        "token": "\u00e6\u00bb\u00b4\u00e6\u00bb\u00b4",
+        "token_id": 105253
+      },
+      {
+        "score": -0.02718007192015648,
+        "text": " supra",
+        "token": "\u0120supra",
+        "token_id": 64306
+      }
+    ],
+    "top_positive_tokens": [
+      {
+        "score": 0.028790542855858803,
+        "text": "\u4fdd\u6301\u9ad8\u5ea6",
+        "token": "\u00e4\u00bf\u013f\u00e6\u012e\u0123\u00e9\u00ab\u013a\u00e5\u00ba\u00a6",
+        "token_id": 146133
+      },
+      {
+        "score": 0.02739964798092842,
+        "text": "ozen",
+        "token": "ozen",
+        "token_id": 241983
+      },
+      {
+        "score": 0.026746513321995735,
+        "text": "\u7684\u5916",
+        "token": "\u00e7\u013c\u0126\u00e5\u00a4\u0138",
+        "token_id": 100090
+      },
+      {
+        "score": 0.02662833407521248,
+        "text": "lis",
+        "token": "lis",
+        "token_id": 45627
+      },
+      {
+        "score": 0.026536567136645317,
+        "text": "LT",
+        "token": "LT",
+        "token_id": 26517
+      },
+      {
+        "score": 0.026532094925642014,
+        "text": "count",
+        "token": "count",
+        "token_id": 1767
+      },
+      {
+        "score": 0.02626008726656437,
+        "text": "-count",
+        "token": "-count",
+        "token_id": 25730
+      },
+      {
+        "score": 0.02608758956193924,
+        "text": "fic",
+        "token": "fic",
+        "token_id": 56647
+      },
+      {
+        "score": 0.02580905333161354,
+        "text": "iel",
+        "token": "iel",
+        "token_id": 12656
+      },
+      {
+        "score": 0.025792522355914116,
+        "text": "stud",
+        "token": "stud",
+        "token_id": 72775
+      }
+    ]
+  },
+  "expert": 181,
+  "interpretation": "On the last token \" its\", layer 22 routes expert 181 at rank 1. In the layer-22 logit lens, adding this expert slightly raises \" iconic\" and slightly suppresses \" rich\"; its direct projection is weak but aligned iconic-over-rich. Downstream closed-loop generation amplifies that small steering enough that dropping 22:181 flips the final adjective to \" rich\" at step 8.",
+  "kind": "qwen_france_e181_circuit_summary",
+  "layer": 22,
+  "layer22_logit_lens_effect": {
+    "iconic_rank_with_expert": 10,
+    "iconic_rank_without_expert": 9,
+    "iconic_score_delta_at_layer22": 0.06186342239379883,
+    "iconic_score_with_expert": 7.215506553649902,
+    "iconic_score_without_expert": 7.1536431312561035,
+    "rich_rank_with_expert": 66,
+    "rich_rank_without_expert": 60,
+    "rich_score_delta_at_layer22": -0.011762619018554688,
+    "rich_score_with_expert": 6.072878837585449,
+    "rich_score_without_expert": 6.084641456604004
+  },
+  "max_rss_bytes": 1642545152,
+  "max_rss_within_limit": true,
+  "next_token_baseline": " iconic",
+  "next_token_when_dropped": " rich",
+  "route_on_last_token": {
+    "expert_out_norm": 1.3988192081451416,
+    "rank": 1,
+    "top_experts": [
+      181,
+      68,
+      128,
+      224,
+      59,
+      204,
+      117,
+      143
+    ],
+    "weight": 0.25763416290283203,
+    "weights": [
+      0.25763416290283203,
+      0.1682211011648178,
+      0.15693363547325134,
+      0.10490694642066956,
+      0.08587164431810379,
+      0.07935039699077606,
+      0.07692426443099976,
+      0.07015782594680786
+    ]
+  },
+  "single_expert_decomposition": "docs/plans/qwen3.6-france-top4-single-expert-drift-decomposition.json",
+  "warning": "Interpretability summary from local MLX q4/source probes. This is not official-teacher evidence and not pruning approval."
+}

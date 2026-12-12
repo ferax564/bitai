@@ -1,0 +1,75 @@
+{
+  "compression_candidate": false,
+  "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+  "expected_calls_for_13_tokens_40_layers_top8": 4160,
+  "fused_call_fraction": 1.0,
+  "generated_token_texts": [
+    " Paris",
+    ",",
+    " a",
+    " city",
+    " renowned",
+    " for",
+    " its",
+    " iconic"
+  ],
+  "interpretation": "Exact sparse cached generation for the raw-France 8-token path used native fused q4 for every q4 expert call. Prefill used 1,600 calls, prefetch used none, and generated-token feedback used 2,560 calls. This validates the longer runtime wiring under the 8 GiB guard; it is not compression or teacher evidence.",
+  "kind": "qwen_nativeq4_runtime_call_counter_8tok_summary",
+  "max_rss_bytes": 2023047168,
+  "max_rss_within_limit": true,
+  "native_q4": {
+    "compiled": true,
+    "enabled": true,
+    "expert_calls": 4160,
+    "fallback_expert_calls": 0,
+    "fused_expert_calls": 4160,
+    "python_expert_calls": 0
+  },
+  "native_q4_phase_deltas": [
+    {
+      "expert_calls_delta": 1600,
+      "expert_calls_total": 1600,
+      "fallback_calls_delta": 0,
+      "fallback_calls_total": 0,
+      "fused_calls_delta": 1600,
+      "fused_calls_total": 1600,
+      "phase": "after_prefill",
+      "python_calls_delta": 0,
+      "python_calls_total": 0
+    },
+    {
+      "expert_calls_delta": 0,
+      "expert_calls_total": 1600,
+      "fallback_calls_delta": 0,
+      "fallback_calls_total": 0,
+      "fused_calls_delta": 0,
+      "fused_calls_total": 1600,
+      "phase": "after_prefetch",
+      "python_calls_delta": 0,
+      "python_calls_total": 0
+    },
+    {
+      "expert_calls_delta": 2560,
+      "expert_calls_total": 4160,
+      "fallback_calls_delta": 0,
+      "fallback_calls_total": 0,
+      "fused_calls_delta": 2560,
+      "fused_calls_total": 4160,
+      "phase": "final",
+      "python_calls_delta": 0,
+      "python_calls_total": 0
+    }
+  ],
+  "prompt": "The capital of France is",
+  "q4_cache_budget_bytes": 268435456,
+  "q4_cache_final_entries": 151,
+  "q4_cache_final_evictions": 190,
+  "q4_cache_final_hits": 660,
+  "q4_cache_final_misses": 341,
+  "q4_cache_final_resident_bytes": 267190272,
+  "q4_cache_loaded_bytes": 603389952,
+  "q4_cache_loaded_entries": 341,
+  "source_artifact": "docs/plans/qwen3.6-nativeq4-call-counter-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+  "text": "The capital of France is Paris, a city renowned for its iconic",
+  "wall_s": 45.44057345890906
+}

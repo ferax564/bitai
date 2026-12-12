@@ -1,0 +1,271 @@
+{
+  "artifacts": {
+    "baseline": "docs/plans/qwen3.6-nativeq4-route-timeline-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+    "batched_packed_load_timed_auto_schedule": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-timed-batched-packed-load.json",
+    "batched_source_and_packed_load_timed_auto_schedule": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-timed-batched-source-packed-load.json",
+    "original_timed_auto_schedule": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-timed.json"
+  },
+  "fidelity": {
+    "generated_scores_match_original_timed_exact_float_values": true,
+    "generated_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "generated_token_ids_match_baseline": true,
+    "generated_token_ids_match_original_timed": true,
+    "generated_token_texts": [
+      " Paris",
+      ",",
+      " a",
+      " city",
+      " renowned",
+      " for",
+      " its",
+      " iconic"
+    ],
+    "generated_token_texts_match_baseline": true,
+    "output_text": "The capital of France is Paris, a city renowned for its iconic",
+    "route_timeline_matches_baseline": true,
+    "route_timeline_matches_original_timed": true,
+    "text_matches_baseline": true,
+    "text_matches_batched_packed": true,
+    "text_matches_original_timed": true
+  },
+  "implementation": {
+    "change": "Reuse safetensors handles across scheduled source q4 loads; packed q4 loads were already batched by shard.",
+    "touched_runtime_files": [
+      "tools/qwen_sparse_prefix_trace.py",
+      "tools/qwen_sparse_cached_generate.py"
+    ]
+  },
+  "kind": "qwen3.6_batched_source_and_packed_schedule_load_timing_compare",
+  "notes": [
+    "This is a runtime loading optimization for the exact local-source sparse path, not a compression acceptance result.",
+    "Source schedule load time improves strongly; packed schedule timing is noisy between runs but remains below the original unbatched baseline.",
+    "Compression remains gated on importing a trusted official golden teacher artifact."
+  ],
+  "resource_guard": {
+    "max_rss_bytes": 2398142464,
+    "max_rss_limit_bytes": 8589934592,
+    "max_rss_within_limit": true
+  },
+  "schedule_counters": {
+    "batched_packed_packed": {
+      "enabled": true,
+      "evict_misses": 0,
+      "evict_requests": 1585,
+      "evicted": 1585,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 1585,
+      "load_requests": 1585,
+      "load_skipped": 0,
+      "pin_loads": true,
+      "rows": 13,
+      "trace_name": "raw_france_8tok"
+    },
+    "batched_packed_source": {
+      "enabled": true,
+      "evict_misses": 0,
+      "evict_requests": 326,
+      "evicted": 326,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 326,
+      "load_requests": 326,
+      "load_skipped": 0,
+      "pin_loads": true,
+      "rows": 13,
+      "trace_name": "raw_france_8tok"
+    },
+    "batched_source_packed_packed": {
+      "enabled": true,
+      "evict_misses": 0,
+      "evict_requests": 1585,
+      "evicted": 1585,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 1585,
+      "load_requests": 1585,
+      "load_skipped": 0,
+      "pin_loads": true,
+      "rows": 13,
+      "trace_name": "raw_france_8tok"
+    },
+    "batched_source_packed_source": {
+      "enabled": true,
+      "evict_misses": 0,
+      "evict_requests": 326,
+      "evicted": 326,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 326,
+      "load_requests": 326,
+      "load_skipped": 0,
+      "pin_loads": true,
+      "rows": 13,
+      "trace_name": "raw_france_8tok"
+    },
+    "original_packed": {
+      "enabled": true,
+      "evict_misses": 0,
+      "evict_requests": 1585,
+      "evicted": 1585,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 1585,
+      "load_requests": 1585,
+      "load_skipped": 0,
+      "pin_loads": true,
+      "rows": 13,
+      "trace_name": "raw_france_8tok"
+    },
+    "original_source": {
+      "enabled": true,
+      "evict_misses": 0,
+      "evict_requests": 326,
+      "evicted": 326,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 326,
+      "load_requests": 326,
+      "load_skipped": 0,
+      "pin_loads": true,
+      "rows": 13,
+      "trace_name": "raw_france_8tok"
+    },
+    "packed_counters_match_original": true,
+    "source_counters_match_original": true
+  },
+  "status": "exact_local_source_behavior_preserved",
+  "timing_s": {
+    "batched_packed": {
+      "linear_attention_s": 14.131897682906128,
+      "logits_s": 2.785222459002398,
+      "max_rss_bytes": 2413527040,
+      "packed_before_s": 7.843332790071145,
+      "source_before_s": 3.711466374923475,
+      "sparse_moe_s": 9.970245861564763,
+      "wall_s": 42.52031904202886
+    },
+    "batched_source_packed": {
+      "linear_attention_s": 13.58312104572542,
+      "logits_s": 2.862258624751121,
+      "max_rss_bytes": 2398142464,
+      "packed_before_s": 9.811120334081352,
+      "source_before_s": 1.0872809172142297,
+      "sparse_moe_s": 9.430980500415899,
+      "wall_s": 40.758722458034754
+    },
+    "original": {
+      "linear_attention_s": 13.950817363918759,
+      "logits_s": 2.745274290908128,
+      "max_rss_bytes": 2400288768,
+      "packed_before_s": 10.887366915936582,
+      "source_before_s": 3.84808987530414,
+      "sparse_moe_s": 10.053623241838068,
+      "wall_s": 45.56629025004804
+    },
+    "sections": {
+      "decode.feedback_step": {
+        "batched_packed": 22.39301312516909,
+        "batched_source_packed": 21.06208512710873,
+        "delta_vs_batched_packed_s": -1.3309279980603606,
+        "delta_vs_original_s": -2.7411784968571737,
+        "original": 23.803263623965904
+      },
+      "decode.logits": {
+        "batched_packed": 2.785222459002398,
+        "batched_source_packed": 2.862258624751121,
+        "delta_vs_batched_packed_s": 0.07703616574872285,
+        "delta_vs_original_s": 0.11698433384299278,
+        "original": 2.745274290908128
+      },
+      "mixer.full_attention": {
+        "batched_packed": 3.7089513780083507,
+        "batched_source_packed": 3.6001640857430175,
+        "delta_vs_batched_packed_s": -0.10878729226533324,
+        "delta_vs_original_s": -0.10466399532742798,
+        "original": 3.7048280810704455
+      },
+      "mixer.linear_attention": {
+        "batched_packed": 14.131897682906128,
+        "batched_source_packed": 13.58312104572542,
+        "delta_vs_batched_packed_s": -0.5487766371807083,
+        "delta_vs_original_s": -0.3676963181933388,
+        "original": 13.950817363918759
+      },
+      "packed_cache_schedule.after": {
+        "batched_packed": 0.020183959044516087,
+        "batched_source_packed": 0.02033954206854105,
+        "delta_vs_batched_packed_s": 0.00015558302402496338,
+        "delta_vs_original_s": -0.0002206659410148859,
+        "original": 0.020560208009555936
+      },
+      "packed_cache_schedule.before": {
+        "batched_packed": 7.843332790071145,
+        "batched_source_packed": 9.811120334081352,
+        "delta_vs_batched_packed_s": 1.967787544010207,
+        "delta_vs_original_s": -1.07624658185523,
+        "original": 10.887366915936582
+      },
+      "prefill": {
+        "batched_packed": 17.069898332934827,
+        "batched_source_packed": 16.546305208001286,
+        "delta_vs_batched_packed_s": -0.5235931249335408,
+        "delta_vs_original_s": -2.1770330839790404,
+        "original": 18.723338291980326
+      },
+      "source_cache_schedule.after": {
+        "batched_packed": 0.0011504578869789839,
+        "batched_source_packed": 0.0011489171301946044,
+        "delta_vs_batched_packed_s": -1.5407567843794823e-06,
+        "delta_vs_original_s": -1.8043676391243935e-05,
+        "original": 0.0011669608065858483
+      },
+      "source_cache_schedule.before": {
+        "batched_packed": 3.711466374923475,
+        "batched_source_packed": 1.0872809172142297,
+        "delta_vs_batched_packed_s": -2.6241854577092454,
+        "delta_vs_original_s": -2.7608089580899104,
+        "original": 3.84808987530414
+      },
+      "sparse_moe": {
+        "batched_packed": 9.970245861564763,
+        "batched_source_packed": 9.430980500415899,
+        "delta_vs_batched_packed_s": -0.539265361148864,
+        "delta_vs_original_s": -0.6226427414221689,
+        "original": 10.053623241838068
+      },
+      "step_token_total": {
+        "batched_packed": 27.885873083840124,
+        "batched_source_packed": 26.68764033296611,
+        "delta_vs_batched_packed_s": -1.1982327508740127,
+        "delta_vs_original_s": -1.080923751113005,
+        "original": 27.768564084079117
+      }
+    },
+    "vs_batched_packed": {
+      "packed_before_delta_s": 1.967787544010207,
+      "packed_before_speedup_pct": -25.088665707277197,
+      "source_before_delta_s": -2.6241854577092454,
+      "source_before_speedup_pct": 70.70481563404579,
+      "wall_delta_s": -1.7615965839941055,
+      "wall_speedup_pct": 4.142952413534032
+    },
+    "vs_original": {
+      "packed_before_delta_s": -1.07624658185523,
+      "packed_before_speedup_pct": 9.885278875646732,
+      "source_before_delta_s": -2.7608089580899104,
+      "source_before_speedup_pct": 71.74491884422801,
+      "wall_delta_s": -4.8075677920132875,
+      "wall_speedup_pct": 10.550711426432654
+    }
+  }
+}

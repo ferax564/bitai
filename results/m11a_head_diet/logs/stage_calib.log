@@ -1,0 +1,18 @@
+### M11A_SHORTLIST=/home/user/m11a/models/shortlist_r256.gguf M11A_M=2048 M11A_DUMP=/home/user/m11a/calib_train_h.bin taskset -c 0-7 /home/user/BitNet/build/bin/llama-perplexity --override-kv tokenizer.ggml.pre=str:llama-bpe -m /home/user/m11a/models/head_q8_0.gguf -f /home/user/data/wikitext-2-raw/wiki.train.raw -c 512 -b 512 --chunks 32 -t 8 --no-warmup
+m11a: shortlist lm_head r=256 M=2048 fill=approx sidecar=36.20 MB
+0.00.802.931 I 
+0.00.803.113 I system_info: n_threads = 8 (n_threads_batch = 8) / 8 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.803.128 I perplexity: tokenizing the input ..
+0.02.389.215 I perplexity: tokenization took 1586.07 ms
+0.02.389.778 I perplexity: calculating perplexity over 32 chunks, n_ctx=512, batch_size=512, n_seq=1
+0.03.695.531 I perplexity: 1.31 seconds per pass - ETA 0.68 minutes
+[1]110.7358,[2]118.1979,[3]138.7320,[4]122.3373,[5]118.9865,[6]119.0674,[7]134.7828,[8]137.5174,[9]129.3967,[10]126.2407,[11]124.5758,[12]126.8609,[13]129.3381,[14]128.8419,[15]128.1255,[16]131.8265,[17]125.5579,[18]123.9742,[19]127.1492,[20]129.2435,[21]134.6690,[22]140.0487,[23]140.0954,[24]129.2651,[25]123.0288,[26]118.4430,[27]115.4202,[28]115.8557,[29]114.8822,[30]113.2178,[31]114.4125,[32]114.0634,
+0.37.785.766 I Final estimate: PPL = 114.0634 +/- 4.94883
+
+### rc=0 wall_s=38.0
+###  /home/user/venv/bin/python /home/user/m11a/tools/gguf_repack_head.py sketch /home/user/BitNet/models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf /home/user/m11a/models --ranks 128,256,512 --calib /home/user/m11a/calib_train_h.bin --calib-m 2048
+128 {'file': 'shortlist_cal_r128.gguf', 'bytes': 18098400, 'energy_frac': 0.9900739590873257, 'sigma_r': 15.21404761629905}
+256 {'file': 'shortlist_cal_r256.gguf', 'bytes': 36196576, 'energy_frac': 0.9932408175395553, 'sigma_r': 10.203344873814796}
+512 {'file': 'shortlist_cal_r512.gguf', 'bytes': 72392928, 'energy_frac': 0.9960784077496692, 'sigma_r': 6.749125037366944}
+### rc=0 wall_s=9.9
+M11A_STAGE_DONE

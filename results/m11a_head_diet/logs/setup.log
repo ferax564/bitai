@@ -1,0 +1,126 @@
++ cd /home/user
++ sudo DEBIAN_FRONTEND=noninteractive apt-get update -q
+Get:1 file:/etc/apt/boat-mirrors.txt Mirrorlist [94 B]
+Hit:6 https://cli.github.com/packages stable InRelease
+Hit:2 http://ubuntu.mirrors.ovh.net/ubuntu noble InRelease
+Hit:7 https://download.docker.com/linux/ubuntu noble InRelease
+Hit:3 http://ubuntu.mirrors.ovh.net/ubuntu noble-updates InRelease
+Hit:4 http://ubuntu.mirrors.ovh.net/ubuntu noble-backports InRelease
+Hit:8 https://cloud.r-project.org/bin/linux/ubuntu noble-cran40/ InRelease
+Hit:5 http://ubuntu.mirrors.ovh.net/ubuntu noble-security InRelease
+Hit:9 https://packages.sury.org/php noble InRelease
+Hit:10 https://dl.google.com/linux/chrome-stable/deb stable InRelease
+Hit:11 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease
+Hit:12 https://deb.nodesource.com/node_20.x nodistro InRelease
+Hit:13 https://packages.microsoft.com/repos/code stable InRelease
+Reading package lists...
++ sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q python3-venv python3-pip unzip wget gcc libomp-dev
+Reading package lists...
+Building dependency tree...
+Reading state information...
+python3-venv is already the newest version (3.12.3-0ubuntu2.1).
+python3-pip is already the newest version (24.0+dfsg-1ubuntu1.3).
+unzip is already the newest version (6.0-28ubuntu4.1).
+gcc is already the newest version (4:13.2.0-7ubuntu1).
+The following packages were automatically installed and are no longer required:
+  gir1.2-girepository-2.0-dev gobject-introspection gobject-introspection-bin
+  libgirepository-1.0-dev libgirepository1.0-dev python3-mako python3-markdown
+  socat
+Use 'sudo apt autoremove' to remove them.
+The following additional packages will be installed:
+  libomp-18-dev libomp5-18
+Suggested packages:
+  libomp-18-doc
+The following NEW packages will be installed:
+  libomp-18-dev libomp-dev libomp5-18
+The following packages will be upgraded:
+  wget
+1 upgraded, 3 newly installed, 0 to remove and 465 not upgraded.
+Need to get 1,916 kB of archives.
+After this operation, 31.1 MB of additional disk space will be used.
+Get:1 file:/etc/apt/boat-mirrors.txt Mirrorlist [94 B]
+Get:2 http://ubuntu.mirrors.ovh.net/ubuntu noble-updates/main amd64 wget amd64 1.21.4-1ubuntu4.5 [334 kB]
+Get:3 http://ubuntu.mirrors.ovh.net/ubuntu noble-updates/universe amd64 libomp5-18 amd64 1:18.1.3-1ubuntu1 [608 kB]
+Get:4 http://ubuntu.mirrors.ovh.net/ubuntu noble-updates/universe amd64 libomp-18-dev amd64 1:18.1.3-1ubuntu1 [968 kB]
+Get:5 http://ubuntu.mirrors.ovh.net/ubuntu noble/universe amd64 libomp-dev amd64 1:18.0-59~exp2 [5,366 B]
+Fetched 1,916 kB in 0s (25.0 MB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 131895 files and directories currently installed.)
+Preparing to unpack .../wget_1.21.4-1ubuntu4.5_amd64.deb ...
+Unpacking wget (1.21.4-1ubuntu4.5) over (1.21.4-1ubuntu4.4) ...
+Selecting previously unselected package libomp5-18:amd64.
+Preparing to unpack .../libomp5-18_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking libomp5-18:amd64 (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package libomp-18-dev.
+Preparing to unpack .../libomp-18-dev_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking libomp-18-dev (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package libomp-dev:amd64.
+Preparing to unpack .../libomp-dev_1%3a18.0-59~exp2_amd64.deb ...
+Unpacking libomp-dev:amd64 (1:18.0-59~exp2) ...
+Setting up wget (1.21.4-1ubuntu4.5) ...
+Setting up libomp5-18:amd64 (1:18.1.3-1ubuntu1) ...
+Setting up libomp-18-dev (1:18.1.3-1ubuntu1) ...
+Setting up libomp-dev:amd64 (1:18.0-59~exp2) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for install-info (7.1-3build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.8) ...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ '[' -d BitNet ']'
++ git clone --recursive https://github.com/microsoft/BitNet.git
+Cloning into 'BitNet'...
+Submodule '3rdparty/llama.cpp' (https://github.com/isHuangXin/llama.cpp.git) registered for path '3rdparty/llama.cpp'
+Cloning into '/home/user/BitNet/3rdparty/llama.cpp'...
+Submodule path '3rdparty/llama.cpp': checked out '390c307752ab78fd8189f359d6954c9ba1be74af'
++ cd BitNet
++ git checkout 0b341e582afbf9e1011f24744b554c96a3477eb5
+Note: switching to '0b341e582afbf9e1011f24744b554c96a3477eb5'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 0b341e5 Add VibeASR.cpp release to News (#596)
++ git submodule update --init --recursive
++ git -C 3rdparty/llama.cpp rev-parse HEAD
+390c307752ab78fd8189f359d6954c9ba1be74af
++ python3 -m venv /home/user/venv
++ /home/user/venv/bin/pip install -q --no-cache-dir numpy sentencepiece huggingface_hub
++ /home/user/venv/bin/pip install -q --no-cache-dir -e 3rdparty/llama.cpp/gguf-py
++ mkdir -p models/BitNet-b1.58-2B-4T
++ /home/user/venv/bin/hf download microsoft/bitnet-b1.58-2B-4T-gguf ggml-model-i2_s.gguf --local-dir models/BitNet-b1.58-2B-4T
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[32m✓ Downloaded[0m
+  path: /home/user/BitNet/models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf
++ sha256sum models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf
+4221b252fdd5fd25e15847adfeb5ee88886506ba50b8a34548374492884c2162  models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf
++ mkdir -p /home/user/data
++ cd /home/user/data
++ wget -q https://huggingface.co/datasets/ggml-org/ci/resolve/main/wikitext-2-raw-v1.zip
++ unzip -q -o wikitext-2-raw-v1.zip
++ wget -q https://raw.githubusercontent.com/klosax/hellaswag_text_data/main/hellaswag_val_full.txt
++ wget -q https://huggingface.co/datasets/ikawrakow/winogrande-eval-for-llama.cpp/raw/main/winogrande-debiased-eval.csv
++ sha256sum wikitext-2-raw/wiki.test.raw hellaswag_val_full.txt winogrande-debiased-eval.csv
+173c87a53759e0201f33e0ccf978e510c2042d7f2cb78229d9a50d79b9e7dd08  wikitext-2-raw/wiki.test.raw
+d572539320eb2050e858ca34b495bbe2103e3b3f1391a9c3bcdf215b0bb93bd1  hellaswag_val_full.txt
+6726173ef65ffdc4abb0d28b755375d288ffb3eb41633bd833288c411c8ebf7c  winogrande-debiased-eval.csv
++ echo SETUP_DONE

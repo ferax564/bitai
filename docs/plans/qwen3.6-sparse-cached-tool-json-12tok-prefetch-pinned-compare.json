@@ -1,0 +1,85 @@
+{
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "interpretation": "Pinned top-10 shared-hotspot prefetch preserves trajectory and keeps the selected source slots resident, but it still loses badly to LRU-only on this trace. Pinning is a mechanism, not an accepted policy.",
+  "kind": "qwen3.6-tool-json-pinned-prefetch-compare",
+  "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+      "label": "256-none",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1718337536,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "misses": 1057,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "texts_match": true,
+      "tokens_match": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-afterprefill-shared10.json",
+      "label": "256-afterprefill-shared10",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1701462016,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15538,
+        "hits": 1,
+        "misses": 15689,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 151,
+        "inserted_slots": 10,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 10,
+        "resident_bytes": 267190272,
+        "timing": "after_prefill"
+      },
+      "texts_match": true,
+      "tokens_match": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-afterprefill-pinned-shared10.json",
+      "label": "256-afterprefill-pinned-shared10",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1698660352,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15458,
+        "hits": 81,
+        "misses": 15609,
+        "pinned_bytes": 17694720,
+        "pinned_entries": 10,
+        "resident_bytes": 267190272,
+        "skipped_insertions": 0
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 151,
+        "inserted_slots": 10,
+        "pinned": true,
+        "pinned_entries": 10,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 10,
+        "resident_bytes": 267190272,
+        "timing": "after_prefill"
+      },
+      "texts_match": true,
+      "tokens_match": true
+    }
+  ]
+}

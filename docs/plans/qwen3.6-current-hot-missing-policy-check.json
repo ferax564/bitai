@@ -1,0 +1,87 @@
+{
+  "candidate_count": 6,
+  "compression_gate": "closed_until_official_teacher_parity",
+  "kind": "qwen_policy_check",
+  "ledger_kind": "qwen_current_expert_policy_ledger",
+  "pruning_allowed": false,
+  "rows": [
+    {
+      "compression_action": "do_not_prune_from route mass alone",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer21-expert171-decode-ablation-compare.json"
+      ],
+      "policy": "cache_prefetch_signal",
+      "pruning_allowed": false,
+      "reason": "Highest K192-missing decode-mass slot; decode ablation preserved the greedy prefix but moved selected-token scores, so route mass remains an exact cache/prefetch signal only.",
+      "slot": "21:171"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer20-expert183-decode-ablation-compare.json"
+      ],
+      "policy": "cache_prefetch_signal",
+      "pruning_allowed": false,
+      "reason": "High K192-missing decode mass across saved traces; decode ablation preserved the greedy prefix but moved selected-token scores, so this remains an exact fallback/cache target only.",
+      "slot": "20:183"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer7-expert125-decode-ablation-compare.json"
+      ],
+      "policy": "cache_prefetch_signal",
+      "pruning_allowed": false,
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation preserved the greedy prefix but moved selected-token scores, so this remains an exact fallback/cache target only.",
+      "slot": "7:125"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer5-expert102-decode-ablation-compare.json"
+      ],
+      "policy": "cache_prefetch_signal",
+      "pruning_allowed": false,
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation preserved the greedy prefix but moved selected-token scores, so this remains an exact fallback/cache target only.",
+      "slot": "5:102"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer14-expert104-decode-ablation-compare.json"
+      ],
+      "policy": "cache_prefetch_signal",
+      "pruning_allowed": false,
+      "reason": "High K192-missing decode mass in saved traces; decode ablation preserved the greedy prefix with small selected-token score movement on one structured prompt, but matrix stats and the closed teacher gate keep this as an exact fallback/cache target only.",
+      "slot": "14:104"
+    },
+    {
+      "compression_action": "do_not_prune_from reuse alone",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-tool-json-layer30-expert223-decode-ablation-compare.json"
+      ],
+      "policy": "cache_prefetch_signal",
+      "pruning_allowed": false,
+      "reason": "Repeated route use ablation preserved the greedy prefix but moved selected-token scores, so reuse is useful for exact cache residency, not standalone pruning.",
+      "slot": "30:223"
+    }
+  ]
+}

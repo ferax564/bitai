@@ -1,0 +1,120 @@
+{
+  "kind": "qwen_lowrank_rank_ladder_summary",
+  "date": "2026-07-02",
+  "scope": "local MLX/Unsloth q4 source evidence; official teacher gate still closed",
+  "artifact_inputs": [
+    "docs/plans/qwen3.6-answer-paris-layer39-circuit.json",
+    "docs/plans/qwen3.6-answer-paris-drop-layer39-expert110.json",
+    "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r16.json",
+    "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r32.json",
+    "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r64.json",
+    "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r128.json",
+    "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r256.json"
+  ],
+  "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **",
+  "target_text": "Paris",
+  "slot": "39:110",
+  "layer": 39,
+  "expert": 110,
+  "last_token_route": {
+    "top_experts": [146, 110, 63, 46, 12, 182, 243, 114],
+    "weights": [
+      0.25795215368270874,
+      0.14305104315280914,
+      0.11734922230243683,
+      0.1044117882847786,
+      0.10405968874692917,
+      0.10376155376434326,
+      0.09677715599536896,
+      0.07263737171888351
+    ]
+  },
+  "baseline": {
+    "artifact": "docs/plans/qwen3.6-answer-paris-layer39-circuit.json",
+    "top_text": "Paris",
+    "target_rank": 1,
+    "target_score": 35.0791015625
+  },
+  "full_drop": {
+    "artifact": "docs/plans/qwen3.6-answer-paris-drop-layer39-expert110.json",
+    "top_text": "Paris",
+    "target_rank": 2,
+    "target_score": 34.265724182128906,
+    "score_delta_vs_baseline": -0.8133773803710938
+  },
+  "rank_ladder": [
+    {
+      "rank": 16,
+      "artifact": "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r16.json",
+      "top_text": "Paris",
+      "target_rank": 1,
+      "target_score": 34.57281494140625,
+      "score_delta_vs_baseline": -0.50628662109375,
+      "score_delta_vs_full_drop": 0.30709075927734375,
+      "lowrank_param_ratio": 0.0390625,
+      "relative_contribution_delta": 0.794095516204834,
+      "max_rss_bytes": 1641906176
+    },
+    {
+      "rank": 32,
+      "artifact": "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r32.json",
+      "top_text": "Paris",
+      "target_rank": 1,
+      "target_score": 34.44230270385742,
+      "score_delta_vs_baseline": -0.6367988586425781,
+      "score_delta_vs_full_drop": 0.17657852172851562,
+      "lowrank_param_ratio": 0.078125,
+      "relative_contribution_delta": 0.6996958255767822,
+      "max_rss_bytes": 1642545152
+    },
+    {
+      "rank": 64,
+      "artifact": "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r64.json",
+      "top_text": "Paris",
+      "target_rank": 1,
+      "target_score": 34.7213134765625,
+      "score_delta_vs_baseline": -0.3577880859375,
+      "score_delta_vs_full_drop": 0.45558929443359375,
+      "lowrank_param_ratio": 0.15625,
+      "relative_contribution_delta": 0.6217983365058899,
+      "max_rss_bytes": 1678639104
+    },
+    {
+      "rank": 128,
+      "artifact": "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r128.json",
+      "top_text": "Paris",
+      "target_rank": 1,
+      "target_score": 34.79954528808594,
+      "score_delta_vs_baseline": -0.2795562744140625,
+      "score_delta_vs_full_drop": 0.5338211059570312,
+      "lowrank_param_ratio": 0.3125,
+      "relative_contribution_delta": 0.5583961606025696,
+      "max_rss_bytes": 1624932352
+    },
+    {
+      "rank": 256,
+      "artifact": "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r256.json",
+      "top_text": "Paris",
+      "target_rank": 1,
+      "target_score": 34.89790344238281,
+      "score_delta_vs_baseline": -0.1811981201171875,
+      "score_delta_vs_full_drop": 0.6321792602539062,
+      "lowrank_param_ratio": 0.625,
+      "relative_contribution_delta": 0.348251610994339,
+      "max_rss_bytes": 1612251136
+    }
+  ],
+  "observations": [
+    "All tested ranks preserve the local top-1 token on this one prompt.",
+    "The score ladder is non-monotonic: rank 16 scores higher than rank 32 despite lower rank.",
+    "Top-1 preservation is too weak as a compression gate; contribution drift remains large at small ranks.",
+    "This is one local untrusted prompt/slot only and does not establish a general low-rank policy."
+  ],
+  "current_decision": {
+    "compression_approved": false,
+    "policy": "prompt_or_teacher_gated_only",
+    "reason": "Official teacher parity is missing and the local rank ladder shows large contribution drift despite top-1 preservation.",
+    "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+    "compression_gate_allowed": false
+  }
+}

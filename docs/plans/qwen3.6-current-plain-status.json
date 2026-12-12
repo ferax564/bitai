@@ -1,0 +1,1268 @@
+{
+  "ablation_gate": {
+    "artifact": "",
+    "general_policy": false,
+    "pass": false,
+    "present": false
+  },
+  "arithmetic_source_quality": {
+    "artifact": "docs/plans/qwen3.6-arithmetic-source-failure-current-summary.json",
+    "compression_candidate": false,
+    "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+    "exact_sparse_status": "SPARSE_OK_AGAINST_LOCAL_SOURCE",
+    "kind": "qwen_arithmetic_source_failure_current_summary",
+    "local_source_status": "LOCAL_SOURCE_OK_UNTRUSTED",
+    "no_cache_max_rss_bytes": 1434451968,
+    "no_prefetch_max_rss_within_limit": true,
+    "no_prefetch_text": "2 + 2 = 5 is a famous example of a mathematical",
+    "pass": true,
+    "pinned192_max_rss_within_limit": true,
+    "pinned192_text": "2 + 2 = 5 is a famous example of a mathematical",
+    "present": true,
+    "prompt": "2 + 2 = ",
+    "recommended_policy": "arithmetic_no_prefetch",
+    "score_margin_5_minus_4": 0.26421165466308594,
+    "target_4_rank": 2,
+    "top_5_rank": 1
+  },
+  "block_sparse_dryrun_estimate": {
+    "accepted_block_sparse_replacement_allowed": false,
+    "all_payload_ratio_vs_dense": 0.398345947265625,
+    "artifact": "docs/plans/qwen3.6-block-sparse-dryrun-estimate.json",
+    "candidate_count": 6,
+    "compression_approved": false,
+    "current_decision": "Do not replace these projections now. Keep exact q4 experts; use this only to size future teacher-gated block-sparse probes.",
+    "exact_runtime_only_now": true,
+    "high_priority_count": 2,
+    "high_priority_payload_ratio_vs_dense": 0.11427815755208333,
+    "kind": "qwen_block_sparse_dryrun_estimate",
+    "present": true,
+    "scope": "Descriptive storage estimate for future teacher-gated block-sparse probes only. This is not runtime compression evidence."
+  },
+  "block_sparse_probe_plan": {
+    "accepted_block_sparse_replacement_allowed": false,
+    "artifact": "docs/plans/qwen3.6-block-sparse-probe-plan.json",
+    "blocked_now": [
+      "accepted_block_sparse_replacement",
+      "accepted_lowrank_replacement",
+      "accepted_pruning"
+    ],
+    "compression_allowed": false,
+    "compression_approved": false,
+    "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+    "current_decision": "Do not replace these experts. Keep exact source/extension fallback now; use this only as a future probe queue after the teacher gate opens.",
+    "exact_runtime_only_now": true,
+    "high_priority_projection_probes": [
+      {
+        "block16x64_low_rms_lt_1e_2_fraction": 0.7978515625,
+        "projection": "down_proj",
+        "slot": "14:104"
+      },
+      {
+        "block16x64_low_rms_lt_1e_2_fraction": 0.9482421875,
+        "projection": "up_proj",
+        "slot": "6:187"
+      }
+    ],
+    "kind": "qwen_block_sparse_probe_plan",
+    "present": true,
+    "scope": "Future teacher-gated per-projection block-sparse probes for K192-missing final-token fallback slots. This is not a runtime compression artifact.",
+    "slot_count": 2,
+    "slots": [
+      "14:104",
+      "6:187"
+    ]
+  },
+  "cached_decode_compare": {
+    "artifact": "",
+    "pass": false,
+    "present": false
+  },
+  "candidate_action_gate": {
+    "accepted_compression_action_allowed": false,
+    "approved_row_count": 0,
+    "artifact": "docs/plans/qwen3.6-current-candidate-action-gate.json",
+    "compression_allowed": false,
+    "compression_approved": false,
+    "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+    "current_decision": "No listed slot has an accepted compression action. Use these rows only to choose exact caching, prefetching, route replay, annotated ablations, and next local untrusted probes until the teacher/source/sparse gates pass.",
+    "kind": "qwen_current_candidate_action_gate",
+    "present": true,
+    "row_count": 10,
+    "rows": [
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "prompt_local_route_replay",
+          "cache_or_prefetch_observation",
+          "annotated_interpretability_ablation_only"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "post_use_eviction_rule"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "protect_exact_when_selected",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "protected exact route when selected",
+        "slot": "22:181"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "prompt_local_route_replay",
+          "cache_or_prefetch_observation",
+          "annotated_prompt_local_ablation_only"
+        ],
+        "blocked_now": [
+          "accepted_global_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "prompt_local_causal_cache_only",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "exact when selected; prompt-local causal diagnostic",
+        "slot": "31:8"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "prompt_local_route_replay",
+          "local_untrusted_lowrank_probe_with_explicit_bypass",
+          "cache_or_prefetch_observation"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "global_static_pack_claim",
+          "drop_without_prompt_specific_fidelity_gate"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "low_priority_pruning_candidate_only_after_teacher_gate",
+        "policy_decision": "prompt_or_teacher_gated_only",
+        "runtime_role": "first local low-rank experiment target, exact in accepted runtime",
+        "slot": "39:110"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "prompt_local_route_replay",
+          "post_use_eviction_hint_after_selected_fire",
+          "local_untrusted_ablation_probe_with_explicit_bypass"
+        ],
+        "blocked_now": [
+          "pre_use_pruning",
+          "accepted_lowrank_replacement",
+          "accepted_global_pruning",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "post_use_eviction_hint",
+        "policy_decision": "prompt_or_teacher_gated_only",
+        "runtime_role": "post-use cache eviction hint, exact before selected use",
+        "slot": "26:61"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "exact_cache_prefetch",
+          "route_timeline_schedule_input",
+          "annotated_interpretability_ablation_only"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "cache_prefetch_signal",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "exact fallback/cache-prefetch lead",
+        "slot": "21:171"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "exact_cache_prefetch",
+          "route_timeline_schedule_input"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "cache_prefetch_signal",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "exact fallback/cache-prefetch lead",
+        "slot": "20:183"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "exact_cache_prefetch",
+          "route_timeline_schedule_input"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "cache_prefetch_signal",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "exact fallback/cache-prefetch lead",
+        "slot": "7:125"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "exact_cache_prefetch",
+          "route_timeline_schedule_input"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "cache_prefetch_signal",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "exact fallback/cache-prefetch lead",
+        "slot": "5:102"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "exact_cache_prefetch",
+          "route_timeline_schedule_input"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "cache_prefetch_signal",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "exact fallback/cache-prefetch lead",
+        "slot": "14:104"
+      },
+      {
+        "allowed_now": [
+          "exact_top8_execution",
+          "exact_cache_prefetch",
+          "route_timeline_schedule_input"
+        ],
+        "blocked_now": [
+          "accepted_pruning",
+          "accepted_lowrank_replacement",
+          "pre_use_drop",
+          "static_pack_exclusion"
+        ],
+        "compression_approved": false,
+        "ledger_policy": "cache_prefetch_signal",
+        "policy_decision": "blocked_for_pruning",
+        "runtime_role": "exact cache residency lead",
+        "slot": "30:223"
+      }
+    ],
+    "scope": "local MLX/Unsloth q4 runtime evidence; official teacher gate still closed"
+  },
+  "candidate_cards": [],
+  "cases": [
+    {
+      "exact_topk_invariant": {
+        "exact_expert_slots_executed": 1600,
+        "exact_runtime_mode": true,
+        "measured": true,
+        "missing_expert_slots": 0,
+        "passed": true,
+        "selected_expert_slots": 1600,
+        "skipped_expert_slots": 0,
+        "status": "PASSED"
+      },
+      "final_hidden_rel_l2": 1.0713387016146292e-06,
+      "pass": true,
+      "prompt": "The capital of France is",
+      "source_target_rank": 1,
+      "source_top_text": " Paris",
+      "sparse_target_rank": 1,
+      "sparse_top_text": " Paris",
+      "target": " Paris",
+      "top20_overlap": 1.0,
+      "top256_js": 3.875668386907256e-13
+    },
+    {
+      "exact_topk_invariant": {
+        "exact_expert_slots_executed": 1280,
+        "exact_runtime_mode": true,
+        "measured": true,
+        "missing_expert_slots": 0,
+        "passed": true,
+        "selected_expert_slots": 1280,
+        "skipped_expert_slots": 0,
+        "status": "PASSED"
+      },
+      "final_hidden_rel_l2": 1.2929754247748576e-06,
+      "pass": true,
+      "prompt": "The quick brown fox",
+      "source_target_rank": 1,
+      "source_top_text": " jumps",
+      "sparse_target_rank": 1,
+      "sparse_top_text": " jumps",
+      "target": " jumps",
+      "top20_overlap": 1.0,
+      "top256_js": 1.1128344825356606e-13
+    },
+    {
+      "exact_topk_invariant": {
+        "exact_expert_slots_executed": 1920,
+        "exact_runtime_mode": true,
+        "measured": true,
+        "missing_expert_slots": 0,
+        "passed": true,
+        "selected_expert_slots": 1920,
+        "skipped_expert_slots": 0,
+        "status": "PASSED"
+      },
+      "final_hidden_rel_l2": 1.2763567733275485e-06,
+      "pass": true,
+      "prompt": "2 + 2 = ",
+      "source_target_rank": 2,
+      "source_top_text": "5",
+      "sparse_target_rank": 2,
+      "sparse_top_text": "5",
+      "target": "4",
+      "top20_overlap": 1.0,
+      "top256_js": 5.957649725644869e-14
+    }
+  ],
+  "circuit_ledger": {
+    "artifact": "docs/plans/qwen3.6-current-circuit-ledger.json",
+    "block_sparse_dryrun_high_priority_payload_ratio_vs_dense": 0.11427815755208333,
+    "block_sparse_dryrun_replacement_allowed": false,
+    "circuit_count": 3,
+    "circuit_names": [
+      "raw_france_adjective_iconic_vs_rich",
+      "tool_json_cache_hotspots",
+      "late_lowweight_batch_pruning_probe"
+    ],
+    "compression_allowed": false,
+    "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+    "current_decision": "Continue exact sparse MLX q4 execution and circuit tracing under 8 GiB. Do not approve pruning, low-rank replacement, or static packs until a trusted teacher and fidelity gate pass.",
+    "hot_slot_count": 6,
+    "kind": "qwen_current_circuit_ledger",
+    "last_token_block_sparse_probe_leads_after_teacher": [
+      "14:104",
+      "6:187"
+    ],
+    "last_token_missing_top5_slots": [
+      "16:231",
+      "21:9",
+      "14:104",
+      "6:187",
+      "29:232"
+    ],
+    "last_token_sharedish_top5_slots": [
+      "16:130",
+      "18:30",
+      "26:54",
+      "20:72",
+      "36:73"
+    ],
+    "present": true,
+    "scope": "Local Unsloth MLX q4 source/sparse evidence only; not official teacher evidence."
+  },
+  "combined_auto_cache_extension_runtime_smoke": {
+    "artifact": "docs/plans/qwen3.6-combined-auto-cache-extension-runtime-smoke-summary.json",
+    "benchmark_mode_artifact": "docs/plans/qwen3.6-combined-auto-cache-extension-benchmark-smoke.json",
+    "benchmark_mode_max_rss_bytes": 3243917312,
+    "benchmark_mode_pass": true,
+    "compression_approved": false,
+    "disabled_extension_count": 2,
+    "enabled_extension_count": 1,
+    "extension_enabled": {
+      "raw_fox": false,
+      "raw_france": true,
+      "unknown_prompt": false
+    },
+    "kind": "qwen_combined_auto_cache_extension_runtime_smoke_summary",
+    "kind_ok": true,
+    "known_prompt_count": 2,
+    "max_rss_bytes": 3051307008,
+    "max_rss_within_8gb": true,
+    "pass": true,
+    "policies": {
+      "raw_fox": "exact_lru_512_32tok",
+      "raw_france": "profile_gated_prefetch512_32tok",
+      "unknown_prompt": "exact_lru_512_32tok"
+    },
+    "present": true,
+    "q4_prefetch_count": 1,
+    "row_count": 3,
+    "rows_exact": true,
+    "scope": "Exact local-source runtime only: --auto-cache-policy plus --auto-extension-profile-gate, 1 token for enabled, disabled, and unknown branches.",
+    "teacher_gate_required_for_compression": true,
+    "total_exact_expert_slots_executed": 4800,
+    "total_selected_expert_slots": 4800,
+    "unknown_prompt_count": 1
+  },
+  "compression_gate": {
+    "compression_allowed": false,
+    "golden_dir": "golden/qwen3.6-official",
+    "golden_present": false,
+    "golden_sanity": {
+      "artifact": "docs/plans/qwen3.6-golden-sanity.json",
+      "pass": false,
+      "present": false
+    },
+    "next_step": "import_official_golden",
+    "official_cache_parity": {
+      "artifact": "docs/plans/qwen3.6-official-cache-parity.json",
+      "pass": false,
+      "present": false
+    },
+    "returned_archive": {
+      "ambiguous": false,
+      "candidate_count": 0,
+      "candidates": [
+        {
+          "path": "/Users/<user>/code/BitAi/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Downloads/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Desktop/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        }
+      ],
+      "filename": "qwen3.6-official-golden-return.tar.gz",
+      "present": false,
+      "selected": null
+    },
+    "source_status": "LOCAL_SOURCE_OK_UNTRUSTED",
+    "source_vs_golden": "docs/plans/qwen3.6-source-vs-golden.json",
+    "source_vs_golden_allow_incomplete": null,
+    "source_vs_golden_case_count": null,
+    "source_vs_golden_case_count_ok": false,
+    "source_vs_golden_golden_dir": null,
+    "source_vs_golden_golden_dir_ok": false,
+    "source_vs_golden_kind": null,
+    "source_vs_golden_kind_ok": false,
+    "source_vs_golden_local_dir": null,
+    "source_vs_golden_local_dir_ok": false,
+    "source_vs_golden_manifest_model_ok": false,
+    "source_vs_golden_pass": false,
+    "source_vs_golden_present": false,
+    "sparse_fidelity_exact_topk_ok": true,
+    "sparse_status": "SPARSE_OK_AGAINST_LOCAL_SOURCE",
+    "static_pack_generation": "frozen",
+    "status": "WAITING_FOR_GOLDEN_TEACHER"
+  },
+  "exact_runtime_invariant_smoke": {
+    "artifact": "docs/plans/qwen3.6-runtime-benchmark-smoke-current-invariant.json",
+    "case_count": 2,
+    "compression_allowed": false,
+    "compression_approved": false,
+    "compression_candidate": false,
+    "exact_expert_slots_executed": 3520,
+    "exact_runtime_mode_count": 2,
+    "kind": "qwen_sparse_cached_generate_benchmark",
+    "max_rss_bytes": 3280158720,
+    "measured_count": 2,
+    "missing_expert_slots": 0,
+    "pass": true,
+    "passed_count": 2,
+    "present": true,
+    "rows": [
+      {
+        "case": "raw_france_smoke",
+        "exact_expert_slots_executed": 1920,
+        "passed": true,
+        "selected_expert_slots": 1920,
+        "status": "PASSED"
+      },
+      {
+        "case": "unknown_prose_smoke",
+        "exact_expert_slots_executed": 1600,
+        "passed": true,
+        "selected_expert_slots": 1600,
+        "status": "PASSED"
+      }
+    ],
+    "selected_expert_slots": 3520,
+    "skipped_expert_slots": 0
+  },
+  "extension_profile_gate": {
+    "artifact": "docs/plans/qwen3.6-extension-pack-profile-gate.json",
+    "case_count": 4,
+    "compression_approved": false,
+    "default_for_unknown_prompt": "disable_extension_pack",
+    "disabled_cases": [
+      "raw-fox",
+      "raw-arithmetic"
+    ],
+    "disabled_cases_match_rows": true,
+    "exact_tokens_all_cases": true,
+    "extension_pack": "generated_packs/qwen3.6-runtime-hot-missing-extension256-routed",
+    "extension_pack_manifest": {
+      "compression_approved": false,
+      "estimated_tensor_payload_bytes": 309133312,
+      "exact_runtime_cache_artifact": true,
+      "expert_slot_count": 151,
+      "kind": "qwen3_6_mlx_routed_subset",
+      "kind_ok": true,
+      "layer_count": 40,
+      "manifest": "generated_packs/qwen3.6-runtime-hot-missing-extension256-routed/routed-pack-manifest.json",
+      "manifest_plan": "/Users/<user>/code/BitAi/docs/plans/qwen3.6-runtime-hot-missing-extension256-plan.json",
+      "manifest_plan_matches_gate": true,
+      "manifest_present": true,
+      "pack": "generated_packs/qwen3.6-runtime-hot-missing-extension256-routed",
+      "pack_present": true,
+      "pass": true,
+      "plan": "docs/plans/qwen3.6-runtime-hot-missing-extension256-plan.json",
+      "plan_added_hot_missing_count": 151,
+      "plan_compression_approved": false,
+      "plan_extension_only": true,
+      "plan_kind": "qwen3_6_exact_hot_missing_extension_pack_plan",
+      "plan_kind_ok": true,
+      "plan_present": true,
+      "present": true,
+      "source": "unsloth/Qwen3.6-35B-A3B-UD-MLX-4bit",
+      "source_local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f"
+    },
+    "extension_plan": "docs/plans/qwen3.6-runtime-hot-missing-extension256-plan.json",
+    "gate_metric": "extension_hit_rate_of_baseline_fallback",
+    "kind": "qwen3_6_exact_extension_pack_profile_gate",
+    "kind_ok": true,
+    "no_missing_or_skipped_experts": true,
+    "pass": true,
+    "present": true,
+    "rows": [
+      {
+        "case": "raw-france",
+        "decision": "enable_extension_pack",
+        "extension_hit_rate_of_baseline_fallback": 0.48194945848375453,
+        "missing_expert_slots": 0,
+        "prompt": "The capital of France is",
+        "same_token_ids": true,
+        "skipped_expert_slots": 0,
+        "wall_speedup": 1.1755181365716276
+      },
+      {
+        "case": "raw-fox",
+        "decision": "disable_extension_pack",
+        "extension_hit_rate_of_baseline_fallback": 0.10289115646258504,
+        "missing_expert_slots": 0,
+        "prompt": "The quick brown fox",
+        "same_token_ids": true,
+        "skipped_expert_slots": 0,
+        "wall_speedup": 0.9400121173540668
+      },
+      {
+        "case": "raw-arithmetic",
+        "decision": "disable_extension_pack",
+        "extension_hit_rate_of_baseline_fallback": 0.02681992337164751,
+        "missing_expert_slots": 0,
+        "prompt": "2 + 2 = ",
+        "same_token_ids": true,
+        "skipped_expert_slots": 0,
+        "wall_speedup": 0.9934860235040336
+      },
+      {
+        "case": "tool-json",
+        "decision": "enable_extension_pack",
+        "extension_hit_rate_of_baseline_fallback": 0.36838905775075986,
+        "missing_expert_slots": 0,
+        "prompt": "Return only valid JSON with keys location and unit for the weather in Paris.",
+        "same_token_ids": true,
+        "skipped_expert_slots": 0,
+        "wall_speedup": 1.0898425119242414
+      }
+    ],
+    "selected_cases": [
+      "raw-france",
+      "tool-json"
+    ],
+    "selected_cases_match_rows": true,
+    "threshold_extension_hit_rate_of_baseline_fallback": 0.3,
+    "unknown_prompt_disables": true
+  },
+  "fidelity_kind": "qwen_sparse_fidelity_check",
+  "kind": "qwen_current_source_status",
+  "load_missing_experts": true,
+  "local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "local_dir_present": true,
+  "local_mlx_snapshot": {
+    "architecture_ok": true,
+    "architectures": [
+      "Qwen3_5MoeForConditionalGeneration"
+    ],
+    "hidden_size": 2048,
+    "model_type": "qwen3_5_moe",
+    "model_type_ok": true,
+    "moe_shape_ok": true,
+    "num_experts": 256,
+    "num_experts_per_tok": 8,
+    "num_hidden_layers": 40,
+    "pass": true,
+    "path": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+    "present": true,
+    "q4_entry_count": 120,
+    "q8_entry_count": 312,
+    "quantization_bits": 4,
+    "quantization_group_size": 64,
+    "quantization_mode": "affine",
+    "quantization_ok": true,
+    "quantized_linear_entry_count": 432,
+    "repo_id_ok": true,
+    "required_files": {
+      "config.json": true,
+      "model.safetensors.index.json": true,
+      "tokenizer.json": true
+    },
+    "required_files_present": true,
+    "safetensors_shard_count": 5,
+    "tie_word_embeddings": false,
+    "tie_word_embeddings_ok": true,
+    "total_size_bytes": 21634738912,
+    "vocab_size": 248320,
+    "weight_map_count": 1930
+  },
+  "lowbit_linear_cache_summary": {
+    "all_cache_exact_no_eviction": true,
+    "all_route_ids_match": true,
+    "all_token_ids_match": true,
+    "all_within_8gb": true,
+    "artifact": "docs/plans/qwen3.6-auto-schedule-cache-policy-lowbit-linear-cache1536-summary.json",
+    "case_count": 4,
+    "cases": [
+      "raw_france",
+      "tool_json",
+      "raw_fox",
+      "raw_code_add"
+    ],
+    "compression_approved": false,
+    "compression_candidate": false,
+    "kind": "qwen3.6_lowbit_linear_cache1536_summary",
+    "max_linear_cache_budget_bytes": 1610612736,
+    "max_resident_linear_cache_bytes": 1497088000,
+    "max_rss_bytes": 5423906816,
+    "max_rss_limit_bytes": 8589934592,
+    "pass": true,
+    "present": true,
+    "rows": [
+      {
+        "case": "raw_france",
+        "linear_cache_evictions": 0,
+        "linear_cache_hits": 3720,
+        "route_ids_match": true,
+        "rss_cache": 3926835200,
+        "schedule": "raw_france_8tok",
+        "token_ids_match": true,
+        "wall_baseline": 24.281667459057644,
+        "wall_cache": 14.403350375010632,
+        "wall_delta_s": -9.878317084047012
+      },
+      {
+        "case": "tool_json",
+        "linear_cache_evictions": 0,
+        "linear_cache_hits": 14880,
+        "route_ids_match": true,
+        "rss_cache": 5423906816,
+        "schedule": "tool_json_no_thinking_12tok",
+        "token_ids_match": true,
+        "wall_baseline": 84.56088387500495,
+        "wall_cache": 47.999787750071846,
+        "wall_delta_s": -36.5610961249331
+      },
+      {
+        "case": "raw_fox",
+        "linear_cache_evictions": 0,
+        "linear_cache_hits": 3410,
+        "route_ids_match": true,
+        "rss_cache": 3898867712,
+        "schedule": "raw_fox_8tok",
+        "token_ids_match": true,
+        "wall_baseline": 23.64167833304964,
+        "wall_cache": 16.71492470894009,
+        "wall_delta_s": -6.92675362410955
+      },
+      {
+        "case": "raw_code_add",
+        "linear_cache_evictions": 0,
+        "linear_cache_hits": 4960,
+        "route_ids_match": true,
+        "rss_cache": 4491247616,
+        "schedule": "raw_code_add_8tok",
+        "token_ids_match": true,
+        "wall_baseline": 28.93677566596307,
+        "wall_cache": 19.27747020800598,
+        "wall_delta_s": -9.659305457957089
+      }
+    ],
+    "status": "accepted_exact_local_runtime_candidate",
+    "total_wall_delta_s": -63.02547229104675
+  },
+  "matrix_auto_cache_policy_runtime_smoke": {
+    "artifact": "docs/plans/qwen3.6-matrix-auto-cache-policy-runtime-smoke-summary.json",
+    "compression_approved": false,
+    "kind": "qwen_matrix_auto_cache_policy_runtime_smoke_summary",
+    "kind_ok": true,
+    "known_prefetch_count": 1,
+    "max_rss_bytes": 3408822272,
+    "max_rss_within_8gb": true,
+    "pass": true,
+    "policies": {
+      "raw_france_known_prompt_prefetch": "profile_gated_prefetch512_32tok",
+      "unknown_prompt_generic_lru512": "exact_lru_512_32tok"
+    },
+    "present": true,
+    "row_count": 2,
+    "rows": [
+      {
+        "known_prompt": true,
+        "max_rss_bytes": 3408822272,
+        "name": "raw_france_known_prompt_prefetch",
+        "policy": "profile_gated_prefetch512_32tok",
+        "q4_prefetch_enabled": true,
+        "selected_expert_slots": 1920
+      },
+      {
+        "known_prompt": false,
+        "max_rss_bytes": 3313041408,
+        "name": "unknown_prompt_generic_lru512",
+        "policy": "exact_lru_512_32tok",
+        "q4_prefetch_enabled": false,
+        "selected_expert_slots": 1280
+      }
+    ],
+    "rows_exact": true,
+    "scope": "Real local MLX-q4 exact sparse runs under --auto-cache-policy; exact runtime-policy evidence only, not compression.",
+    "teacher_gate_required_for_compression": true,
+    "total_exact_expert_slots_executed": 3200,
+    "total_selected_expert_slots": 3200,
+    "unknown_lru512_count": 1
+  },
+  "matrix_extension_policy_consistency": {
+    "artifact": "docs/plans/qwen3.6-matrix-extension-policy-consistency.json",
+    "auto_benchmark": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+    "auto_extension_policy_is_wrapper": true,
+    "auto_wrapper_cases": [
+      "raw_arithmetic",
+      "raw_fox"
+    ],
+    "case_count": 7,
+    "compression_approved": false,
+    "compression_closed": true,
+    "extension_gate": "docs/plans/qwen3.6-extension-pack-profile-gate.json",
+    "kind": "qwen_matrix_extension_policy_consistency",
+    "kind_ok": true,
+    "matrix": "docs/plans/qwen3.6-standard-runtime-matrix-coverage.json",
+    "pass": true,
+    "policies": {
+      "chat_france_no_thinking": "exact_lru_512_32tok",
+      "coding_completion": "exact_lru_512_32tok",
+      "raw_arithmetic": "exact_lru_512_32tok",
+      "raw_fox": "exact_lru_512_32tok",
+      "raw_france": "profile_gated_prefetch512_32tok",
+      "tool_json_no_thinking": "exact_lru_512_32tok",
+      "unknown_prose": "exact_lru_256_32tok"
+    },
+    "present": true,
+    "q4_only_fallback_cases": [
+      "raw_arithmetic",
+      "raw_fox"
+    ],
+    "q4_only_fallback_count": 2,
+    "q4_only_selector": true,
+    "rows_pass": true,
+    "selector": "docs/plans/qwen3.6-standard-runtime-cache-policy-selector-smoke.json",
+    "teacher_gate_required": true,
+    "teacher_gate_required_for_compression": true
+  },
+  "max_good_target_rank": 50,
+  "mlx_runtime_smoke": {
+    "artifact": "",
+    "pass": false,
+    "present": false
+  },
+  "native_moe_layer_gate": {
+    "artifact": "docs/plans/qwen3.6-runtime-raw-france-8tok-native-q4-vs-moe-layer-accumdown-compare.json",
+    "compression_approved": false,
+    "decision": "keep_native_moe_layer_experimental_until_cross_prompt_32tok_confirms",
+    "default_enabled": false,
+    "exact_top8_invariant_passed": true,
+    "fused_faster_than_per_expert": false,
+    "interpretation": "The direct-accumulation fused kernel preserves exact routed execution, but it is slower than per-expert native q4 on this 8-token raw-France trace. Keep native MoE-layer experimental and off by default. This is speed evidence only, not compression approval.",
+    "kernel_speedup_moe_vs_per_expert": 0.8208078084848577,
+    "kind": "qwen_native_q4_perexpert_vs_moe_layer_accumdown_8tok_compare",
+    "missing_expert_slots": 0,
+    "pass": true,
+    "present": true,
+    "recommendation": "keep_experimental_off_by_default",
+    "same_text": null,
+    "same_token_ids": true,
+    "selected_expert_slots": 4160,
+    "skipped_expert_slots": 0,
+    "wall_speedup_moe_vs_per_expert": 0.9294297347291173
+  },
+  "next_gate": "Import a sane official golden teacher dump.",
+  "prompt_behavior_readout": {
+    "artifact": "docs/plans/qwen3.6-prompt-behavior-current.json",
+    "block_sparse_probe_leads_after_teacher": [
+      "14:104",
+      "6:187"
+    ],
+    "case_count": 7,
+    "circuit_names": [
+      "raw_france_adjective_iconic_vs_rich",
+      "tool_json_cache_hotspots",
+      "late_lowweight_batch_pruning_probe"
+    ],
+    "compression_approved": false,
+    "generated_tokens": 199,
+    "kind": "qwen_prompt_behavior_readout",
+    "max_rss_bytes": 3311026176,
+    "max_rss_gib": 3.0836334228515625,
+    "missing_slots": 350,
+    "pass": true,
+    "present": true,
+    "q_code_entropy_bits": {
+      "max": 3.7230257987976074,
+      "min": 3.6869943141937256
+    },
+    "rank128_energy_fraction": {
+      "max": 0.5821664929389954,
+      "min": 0.43581849336624146
+    },
+    "rank256_energy_fraction": {
+      "max": 0.805095911026001,
+      "min": 0.7166486382484436
+    },
+    "resident_slots": 1570,
+    "scope": "local_untrusted_mlx_q4_exact_sparse",
+    "shared_slots_all_cases": 0,
+    "top_missing_slots": [
+      "16:231",
+      "21:9",
+      "14:104",
+      "6:187",
+      "29:232"
+    ],
+    "top_shared_anchor": "16:130",
+    "unique_layer_expert_slots_union": 1920,
+    "wall_s": 366.33119208423886
+  },
+  "prompted_q4_smoke": {
+    "artifact": "",
+    "pass": false,
+    "present": false
+  },
+  "q4_native_stage_probe": {
+    "accepted_block_sparse_replacement_allowed": false,
+    "artifact": "docs/plans/qwen3.6-q4-native-stage-probe-summary.json",
+    "compression_approved": false,
+    "dominant_native_stages": {
+      "14:104": "gate_proj",
+      "6:187": "down_proj"
+    },
+    "interpretation": "The two probe-lead experts both keep q4 payload at 14.06% of dense dequantized fp32 and match dequantized expert output at about 1e-6 relative L2. Projection-stage timing is not stable enough here to crown one universal bottleneck: 14:104 is gate/up-heavy in this run, while 6:187 is roughly balanced with a slight down_proj lead. Use this as exact kernel/matrix evidence, not compression approval.",
+    "kind": "qwen_q4_native_stage_probe_summary",
+    "max_direct_rel_l2_vs_dequant": 6.393985927388712e-07,
+    "max_native_rel_l2": 7.551007001893595e-07,
+    "max_rss_bytes": 293863424,
+    "pass": true,
+    "present": true,
+    "q4_to_dense_ratios": [
+      0.140625
+    ],
+    "scope": "Native q4 per-expert stage profile for current block-sparse probe leads. Timing/matrix evidence only; no pruning or replacement approval.",
+    "slot_count": 2,
+    "slots": [
+      "14:104",
+      "6:187"
+    ]
+  },
+  "rmsnorm_mode": "plain",
+  "route_overlap": {
+    "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-last-token-route-overlap.json",
+    "benchmark": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+    "case_count": 7,
+    "compression_approved": false,
+    "interpretation": "Last generated-token route overlap only. Useful for cache anchors and prompt-sensitivity inspection; not full trace coverage and not pruning/compression evidence.",
+    "kind": "qwen_benchmark_last_token_route_overlap",
+    "last_token_slots_per_case": 320,
+    "max_pairwise_jaccard": 0.1111111111111111,
+    "missing_q4_mib": 590.625,
+    "missing_slots": 350,
+    "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+    "pass": true,
+    "present": true,
+    "resident_slot_fraction": 0.8177083333333334,
+    "resident_slots": 1570,
+    "shared_slots_all_cases": 0,
+    "top_trace_count_slot": {
+      "resident": true,
+      "slot": "16:130",
+      "trace_count": 6
+    },
+    "union_q4_mib": 3240.0,
+    "unique_layer_expert_slots_union": 1920
+  },
+  "runtime_benchmark_matrix": {
+    "all_exact_no_missing_or_skipped": true,
+    "all_same_token_ids_as_baseline": null,
+    "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+    "baseline_wall_s": null,
+    "compression_approved": false,
+    "compression_candidate": false,
+    "extension_pack": null,
+    "full_standard_matrix_complete": true,
+    "kind": "qwen_sparse_cached_generate_benchmark",
+    "max_rss_bytes": 3311026176,
+    "max_rss_within_8gb": true,
+    "measured_32tok_count": 7,
+    "measured_case_count": 7,
+    "missing_32tok_cases": [],
+    "pass": true,
+    "present": true,
+    "profile_gate": null,
+    "prompt_count": 7,
+    "prompt_file": "docs/plans/qwen3.6-runtime-benchmark-prompts.jsonl",
+    "rows": [
+      {
+        "auto_gate_decision": "enable_extension_pack",
+        "case": "raw_france",
+        "compression_candidate": null,
+        "generated_count": 32,
+        "max_rss_bytes": 3073982464,
+        "missing_expert_slots": 0,
+        "same_token_ids_as_baseline": null,
+        "skipped_expert_slots": 0,
+        "wall_s": 50.706805250025354
+      },
+      {
+        "auto_gate_decision": "disable_extension_pack",
+        "case": "raw_fox",
+        "compression_candidate": null,
+        "generated_count": 32,
+        "max_rss_bytes": 3082092544,
+        "missing_expert_slots": 0,
+        "same_token_ids_as_baseline": null,
+        "skipped_expert_slots": 0,
+        "wall_s": 47.537340292008594
+      },
+      {
+        "auto_gate_decision": "disable_extension_pack",
+        "case": "raw_arithmetic",
+        "compression_candidate": null,
+        "generated_count": 32,
+        "max_rss_bytes": 3302096896,
+        "missing_expert_slots": 0,
+        "same_token_ids_as_baseline": null,
+        "skipped_expert_slots": 0,
+        "wall_s": 52.7902538330527
+      },
+      {
+        "auto_gate_decision": "enable_extension_pack",
+        "case": "tool_json_no_thinking",
+        "compression_candidate": null,
+        "generated_count": 32,
+        "max_rss_bytes": 3302096896,
+        "missing_expert_slots": 0,
+        "same_token_ids_as_baseline": null,
+        "skipped_expert_slots": 0,
+        "wall_s": 67.27849387505557
+      },
+      {
+        "auto_gate_decision": "disable_extension_pack",
+        "case": "chat_france_no_thinking",
+        "compression_candidate": null,
+        "generated_count": 7,
+        "max_rss_bytes": 3311026176,
+        "missing_expert_slots": 0,
+        "same_token_ids_as_baseline": null,
+        "skipped_expert_slots": 0,
+        "wall_s": 26.137912042089738
+      },
+      {
+        "auto_gate_decision": "disable_extension_pack",
+        "case": "coding_completion",
+        "compression_candidate": null,
+        "generated_count": 32,
+        "max_rss_bytes": 3311026176,
+        "missing_expert_slots": 0,
+        "same_token_ids_as_baseline": null,
+        "skipped_expert_slots": 0,
+        "wall_s": 70.28332916693762
+      },
+      {
+        "auto_gate_decision": "disable_extension_pack",
+        "case": "unknown_prose",
+        "compression_candidate": null,
+        "generated_count": 32,
+        "max_rss_bytes": 3311026176,
+        "missing_expert_slots": 0,
+        "same_token_ids_as_baseline": null,
+        "skipped_expert_slots": 0,
+        "wall_s": 51.59705762506928
+      }
+    ],
+    "rows_exact": true,
+    "short_generated_cases": [
+      "chat_france_no_thinking"
+    ],
+    "wall_s": 366.33119208423886,
+    "wall_speedup_vs_baseline": null
+  },
+  "source": {
+    "final_hidden_norm": 111.70426177978516,
+    "target_rank": 1,
+    "target_score": 17.766307830810547,
+    "target_text": " Paris",
+    "top_text": " Paris",
+    "top_token_id": 11751
+  },
+  "source_status": "LOCAL_SOURCE_OK_UNTRUSTED",
+  "sparse_fidelity": {
+    "candidate": "sparse",
+    "exact_topk_invariant": {
+      "exact_expert_slots_executed": 1600,
+      "exact_runtime_mode": true,
+      "measured": true,
+      "missing_expert_slots": 0,
+      "passed": true,
+      "selected_expert_slots": 1600,
+      "skipped_expert_slots": 0,
+      "status": "PASSED"
+    },
+    "final_hidden_rel_l2": 1.0713387016146292e-06,
+    "pass": true,
+    "route_exact_match_rate": 1.0,
+    "route_min_overlap": 1.0,
+    "top20_overlap": 1.0,
+    "top256_js": 3.875668386907256e-13,
+    "top_match": true
+  },
+  "sparse_fidelity_exact_topk_ok": true,
+  "sparse_status": "SPARSE_OK_AGAINST_LOCAL_SOURCE",
+  "stale_ablation_metadata_audit": {
+    "ablation_artifact_count": 33,
+    "artifact": "docs/plans/qwen3.6-stale-ablation-metadata-audit.json",
+    "compression_allowed": false,
+    "compression_approved": false,
+    "current_runtime_tool_fixed": true,
+    "current_status_gate_fixed": true,
+    "decision": "legacy_false_compression_candidate_ablation_artifacts_are_interpretability_only_not_exact_runtime_evidence",
+    "fixed_compression_candidate_count": 0,
+    "kind": "qwen_stale_ablation_metadata_audit",
+    "kind_ok": true,
+    "legacy_stale_files_present": true,
+    "parse_error_count": 0,
+    "pass": false,
+    "present": true,
+    "quarantine_active": true,
+    "scope": "docs/plans",
+    "stale_false_compression_candidate_count": 33
+  },
+  "standard_runtime_cache_policy_selector": {
+    "artifact": "docs/plans/qwen3.6-standard-runtime-cache-policy-selector-smoke.json",
+    "check_count": 8,
+    "checks_pass": true,
+    "compression_approved": false,
+    "default_summary_used_by_generator": true,
+    "extension_fallback_count": 2,
+    "generator": "tools/qwen_sparse_cached_generate.py --auto-cache-policy",
+    "kind": "qwen_standard_runtime_cache_policy_selector_smoke",
+    "kind_ok": true,
+    "pass": true,
+    "policies_by_case": {
+      "chat_france_no_thinking": "exact_lru_512_32tok",
+      "coding_completion": "exact_lru_512_32tok",
+      "raw_arithmetic": "exact_lru_512_32tok",
+      "raw_fox": "exact_lru_512_32tok",
+      "raw_france": "profile_gated_prefetch512_32tok",
+      "tool_json_no_thinking": "exact_lru_512_32tok",
+      "unknown_prompt": "exact_lru_512_32tok",
+      "unknown_prose": "exact_lru_256_32tok"
+    },
+    "present": true,
+    "selection_count": 8,
+    "selector": "tools/qwen_cache_policy_select.py",
+    "summary": "docs/plans/qwen3.6-standard-runtime-matrix-coverage.json",
+    "teacher_gate_required_for_compression": true,
+    "unknown_prompt_policy": "exact_lru_512_32tok"
+  },
+  "standard_runtime_matrix_coverage": {
+    "aggregate_policy_totals": [
+      {
+        "covered_cases": 7,
+        "policy": "no_source_cache_32tok",
+        "wall_s": 402.6770198739832
+      },
+      {
+        "covered_cases": 7,
+        "policy": "exact_lru_256_32tok",
+        "wall_s": 385.3064079589676
+      },
+      {
+        "covered_cases": 7,
+        "policy": "exact_lru_512_32tok",
+        "wall_s": 364.517232958111
+      },
+      {
+        "covered_cases": 7,
+        "policy": "auto_profile_extension_32tok",
+        "wall_s": 366.33119208423886
+      },
+      {
+        "covered_cases": 7,
+        "policy": "profile_gated_prefetch512_32tok",
+        "wall_s": 374.5150366680464
+      }
+    ],
+    "artifact": "docs/plans/qwen3.6-standard-runtime-matrix-coverage.json",
+    "auto_benchmark": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+    "best_aggregate_policy": {
+      "covered_cases": 7,
+      "policy": "exact_lru_512_32tok",
+      "wall_s": 364.517232958111
+    },
+    "case_count": 7,
+    "complete": true,
+    "compression_approved": false,
+    "covered_cells": 35,
+    "fastest_policy_by_case": [
+      {
+        "artifact": "docs/plans/qwen3.6-raw-france-32tok-q4prefetch512-compare.json",
+        "case": "raw_france",
+        "policy": "profile_gated_prefetch512_32tok",
+        "speedup_vs_no_source": 1.2519466391018452,
+        "wall_s": 47.95637795806397
+      },
+      {
+        "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+        "case": "raw_fox",
+        "policy": "auto_profile_extension_32tok",
+        "speedup_vs_no_source": 1.0707479728008522,
+        "wall_s": 47.537340292008594
+      },
+      {
+        "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+        "case": "raw_arithmetic",
+        "policy": "auto_profile_extension_32tok",
+        "speedup_vs_no_source": 1.0755059441747208,
+        "wall_s": 52.7902538330527
+      },
+      {
+        "artifact": "docs/plans/qwen3.6-tool-json-32tok-cache-policy-compare.json",
+        "case": "tool_json_no_thinking",
+        "policy": "exact_lru_512_32tok",
+        "speedup_vs_no_source": 1.0940877768691237,
+        "wall_s": 65.47786187496968
+      },
+      {
+        "artifact": "docs/plans/qwen3.6-chat-france-no-thinking-32tok-cache-policy-compare.json",
+        "case": "chat_france_no_thinking",
+        "policy": "exact_lru_512_32tok",
+        "speedup_vs_no_source": 1.194066132481964,
+        "wall_s": 25.656332000042312
+      },
+      {
+        "artifact": "docs/plans/qwen3.6-coding-completion-32tok-cache-policy-compare.json",
+        "case": "coding_completion",
+        "policy": "exact_lru_512_32tok",
+        "speedup_vs_no_source": 1.1065733055876212,
+        "wall_s": 66.20585749996826
+      },
+      {
+        "artifact": "docs/plans/qwen3.6-unknown-prose-32tok-cache-policy-compare.json",
+        "case": "unknown_prose",
+        "policy": "exact_lru_256_32tok",
+        "speedup_vs_no_source": 1.1603031943219972,
+        "wall_s": 51.21586441702675
+      }
+    ],
+    "kind": "qwen_standard_runtime_matrix_coverage",
+    "kind_ok": true,
+    "missing_cells": [],
+    "missing_count": 0,
+    "next_minimal_gap": [],
+    "pass": true,
+    "policies": [
+      "no_source_cache_32tok",
+      "exact_lru_256_32tok",
+      "exact_lru_512_32tok",
+      "auto_profile_extension_32tok",
+      "profile_gated_prefetch512_32tok"
+    ],
+    "policy_count": 5,
+    "present": true,
+    "prompt_file": "docs/plans/qwen3.6-runtime-benchmark-prompts.jsonl",
+    "recommendation_scope": "Exact local-source cache policy only; prompt-specific rows are not compression and not unknown-prompt defaults.",
+    "recommended_known_prompt_policy_table": {
+      "chat_france_no_thinking": "exact_lru_512_32tok",
+      "coding_completion": "exact_lru_512_32tok",
+      "raw_arithmetic": "auto_profile_extension_32tok",
+      "raw_fox": "auto_profile_extension_32tok",
+      "raw_france": "profile_gated_prefetch512_32tok",
+      "tool_json_no_thinking": "exact_lru_512_32tok",
+      "unknown_prose": "exact_lru_256_32tok"
+    },
+    "recommended_unknown_prompt_default": "exact_lru_512_32tok",
+    "rows": [
+      {
+        "case": "raw_france",
+        "covered_cells": 5,
+        "missing_policies": []
+      },
+      {
+        "case": "raw_fox",
+        "covered_cells": 5,
+        "missing_policies": []
+      },
+      {
+        "case": "raw_arithmetic",
+        "covered_cells": 5,
+        "missing_policies": []
+      },
+      {
+        "case": "tool_json_no_thinking",
+        "covered_cells": 5,
+        "missing_policies": []
+      },
+      {
+        "case": "chat_france_no_thinking",
+        "covered_cells": 5,
+        "missing_policies": []
+      },
+      {
+        "case": "coding_completion",
+        "covered_cells": 5,
+        "missing_policies": []
+      },
+      {
+        "case": "unknown_prose",
+        "covered_cells": 5,
+        "missing_policies": []
+      }
+    ],
+    "scope": "Existing exact local-source sparse runtime artifacts only; no model run was performed.",
+    "teacher_gate_required_for_compression": true,
+    "total_cells": 35
+  }
+}

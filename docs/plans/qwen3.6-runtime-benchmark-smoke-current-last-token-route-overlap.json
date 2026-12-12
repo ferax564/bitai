@@ -1,0 +1,1066 @@
+{
+  "benchmark": "docs/plans/qwen3.6-runtime-benchmark-smoke-current-lowbitlinear1428.json",
+  "cases": [
+    {
+      "case": "raw_france_smoke",
+      "extension_pack": "",
+      "generated_count": 1,
+      "generated_suffix": " Paris",
+      "max_rss_bytes": 3072655360,
+      "prompt": "The capital of France is",
+      "unique_last_token_slots": 320
+    },
+    {
+      "case": "unknown_prose_smoke",
+      "extension_pack": "",
+      "generated_count": 1,
+      "generated_suffix": ",",
+      "max_rss_bytes": 3292889088,
+      "prompt": "Once upon a time",
+      "unique_last_token_slots": 320
+    }
+  ],
+  "interpretation": "Last generated-token route overlap only. Useful for cache anchors and prompt-sensitivity inspection; not full trace coverage and not pruning/compression evidence.",
+  "kind": "qwen_benchmark_last_token_route_overlap",
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pairwise_overlaps": [
+    {
+      "a": "raw_france_smoke",
+      "b": "unknown_prose_smoke",
+      "intersection": 25,
+      "jaccard": 0.04065040650406504,
+      "union": 615
+    }
+  ],
+  "q4_bytes_per_expert": 1769472,
+  "top_global_slots_by_summed_weight": [
+    {
+      "expert": 214,
+      "layer": 1,
+      "max_weight": 0.73481684923172,
+      "resident": true,
+      "summed_weight": 0.73481684923172,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 209,
+      "layer": 38,
+      "max_weight": 0.33366790413856506,
+      "resident": true,
+      "summed_weight": 0.617717832326889,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 174,
+      "layer": 30,
+      "max_weight": 0.6006319522857666,
+      "resident": true,
+      "summed_weight": 0.6006319522857666,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 57,
+      "layer": 8,
+      "max_weight": 0.5809862613677979,
+      "resident": true,
+      "summed_weight": 0.5809862613677979,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 127,
+      "layer": 33,
+      "max_weight": 0.330284059047699,
+      "resident": true,
+      "summed_weight": 0.49960528314113617,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 95,
+      "layer": 21,
+      "max_weight": 0.33385658264160156,
+      "resident": true,
+      "summed_weight": 0.4975326508283615,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 138,
+      "layer": 6,
+      "max_weight": 0.4940115809440613,
+      "resident": true,
+      "summed_weight": 0.4940115809440613,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 180,
+      "layer": 0,
+      "max_weight": 0.4069976508617401,
+      "resident": false,
+      "summed_weight": 0.4069976508617401,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 228,
+      "layer": 27,
+      "max_weight": 0.3994603753089905,
+      "resident": true,
+      "summed_weight": 0.3994603753089905,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 130,
+      "layer": 16,
+      "max_weight": 0.26360058784484863,
+      "resident": true,
+      "summed_weight": 0.3898814469575882,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 75,
+      "layer": 39,
+      "max_weight": 0.3882061839103699,
+      "resident": true,
+      "summed_weight": 0.3882061839103699,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 84,
+      "layer": 20,
+      "max_weight": 0.35037901997566223,
+      "resident": true,
+      "summed_weight": 0.35037901997566223,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 107,
+      "layer": 11,
+      "max_weight": 0.2384977787733078,
+      "resident": true,
+      "summed_weight": 0.3482210859656334,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 174,
+      "layer": 18,
+      "max_weight": 0.3404611647129059,
+      "resident": true,
+      "summed_weight": 0.3404611647129059,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 233,
+      "layer": 28,
+      "max_weight": 0.17654913663864136,
+      "resident": true,
+      "summed_weight": 0.3228911757469177,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 248,
+      "layer": 17,
+      "max_weight": 0.32176294922828674,
+      "resident": true,
+      "summed_weight": 0.32176294922828674,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 152,
+      "layer": 35,
+      "max_weight": 0.3201700747013092,
+      "resident": false,
+      "summed_weight": 0.3201700747013092,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 95,
+      "layer": 9,
+      "max_weight": 0.23042702674865723,
+      "resident": true,
+      "summed_weight": 0.31133271008729935,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 9,
+      "layer": 34,
+      "max_weight": 0.3102615177631378,
+      "resident": true,
+      "summed_weight": 0.3102615177631378,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 75,
+      "layer": 31,
+      "max_weight": 0.2999490201473236,
+      "resident": true,
+      "summed_weight": 0.2999490201473236,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    }
+  ],
+  "top_global_slots_by_trace_count": [
+    {
+      "expert": 209,
+      "layer": 38,
+      "max_weight": 0.33366790413856506,
+      "resident": true,
+      "summed_weight": 0.617717832326889,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 127,
+      "layer": 33,
+      "max_weight": 0.330284059047699,
+      "resident": true,
+      "summed_weight": 0.49960528314113617,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 95,
+      "layer": 21,
+      "max_weight": 0.33385658264160156,
+      "resident": true,
+      "summed_weight": 0.4975326508283615,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 130,
+      "layer": 16,
+      "max_weight": 0.26360058784484863,
+      "resident": true,
+      "summed_weight": 0.3898814469575882,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 107,
+      "layer": 11,
+      "max_weight": 0.2384977787733078,
+      "resident": true,
+      "summed_weight": 0.3482210859656334,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 233,
+      "layer": 28,
+      "max_weight": 0.17654913663864136,
+      "resident": true,
+      "summed_weight": 0.3228911757469177,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 95,
+      "layer": 9,
+      "max_weight": 0.23042702674865723,
+      "resident": true,
+      "summed_weight": 0.31133271008729935,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 154,
+      "layer": 4,
+      "max_weight": 0.21055255830287933,
+      "resident": true,
+      "summed_weight": 0.2881237342953682,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 26,
+      "layer": 25,
+      "max_weight": 0.17947804927825928,
+      "resident": true,
+      "summed_weight": 0.28623877465724945,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 233,
+      "layer": 16,
+      "max_weight": 0.16013263165950775,
+      "resident": true,
+      "summed_weight": 0.27160948514938354,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 64,
+      "layer": 17,
+      "max_weight": 0.1703779548406601,
+      "resident": true,
+      "summed_weight": 0.264670267701149,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 64,
+      "layer": 29,
+      "max_weight": 0.16515013575553894,
+      "resident": true,
+      "summed_weight": 0.25280535221099854,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 147,
+      "layer": 7,
+      "max_weight": 0.12564614415168762,
+      "resident": true,
+      "summed_weight": 0.23935378342866898,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 73,
+      "layer": 36,
+      "max_weight": 0.13932247459888458,
+      "resident": true,
+      "summed_weight": 0.23681245744228363,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 35,
+      "layer": 17,
+      "max_weight": 0.12095345556735992,
+      "resident": true,
+      "summed_weight": 0.22810329496860504,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 194,
+      "layer": 10,
+      "max_weight": 0.1426868736743927,
+      "resident": true,
+      "summed_weight": 0.22325290739536285,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 55,
+      "layer": 37,
+      "max_weight": 0.13569404184818268,
+      "resident": true,
+      "summed_weight": 0.2196221873164177,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 221,
+      "layer": 24,
+      "max_weight": 0.12109237909317017,
+      "resident": true,
+      "summed_weight": 0.20372548699378967,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 196,
+      "layer": 6,
+      "max_weight": 0.11227739602327347,
+      "resident": true,
+      "summed_weight": 0.1988002136349678,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 221,
+      "layer": 12,
+      "max_weight": 0.11413222551345825,
+      "resident": true,
+      "summed_weight": 0.19657573103904724,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    }
+  ],
+  "top_missing_slots_by_summed_weight": [
+    {
+      "expert": 180,
+      "layer": 0,
+      "max_weight": 0.4069976508617401,
+      "resident": false,
+      "summed_weight": 0.4069976508617401,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 152,
+      "layer": 35,
+      "max_weight": 0.3201700747013092,
+      "resident": false,
+      "summed_weight": 0.3201700747013092,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 12,
+      "layer": 4,
+      "max_weight": 0.24929654598236084,
+      "resident": false,
+      "summed_weight": 0.24929654598236084,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 235,
+      "layer": 30,
+      "max_weight": 0.24222229421138763,
+      "resident": false,
+      "summed_weight": 0.24222229421138763,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 49,
+      "layer": 36,
+      "max_weight": 0.21571172773838043,
+      "resident": false,
+      "summed_weight": 0.21571172773838043,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 167,
+      "layer": 2,
+      "max_weight": 0.19049164652824402,
+      "resident": false,
+      "summed_weight": 0.19049164652824402,
+      "trace_count": 1,
+      "traces": [
+        "unknown_prose_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 94,
+      "layer": 7,
+      "max_weight": 0.1625751256942749,
+      "resident": false,
+      "summed_weight": 0.1625751256942749,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 171,
+      "layer": 32,
+      "max_weight": 0.1577749401330948,
+      "resident": false,
+      "summed_weight": 0.1577749401330948,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 85,
+      "layer": 6,
+      "max_weight": 0.15422172844409943,
+      "resident": false,
+      "summed_weight": 0.15422172844409943,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 218,
+      "layer": 10,
+      "max_weight": 0.15360186994075775,
+      "resident": false,
+      "summed_weight": 0.15360186994075775,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 230,
+      "layer": 12,
+      "max_weight": 0.1505681276321411,
+      "resident": false,
+      "summed_weight": 0.1505681276321411,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 183,
+      "layer": 20,
+      "max_weight": 0.14691855013370514,
+      "resident": false,
+      "summed_weight": 0.14691855013370514,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 139,
+      "layer": 9,
+      "max_weight": 0.14498937129974365,
+      "resident": false,
+      "summed_weight": 0.14498937129974365,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 104,
+      "layer": 14,
+      "max_weight": 0.14454957842826843,
+      "resident": false,
+      "summed_weight": 0.14454957842826843,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 82,
+      "layer": 8,
+      "max_weight": 0.14273372292518616,
+      "resident": false,
+      "summed_weight": 0.14273372292518616,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 180,
+      "layer": 29,
+      "max_weight": 0.13943731784820557,
+      "resident": false,
+      "summed_weight": 0.13943731784820557,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 30,
+      "layer": 28,
+      "max_weight": 0.13871899247169495,
+      "resident": false,
+      "summed_weight": 0.13871899247169495,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 218,
+      "layer": 22,
+      "max_weight": 0.1377883106470108,
+      "resident": false,
+      "summed_weight": 0.1377883106470108,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 180,
+      "layer": 17,
+      "max_weight": 0.13776546716690063,
+      "resident": false,
+      "summed_weight": 0.13776546716690063,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 80,
+      "layer": 38,
+      "max_weight": 0.13731107115745544,
+      "resident": false,
+      "summed_weight": 0.13731107115745544,
+      "trace_count": 1,
+      "traces": [
+        "raw_france_smoke"
+      ],
+      "uses": 1
+    }
+  ],
+  "top_shared_slots_by_summed_weight": [
+    {
+      "expert": 209,
+      "layer": 38,
+      "max_weight": 0.33366790413856506,
+      "resident": true,
+      "summed_weight": 0.617717832326889,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 127,
+      "layer": 33,
+      "max_weight": 0.330284059047699,
+      "resident": true,
+      "summed_weight": 0.49960528314113617,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 95,
+      "layer": 21,
+      "max_weight": 0.33385658264160156,
+      "resident": true,
+      "summed_weight": 0.4975326508283615,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 130,
+      "layer": 16,
+      "max_weight": 0.26360058784484863,
+      "resident": true,
+      "summed_weight": 0.3898814469575882,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 107,
+      "layer": 11,
+      "max_weight": 0.2384977787733078,
+      "resident": true,
+      "summed_weight": 0.3482210859656334,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 233,
+      "layer": 28,
+      "max_weight": 0.17654913663864136,
+      "resident": true,
+      "summed_weight": 0.3228911757469177,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 95,
+      "layer": 9,
+      "max_weight": 0.23042702674865723,
+      "resident": true,
+      "summed_weight": 0.31133271008729935,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 154,
+      "layer": 4,
+      "max_weight": 0.21055255830287933,
+      "resident": true,
+      "summed_weight": 0.2881237342953682,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 26,
+      "layer": 25,
+      "max_weight": 0.17947804927825928,
+      "resident": true,
+      "summed_weight": 0.28623877465724945,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 233,
+      "layer": 16,
+      "max_weight": 0.16013263165950775,
+      "resident": true,
+      "summed_weight": 0.27160948514938354,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 64,
+      "layer": 17,
+      "max_weight": 0.1703779548406601,
+      "resident": true,
+      "summed_weight": 0.264670267701149,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 64,
+      "layer": 29,
+      "max_weight": 0.16515013575553894,
+      "resident": true,
+      "summed_weight": 0.25280535221099854,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 147,
+      "layer": 7,
+      "max_weight": 0.12564614415168762,
+      "resident": true,
+      "summed_weight": 0.23935378342866898,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 73,
+      "layer": 36,
+      "max_weight": 0.13932247459888458,
+      "resident": true,
+      "summed_weight": 0.23681245744228363,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 35,
+      "layer": 17,
+      "max_weight": 0.12095345556735992,
+      "resident": true,
+      "summed_weight": 0.22810329496860504,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 194,
+      "layer": 10,
+      "max_weight": 0.1426868736743927,
+      "resident": true,
+      "summed_weight": 0.22325290739536285,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 55,
+      "layer": 37,
+      "max_weight": 0.13569404184818268,
+      "resident": true,
+      "summed_weight": 0.2196221873164177,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 221,
+      "layer": 24,
+      "max_weight": 0.12109237909317017,
+      "resident": true,
+      "summed_weight": 0.20372548699378967,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 196,
+      "layer": 6,
+      "max_weight": 0.11227739602327347,
+      "resident": true,
+      "summed_weight": 0.1988002136349678,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 221,
+      "layer": 12,
+      "max_weight": 0.11413222551345825,
+      "resident": true,
+      "summed_weight": 0.19657573103904724,
+      "trace_count": 2,
+      "traces": [
+        "raw_france_smoke",
+        "unknown_prose_smoke"
+      ],
+      "uses": 2
+    }
+  ],
+  "totals": {
+    "case_count": 2,
+    "last_token_slots_per_case": 320,
+    "pack_coverage_union": {
+      "missing_q4_bytes": 155713536,
+      "missing_q4_mib": 148.5,
+      "missing_slots": 88,
+      "resident_slot_fraction": 0.8569105691056911,
+      "resident_slots": 527
+    },
+    "shared_slots_all_cases": 25,
+    "union_q4_bytes": 1088225280,
+    "union_q4_mib": 1037.8125,
+    "unique_layer_expert_slots_union": 615
+  }
+}

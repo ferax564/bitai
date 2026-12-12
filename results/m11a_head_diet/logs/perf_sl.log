@@ -1,0 +1,22 @@
+### M11A_SHORTLIST=/home/user/m11a/models/shortlist_cal_r128.gguf M11A_M=2048 perf stat -e cycles,instructions,cache-references,cache-misses,LLC-loads,LLC-load-misses,task-clock -- taskset -c 0-3 /home/user/BitNet/build/bin/llama-bench -m /home/user/m11a/models/head_q8_0.gguf -t 4 -p 0 -n 64 -d 128 -r 3 -o jsonl
+m11a: shortlist lm_head r=128 M=2048 fill=approx sidecar=18.10 MB
+{"build_commit": "390c30775", "build_number": 9918, "cpu_info": "AMD EPYC", "gpu_info": "", "backends": "CPU", "model_filename": "/home/user/m11a/models/head_q8_0.gguf", "model_type": "bitnet-b1.58 2B Q1_0", "model_size": 871635520, "model_n_params": 2412820480, "n_batch": 2048, "n_ubatch": 512, "n_threads": 4, "cpu_mask": "0x0", "cpu_strict": false, "poll": 50, "type_k": "f16", "type_v": "f16", "n_gpu_layers": -1, "n_cpu_moe": 0, "split_mode": "layer", "main_gpu": 0, "no_kv_offload": false, "flash_attn": -1, "devices": "auto", "tensor_split": "0.00", "tensor_buft_overrides": "none", "use_mmap": true, "use_direct_io": false, "embeddings": false, "no_op_offload": 0, "no_host": false, "fit_target": 0, "fit_min_ctx": 0, "n_prompt": 0, "n_gen": 64, "n_depth": 128, "test_time": "2026-12-02T21:40:37Z", "avg_ns": 897419065, "stddev_ns": 15300182, "avg_ts": 71.329402, "stddev_ts": 1.212355, "samples_ns": [ 883191437, 913603421, 895462339 ],"samples_ts": [ 72.4645, 70.0523, 71.4715 ]}
+
+ Performance counter stats for 'taskset -c 0-3 /home/user/BitNet/build/bin/llama-bench -m /home/user/m11a/models/head_q8_0.gguf -t 4 -p 0 -n 64 -d 128 -r 3 -o jsonl':
+
+    54,454,377,867      cycles                           #    4.300 GHz                       
+    84,875,551,243      instructions                     #    1.56  insn per cycle            
+     6,304,622,938      cache-references                 #  497.891 M/sec                     
+       260,048,536      cache-misses                     #    4.12% of all cache refs         
+   <not supported>      LLC-loads                                                             
+   <not supported>      LLC-load-misses                                                       
+         12,662.67 msec task-clock                       #    3.805 CPUs utilized             
+
+       3.328009023 seconds time elapsed
+
+      12.563203000 seconds user
+       0.103979000 seconds sys
+
+
+### rc=0 wall_s=3.3
+M11A_STAGE_DONE

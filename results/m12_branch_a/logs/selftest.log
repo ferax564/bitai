@@ -1,0 +1,13 @@
+ok  1 corpus: 6 prep.json fields == M8A; 5 sha256 prefixes == M9 {'val': '2a1cfa7b6e66d8b0', 'test': '56e1c1476e1669bc', 'long_test': '1038b77eee00f4d3', 'train': '429cfbfdf1ca4117', 'bpe4096.json': 'cdb95b2130835931'}
+ok  2 params within 1.0% of 4.21M: {'A1': 4217120, 'A1_shift': 4204832, 'FPGDN': 4205088, 'L0': 4204832, 'L1': 4204832, 'LM': 4204832, 'C0': 4217120, 'A1_shift_qkv_only': 4204832, 'FPGDN_plus_A1conv4': 4205088, 'A1_plus_SiLU': 4217120, 'A1_plus_headnorm': 4217376} {'A1': 0.169, 'A1_shift': -0.123, 'FPGDN': -0.117, 'L0': -0.123, 'L1': -0.123, 'LM': -0.123, 'C0': 0.169, 'A1_shift_qkv_only': -0.123, 'FPGDN_plus_A1conv4': -0.117, 'A1_plus_SiLU': 0.169, 'A1_plus_headnorm': 0.175}
+ok  3 A1 anchor == M9/M11b A1 bit-exact; M12 MBlock path bit-exact (state_dict + logits, seeds 0,1): {'A1_vs_M11b_GLM_s0': True, 'A1_vs_M12_MLM_s0': True, 'A1_shift_vs_M12_MLM_s0': True, 'A1_vs_M11b_GLM_s1': True, 'A1_vs_M12_MLM_s1': True, 'A1_shift_vs_M12_MLM_s1': True}
+ok  3b init pairing: C0/SiLU/headnorm vs A1, FPGDN+A1conv4 vs FPGDN, shift_qkv_only vs A1_shift: {'s0': True, 's1': True, 'FPGDN_plus_A1conv4_impulse_lags_q0_k1_v0': True}
+ok  4 lag wiring: zero param diff, K impulse lag per head {'L0': [0, 0, 0, 0], 'L1': [1, 1, 1, 1], 'LM': [1, 1, 2, 4]}, Q/V pointwise, gates unshifted
+ok  5 gate-input wiring: {'A1_shift_qkv_only': {'wq_wk_wv': 'm4.tshift(xn)', 'wa_wb_wg': 'xn'}, 'A1_shift_4e3': {'wq_wk_wv': 'm4.tshift(xn)', 'wa_wb_wg': 'm4.tshift(xn)', 'source': "m11b.GLM(CFG['A1_shift'])"}}
+ok  6 causality at init: perturbing tokens >= 41 leaves logits <= 40 unchanged for all arms
+  step 0 loss 8.5425  1s
+  step 200 loss 6.1811  134s
+  step 299 loss 5.2409  201s
+{"arm": "DN4", "lr": 0.003, "steps": 300, "val": {"bpb": 2.1156, "ppl": 175.832, "tokens": 49920, "chars": 175985}, "curve": [[0, 8.5425], [200, 6.1811], [299, 5.2409]], "train_s": 200.6}
+ok  9 M8A DN4 300-step repro: val BPB 2.1156 == 2.1156
+SELF-TEST PASS

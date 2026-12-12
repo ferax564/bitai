@@ -1,0 +1,274 @@
+{
+  "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache0.json",
+  "generated_count": 12,
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "generated_tokens": [
+    {
+      "score": 25.004764556884766,
+      "step": 1,
+      "text": "{",
+      "token": "{",
+      "token_id": 90
+    },
+    {
+      "score": 25.220111846923828,
+      "step": 2,
+      "text": "\n",
+      "token": "\u010a",
+      "token_id": 198
+    },
+    {
+      "score": 25.86648941040039,
+      "step": 3,
+      "text": " ",
+      "token": "\u0120",
+      "token_id": 220
+    },
+    {
+      "score": 26.875444412231445,
+      "step": 4,
+      "text": " \"",
+      "token": "\u0120\"",
+      "token_id": 328
+    },
+    {
+      "score": 25.320465087890625,
+      "step": 5,
+      "text": "location",
+      "token": "location",
+      "token_id": 2447
+    },
+    {
+      "score": 27.55314064025879,
+      "step": 6,
+      "text": "\":",
+      "token": "\":",
+      "token_id": 763
+    },
+    {
+      "score": 27.438323974609375,
+      "step": 7,
+      "text": " \"",
+      "token": "\u0120\"",
+      "token_id": 328
+    },
+    {
+      "score": 30.860971450805664,
+      "step": 8,
+      "text": "Paris",
+      "token": "Paris",
+      "token_id": 57590
+    },
+    {
+      "score": 28.986780166625977,
+      "step": 9,
+      "text": "\",",
+      "token": "\",",
+      "token_id": 487
+    },
+    {
+      "score": 31.73650550842285,
+      "step": 10,
+      "text": "\n",
+      "token": "\u010a",
+      "token_id": 198
+    },
+    {
+      "score": 31.330913543701172,
+      "step": 11,
+      "text": " ",
+      "token": "\u0120",
+      "token_id": 220
+    },
+    {
+      "score": 31.569351196289062,
+      "step": 12,
+      "text": " \"",
+      "token": "\u0120\"",
+      "token_id": 328
+    }
+  ],
+  "interpretation": "Exact cached sparse decode with no resident q4 cache can produce structured JSON under the 8 GB cap. With q4_cache disabled, route-slot reuse is analysis-only here; speed would need a resident q4 cache or prefetch policy.",
+  "kind": "qwen_sparse_cached_tool_json_no_thinking_summary",
+  "max_rss_bytes": 1428701184,
+  "max_rss_gib": 1.331,
+  "prompt_artifact": "docs/plans/qwen3.6-tool-json-no-thinking-prompt.json",
+  "q4_cache": {
+    "enabled": false
+  },
+  "route_slots": {
+    "avg_unique_slots_per_layer": 40.175,
+    "consecutive_step_overlaps": [
+      {
+        "from_step": 1,
+        "overlap_fraction": 0.41875,
+        "overlap_slots": 134,
+        "to_step": 2
+      },
+      {
+        "from_step": 2,
+        "overlap_fraction": 0.49375,
+        "overlap_slots": 158,
+        "to_step": 3
+      },
+      {
+        "from_step": 3,
+        "overlap_fraction": 0.365625,
+        "overlap_slots": 117,
+        "to_step": 4
+      },
+      {
+        "from_step": 4,
+        "overlap_fraction": 0.59375,
+        "overlap_slots": 190,
+        "to_step": 5
+      },
+      {
+        "from_step": 5,
+        "overlap_fraction": 0.3625,
+        "overlap_slots": 116,
+        "to_step": 6
+      },
+      {
+        "from_step": 6,
+        "overlap_fraction": 0.3875,
+        "overlap_slots": 124,
+        "to_step": 7
+      },
+      {
+        "from_step": 7,
+        "overlap_fraction": 0.490625,
+        "overlap_slots": 157,
+        "to_step": 8
+      },
+      {
+        "from_step": 8,
+        "overlap_fraction": 0.421875,
+        "overlap_slots": 135,
+        "to_step": 9
+      },
+      {
+        "from_step": 9,
+        "overlap_fraction": 0.3125,
+        "overlap_slots": 100,
+        "to_step": 10
+      },
+      {
+        "from_step": 10,
+        "overlap_fraction": 0.3375,
+        "overlap_slots": 108,
+        "to_step": 11
+      },
+      {
+        "from_step": 11,
+        "overlap_fraction": 0.359375,
+        "overlap_slots": 115,
+        "to_step": 12
+      }
+    ],
+    "max_reuse_count": 12,
+    "max_unique_slots_per_layer": 64,
+    "min_unique_slots_per_layer": 28,
+    "new_slots_by_step": [
+      {
+        "cumulative_slots": 320,
+        "new_slots": 320,
+        "step": 1
+      },
+      {
+        "cumulative_slots": 506,
+        "new_slots": 186,
+        "step": 2
+      },
+      {
+        "cumulative_slots": 606,
+        "new_slots": 100,
+        "step": 3
+      },
+      {
+        "cumulative_slots": 739,
+        "new_slots": 133,
+        "step": 4
+      },
+      {
+        "cumulative_slots": 806,
+        "new_slots": 67,
+        "step": 5
+      },
+      {
+        "cumulative_slots": 973,
+        "new_slots": 167,
+        "step": 6
+      },
+      {
+        "cumulative_slots": 1084,
+        "new_slots": 111,
+        "step": 7
+      },
+      {
+        "cumulative_slots": 1181,
+        "new_slots": 97,
+        "step": 8
+      },
+      {
+        "cumulative_slots": 1331,
+        "new_slots": 150,
+        "step": 9
+      },
+      {
+        "cumulative_slots": 1435,
+        "new_slots": 104,
+        "step": 10
+      },
+      {
+        "cumulative_slots": 1514,
+        "new_slots": 79,
+        "step": 11
+      },
+      {
+        "cumulative_slots": 1607,
+        "new_slots": 93,
+        "step": 12
+      }
+    ],
+    "reused_slots": 783,
+    "single_use_slots": 824,
+    "top_layers_by_unique_slots": [
+      {
+        "layer": 1,
+        "unique_slots": 64
+      },
+      {
+        "layer": 0,
+        "unique_slots": 61
+      },
+      {
+        "layer": 2,
+        "unique_slots": 57
+      },
+      {
+        "layer": 3,
+        "unique_slots": 50
+      },
+      {
+        "layer": 4,
+        "unique_slots": 46
+      },
+      {
+        "layer": 9,
+        "unique_slots": 45
+      },
+      {
+        "layer": 10,
+        "unique_slots": 45
+      },
+      {
+        "layer": 39,
+        "unique_slots": 45
+      }
+    ],
+    "total_route_uses": 3840,
+    "unique_layer_expert_slots": 1607
+  },
+  "warning": "Local sparse/source trajectory only; official teacher comparison is still required."
+}

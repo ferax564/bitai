@@ -1,0 +1,103 @@
+{
+  "artifacts": {
+    "baseline_current_default": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-lowbit-linear-cache1536.json",
+    "native_lowbit_head": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-native-lowbit-head.json"
+  },
+  "decision": "Do not enable native low-bit head by default: logits projection got faster, but end-to-end raw-France wall time regressed.",
+  "fidelity": {
+    "layers_compared": 520,
+    "max_abs_score_delta": 3.814697265625e-06,
+    "score_deltas": [
+      1.9073486328125e-06,
+      -1.9073486328125e-06,
+      -1.9073486328125e-06,
+      1.9073486328125e-06,
+      -1.9073486328125e-06,
+      -3.814697265625e-06,
+      -3.814697265625e-06,
+      0.0
+    ],
+    "text_matches": true,
+    "token_ids_match": true,
+    "token_texts_match": true,
+    "top_expert_id_mismatch_layers": 0,
+    "top_expert_ids_match": true
+  },
+  "kind": "qwen3.6_native_lowbit_head_tradeoff",
+  "native_stats": {
+    "compiled": true,
+    "enabled": true,
+    "expert_calls": 4160,
+    "fallback_expert_calls": 0,
+    "fused_expert_calls": 4160,
+    "head_calls": 248,
+    "linear_calls": 4030,
+    "native_head_calls": 248,
+    "native_linear_calls": 4030,
+    "python_expert_calls": 0,
+    "python_head_calls": 0,
+    "python_linear_calls": 0
+  },
+  "notes": [
+    "Optional flag remains for experiments: --native-lowbit-head.",
+    "Compression gate remains closed."
+  ],
+  "resource_guard": {
+    "baseline_max_rss_bytes": 3926835200,
+    "native_head_max_rss_bytes": 3204939776,
+    "native_head_max_rss_within_limit": true
+  },
+  "status": "not_default",
+  "timing_s": {
+    "baseline_wall": 14.403350375010632,
+    "native_head_wall": 19.02180887502618,
+    "sections": {
+      "decode.feedback_step": {
+        "baseline": 7.252874125144444,
+        "delta_s": 0.48864933173172176,
+        "native_head": 7.741523456876166
+      },
+      "decode.logits": {
+        "baseline": 2.814979582792148,
+        "delta_s": -1.2756540827685967,
+        "native_head": 1.5393255000235513
+      },
+      "mixer.full_attention": {
+        "baseline": 0.6022325411904603,
+        "delta_s": 0.08253321179654449,
+        "native_head": 0.6847657529870048
+      },
+      "mixer.linear_attention": {
+        "baseline": 2.463534238981083,
+        "delta_s": 0.2999241962097585,
+        "native_head": 2.7634584351908416
+      },
+      "packed_cache_schedule.before": {
+        "baseline": 4.848276791162789,
+        "delta_s": 4.938161124009639,
+        "native_head": 9.786437915172428
+      },
+      "prefill": {
+        "baseline": 4.0413904580054805,
+        "delta_s": 5.420668376027606,
+        "native_head": 9.462058834033087
+      },
+      "source_cache_schedule.before": {
+        "baseline": 0.7203473729314283,
+        "delta_s": 0.3336385873844847,
+        "native_head": 1.053985960315913
+      },
+      "sparse_moe": {
+        "baseline": 2.6121986667858437,
+        "delta_s": 0.24755012383684516,
+        "native_head": 2.859748790622689
+      },
+      "step_token_total": {
+        "baseline": 5.702634293702431,
+        "delta_s": 0.6335393300978467,
+        "native_head": 6.336173623800278
+      }
+    },
+    "wall_delta_s": 4.618458500015549
+  }
+}

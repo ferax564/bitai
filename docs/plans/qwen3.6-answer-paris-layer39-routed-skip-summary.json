@@ -1,0 +1,94 @@
+{
+  "all_single_drops_keep_paris_top": true,
+  "baseline": {
+    "paris_rank": 1,
+    "paris_score": 35.0791015625,
+    "top_text": "Paris"
+  },
+  "conclusion": "For this final answer token, the whole layer-39 routed branch can be skipped while preserving Paris as top token. This is a local counterfactual only; it saves 8 routed expert calls and one q4 fallback slot in the K192 sparse path, but it is not a general route-skipping policy.",
+  "k192_missing_selected_routed_experts": [
+    {
+      "expert": 46,
+      "expert_out_norm": 4.097827434539795,
+      "rank": 4,
+      "resident_in_k192": false,
+      "weight": 0.1044117882847786
+    }
+  ],
+  "kind": "qwen_answer_paris_layer39_routed_skip_summary",
+  "selected_routed_experts": [
+    {
+      "expert": 146,
+      "expert_out_norm": 4.688419342041016,
+      "rank": 1,
+      "resident_in_k192": true,
+      "weight": 0.25795215368270874
+    },
+    {
+      "expert": 110,
+      "expert_out_norm": 17.166584014892578,
+      "rank": 2,
+      "resident_in_k192": true,
+      "weight": 0.14305104315280914
+    },
+    {
+      "expert": 63,
+      "expert_out_norm": 2.649176597595215,
+      "rank": 3,
+      "resident_in_k192": true,
+      "weight": 0.11734922230243683
+    },
+    {
+      "expert": 46,
+      "expert_out_norm": 4.097827434539795,
+      "rank": 4,
+      "resident_in_k192": false,
+      "weight": 0.1044117882847786
+    },
+    {
+      "expert": 12,
+      "expert_out_norm": 7.178924560546875,
+      "rank": 5,
+      "resident_in_k192": true,
+      "weight": 0.10405968874692917
+    },
+    {
+      "expert": 182,
+      "expert_out_norm": 10.74680233001709,
+      "rank": 6,
+      "resident_in_k192": true,
+      "weight": 0.10376155376434326
+    },
+    {
+      "expert": 243,
+      "expert_out_norm": 6.655080795288086,
+      "rank": 7,
+      "resident_in_k192": true,
+      "weight": 0.09677715599536896
+    },
+    {
+      "expert": 114,
+      "expert_out_norm": 3.4634335041046143,
+      "rank": 8,
+      "resident_in_k192": true,
+      "weight": 0.07263737171888351
+    }
+  ],
+  "skip_all_layer39_routed": {
+    "equivalent_stage": "shared_only",
+    "fallback_q4_bytes_saved": 1769472,
+    "fallback_q4_slots_saved": 1,
+    "paris_rank": 1,
+    "paris_score": 33.34275817871094,
+    "paris_score_delta": -1.7363433837890625,
+    "routed_expert_calls_saved": 8,
+    "top_text": "Paris"
+  },
+  "skip_layer39_shared": {
+    "keeps_paris_top": true,
+    "paris_score_delta": -10.185338973999023
+  },
+  "source_all_single_ablations": "docs/plans/qwen3.6-answer-paris-layer39-all-single-ablation-summary.json",
+  "source_circuit": "docs/plans/qwen3.6-answer-paris-circuit-summary.json",
+  "worst_single_routed_score_drop": -0.8133773803710938
+}

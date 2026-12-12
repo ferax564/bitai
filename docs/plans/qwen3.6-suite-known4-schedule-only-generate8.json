@@ -1,0 +1,264 @@
+{
+  "compression_candidate": false,
+  "compression_gate": {
+    "compression_allowed": false,
+    "golden_dir": "golden/qwen3.6-official",
+    "golden_present": false,
+    "golden_sanity": {
+      "artifact": "docs/plans/qwen3.6-golden-sanity.json",
+      "pass": false,
+      "present": false
+    },
+    "next_step": "import_official_golden",
+    "official_cache_parity": {
+      "artifact": "docs/plans/qwen3.6-official-cache-parity.json",
+      "pass": false,
+      "present": false
+    },
+    "returned_archive": {
+      "ambiguous": false,
+      "candidate_count": 0,
+      "candidates": [
+        {
+          "path": "/Users/<user>/code/BitAi/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Downloads/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Desktop/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        }
+      ],
+      "filename": "qwen3.6-official-golden-return.tar.gz",
+      "present": false,
+      "selected": null
+    },
+    "source_vs_golden": "docs/plans/qwen3.6-source-vs-golden.json",
+    "source_vs_golden_allow_incomplete": null,
+    "source_vs_golden_case_count": null,
+    "source_vs_golden_case_count_ok": false,
+    "source_vs_golden_golden_dir": null,
+    "source_vs_golden_golden_dir_ok": false,
+    "source_vs_golden_kind": null,
+    "source_vs_golden_kind_ok": false,
+    "source_vs_golden_local_dir": null,
+    "source_vs_golden_local_dir_ok": false,
+    "source_vs_golden_manifest_model_ok": false,
+    "source_vs_golden_pass": false,
+    "source_vs_golden_present": false,
+    "static_pack_generation": "frozen",
+    "status": "WAITING_FOR_GOLDEN_TEACHER"
+  },
+  "generate": 8,
+  "kind": "qwen_sparse_cached_generate_suite",
+  "last_tokens": 64,
+  "layers": 40,
+  "local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "logits_topk": 20,
+  "lowbit_linear_cache_mb": 1536,
+  "max_rss_bytes": 5079138304,
+  "max_rss_limit_bytes": 8589934592,
+  "max_rss_within_limit": true,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "packed_q4_cache_mb": 2560,
+  "prompt_docs": [],
+  "prompts": [
+    {
+      "final_cache": {
+        "lowbit_linear_entries": 310,
+        "lowbit_linear_resident_bytes": 1497088000,
+        "packed_entries": 0,
+        "packed_pinned_entries": 0,
+        "packed_resident_bytes": 0,
+        "source_entries": 0,
+        "source_resident_bytes": 0
+      },
+      "generated_token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "max_rss_bytes": 3884924928,
+      "name": "raw_france_8tok",
+      "packed_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 1585,
+        "load_protected_skips": 0,
+        "load_requests": 1585
+      },
+      "shared_core": {
+        "enabled": false,
+        "load_hits": 0,
+        "load_inserted": 0,
+        "load_requests": 0,
+        "load_skipped": 0,
+        "selected_slots": 0
+      },
+      "source_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 326,
+        "load_protected_skips": 0,
+        "load_requests": 326
+      },
+      "text": "The capital of France is Paris, a city renowned for its iconic",
+      "wall_s": 17.524231540970504
+    },
+    {
+      "final_cache": {
+        "lowbit_linear_entries": 310,
+        "lowbit_linear_resident_bytes": 1497088000,
+        "packed_entries": 468,
+        "packed_pinned_entries": 468,
+        "packed_resident_bytes": 828112896,
+        "source_entries": 146,
+        "source_resident_bytes": 258342912
+      },
+      "generated_token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590
+      ],
+      "max_rss_bytes": 5079138304,
+      "name": "tool_json_no_thinking_12tok",
+      "packed_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 2804,
+        "load_protected_skips": 0,
+        "load_requests": 3272
+      },
+      "shared_core": {
+        "enabled": false,
+        "load_hits": 0,
+        "load_inserted": 0,
+        "load_requests": 0,
+        "load_skipped": 0,
+        "selected_slots": 0
+      },
+      "source_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 442,
+        "load_protected_skips": 0,
+        "load_requests": 588
+      },
+      "text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris",
+      "wall_s": 42.87942100001965
+    },
+    {
+      "final_cache": {
+        "lowbit_linear_entries": 310,
+        "lowbit_linear_resident_bytes": 1497088000,
+        "packed_entries": 319,
+        "packed_pinned_entries": 319,
+        "packed_resident_bytes": 564461568,
+        "source_entries": 133,
+        "source_resident_bytes": 235339776
+      },
+      "generated_token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "max_rss_bytes": 5079138304,
+      "name": "raw_fox_8tok",
+      "packed_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 1613,
+        "load_protected_skips": 0,
+        "load_requests": 1613
+      },
+      "shared_core": {
+        "enabled": false,
+        "load_hits": 0,
+        "load_inserted": 0,
+        "load_requests": 0,
+        "load_skipped": 0,
+        "selected_slots": 0
+      },
+      "source_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 183,
+        "load_protected_skips": 0,
+        "load_requests": 183
+      },
+      "text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "wall_s": 17.748175458982587
+    },
+    {
+      "final_cache": {
+        "lowbit_linear_entries": 310,
+        "lowbit_linear_resident_bytes": 1497088000,
+        "packed_entries": 229,
+        "packed_pinned_entries": 229,
+        "packed_resident_bytes": 405209088,
+        "source_entries": 84,
+        "source_resident_bytes": 148635648
+      },
+      "generated_token_ids": [
+        264,
+        478,
+        292,
+        271,
+        727,
+        31192,
+        2784,
+        11
+      ],
+      "max_rss_bytes": 5079138304,
+      "name": "raw_code_add_8tok",
+      "packed_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 1775,
+        "load_protected_skips": 0,
+        "load_requests": 1775
+      },
+      "shared_core": {
+        "enabled": false,
+        "load_hits": 0,
+        "load_inserted": 0,
+        "load_requests": 0,
+        "load_skipped": 0,
+        "selected_slots": 0
+      },
+      "source_schedule": {
+        "evict_protected_skips": 0,
+        "evict_requests": 396,
+        "load_protected_skips": 0,
+        "load_requests": 396
+      },
+      "text": "def add(a, b):\n    return a + b\n\ndef subtract(a,",
+      "wall_s": 21.993812458007596
+    }
+  ],
+  "q4_cache_mb": 512,
+  "router_topk": 8,
+  "schedule": "docs/plans/qwen3.6-route-timeline-cache-floor-cross-prompt-v3-summary.json",
+  "schedule_cache_budget_summary": "docs/plans/qwen3.6-scheduled-source-packed-cache-budget-recommendations.json",
+  "selected_prompt_names": [
+    "raw_france_8tok",
+    "tool_json_no_thinking_12tok",
+    "raw_fox_8tok",
+    "raw_code_add_8tok"
+  ],
+  "shared_core_budget_mb": 0,
+  "shared_core_plan": "",
+  "total_wall_s": 100.20442337496206,
+  "warning": "Exact local-source sparse suite; this is not compression or official-teacher evidence."
+}

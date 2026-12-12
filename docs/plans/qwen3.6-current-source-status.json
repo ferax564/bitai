@@ -1,0 +1,45 @@
+{
+  "exact_sparse_runtime_plan": {
+    "artifact": "docs/plans/qwen3.6-route-replay-k192-cache-plan.json",
+    "fits_budget_dense_missing_only": true,
+    "fits_budget_q4_missing_only": true,
+    "kind": "qwen3.6-route-replay-cache-plan",
+    "max_layer_missing_dense_dequant_bytes": 251658240,
+    "missing_dense_dequant_bytes": 4630511616,
+    "missing_q4_source_bytes": 651165696,
+    "missing_slots": 368,
+    "resident_hit_slots": 2929,
+    "selected_expert_slots": 3297
+  },
+  "kind": "qwen_current_source_status",
+  "max_good_target_rank": 50,
+  "next_gate": "Dump a sane official golden teacher, then run source-to-golden comparison.",
+  "output_policy": {
+    "control_in_topk": 0,
+    "special_in_topk": 0,
+    "top_is_control_token": false,
+    "top_is_special": false,
+    "top_text": ".",
+    "top_token_id": 13
+  },
+  "source": {
+    "final_hidden_norm": 162.11805725097656,
+    "target_rank": 115551,
+    "target_score": -1.243373155593872,
+    "target_text": " Paris",
+    "top_text": ".",
+    "top_token_id": 13
+  },
+  "source_status": "BROKEN_SOURCE",
+  "sparse_fidelity": {
+    "candidate": "route-replay",
+    "final_hidden_rel_l2": 0.0,
+    "pass": true,
+    "route_exact_match_rate": 1.0,
+    "route_min_overlap": 1.0,
+    "top20_overlap": 1.0,
+    "top256_js": 0.0,
+    "top_match": true
+  },
+  "sparse_status": "SPARSE_OK_BUT_SOURCE_BAD"
+}

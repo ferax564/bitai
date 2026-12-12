@@ -1,0 +1,60 @@
+{
+  "candidate": "route-replay",
+  "cases": [
+    {
+      "cache": {
+        "max_kept_experts_per_layer": 0,
+        "mean_kept_experts_per_layer": 0.0,
+        "total_kept_experts": 0
+      },
+      "candidate": "route-replay",
+      "final_hidden_rel_l2": 0.0,
+      "pass": true,
+      "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "rank_regression": 0,
+      "score_drop": 0.0,
+      "source": {
+        "final_hidden_norm": 146.78590393066406,
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 45886,
+        "target_score": 1.0660810470581055,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 11.415699005126953,
+        "top_text": "zg",
+        "top_token_id": 180178
+      },
+      "sparse": {
+        "final_hidden_norm": 146.78590393066406,
+        "last_layer_retained_mass": 0.9999999976226766,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 45886,
+        "target_score": 1.0660810470581055,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 11.415699005126953,
+        "top_text": "zg",
+        "top_token_id": 180178
+      },
+      "target": " Paris",
+      "top20_overlap": 1.0,
+      "top256_js": 0.0,
+      "top_match": true
+    }
+  ],
+  "kind": "qwen_sparse_fidelity_check",
+  "layers": 4,
+  "load_missing_experts": false,
+  "max_hidden_rel_l2": 0.001,
+  "max_rank_regression": 1000,
+  "max_score_drop": 1.0,
+  "max_top256_js": 0.05,
+  "min_top20_overlap": 0.9,
+  "pack": "generated_packs/qwen3.6-chat-exact-routed",
+  "pass": true,
+  "prompt_cache_k": null,
+  "prompt_cache_layers": "",
+  "route_replay": "docs/plans/qwen3.6-chat-exact-route-replay-plan.json",
+  "router_topk": 8
+}

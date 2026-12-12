@@ -1,0 +1,253 @@
+{
+  "acceptance": "exact cache-policy comparison only; selected top-8 experts are never dropped",
+  "compression_candidate": false,
+  "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "delta": {
+    "generated_feedback_hits": 0,
+    "generated_feedback_misses": 0,
+    "max_rss_bytes": 51036160,
+    "prefetch_misses": 31,
+    "q4_evictions": 0,
+    "q4_hits": 6,
+    "q4_misses": 31,
+    "q4_resident_bytes": 54853632,
+    "wall_s": -0.07549154211301357
+  },
+  "interpretation": "Firstgap64 pinned prefetch preserves the exact token. Phase counters show the extra total misses come from prefetch loading itself; generated-token feedback misses are unchanged in this one-token smoke. It is useful telemetry for a possible exact prefetch tier, but remains a mechanism check, not a default policy.",
+  "kind": "qwen_auto_policy_unknown_firstgap64_compare",
+  "profile": "docs/plans/qwen3.6-auto-policy-first-token-route-hotspots-tool.json",
+  "prompt": "Once upon a time",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-unknown-once-1tok-auto-policy-smoke.json",
+      "compression_candidate": false,
+      "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+      "generated_feedback_delta": {
+        "entries": 13,
+        "evictions": 0,
+        "hits": 10,
+        "misses": 13,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 23003136,
+        "skipped_insertions": 0
+      },
+      "max_rss_bytes": 1869512704,
+      "max_rss_within_limit": true,
+      "name": "auto_unknown_no_prefetch",
+      "prefetch_delta": {
+        "entries": 0,
+        "evictions": 0,
+        "hits": 0,
+        "misses": 0,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "q4_cache_phases": {
+        "after_prefetch": {
+          "budget_bytes": 268435456,
+          "enabled": true,
+          "entries": 68,
+          "evictions": 0,
+          "hits": 13,
+          "misses": 68,
+          "packed_cache": {
+            "enabled": false
+          },
+          "pinned_bytes": 0,
+          "pinned_entries": 0,
+          "resident_bytes": 120324096,
+          "skipped_insertions": 0
+        },
+        "after_prefill": {
+          "budget_bytes": 268435456,
+          "enabled": true,
+          "entries": 68,
+          "evictions": 0,
+          "hits": 13,
+          "misses": 68,
+          "packed_cache": {
+            "enabled": false
+          },
+          "pinned_bytes": 0,
+          "pinned_entries": 0,
+          "resident_bytes": 120324096,
+          "skipped_insertions": 0
+        },
+        "final": {
+          "budget_bytes": 268435456,
+          "enabled": true,
+          "entries": 81,
+          "evictions": 0,
+          "hits": 23,
+          "misses": 81,
+          "packed_cache": {
+            "enabled": false
+          },
+          "pinned_bytes": 0,
+          "pinned_entries": 0,
+          "resident_bytes": 143327232,
+          "skipped_insertions": 0
+        },
+        "generated_feedback_delta": {
+          "entries": 13,
+          "evictions": 0,
+          "hits": 10,
+          "misses": 13,
+          "pinned_bytes": 0,
+          "pinned_entries": 0,
+          "resident_bytes": 23003136,
+          "skipped_insertions": 0
+        },
+        "prefetch_delta": {
+          "entries": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 0,
+          "pinned_bytes": 0,
+          "pinned_entries": 0,
+          "resident_bytes": 0,
+          "skipped_insertions": 0
+        }
+      },
+      "q4_entries": 81,
+      "q4_evictions": 0,
+      "q4_hits": 23,
+      "q4_misses": 81,
+      "q4_pinned_bytes": 0,
+      "q4_pinned_entries": 0,
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "q4_resident_bytes": 143327232,
+      "text": "Once upon a time,",
+      "tokens": [
+        ","
+      ],
+      "wall_s": 17.073378042085096
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-unknown-once-1tok-firstgap64-pin-smoke.json",
+      "compression_candidate": false,
+      "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+      "generated_feedback_delta": {
+        "entries": 13,
+        "evictions": 0,
+        "hits": 10,
+        "misses": 13,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 23003136,
+        "skipped_insertions": 0
+      },
+      "max_rss_bytes": 1920548864,
+      "max_rss_within_limit": true,
+      "name": "firstgap64_pinned",
+      "prefetch_delta": {
+        "entries": 31,
+        "evictions": 0,
+        "hits": 6,
+        "misses": 31,
+        "pinned_bytes": 65470464,
+        "pinned_entries": 37,
+        "resident_bytes": 54853632,
+        "skipped_insertions": 0
+      },
+      "q4_cache_phases": {
+        "after_prefetch": {
+          "budget_bytes": 268435456,
+          "enabled": true,
+          "entries": 99,
+          "evictions": 0,
+          "hits": 19,
+          "misses": 99,
+          "packed_cache": {
+            "enabled": false
+          },
+          "pinned_bytes": 65470464,
+          "pinned_entries": 37,
+          "resident_bytes": 175177728,
+          "skipped_insertions": 0
+        },
+        "after_prefill": {
+          "budget_bytes": 268435456,
+          "enabled": true,
+          "entries": 68,
+          "evictions": 0,
+          "hits": 13,
+          "misses": 68,
+          "packed_cache": {
+            "enabled": false
+          },
+          "pinned_bytes": 0,
+          "pinned_entries": 0,
+          "resident_bytes": 120324096,
+          "skipped_insertions": 0
+        },
+        "final": {
+          "budget_bytes": 268435456,
+          "enabled": true,
+          "entries": 112,
+          "evictions": 0,
+          "hits": 29,
+          "misses": 112,
+          "packed_cache": {
+            "enabled": false
+          },
+          "pinned_bytes": 65470464,
+          "pinned_entries": 37,
+          "resident_bytes": 198180864,
+          "skipped_insertions": 0
+        },
+        "generated_feedback_delta": {
+          "entries": 13,
+          "evictions": 0,
+          "hits": 10,
+          "misses": 13,
+          "pinned_bytes": 0,
+          "pinned_entries": 0,
+          "resident_bytes": 23003136,
+          "skipped_insertions": 0
+        },
+        "prefetch_delta": {
+          "entries": 31,
+          "evictions": 0,
+          "hits": 6,
+          "misses": 31,
+          "pinned_bytes": 65470464,
+          "pinned_entries": 37,
+          "resident_bytes": 54853632,
+          "skipped_insertions": 0
+        }
+      },
+      "q4_entries": 112,
+      "q4_evictions": 0,
+      "q4_hits": 29,
+      "q4_misses": 112,
+      "q4_pinned_bytes": 65470464,
+      "q4_pinned_entries": 37,
+      "q4_prefetch": {
+        "budget_mib": 64,
+        "enabled": true,
+        "entries": 99,
+        "inserted_slots": 31,
+        "pinned": true,
+        "pinned_entries": 37,
+        "profile": "docs/plans/qwen3.6-auto-policy-first-token-route-hotspots-tool.json",
+        "requested_slots": 37,
+        "resident_bytes": 175177728,
+        "timing": "after_prefill"
+      },
+      "q4_resident_bytes": 198180864,
+      "text": "Once upon a time,",
+      "tokens": [
+        ","
+      ],
+      "wall_s": 16.997886499972083
+    }
+  ],
+  "text_match": true,
+  "tokens_match": true
+}

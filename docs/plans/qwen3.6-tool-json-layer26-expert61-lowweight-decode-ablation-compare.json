@@ -1,0 +1,117 @@
+{
+  "ablation": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-ablate-layer26-expert61-rssguard.json",
+  "ablation_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "ablation_max_rss_bytes": 1991245824,
+  "ablation_max_rss_within_limit": true,
+  "ablation_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 432,
+    "hits": 1390,
+    "loaded_bytes": 1300561920,
+    "loaded_entries": 735,
+    "misses": 735,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "ablation_scope": "feedback token processing, all generated steps; expert skipped only if selected in layer route",
+  "ablation_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "ablation_wall_s": 167.3112383330008,
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "baseline_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "baseline_max_rss_bytes": 1981644800,
+  "baseline_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 432,
+    "hits": 1390,
+    "loaded_bytes": 1300561920,
+    "loaded_entries": 735,
+    "misses": 735,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "baseline_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "baseline_wall_s": 167.05549337505363,
+  "candidate_reason": "late layer, single-use, low route weight in baseline: appears on the next-logits row for step 2/newline, corresponding to feedback processing of generated step 1 token `{`; rank 8, weight about 0.0478",
+  "caveat": "Local-source negative-control ablation only; this supports post-use eviction priority, not pre-use pruning acceptance.",
+  "expert": 61,
+  "first_diff_step": null,
+  "kind": "qwen_tool_json_layer26_expert61_lowweight_decode_ablation_compare",
+  "layer": 26,
+  "max_abs_selected_token_score_delta": 0.017526626586914062,
+  "route_label_note": "cached generation records last_token_routes on the logits row they produce; feedback_ablation records the generated token being fed back, so the same route appears as baseline generated step 2 but ablation feedback step 1.",
+  "selected_and_skipped_steps": [
+    {
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.047783542424440384,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    }
+  ],
+  "selected_token_score_deltas": [
+    0.0,
+    -0.007472991943359375,
+    -0.0032634735107421875,
+    -0.017526626586914062,
+    -0.01287841796875,
+    -0.007572174072265625,
+    -0.0065517425537109375,
+    -0.0065059661865234375,
+    -0.0027713775634765625,
+    -0.009588241577148438,
+    -0.00553131103515625,
+    -0.009603500366210938
+  ],
+  "skipped_count": 1,
+  "skipped_weight_sum": 0.047783542424440384,
+  "token_ids_match": true
+}

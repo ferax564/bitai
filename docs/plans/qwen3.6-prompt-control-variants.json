@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "kind": "tool_control",
+      "name": "tool_json_no_thinking",
+      "prompt": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "target": "{"
+    },
+    {
+      "kind": "tool_control",
+      "name": "tool_json_raw_return_only",
+      "prompt": "Return only compact JSON for this request: Get the weather for Paris.\nJSON:",
+      "target": "{"
+    },
+    {
+      "kind": "coding_control",
+      "name": "coding_edit_chat_no_thinking",
+      "prompt": "<|im_start|>user\nFix this Python function and return only code, no markdown:\ndef add(a, b):\n    return a - b<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "target": "def"
+    },
+    {
+      "kind": "multilingual_control",
+      "name": "multilingual_return_only",
+      "prompt": "Translate to French. Return only the translation.\nEnglish: Hello\nFrench:",
+      "target": " Bonjour"
+    },
+    {
+      "kind": "multilingual_control",
+      "name": "multilingual_chat_no_thinking",
+      "prompt": "<|im_start|>user\nTranslate to French. Return only the translation: Hello<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "target": "Bonjour"
+    }
+  ],
+  "kind": "qwen_prompt_control_variants"
+}

@@ -1,0 +1,85 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-q4cache256-current.json",
+  "generated_count": 8,
+  "interpretation": "Exact 256 MiB source-cache comparison for raw-arithmetic 8-token trace. This prompt preserves the known local source-quality failure; cache fidelity is the only claim.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "2 + 2 = ",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-q4cache256-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": "5 is a famous example of a mathematical",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 2019508224,
+      "max_rss_gib": 1.881,
+      "miss_delta_vs_baseline": 0,
+      "name": "arithmetic_no_prefetch",
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 131,
+        "hits": 315,
+        "misses": 282,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        20,
+        369,
+        264,
+        10919,
+        3010,
+        314,
+        264,
+        34780
+      ],
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-q4cache256-prefetch192-pin-current.json",
+      "eviction_delta_vs_baseline": 8,
+      "generated_suffix": "5 is a famous example of a mathematical",
+      "hit_delta_vs_baseline": 105,
+      "max_rss_bytes": 2022817792,
+      "max_rss_gib": 1.884,
+      "miss_delta_vs_baseline": 8,
+      "name": "arithmetic_pinned192",
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 139,
+        "hits": 420,
+        "misses": 290,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "budget_mib": 192,
+        "enabled": true,
+        "entries": 151,
+        "inserted_slots": 75,
+        "pinned": true,
+        "pinned_entries": 113,
+        "profile": "docs/plans/qwen3.6-raw-arithmetic-current-8tok-route-hotspots.json",
+        "requested_slots": 113,
+        "resident_bytes": 267190272,
+        "timing": "after_prefill"
+      },
+      "rss_delta_vs_baseline_bytes": 3309568,
+      "token_ids": [
+        20,
+        369,
+        264,
+        10919,
+        3010,
+        314,
+        264,
+        34780
+      ],
+      "tokens_match_baseline": true
+    }
+  ],
+  "warning": "Local source is still untrusted; compression gate remains closed."
+}

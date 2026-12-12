@@ -1,0 +1,127 @@
+{
+  "allow_untrusted_compression": false,
+  "cache_packed_q4": false,
+  "compression_candidate": false,
+  "compression_gate": {
+    "compression_allowed": false,
+    "golden_dir": "golden/qwen3.6-official",
+    "golden_present": false,
+    "golden_sanity": {
+      "artifact": "docs/plans/qwen3.6-golden-sanity.json",
+      "pass": false,
+      "present": false
+    },
+    "next_step": "import_official_golden",
+    "official_cache_parity": {
+      "artifact": "docs/plans/qwen3.6-official-cache-parity.json",
+      "pass": false,
+      "present": false
+    },
+    "returned_archive": {
+      "ambiguous": false,
+      "candidate_count": 0,
+      "candidates": [
+        {
+          "path": "/Users/<user>/code/BitAi/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Downloads/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        },
+        {
+          "path": "/Users/<user>/Desktop/qwen3.6-official-golden-return.tar.gz",
+          "present": false
+        }
+      ],
+      "filename": "qwen3.6-official-golden-return.tar.gz",
+      "present": false,
+      "selected": null
+    },
+    "source_vs_golden": "docs/plans/qwen3.6-source-vs-golden.json",
+    "source_vs_golden_allow_incomplete": null,
+    "source_vs_golden_case_count": null,
+    "source_vs_golden_case_count_ok": false,
+    "source_vs_golden_golden_dir": null,
+    "source_vs_golden_golden_dir_ok": false,
+    "source_vs_golden_kind": null,
+    "source_vs_golden_kind_ok": false,
+    "source_vs_golden_local_dir": null,
+    "source_vs_golden_local_dir_ok": false,
+    "source_vs_golden_manifest_model_ok": false,
+    "source_vs_golden_pass": false,
+    "source_vs_golden_present": false,
+    "static_pack_generation": "frozen",
+    "status": "WAITING_FOR_GOLDEN_TEACHER"
+  },
+  "direct_q4_experts": true,
+  "final_hidden_max_abs": 1.0728836059570312e-06,
+  "final_hidden_rel_l2": 1.1855269121952006e-06,
+  "kind": "qwen_sparse_decode_cache_parity",
+  "last_tokens": 5,
+  "layers": 4,
+  "load_missing_experts": true,
+  "max_rss_bytes": 1135476736,
+  "max_rss_limit_bytes": 8589934592,
+  "max_rss_within_limit": true,
+  "native_q4_experts": true,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pass": true,
+  "prompt": "The capital of France is",
+  "q4_cache": {
+    "budget_bytes": 268435456,
+    "enabled": true,
+    "entries": 10,
+    "evictions": 0,
+    "hits": 13,
+    "loaded_bytes": 17694720,
+    "loaded_entries": 10,
+    "misses": 10,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 17694720,
+    "skipped_insertions": 0
+  },
+  "rmsnorm_mode": "plain",
+  "route_metrics": {
+    "exact_match_rate": 1.0,
+    "mean_overlap": 1.0,
+    "min_overlap": 1.0,
+    "route_count": 20,
+    "top1_match_rate": 1.0,
+    "worst": {
+      "cached": [
+        112,
+        106,
+        107,
+        238,
+        181,
+        57,
+        43,
+        200
+      ],
+      "full": [
+        112,
+        106,
+        107,
+        238,
+        181,
+        57,
+        43,
+        200
+      ],
+      "layer": 0,
+      "overlap": 1.0,
+      "token_index": 0
+    }
+  },
+  "router_topk": 8,
+  "tolerance": 0.0001
+}

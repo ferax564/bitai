@@ -1,0 +1,30 @@
+{
+ "chosen": "humidity",
+ "gate": {
+  "distinct_sensors_ge_30": true,
+  "chronological_zero_leakage": true,
+  "val_headroom_pp_over_best_non_associative": 80.92306233447802,
+  "headroom_min_pp": 25.0,
+  "task_requires_per_sensor_memory": true,
+  "verdict": "PASS"
+ },
+ "test": {
+  "packets": 442017,
+  "queries": 139152,
+  "hours": 305.7114166666667,
+  "silent_tick_frac_with_queries": 0.9471933907167899,
+  "skip_ceiling_retention_adjusted_x": 2.8470294923233745,
+  "retention_share_of_skip_on_energy": 0.8970152165290989
+ },
+ "val_baselines": {
+  "n_queries": 147639,
+  "global_majority": 0.09139861418730823,
+  "last_global_packet": 0.17575301918869676,
+  "sensor_prior_train_majority": 0.15676752077703046,
+  "global_level_plus_sensor_offset": 0.16182038621231518,
+  "recent_global_mean_bin": 0.1907693766552198,
+  "per_sensor_memory_oracle": 1.0,
+  "best_non_associative": 0.1907693766552198,
+  "best_non_associative_name": "recent_global_mean_bin"
+ }
+}

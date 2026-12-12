@@ -1,0 +1,327 @@
+{
+  "conclusion": "The plain prompt route prefetch covers all prompt missing slots. The first three generated tokens introduce 24 additional K192-missing q4 slots outside that prompt plan.",
+  "decode_new_missing_q4_bytes_not_in_prompt_prefetch": 42467328,
+  "decode_new_missing_slots_not_in_prompt_prefetch": 24,
+  "generated_tokens": [
+    "The",
+    " capital",
+    " of"
+  ],
+  "kind": "qwen_routeprefetch_decode_new_experts",
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "prompt_missing_q4_bytes": 594542592,
+  "prompt_missing_slots": 336,
+  "route_plan": "docs/plans/qwen3.6-chat-exact-route-replay-plan-plain.json",
+  "steps": [
+    {
+      "missing_slots": 49,
+      "missing_slots_already_in_prompt_prefetch": 49,
+      "missing_slots_not_in_prompt_prefetch": 0,
+      "new_missing_slots": [],
+      "new_missing_slots_by_layer": [],
+      "new_missing_slots_not_in_prompt_prefetch": 0,
+      "selected_slots": 320,
+      "step": 1,
+      "token_text": "The"
+    },
+    {
+      "missing_slots": 60,
+      "missing_slots_already_in_prompt_prefetch": 50,
+      "missing_slots_not_in_prompt_prefetch": 10,
+      "new_missing_slots": [
+        {
+          "expert": 83,
+          "layer": 0,
+          "weight": 0.10266011953353882
+        },
+        {
+          "expert": 99,
+          "layer": 0,
+          "weight": 0.11834269762039185
+        },
+        {
+          "expert": 219,
+          "layer": 3,
+          "weight": 0.23589017987251282
+        },
+        {
+          "expert": 255,
+          "layer": 4,
+          "weight": 0.08567436039447784
+        },
+        {
+          "expert": 228,
+          "layer": 10,
+          "weight": 0.2319626361131668
+        },
+        {
+          "expert": 69,
+          "layer": 11,
+          "weight": 0.051597531884908676
+        },
+        {
+          "expert": 120,
+          "layer": 12,
+          "weight": 0.10062343627214432
+        },
+        {
+          "expert": 213,
+          "layer": 14,
+          "weight": 0.09195838123559952
+        },
+        {
+          "expert": 137,
+          "layer": 33,
+          "weight": 0.05457353591918945
+        },
+        {
+          "expert": 54,
+          "layer": 37,
+          "weight": 0.1064172089099884
+        }
+      ],
+      "new_missing_slots_by_layer": [
+        {
+          "layer": 0,
+          "slots": 2,
+          "weight_sum": 0.22100281715393066
+        },
+        {
+          "layer": 14,
+          "slots": 1,
+          "weight_sum": 0.09195838123559952
+        },
+        {
+          "layer": 37,
+          "slots": 1,
+          "weight_sum": 0.1064172089099884
+        },
+        {
+          "layer": 4,
+          "slots": 1,
+          "weight_sum": 0.08567436039447784
+        },
+        {
+          "layer": 3,
+          "slots": 1,
+          "weight_sum": 0.23589017987251282
+        },
+        {
+          "layer": 33,
+          "slots": 1,
+          "weight_sum": 0.05457353591918945
+        },
+        {
+          "layer": 10,
+          "slots": 1,
+          "weight_sum": 0.2319626361131668
+        },
+        {
+          "layer": 11,
+          "slots": 1,
+          "weight_sum": 0.051597531884908676
+        },
+        {
+          "layer": 12,
+          "slots": 1,
+          "weight_sum": 0.10062343627214432
+        }
+      ],
+      "new_missing_slots_not_in_prompt_prefetch": 10,
+      "selected_slots": 320,
+      "step": 2,
+      "token_text": " capital"
+    },
+    {
+      "missing_slots": 92,
+      "missing_slots_already_in_prompt_prefetch": 76,
+      "missing_slots_not_in_prompt_prefetch": 16,
+      "new_missing_slots": [
+        {
+          "expert": 228,
+          "layer": 8,
+          "weight": 0.05195724964141846
+        },
+        {
+          "expert": 218,
+          "layer": 9,
+          "weight": 0.06363914161920547
+        },
+        {
+          "expert": 2,
+          "layer": 10,
+          "weight": 0.08970373868942261
+        },
+        {
+          "expert": 175,
+          "layer": 15,
+          "weight": 0.03214062377810478
+        },
+        {
+          "expert": 41,
+          "layer": 18,
+          "weight": 0.12196698784828186
+        },
+        {
+          "expert": 140,
+          "layer": 18,
+          "weight": 0.09174543619155884
+        },
+        {
+          "expert": 97,
+          "layer": 20,
+          "weight": 0.06512715667486191
+        },
+        {
+          "expert": 2,
+          "layer": 22,
+          "weight": 0.10142578184604645
+        },
+        {
+          "expert": 75,
+          "layer": 22,
+          "weight": 0.08958325535058975
+        },
+        {
+          "expert": 164,
+          "layer": 22,
+          "weight": 0.14992284774780273
+        },
+        {
+          "expert": 3,
+          "layer": 24,
+          "weight": 0.1628703624010086
+        },
+        {
+          "expert": 22,
+          "layer": 32,
+          "weight": 0.15235911309719086
+        },
+        {
+          "expert": 42,
+          "layer": 37,
+          "weight": 0.11400482803583145
+        },
+        {
+          "expert": 161,
+          "layer": 38,
+          "weight": 0.11032906919717789
+        }
+      ],
+      "new_missing_slots_by_layer": [
+        {
+          "layer": 22,
+          "slots": 3,
+          "weight_sum": 0.34093188494443893
+        },
+        {
+          "layer": 18,
+          "slots": 2,
+          "weight_sum": 0.2137124240398407
+        },
+        {
+          "layer": 37,
+          "slots": 1,
+          "weight_sum": 0.11400482803583145
+        },
+        {
+          "layer": 15,
+          "slots": 1,
+          "weight_sum": 0.03214062377810478
+        },
+        {
+          "layer": 38,
+          "slots": 1,
+          "weight_sum": 0.11032906919717789
+        },
+        {
+          "layer": 9,
+          "slots": 1,
+          "weight_sum": 0.06363914161920547
+        },
+        {
+          "layer": 20,
+          "slots": 1,
+          "weight_sum": 0.06512715667486191
+        },
+        {
+          "layer": 24,
+          "slots": 1,
+          "weight_sum": 0.1628703624010086
+        },
+        {
+          "layer": 8,
+          "slots": 1,
+          "weight_sum": 0.05195724964141846
+        },
+        {
+          "layer": 32,
+          "slots": 1,
+          "weight_sum": 0.15235911309719086
+        },
+        {
+          "layer": 10,
+          "slots": 1,
+          "weight_sum": 0.08970373868942261
+        }
+      ],
+      "new_missing_slots_not_in_prompt_prefetch": 14,
+      "selected_slots": 320,
+      "step": 3,
+      "token_text": " of"
+    }
+  ],
+  "top_new_decode_layers_by_count": [
+    {
+      "layer": 22,
+      "slots": 3,
+      "weight_sum": 0.34093188494443893
+    },
+    {
+      "layer": 0,
+      "slots": 2,
+      "weight_sum": 0.22100281715393066
+    },
+    {
+      "layer": 18,
+      "slots": 2,
+      "weight_sum": 0.2137124240398407
+    },
+    {
+      "layer": 37,
+      "slots": 2,
+      "weight_sum": 0.22042203694581985
+    },
+    {
+      "layer": 10,
+      "slots": 2,
+      "weight_sum": 0.3216663748025894
+    },
+    {
+      "layer": 15,
+      "slots": 1,
+      "weight_sum": 0.03214062377810478
+    },
+    {
+      "layer": 14,
+      "slots": 1,
+      "weight_sum": 0.09195838123559952
+    },
+    {
+      "layer": 3,
+      "slots": 1,
+      "weight_sum": 0.23589017987251282
+    },
+    {
+      "layer": 11,
+      "slots": 1,
+      "weight_sum": 0.051597531884908676
+    },
+    {
+      "layer": 38,
+      "slots": 1,
+      "weight_sum": 0.11032906919717789
+    }
+  ],
+  "trace": "docs/plans/qwen3.6-greedy-chat-3tok-plain-routeprefetch608.json"
+}

@@ -1,0 +1,105 @@
+{
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "interpretation": "Split source and packed q4 caches preserve trajectory and isolate pinned source hotspots from the packed working set. This reduces packed-cache contention versus shared pinned cache, but source cache budget is too small for general fallback reuse; this is a mechanism, not a default policy yet.",
+  "kind": "qwen3.6-tool-json-split-cache-compare",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+      "label": "256-shared-cache-none",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1718337536,
+      "packed_cache": {
+        "enabled": false
+      },
+      "prefetch": {
+        "enabled": false
+      },
+      "source_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "misses": 1057,
+        "resident_bytes": 267190272
+      },
+      "texts_match": true,
+      "tokens_match": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-afterprefill-pinned-shared10.json",
+      "label": "256-shared-cache-pinned10",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1702313984,
+      "packed_cache": {
+        "enabled": false
+      },
+      "prefetch": {
+        "enabled": true,
+        "entries": 151,
+        "inserted_slots": 10,
+        "pinned": true,
+        "pinned_entries": 10,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 10,
+        "resident_bytes": 267190272,
+        "timing": "after_prefill"
+      },
+      "source_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15458,
+        "hits": 81,
+        "misses": 15609,
+        "pinned_entries": 10,
+        "resident_bytes": 267190272,
+        "skipped_insertions": 0
+      },
+      "texts_match": true,
+      "tokens_match": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-splitcache32src256packed-pinned-shared10.json",
+      "label": "split-32src-256packed-pinned10",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1731133440,
+      "packed_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 13404,
+        "hits": 0,
+        "misses": 13555,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 267190272,
+        "skipped_insertions": 0
+      },
+      "prefetch": {
+        "enabled": true,
+        "entries": 18,
+        "inserted_slots": 10,
+        "pinned": true,
+        "pinned_entries": 10,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 10,
+        "resident_bytes": 31850496,
+        "timing": "after_prefill"
+      },
+      "source_cache": {
+        "budget_bytes": 33554432,
+        "enabled": true,
+        "entries": 18,
+        "evictions": 2004,
+        "hits": 113,
+        "misses": 2022,
+        "pinned_entries": 10,
+        "resident_bytes": 31850496,
+        "skipped_insertions": 0
+      },
+      "texts_match": true,
+      "tokens_match": true
+    }
+  ]
+}

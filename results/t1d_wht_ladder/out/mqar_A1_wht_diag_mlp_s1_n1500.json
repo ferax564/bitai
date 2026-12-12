@@ -1,0 +1,36 @@
+{
+ "task": "mqar",
+ "arm": "A1_wht_diag_mlp",
+ "seed": 1,
+ "steps": 1500,
+ "lr": 0.002,
+ "params": 1456928,
+ "train_s": 3722.8,
+ "body_ledger": {
+  "per_layer_tern_ops": 328704,
+  "per_layer_wht_adds": 12288,
+  "per_layer_total_ops": 340992,
+  "per_layer_body_weights": 328704,
+  "effective_layers": 4,
+  "body_op_ratio_vs_base": 0.6504,
+  "body_weight_ratio_vs_base": 0.627,
+  "est_body_uJ_per_tok_C128": 57.82
+ },
+ "mqar": {
+  "8": {
+   "acc": 1.0
+  },
+  "16": {
+   "acc": 0.9995
+  },
+  "32": {
+   "acc": 0.9958
+  },
+  "64": {
+   "acc": 0.9299
+  },
+  "128": {
+   "acc": 0.6106
+  }
+ }
+}

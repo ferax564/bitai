@@ -1,0 +1,287 @@
+{
+  "artifacts": {
+    "baseline": "docs/plans/qwen3.6-france-e181-layer31-contrib-baseline.json",
+    "drop": "docs/plans/qwen3.6-france-e181-layer31-contrib-drop.json"
+  },
+  "baseline_only_experts": [],
+  "component_margins": {
+    "baseline": {
+      "after_shared_margin": 3.4515323638916016,
+      "post_layer_margin": 2.5919857025146484,
+      "post_mixer_margin": 3.3839187622070312,
+      "routed_effect_after_shared": -0.8595466613769531,
+      "shared_effect": 0.06761360168457031,
+      "total_moe_effect": -0.7919330596923828
+    },
+    "drop": {
+      "after_shared_margin": 2.953474521636963,
+      "post_layer_margin": 1.9078044891357422,
+      "post_mixer_margin": 2.895289421081543,
+      "routed_effect_after_shared": -1.0456700325012207,
+      "shared_effect": 0.05818510055541992,
+      "total_moe_effect": -0.9874849319458008
+    }
+  },
+  "context": "The capital of France is Paris, a city renowned for its",
+  "drop_minus_baseline": {
+    "post_layer_margin_delta": -0.6841812133789062,
+    "post_mixer_margin_delta": -0.4886293411254883,
+    "routed_effect_after_shared_delta": -0.18612337112426758,
+    "shared_effect_delta": -0.00942850112915039,
+    "total_moe_effect_delta": -0.19555187225341797
+  },
+  "drop_only_experts": [],
+  "expert_rows": [
+    {
+      "contrib_norm": 0.711854875087738,
+      "direct_iconic_minus_rich": -0.0269150510430336,
+      "expert": 8,
+      "hidden_margin_after_cumulative_add": 2.9010086059570312,
+      "hidden_margin_without_this_expert": 3.1266860961914062,
+      "rank": 1,
+      "remove_this_expert_margin_delta": 0.5347003936767578,
+      "run": "baseline",
+      "weight": 0.20542742311954498
+    },
+    {
+      "contrib_norm": 0.7174409627914429,
+      "direct_iconic_minus_rich": 0.01210194081068039,
+      "expert": 216,
+      "hidden_margin_after_cumulative_add": 3.054952621459961,
+      "hidden_margin_without_this_expert": 2.432497978210449,
+      "rank": 2,
+      "remove_this_expert_margin_delta": -0.15948772430419922,
+      "run": "baseline",
+      "weight": 0.18016058206558228
+    },
+    {
+      "contrib_norm": 0.3265547454357147,
+      "direct_iconic_minus_rich": -0.0006412435322999954,
+      "expert": 14,
+      "hidden_margin_after_cumulative_add": 3.029766082763672,
+      "hidden_margin_without_this_expert": 2.6157302856445312,
+      "rank": 3,
+      "remove_this_expert_margin_delta": 0.023744583129882812,
+      "run": "baseline",
+      "weight": 0.14219574630260468
+    },
+    {
+      "contrib_norm": 0.3627992868423462,
+      "direct_iconic_minus_rich": -0.003349859267473221,
+      "expert": 70,
+      "hidden_margin_after_cumulative_add": 2.959827423095703,
+      "hidden_margin_without_this_expert": 2.66021728515625,
+      "rank": 4,
+      "remove_this_expert_margin_delta": 0.06823158264160156,
+      "run": "baseline",
+      "weight": 0.10732023417949677
+    },
+    {
+      "contrib_norm": 0.27417728304862976,
+      "direct_iconic_minus_rich": -0.008647731738165021,
+      "expert": 94,
+      "hidden_margin_after_cumulative_add": 2.8012638092041016,
+      "hidden_margin_without_this_expert": 2.7491531372070312,
+      "rank": 5,
+      "remove_this_expert_margin_delta": 0.1571674346923828,
+      "run": "baseline",
+      "weight": 0.1021370068192482
+    },
+    {
+      "contrib_norm": 0.2196548730134964,
+      "direct_iconic_minus_rich": -0.002906142035499215,
+      "expert": 197,
+      "hidden_margin_after_cumulative_add": 2.7585649490356445,
+      "hidden_margin_without_this_expert": 2.634410858154297,
+      "rank": 6,
+      "remove_this_expert_margin_delta": 0.04242515563964844,
+      "run": "baseline",
+      "weight": 0.0992206335067749
+    },
+    {
+      "contrib_norm": 0.2343582808971405,
+      "direct_iconic_minus_rich": -0.006243634270504117,
+      "expert": 40,
+      "hidden_margin_after_cumulative_add": 2.6480607986450195,
+      "hidden_margin_without_this_expert": 2.7021169662475586,
+      "rank": 7,
+      "remove_this_expert_margin_delta": 0.11013126373291016,
+      "run": "baseline",
+      "weight": 0.08752936869859695
+    },
+    {
+      "contrib_norm": 0.14374777674674988,
+      "direct_iconic_minus_rich": -0.0029837375041097403,
+      "expert": 13,
+      "hidden_margin_after_cumulative_add": 2.5919857025146484,
+      "hidden_margin_without_this_expert": 2.6480607986450195,
+      "rank": 8,
+      "remove_this_expert_margin_delta": 0.056075096130371094,
+      "run": "baseline",
+      "weight": 0.07600905746221542
+    },
+    {
+      "contrib_norm": 0.7049241662025452,
+      "direct_iconic_minus_rich": -0.026958219707012177,
+      "expert": 8,
+      "hidden_margin_after_cumulative_add": 2.403351306915283,
+      "hidden_margin_without_this_expert": 2.4388322830200195,
+      "rank": 1,
+      "remove_this_expert_margin_delta": 0.5310277938842773,
+      "run": "drop",
+      "weight": 0.2053518146276474
+    },
+    {
+      "contrib_norm": 0.71622633934021,
+      "direct_iconic_minus_rich": 0.0021665766835212708,
+      "expert": 216,
+      "hidden_margin_after_cumulative_add": 2.3912220001220703,
+      "hidden_margin_without_this_expert": 1.9114418029785156,
+      "rank": 2,
+      "remove_this_expert_margin_delta": 0.0036373138427734375,
+      "run": "drop",
+      "weight": 0.18137584626674652
+    },
+    {
+      "contrib_norm": 0.32844671607017517,
+      "direct_iconic_minus_rich": -0.0009962767362594604,
+      "expert": 14,
+      "hidden_margin_after_cumulative_add": 2.362163543701172,
+      "hidden_margin_without_this_expert": 1.9354000091552734,
+      "rank": 3,
+      "remove_this_expert_margin_delta": 0.02759552001953125,
+      "run": "drop",
+      "weight": 0.14283034205436707
+    },
+    {
+      "contrib_norm": 0.2753456234931946,
+      "direct_iconic_minus_rich": -0.00858519715256989,
+      "expert": 94,
+      "hidden_margin_after_cumulative_add": 2.2026586532592773,
+      "hidden_margin_without_this_expert": 2.0651588439941406,
+      "rank": 4,
+      "remove_this_expert_margin_delta": 0.15735435485839844,
+      "run": "drop",
+      "weight": 0.10370222479104996
+    },
+    {
+      "contrib_norm": 0.22144053876399994,
+      "direct_iconic_minus_rich": -0.0030067451298236847,
+      "expert": 197,
+      "hidden_margin_after_cumulative_add": 2.157930374145508,
+      "hidden_margin_without_this_expert": 1.9521064758300781,
+      "rank": 5,
+      "remove_this_expert_margin_delta": 0.04430198669433594,
+      "run": "drop",
+      "weight": 0.10233558714389801
+    },
+    {
+      "contrib_norm": 0.3424570560455322,
+      "direct_iconic_minus_rich": -0.0037282323464751244,
+      "expert": 70,
+      "hidden_margin_after_cumulative_add": 2.0829410552978516,
+      "hidden_margin_without_this_expert": 1.9819421768188477,
+      "rank": 6,
+      "remove_this_expert_margin_delta": 0.07413768768310547,
+      "run": "drop",
+      "weight": 0.10226934403181076
+    },
+    {
+      "contrib_norm": 0.23780742287635803,
+      "direct_iconic_minus_rich": -0.006723633501678705,
+      "expert": 40,
+      "hidden_margin_after_cumulative_add": 1.9652252197265625,
+      "hidden_margin_without_this_expert": 2.0251407623291016,
+      "rank": 7,
+      "remove_this_expert_margin_delta": 0.11733627319335938,
+      "run": "drop",
+      "weight": 0.08662232756614685
+    },
+    {
+      "contrib_norm": 0.14395694434642792,
+      "direct_iconic_minus_rich": -0.003073485568165779,
+      "expert": 13,
+      "hidden_margin_after_cumulative_add": 1.9078044891357422,
+      "hidden_margin_without_this_expert": 1.9652252197265625,
+      "rank": 8,
+      "remove_this_expert_margin_delta": 0.05742073059082031,
+      "run": "drop",
+      "weight": 0.07551247626543045
+    }
+  ],
+  "interpretation": "Layer 31 has nearly identical routed expert IDs in baseline and drop. The drop run enters layer 31 already lower, then routed recovery is about 0.185 worse; expert 8 is the strongest direct rich-leaning contributor in both runs, while expert 216 loses most of its direct iconic-leaning projection under the upstream drop.",
+  "kind": "qwen_france_e181_layer31_moe_margin_ledger",
+  "route_delta": [
+    {
+      "baseline_rank": 1,
+      "baseline_weight": 0.20542742311954498,
+      "drop_rank": 1,
+      "drop_weight": 0.2053518146276474,
+      "expert": 8,
+      "weight_delta_drop_minus_baseline": -7.560849189758301e-05
+    },
+    {
+      "baseline_rank": 8,
+      "baseline_weight": 0.07600905746221542,
+      "drop_rank": 8,
+      "drop_weight": 0.07551247626543045,
+      "expert": 13,
+      "weight_delta_drop_minus_baseline": -0.0004965811967849731
+    },
+    {
+      "baseline_rank": 3,
+      "baseline_weight": 0.14219574630260468,
+      "drop_rank": 3,
+      "drop_weight": 0.14283034205436707,
+      "expert": 14,
+      "weight_delta_drop_minus_baseline": 0.0006345957517623901
+    },
+    {
+      "baseline_rank": 7,
+      "baseline_weight": 0.08752936869859695,
+      "drop_rank": 7,
+      "drop_weight": 0.08662232756614685,
+      "expert": 40,
+      "weight_delta_drop_minus_baseline": -0.0009070411324501038
+    },
+    {
+      "baseline_rank": 4,
+      "baseline_weight": 0.10732023417949677,
+      "drop_rank": 6,
+      "drop_weight": 0.10226934403181076,
+      "expert": 70,
+      "weight_delta_drop_minus_baseline": -0.005050890147686005
+    },
+    {
+      "baseline_rank": 5,
+      "baseline_weight": 0.1021370068192482,
+      "drop_rank": 4,
+      "drop_weight": 0.10370222479104996,
+      "expert": 94,
+      "weight_delta_drop_minus_baseline": 0.0015652179718017578
+    },
+    {
+      "baseline_rank": 6,
+      "baseline_weight": 0.0992206335067749,
+      "drop_rank": 5,
+      "drop_weight": 0.10233558714389801,
+      "expert": 197,
+      "weight_delta_drop_minus_baseline": 0.003114953637123108
+    },
+    {
+      "baseline_rank": 2,
+      "baseline_weight": 0.18016058206558228,
+      "drop_rank": 2,
+      "drop_weight": 0.18137584626674652,
+      "expert": 216,
+      "weight_delta_drop_minus_baseline": 0.0012152642011642456
+    }
+  ],
+  "rss": {
+    "baseline_max_rss_bytes": 1689305088,
+    "baseline_within_8gb": true,
+    "drop_max_rss_bytes": 1695744000,
+    "drop_within_8gb": true
+  },
+  "source_drop": "22:181 on last token only"
+}

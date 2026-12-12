@@ -1,0 +1,149 @@
+{
+ "arm": "FP",
+ "seed": 0,
+ "steps": 1500,
+ "B": 16,
+ "T": 256,
+ "train_tokens": 6144000,
+ "lr": 0.002,
+ "params": 7867776,
+ "pattern": "FPx4",
+ "train_s": 2008.4,
+ "curve": [
+  [
+   0,
+   8.4762
+  ],
+  [
+   100,
+   7.0037
+  ],
+  [
+   200,
+   6.2185
+  ],
+  [
+   300,
+   5.9079
+  ],
+  [
+   400,
+   5.6669
+  ],
+  [
+   500,
+   5.4561
+  ],
+  [
+   600,
+   5.3121
+  ],
+  [
+   700,
+   5.1988
+  ],
+  [
+   800,
+   5.0846
+  ],
+  [
+   900,
+   5.0291
+  ],
+  [
+   1000,
+   4.9398
+  ],
+  [
+   1100,
+   4.8711
+  ],
+  [
+   1200,
+   4.8242
+  ],
+  [
+   1300,
+   4.7764
+  ],
+  [
+   1400,
+   4.7294
+  ],
+  [
+   1499,
+   4.7378
+  ]
+ ],
+ "torch": "2.15.0+cpu",
+ "threads": 2,
+ "val_T256": {
+  "bpb": 1.6962,
+  "ppl": 124.19,
+  "tokens": 48640,
+  "chars": 199476
+ },
+ "test_T256": {
+  "bpb": 1.8038,
+  "ppl": 133.429,
+  "tokens": 50944,
+  "chars": 199386
+ },
+ "test_long": {
+  "T_eval": 2048,
+  "windows": 24,
+  "full": {
+   "bpb": 1.8668,
+   "ppl": 158.725,
+   "tokens": 49152,
+   "chars": 192481
+  },
+  "[0,256)": {
+   "bpb": 1.7483,
+   "ppl": 124.885,
+   "tokens": 6144,
+   "chars": 24475
+  },
+  "[256,512)": {
+   "bpb": 1.8606,
+   "ppl": 149.644,
+   "tokens": 6144,
+   "chars": 23859
+  },
+  "[512,1024)": {
+   "bpb": 1.8947,
+   "ppl": 164.027,
+   "tokens": 12288,
+   "chars": 47719
+  },
+  "[1024,2048)": {
+   "bpb": 1.8846,
+   "ppl": 168.244,
+   "tokens": 24576,
+   "chars": 96428
+  }
+ },
+ "float_eval_s": 19.0,
+ "samples": [
+  {
+   "prompt": "the history of the",
+   "greedy": "the history of the united states of the united states of the united states of the united states of the united states of the united states and the united states of the united states and the united states of the united states and the",
+   "t0.7": "the history of the fifth and the country s party and in one nine nine nine the foundation s treaty is an officially referring to the merchant and the central government and the european parliamentary constitution are elected"
+  },
+  {
+   "prompt": "in one nine eight four the",
+   "greedy": "in one nine eight four the first one nine eight zero s the first one nine th century the first of the one nine th century the first of the one nine th century the first of the one nine th century the first one nine",
+   "t0.7": "in one nine eight four the first great same team ssis to the uss to a wide range of science fiction tests on the game s this will have won the protection of a new game and a record of the gold"
+  },
+  {
+   "prompt": "the theory of relativity",
+   "greedy": "the theory of relativity theory is a function of a function of a function of the function of the function of the function of the function of the function of the function of the function of the function of the function of the function",
+   "t0.7": "the theory of relativity theory that a value is not complicated by one orient to the value of the things if the whole should be only be supported by an integral roads or any function of the value"
+  },
+  {
+   "prompt": "he was born in",
+   "greedy": "he was born in one nine seven four and was the first president of the united states and the united states in one nine seven four the president of the united states president of the united states and the united states president of the",
+   "t0.7": "he was born in one nine eight five and before askell dichmy d one nine one eight amnelham of the kellakinnika at the university of german basketball bed"
+  }
+ ]
+}

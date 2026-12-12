@@ -1,0 +1,235 @@
+{
+  "ablation": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-ablate-layer7-expert125-rssguard.json",
+  "ablation_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "ablation_max_rss_bytes": 1907752960,
+  "ablation_max_rss_within_limit": true,
+  "ablation_policy_check": {
+    "candidate_count": 1,
+    "compression_gate": "closed_until_official_teacher_parity",
+    "enabled": true,
+    "kind": "qwen_policy_check",
+    "ledger": "docs/plans/qwen3.6-current-expert-policy-ledger.json",
+    "ledger_kind": "qwen_current_expert_policy_ledger",
+    "pruning_allowed": false,
+    "rows": [
+      {
+        "compression_action": "do_not_prune_from decode route mass alone",
+        "decision": "blocked_for_pruning",
+        "evidence": [
+          "docs/plans/qwen3.6-current-decode-route-profile.json",
+          "docs/plans/qwen3.6-current-hot-missing-matrix-card.json"
+        ],
+        "policy": "cache_prefetch_signal",
+        "pruning_allowed": false,
+        "reason": "High K192-missing decode mass in a saved trace, but dense q4 matrix stats and weak low-rank energy make this an exact fallback/cache target only.",
+        "slot": "7:125"
+      }
+    ],
+    "warning": "Ablation policy status is not pruning approval; compression still requires the teacher/fidelity gates."
+  },
+  "ablation_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 440,
+    "hits": 1386,
+    "loaded_bytes": 1314717696,
+    "loaded_entries": 743,
+    "lowbit_linear_cache": {
+      "enabled": false
+    },
+    "misses": 743,
+    "native_lowbit_linear": {
+      "enabled": false
+    },
+    "native_q4": {
+      "compiled": true,
+      "enabled": true,
+      "expert_calls": 15669,
+      "fallback_expert_calls": 0,
+      "fused_expert_calls": 15669,
+      "head_calls": 0,
+      "linear_calls": 0,
+      "native_head_calls": 0,
+      "native_linear_calls": 0,
+      "python_expert_calls": 0,
+      "python_head_calls": 0,
+      "python_linear_calls": 0
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "ablation_scope": "feedback token processing, all generated steps; expert skipped only if selected in layer route",
+  "ablation_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "ablation_wall_s": 189.11803845898248,
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "baseline_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "baseline_max_rss_bytes": 1981644800,
+  "baseline_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 432,
+    "hits": 1390,
+    "loaded_bytes": 1300561920,
+    "loaded_entries": 735,
+    "misses": 735,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "baseline_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "baseline_wall_s": 167.05549337505363,
+  "caveat": "Causal local-source interpretability probe only; unchanged greedy prefix does not make the expert prunable or compressed.",
+  "expert": 125,
+  "first_diff_step": null,
+  "kind": "qwen_tool_json_layer7_expert125_decode_ablation_compare",
+  "layer": 7,
+  "max_abs_selected_token_score_delta": 0.5997848510742188,
+  "selected_and_skipped_steps": [
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.28380441665649414,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.37867236137390137,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.28900405764579773,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.5316964387893677,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.4745802879333496,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "rank": 2,
+      "skipped": true,
+      "skipped_weight_mass": 0.24208733439445496,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.3957001864910126,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.25163567066192627,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "rank": 2,
+      "skipped": true,
+      "skipped_weight_mass": 0.21028296649456024,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.41201716661453247,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.2339048981666565,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    }
+  ],
+  "selected_token_score_deltas": [
+    0.0,
+    0.4447517395019531,
+    0.2732429504394531,
+    0.2382049560546875,
+    -0.040317535400390625,
+    0.4131450653076172,
+    0.39256858825683594,
+    0.15188980102539062,
+    0.07589530944824219,
+    0.12601661682128906,
+    0.19768333435058594,
+    0.5997848510742188
+  ],
+  "skipped_count": 11,
+  "skipped_weight_sum": 3.7033857852220535,
+  "token_ids_match": true
+}

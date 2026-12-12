@@ -1,0 +1,103 @@
+{
+  "kind": "qwen3.6_m3pro_mlx_sparse_prefill",
+  "date": "2026-07-17",
+  "status": "BASELINE_MEASURED_CANDIDATES_REJECTED",
+  "hardware": {
+    "machine": "MacBook Pro Mac15,6",
+    "soc": "Apple M3 Pro",
+    "memory_bytes": 19327352832,
+    "gpu_cores": 14
+  },
+  "runtime": {
+    "mlx": "0.32.0",
+    "mlx_lm": "0.31.3",
+    "expert_cache_mib": 0,
+    "prefill_step_size": 64,
+    "warmup_runs": 0,
+    "processes_at_once": 1,
+    "max_metal_memory_gib": 5,
+    "max_rss_gib": 5
+  },
+  "protocol": {
+    "measurement": "fresh KV cache through first-token argmax",
+    "decode_lookahead_included": false,
+    "token_accounting": "full prompt length, matching MLX-LM prompt accounting",
+    "random_prompt": "NumPy default_rng seed 0 over the checkpoint vocabulary",
+    "scope": "resource-constrained diagnostic; not comparable to published 1k/4k prompt benchmarks"
+  },
+  "reproduction": {
+    "base_commit": "f9ba289",
+    "retained_source": "the commit containing this artifact; tools/qwen_mlx_sparse_generate.py",
+    "setup": "python3 -m pip install -r requirements-mlx.txt && hf download unsloth/Qwen3.6-35B-A3B-UD-MLX-4bit",
+    "known_prompt": "python3 tools/qwen_mlx_sparse_generate.py --prefill-only --warmup-runs 0 --max-metal-memory-gb 5 --max-rss-gb 5 --out /tmp/prefill-known.json",
+    "p65_baseline": "python3 tools/qwen_mlx_sparse_generate.py --prefill-only --prompt-tokens 65 --prompt-seed 0 --warmup-runs 0 --max-metal-memory-gb 5 --max-rss-gb 5 --out /tmp/prefill-p65.json",
+    "capture_sha256": {
+      "known_prompt": "fbdfb4b0f5441cb5d937de7efc7f387a664aaca70d8f269a957275ad45b116e6",
+      "p65_baseline": "7b0785ddb7e3543a3c0a77cd72e39cac6282b064be1686bb88361ff7585568f9",
+      "rejected_full_slab": "e619a5f2ad857762a941494543b6b51aefa0863b523c972978627b3c1c1d9dd4",
+      "rejected_range_batch": "df00a6b7935799ca13886ca078c865d8b31bf29677c1e1c061d6bce86dba5e92"
+    },
+    "candidate_note": "the two candidate implementations were measured in transient working-tree variants and then removed; their normalized results are diagnostic evidence, not reproducible retained features"
+  },
+  "retained_results": [
+    {
+      "case": "known five-token prompt",
+      "prompt_tokens": 5,
+      "prefill_s": 5.5610235831700265,
+      "prefill_tps": 0.8991150505335174,
+      "first_token_id": 11751,
+      "expected_first_token_id": 11751,
+      "route_sha256": "f0ef12d3e85c1e955f1c51a694e6dc116362df30bee7740ec5f4fe25144e768d",
+      "source_load_s": 4.797540127765387,
+      "source_loaded_bytes": 2579496960,
+      "peak_metal_bytes": 3010900092,
+      "peak_rss_bytes": 2679865344,
+      "passed": true
+    },
+    {
+      "case": "deterministic 65-token row baseline",
+      "prompt_tokens": 65,
+      "prefill_s": 16.528020874829963,
+      "prefill_tps": 3.9327152653217294,
+      "first_token_id": 2115,
+      "route_sha256": "2451e532db37011fa0edef4cc9578fe383a4f88b9269ca772d84c3d5608bf2ae",
+      "source_load_s": 14.275642862543464,
+      "source_loaded_bytes": 7223377920,
+      "peak_metal_bytes": 3415945256,
+      "peak_rss_bytes": 4535959552,
+      "passed": true,
+      "code_scope": "measured with the later-rejected batching branch explicitly disabled; the retained row path is unchanged"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "name": "full source-q4 layer slab",
+      "prompt_tokens": 65,
+      "prefill_tps": 2.254617289298959,
+      "first_token_id": 2115,
+      "route_sha256": "2451e532db37011fa0edef4cc9578fe383a4f88b9269ca772d84c3d5608bf2ae",
+      "source_loaded_bytes": 20132659200,
+      "peak_metal_bytes": 3499260452,
+      "peak_rss_bytes": 6844284928,
+      "reason": "42.7% slower than the row baseline and exceeded the 5 GiB RSS acceptance limit"
+    },
+    {
+      "name": "selective contiguous-range batching",
+      "prompt_tokens": 65,
+      "prefill_tps": 2.1839417704072157,
+      "first_token_id": 2115,
+      "route_sha256": "2451e532db37011fa0edef4cc9578fe383a4f88b9269ca772d84c3d5608bf2ae",
+      "source_loaded_bytes": 8188723200,
+      "peak_metal_bytes": 3329477644,
+      "peak_rss_bytes": 3523837952,
+      "reason": "44.5% slower than the row baseline despite lower RSS"
+    }
+  ],
+  "conclusion": {
+    "retained_change": "direct prefill-only benchmark with cacheless constrained defaults",
+    "runtime_optimization_accepted": false,
+    "dominant_bottleneck": "per-row safetensor source ingestion",
+    "next_step": "bounded native expert-row gather or source layout before attention/QMM kernel work",
+    "official_comparison_required": "p1024/p4096 and g128 only after an enforced memory guard is available"
+  }
+}

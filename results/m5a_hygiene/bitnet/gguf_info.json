@@ -1,0 +1,72 @@
+{
+ "file_bytes": 1187801280,
+ "classes": {
+  "token_embd": {
+   "n": 1,
+   "bytes": 656670720,
+   "types": [
+    1
+   ]
+  },
+  "norms_scales": {
+   "n": 121,
+   "bytes": 1761280,
+   "types": [
+    0
+   ]
+  },
+  "ffn_down": {
+   "n": 30,
+   "bytes": 132711360,
+   "types": [
+    36
+   ]
+  },
+  "other_ternary_matmul": {
+   "n": 180,
+   "bytes": 388306560,
+   "types": [
+    36
+   ]
+  }
+ },
+ "kv": {
+  "general.architecture": "bitnet-b1.58",
+  "general.name": "bitnet2b",
+  "bitnet-b1.58.vocab_size": 128256,
+  "bitnet-b1.58.context_length": 4096,
+  "bitnet-b1.58.embedding_length": 2560,
+  "bitnet-b1.58.block_count": 30,
+  "bitnet-b1.58.feed_forward_length": 6912,
+  "bitnet-b1.58.rope.dimension_count": 128,
+  "bitnet-b1.58.attention.head_count": 20,
+  "bitnet-b1.58.attention.head_count_kv": 5,
+  "bitnet-b1.58.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+  "bitnet-b1.58.rope.freq_base": 500000.0,
+  "general.file_type": 40,
+  "general.quantization_version": 2
+ },
+ "ffn_down_example": {
+  "name": "blk.0.ffn_down.weight",
+  "dims": [
+   6912,
+   2560
+  ],
+  "type": 36,
+  "offset": 656680960,
+  "bytes": 4423712,
+  "abs_offset": 665032320
+ },
+ "token_embd": {
+  "name": "token_embd.weight",
+  "dims": [
+   2560,
+   128256
+  ],
+  "type": 1,
+  "offset": 0,
+  "bytes": 656670720,
+  "abs_offset": 8351360
+ },
+ "has_output_tensor": false
+}

@@ -1,0 +1,116 @@
+{
+ "orfs_image": {
+  "ref": "openroad/orfs@sha256:1293f4c35c3035974dbd9cc4ef9e78796e78ccc28eb513ab1e351f24573c7490",
+  "repo_digests": "[\"openroad/orfs@sha256:1293f4c35c3035974dbd9cc4ef9e78796e78ccc28eb513ab1e351f24573c7490\"]",
+  "openroad_version": "26Q4-2853-g93e80ffb10"
+ },
+ "opensta": {
+  "version": "3.2.0",
+  "git_commit": "c332bedee6088b3d854dc68c2717e423f6296d19"
+ },
+ "yosys": "Yosys 0.71+205 (git sha1 ba4429026, Release, Clang /usr/bin/clang++ 21.1.8)",
+ "yosys_slang": "oss-cad-suite bundled (yosys -m slang)",
+ "verilator": "Verilator 5.055 devel rev v5.054-514-g10a6b0547 (mod)",
+ "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-1375-gdf626f7be-dirty)",
+ "oss_cad_suite_version": "20261204",
+ "python_numpy": "3.12.3 2.5.5",
+ "pdk_views_sha256": {
+  "config.mk": "d5a55363b23a156fbe1cac79f39a0d030cc22dcd4b7b72ad4865109910049b86",
+  "make_tracks.tcl": "b4b280f0d5f3d52007e2531d2abd74d7f4aa600ceb9fffdf3041c781fe82ad8c",
+  "pdn.tcl": "9eaae847e8a513ab9b167ad23e81d44f3d8685e84f7f0e44592fbbecb3c01716",
+  "rcx_patterns.rules": "d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476",
+  "setRC.tcl": "6aeade350bf498177ea61506db8849a064a71848b05c18ad6a6e1fc5d62c962a",
+  "sky130_fd_sc_hd.tlef": "8e99b4e8b016db0713029ebcae6b2cc2aedd9c2c49682e2f23521dd0b1a2085e",
+  "sky130_fd_sc_hd__tt_025C_1v80.lib": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "sky130_fd_sc_hd_merged.lef": "44180aaa0068b1fcb0789f128b090304c01ad48f511d3f7afa66c90b3e176ec5",
+  "tapcell.tcl": "7f25277b66bcbc7d7cb9f0984d4df759f3f8d7cf59badbb07ce742a265507fcf"
+ },
+ "sram_macros_commit": "965df150c754fe2b3f93a0bd1f9883eb114279b2",
+ "pnr_env": {
+  "dn": {
+   "UTIL": 25,
+   "DENS": 0.4,
+   "PIN_MIN_DIST": 4.0,
+   "PERIOD_NS": 40
+  },
+  "gdn40": {
+   "UTIL": 25,
+   "DENS": 0.4,
+   "PIN_MIN_DIST": 4.0,
+   "PERIOD_NS": 40
+  },
+  "gdn8": {
+   "UTIL": 25,
+   "DENS": 0.4,
+   "PIN_MIN_DIST": 4.0,
+   "PERIOD_NS": 40
+  },
+  "slice": {
+   "UTIL": 40,
+   "DENS": 0.55,
+   "PIN_MIN_DIST": 4.0,
+   "PERIOD_NS": 40
+  }
+ },
+ "pnr_env_source": "set per block by run_m10b_route.sh (tiles 25/0.4/4.0, slice 40/0.55/4.0) and passed into the ORFS container by or_docker.sh -e; container env captured live with docker inspect where available (pnr_env_captured, from logs/pnr_env_<d>.txt); slice finished before capture",
+ "pnr_env_captured": {
+  "dn": [
+   "[\"NET=~/m10b2/synth/dn_netlist.v\"",
+   "\"TOP=dn_head_tile_v2\"",
+   "\"OUT=~/m10b2/pnr/dn\"",
+   "\"UTIL=25\"",
+   "\"PIN_MIN_DIST=4.0\"",
+   "\"PERIOD_NS=40\"",
+   "\"DENS=0.4\"",
+   "\"THREADS=6\""
+  ],
+  "gdn40": [
+   "\"NET=~/m10b2/synth/gdn40_netlist.v\"",
+   "\"OUT=~/m10b2/pnr/gdn40\"",
+   "\"PERIOD_NS=40\"",
+   "\"THREADS=6\"",
+   "\"PIN_MIN_DIST=4.0\"",
+   "\"TOP=gdn_head_tile_v2\"",
+   "\"UTIL=25\"",
+   "\"DENS=0.4\""
+  ],
+  "gdn8": [
+   "\"TOP=gdn_head_tile_v2_m8\"",
+   "\"DENS=0.4\"",
+   "\"PIN_MIN_DIST=4.0\"",
+   "\"NET=~/m10b2/synth/gdn8_netlist.v\"",
+   "\"OUT=~/m10b2/pnr/gdn8\"",
+   "\"PERIOD_NS=40\"",
+   "\"UTIL=25\"",
+   "\"THREADS=6\""
+  ],
+  "gdn8_v2a": [
+   "[\"UTIL=25\"",
+   "\"DENS=0.4\"",
+   "\"THREADS=6\"",
+   "\"PIN_MIN_DIST=4.0\"",
+   "\"NET=~/m10b2/synth/gdn8_netlist.v\"",
+   "\"TOP=gdn_head_tile_v2_m8\"",
+   "\"OUT=~/m10b2/pnr/gdn8\"",
+   "\"PERIOD_NS=40\""
+  ],
+  "gdn8_v2e": [
+   "[\"NET=~/m10b2/synth/gdn8_netlist.v\"",
+   "\"TOP=gdn_head_tile_v2_m8\"",
+   "\"PERIOD_NS=40\"",
+   "\"UTIL=25\"",
+   "\"DENS=0.4\"",
+   "\"PIN_MIN_DIST=4.0\"",
+   "\"OUT=~/m10b2/pnr/gdn8\"",
+   "\"THREADS=6\""
+  ]
+ },
+ "post_route_resume": "pinned OpenROAD segfaults in report_clock_skew after read_spef; the post-route tail runs from <d>.droute.odb via post_route.tcl (same commands minus report_clock_skew)",
+ "pnr_threads": {
+  "dn": 6,
+  "slice": 6,
+  "gdn40": 6,
+  "gdn8": 6
+ },
+ "sta_constraints": "constraints.sdc / sta_power.tcl: 40 ns, 0.25 ns uncertainty, I/O delay 0.2 T, buf_2 driver, 0.01 pF load, TT 1.8 V 25 C"
+}

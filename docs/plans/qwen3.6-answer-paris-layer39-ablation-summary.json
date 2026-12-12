@@ -1,0 +1,75 @@
+{
+  "ablations": [
+    {
+      "artifact": "docs/plans/qwen3.6-answer-paris-drop-layer39-expert110.json",
+      "dropped_last_token_expert": {
+        "contrib_norm": 2.455697536468506,
+        "expert": 110,
+        "last_token_route": [
+          [
+            146,
+            0.25795215368270874
+          ],
+          [
+            110,
+            0.14305104315280914
+          ],
+          [
+            63,
+            0.11734922230243683
+          ],
+          [
+            46,
+            0.1044117882847786
+          ],
+          [
+            12,
+            0.10405968874692917
+          ],
+          [
+            182,
+            0.10376155376434326
+          ],
+          [
+            243,
+            0.09677715599536896
+          ],
+          [
+            114,
+            0.07263737171888351
+          ]
+        ],
+        "layer": 39,
+        "weight": 0.14305104315280914
+      },
+      "dropped_last_token_shared_expert": null,
+      "name": "drop_layer39_expert110",
+      "paris_rank": 2,
+      "paris_score": 34.265724182128906,
+      "paris_score_delta": -0.8133773803710938,
+      "top_score": 34.26572799682617,
+      "top_text": "Paris"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-answer-paris-drop-layer39-shared.json",
+      "dropped_last_token_expert": null,
+      "dropped_last_token_shared_expert": {
+        "contrib_norm": 8.248017311096191,
+        "layer": 39
+      },
+      "name": "drop_layer39_shared",
+      "paris_rank": 1,
+      "paris_score": 24.89376449584961,
+      "paris_score_delta": -10.18533706665039,
+      "top_score": 24.89376449584961,
+      "top_text": "Paris"
+    }
+  ],
+  "baseline_artifact": "docs/plans/qwen3.6-answer-paris-layer39-circuit.json",
+  "baseline_paris_rank": 1,
+  "baseline_paris_score": 35.0791015625,
+  "baseline_top_score": 35.0791015625,
+  "baseline_top_text": "Paris",
+  "conclusion": "For this final answer token, dropping layer-39 expert 110 keeps Paris as the top token with a small score drop. Dropping the layer-39 shared expert also keeps Paris top but removes about 10.19 score points, so shared experts remain protected.",
+  "kind": "qwen_answer_paris_layer39_ablation_summary"
+}

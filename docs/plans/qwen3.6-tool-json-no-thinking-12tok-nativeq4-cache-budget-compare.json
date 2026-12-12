@@ -1,0 +1,145 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache0-rssguard.json",
+  "generated_count": 12,
+  "interpretation": "Native q4 exact q4-cache budget comparison on the 12-token no-thinking tool JSON prompt. All rows must preserve the exact token trajectory.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache0-rssguard.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1430290432,
+      "max_rss_gib": 1.332,
+      "miss_delta_vs_baseline": 0,
+      "name": "tool_json_nativeq4_q4cache0",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": null,
+        "entries": null,
+        "evictions": null,
+        "hits": null,
+        "loaded_bytes": null,
+        "misses": null,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true
+        },
+        "resident_bytes": null
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 0.0,
+      "wall_s": 179.51700883405283
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache256-rssguard.json",
+      "eviction_delta_vs_baseline": 906,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": 1068,
+      "max_rss_bytes": 1789181952,
+      "max_rss_gib": 1.666,
+      "miss_delta_vs_baseline": 1057,
+      "name": "tool_json_nativeq4_q4cache256",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "loaded_bytes": 1870331904,
+        "misses": 1057,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true
+        },
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 358891520,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": -7.012887001037598,
+      "wall_s": 172.50412183301523
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+      "eviction_delta_vs_baseline": 432,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": 1390,
+      "max_rss_bytes": 1981644800,
+      "max_rss_gib": 1.846,
+      "miss_delta_vs_baseline": 735,
+      "name": "tool_json_nativeq4_q4cache512",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "loaded_bytes": 1300561920,
+        "misses": 735,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true
+        },
+        "resident_bytes": 536150016
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 551354368,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": -12.461515458999202,
+      "wall_s": 167.05549337505363
+    }
+  ],
+  "warning": "Compression and teacher gates remain closed."
+}

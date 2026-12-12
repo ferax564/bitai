@@ -1,0 +1,122 @@
+{
+  "accepted_block_sparse_replacement_allowed": false,
+  "assumptions": {
+    "block_shape": "16x64",
+    "candidate_drop_rule": "count blocks with block RMS < 1e-2 as hypothetical dropped/approximated blocks",
+    "dense_projection_payload_bytes_source": "slot q4_payload_bytes / 3 from matrix card",
+    "estimated_kept_block_bytes": 516,
+    "estimated_kept_block_bytes_breakdown": "512 q4 packed data + 2 byte col index + 2 byte scale",
+    "known_limit": "low-RMS blocks are not exact zero blocks; fidelity and wall-clock speed remain untested until official teacher gate opens",
+    "row_ptr_bytes": "4 bytes per BSR block row plus one sentinel"
+  },
+  "compression_approved": false,
+  "current_decision": "Do not replace these projections now. Keep exact q4 experts; use this only to size future teacher-gated block-sparse probes.",
+  "date": "2026-07-03",
+  "exact_runtime_only_now": true,
+  "high_priority_totals": {
+    "candidate_count": 2,
+    "dense_projection_payload_bytes": 1179648,
+    "estimated_bsr16x64_payload_bytes": 134808,
+    "estimated_dropped_blocks": 1788,
+    "estimated_kept_blocks": 260,
+    "estimated_payload_ratio_vs_dense_projection": 0.11427815755208333,
+    "estimated_payload_savings_fraction": 0.8857218424479166,
+    "high_priority_count": 2
+  },
+  "inputs": {
+    "matrix_card": "docs/plans/qwen3.6-last-token-missing-top5-matrix-card.json",
+    "probe_plan": "docs/plans/qwen3.6-block-sparse-probe-plan.json"
+  },
+  "kind": "qwen_block_sparse_dryrun_estimate",
+  "rows": [
+    {
+      "blocks16x64": 1024,
+      "dense_q4_projection_payload_bytes": 589824,
+      "estimated_bsr16x64_payload_bytes": 107328,
+      "estimated_dropped_blocks": 817,
+      "estimated_kept_blocks": 207,
+      "estimated_payload_ratio_vs_dense_projection": 0.18196614583333334,
+      "estimated_payload_savings_fraction": 0.8180338541666666,
+      "low_rms_lt_1e_2_fraction": 0.7978515625,
+      "probe_priority": "high",
+      "projection": "down_proj",
+      "slot": "14:104"
+    },
+    {
+      "blocks16x64": 1024,
+      "dense_q4_projection_payload_bytes": 589824,
+      "estimated_bsr16x64_payload_bytes": 241104,
+      "estimated_dropped_blocks": 557,
+      "estimated_kept_blocks": 467,
+      "estimated_payload_ratio_vs_dense_projection": 0.4087727864583333,
+      "estimated_payload_savings_fraction": 0.5912272135416667,
+      "low_rms_lt_1e_2_fraction": 0.5439453125,
+      "probe_priority": "medium",
+      "projection": "up_proj",
+      "slot": "14:104"
+    },
+    {
+      "blocks16x64": 1024,
+      "dense_q4_projection_payload_bytes": 589824,
+      "estimated_bsr16x64_payload_bytes": 482076,
+      "estimated_dropped_blocks": 90,
+      "estimated_kept_blocks": 934,
+      "estimated_payload_ratio_vs_dense_projection": 0.81732177734375,
+      "estimated_payload_savings_fraction": 0.18267822265625,
+      "low_rms_lt_1e_2_fraction": 0.087890625,
+      "probe_priority": "low",
+      "projection": "gate_proj",
+      "slot": "14:104"
+    },
+    {
+      "blocks16x64": 1024,
+      "dense_q4_projection_payload_bytes": 589824,
+      "estimated_bsr16x64_payload_bytes": 27480,
+      "estimated_dropped_blocks": 971,
+      "estimated_kept_blocks": 53,
+      "estimated_payload_ratio_vs_dense_projection": 0.046590169270833336,
+      "estimated_payload_savings_fraction": 0.9534098307291666,
+      "low_rms_lt_1e_2_fraction": 0.9482421875,
+      "probe_priority": "high",
+      "projection": "up_proj",
+      "slot": "6:187"
+    },
+    {
+      "blocks16x64": 1024,
+      "dense_q4_projection_payload_bytes": 589824,
+      "estimated_bsr16x64_payload_bytes": 234780,
+      "estimated_dropped_blocks": 570,
+      "estimated_kept_blocks": 454,
+      "estimated_payload_ratio_vs_dense_projection": 0.3980509440104167,
+      "estimated_payload_savings_fraction": 0.6019490559895833,
+      "low_rms_lt_1e_2_fraction": 0.556640625,
+      "probe_priority": "medium",
+      "projection": "down_proj",
+      "slot": "6:187"
+    },
+    {
+      "blocks16x64": 1024,
+      "dense_q4_projection_payload_bytes": 589824,
+      "estimated_bsr16x64_payload_bytes": 316956,
+      "estimated_dropped_blocks": 410,
+      "estimated_kept_blocks": 614,
+      "estimated_payload_ratio_vs_dense_projection": 0.5373738606770834,
+      "estimated_payload_savings_fraction": 0.46262613932291663,
+      "low_rms_lt_1e_2_fraction": 0.400390625,
+      "probe_priority": "medium",
+      "projection": "gate_proj",
+      "slot": "6:187"
+    }
+  ],
+  "scope": "Descriptive storage estimate for future teacher-gated block-sparse probes only. This is not runtime compression evidence.",
+  "totals": {
+    "candidate_count": 6,
+    "dense_projection_payload_bytes": 3538944,
+    "estimated_bsr16x64_payload_bytes": 1409724,
+    "estimated_dropped_blocks": 3415,
+    "estimated_kept_blocks": 2729,
+    "estimated_payload_ratio_vs_dense_projection": 0.398345947265625,
+    "estimated_payload_savings_fraction": 0.601654052734375,
+    "high_priority_count": 2
+  }
+}

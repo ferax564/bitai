@@ -1,0 +1,638 @@
+{
+  "milestone": "T1-C",
+  "vm_shutdown_confirmed": {
+    "vm_id": "bx_zjjx29pg",
+    "stopped_utc": "2026-12-10T01:39:19Z",
+    "absent_in_boat_list": true
+  },
+  "overall_verdict": "NO_MEMORY_ARM_MEETS_BOTH_ENERGY_AND_AREA_SIMULTANEOUSLY",
+  "headline_findings": {
+    "cts_icg_fix": "dn_cg 70->70 ICGs (was 10,358), gdn40_cg 140->140 ICGs (was 23,733); 0 DRC, 0 electrical violations on both",
+    "dn_cg_idle_drop": 33.69,
+    "gdn40_cg_idle_drop": 70.83,
+    "tile_only_ratio_P64_tt": 44.7,
+    "tile_only_ratio_P64_ff": 44.73,
+    "sram22_ff_periphery_share_pct": 99.1,
+    "sram22_ff_bitcell_uW_per_macro": 0.2378,
+    "h8_floorplan_status": "24.843 mm^2 placed, 16 overlaps out of 266,381 cells (DPL-0033), NOT LEGAL, area gate unresolved",
+    "kill_rule_1p5x_verdict": "TRIPS at 100 tok/s (10 ms primary deadline, 25C FF): both-SRAM22 FF = 1.36x (< 1.5x); DN4+SRAM22 FF vs GDN40+Latch FF = 0.625x at 160 tok/s and 0.394x at 100 tok/s; both-SRAM22 FF at 160 tok/s (25C FF only, not hot FF) is 1.57x; Latch arm passes energy (30.2x TT / 25.4x FF) but fails area (108 mm^2 > 25 mm^2)"
+  },
+  "physical_sky130": {
+    "drc_violations": {
+      "dn_cg": 0,
+      "gdn40_cg": 0,
+      "dn_wake_ctrl": 0
+    },
+    "sta_25MHz_tt": {
+      "dn_cg": {
+        "file": "results/t1c_accel/p2/sta/dn_cg_timing.rpt",
+        "setup_wns_25MHz_ns": 10.9882,
+        "hold_wns_25MHz_ns": 0.1326,
+        "fmax_MHz": 34.468,
+        "icg_count": 70,
+        "icg_setup_wns_ns": 29.301,
+        "icg_hold_wns_ns": 1.4554
+      },
+      "gdn40_cg": {
+        "file": "results/t1c_accel/p2/sta/gdn40_cg_timing.rpt",
+        "setup_wns_25MHz_ns": 3.9201,
+        "hold_wns_25MHz_ns": 0.0478,
+        "fmax_MHz": 27.716,
+        "icg_count": 140,
+        "icg_setup_wns_ns": 29.4684,
+        "icg_hold_wns_ns": 0.9162
+      }
+    },
+    "power_tt_W": {
+      "dn_P64": {
+        "file": "results/t1c_accel/p2/power/dn_cg_P64.rpt",
+        "internal_W": 0.004381378647,
+        "switching_W": 0.005919398274,
+        "leakage_W": 4.511193765e-07,
+        "total_W": 0.01030122768,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_P128": {
+        "file": "results/t1c_accel/p2/power/dn_cg_P128.rpt",
+        "internal_W": 0.004392541479,
+        "switching_W": 0.005941514857,
+        "leakage_W": 4.508318625e-07,
+        "total_W": 0.01033450663,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_idle": {
+        "file": "results/t1c_accel/p2/power/dn_cg_idle.rpt",
+        "internal_W": 0.0001396776788,
+        "switching_W": 0.0001656544046,
+        "leakage_W": 4.489362198e-07,
+        "total_W": 0.0003057809954,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_directed": {
+        "file": "results/t1c_accel/p2/power/dn_cg_directed.rpt",
+        "internal_W": 0.004622650798,
+        "switching_W": 0.006413606927,
+        "leakage_W": 4.469092687e-07,
+        "total_W": 0.01103670523,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_latch_saif": {
+        "file": "results/t1c_accel/p2/power/dn_cg_latchchk_saif.rpt",
+        "internal_W": 0.004730603658,
+        "switching_W": 0.006521413103,
+        "leakage_W": 4.48139474e-07,
+        "total_W": 0.01125246473,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_latch_lsaif": {
+        "file": "results/t1c_accel/p2/power/dn_cg_latchchk_lsaif.rpt",
+        "internal_W": 0.004730603658,
+        "switching_W": 0.006521413103,
+        "leakage_W": 4.48139474e-07,
+        "total_W": 0.01125246473,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_xchk_saif": {
+        "file": "results/t1c_accel/p2/power/dn_cg_xchk_hier_saif.rpt",
+        "internal_W": 0.00460100919,
+        "switching_W": 0.006100441795,
+        "leakage_W": 4.515681269e-07,
+        "total_W": 0.01070190314,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_xchk_vcd": {
+        "file": "results/t1c_accel/p2/power/dn_cg_xchk_hier_vcd.rpt",
+        "internal_W": 0.004587698728,
+        "switching_W": 0.006067398004,
+        "leakage_W": 4.515681269e-07,
+        "total_W": 0.01065554842,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "gdn_P64": {
+        "file": "results/t1c_accel/p2/power/gdn40_cg_P64.rpt",
+        "internal_W": 0.01742320135,
+        "switching_W": 0.02824681811,
+        "leakage_W": 9.382510484e-07,
+        "total_W": 0.04567095637,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      },
+      "gdn_P128": {
+        "file": "results/t1c_accel/p2/power/gdn40_cg_P128.rpt",
+        "internal_W": 0.01748707145,
+        "switching_W": 0.02835954353,
+        "leakage_W": 9.385560134e-07,
+        "total_W": 0.04584755376,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      },
+      "gdn_idle": {
+        "file": "results/t1c_accel/p2/power/gdn40_cg_idle.rpt",
+        "internal_W": 0.0003317564551,
+        "switching_W": 0.0003121286572,
+        "leakage_W": 9.335244613e-07,
+        "total_W": 0.0006448186468,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      },
+      "gdn_latch_saif": {
+        "file": "results/t1c_accel/p2/power/gdn40_cg_latchchk_saif.rpt",
+        "internal_W": 0.016731387,
+        "switching_W": 0.02700245567,
+        "leakage_W": 9.429448369e-07,
+        "total_W": 0.04373478517,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      },
+      "gdn_latch_lsaif": {
+        "file": "results/t1c_accel/p2/power/gdn40_cg_latchchk_lsaif.rpt",
+        "internal_W": 0.016731387,
+        "switching_W": 0.02700245567,
+        "leakage_W": 9.429448369e-07,
+        "total_W": 0.04373478517,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      }
+    },
+    "power_ff_n40C_1v95_W": {
+      "dn_P64": {
+        "file": "results/t1c_accel/p2/power_ff/dn_cg_P64_ff.rpt",
+        "internal_W": 0.004970850423,
+        "switching_W": 0.006982111838,
+        "leakage_W": 1.373916575e-06,
+        "total_W": 0.01195433643,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_P128": {
+        "file": "results/t1c_accel/p2/power_ff/dn_cg_P128_ff.rpt",
+        "internal_W": 0.004983387887,
+        "switching_W": 0.007008320652,
+        "leakage_W": 1.3732448e-06,
+        "total_W": 0.01199308224,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "dn_idle": {
+        "file": "results/t1c_accel/p2/power_ff/dn_cg_idle_ff.rpt",
+        "internal_W": 0.0001603169076,
+        "switching_W": 0.0001954660256,
+        "leakage_W": 1.394065634e-06,
+        "total_W": 0.0003571769921,
+        "annotated_pins": 434159,
+        "unannotated_pins": 0
+      },
+      "gdn_P64": {
+        "file": "results/t1c_accel/p2/power_ff/gdn40_cg_P64_ff.rpt",
+        "internal_W": 0.01970267855,
+        "switching_W": 0.03332759067,
+        "leakage_W": 2.875720838e-06,
+        "total_W": 0.05303314328,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      },
+      "gdn_P128": {
+        "file": "results/t1c_accel/p2/power_ff/gdn40_cg_P128_ff.rpt",
+        "internal_W": 0.01977458037,
+        "switching_W": 0.03346031159,
+        "leakage_W": 2.875164228e-06,
+        "total_W": 0.05323776603,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      },
+      "gdn_idle": {
+        "file": "results/t1c_accel/p2/power_ff/gdn40_cg_idle_ff.rpt",
+        "internal_W": 0.0003786980524,
+        "switching_W": 0.0003684911644,
+        "leakage_W": 2.87425155e-06,
+        "total_W": 0.0007500634529,
+        "annotated_pins": 852267,
+        "unannotated_pins": 0
+      }
+    },
+    "latchchk_delta_pct": {
+      "dn_cg": 0.0,
+      "gdn40_cg": 0.0
+    },
+    "dn_cg_saif_vs_vcd_pct": 0.435,
+    "ff_over_tt_logic_ratios": {
+      "dynamic_mean": 1.1608,
+      "leakage_mean_ff_n40C_1v95": 3.0553
+    }
+  },
+  "verification": {
+    "gl_mismatches_total": 0,
+    "gl_runs": {
+      "dn_P64": {
+        "head_steps": 8192,
+        "total_cycles": 5085826
+      },
+      "dn_P128": {
+        "head_steps": 12288,
+        "total_cycles": 7840783
+      },
+      "dn_directed": {
+        "head_steps": 192,
+        "total_cycles": 91437
+      },
+      "dn_idle": {
+        "head_steps": 0,
+        "total_cycles": 20000
+      },
+      "gdn_P64": {
+        "head_steps": 256,
+        "total_cycles": 1729440
+      },
+      "gdn_P128": {
+        "head_steps": 256,
+        "total_cycles": 1729440
+      },
+      "gdn_idle": {
+        "head_steps": 0,
+        "total_cycles": 20000
+      }
+    },
+    "xprop_all_pass": true,
+    "xprop": {
+      "dn_cg_pre": {
+        "cycles": 886,
+        "xz": 0,
+        "mismatch": 0,
+        "pass": true
+      },
+      "dn_cg_routed": {
+        "cycles": 420,
+        "xz": 0,
+        "mismatch": 0,
+        "pass": true
+      },
+      "gdn40_cg_pre": {
+        "cycles": 29083,
+        "xz": 0,
+        "mismatch": 0,
+        "pass": true
+      },
+      "gdn40_cg_routed": {
+        "cycles": 16595,
+        "xz": 0,
+        "mismatch": 0,
+        "pass": true
+      }
+    },
+    "wake_ctrl_di17": {
+      "drc": 0,
+      "gl": {
+        "events": 126,
+        "context_checks": 1008,
+        "mismatches": 0,
+        "head_order_errors": 0,
+        "gap_counter_errors": 0,
+        "xz_cycles": 0,
+        "cycles": 107400,
+        "engine_clock_pulses": 11088,
+        "engine_clock_pulses_while_idle": 0,
+        "wake_latency_cycles_first_head": [
+          4,
+          4
+        ]
+      },
+      "power_event_uW": 501.6644718,
+      "power_tick_uW": 83.06538075,
+      "power_idle_uW": 57.70469579
+    }
+  },
+  "sram22_spice_25C_1v80": {
+    "tt_standby_uW_per_macro": 35.35164,
+    "ff_standby_uW_per_macro": 937.3183200000001,
+    "tt_standby_uW_per_head_4macros": 141.407,
+    "ff_standby_uW_per_head_4macros": 3749.273,
+    "ff_over_tt_ratio": 26.51,
+    "tt_read_pJ_128b": 123.10524,
+    "tt_write_pJ_128b": 160.61922,
+    "ff_read_pJ_128b": 156.94992000000002,
+    "ff_write_pJ_128b": 194.3604,
+    "branch_diagnosis_tt": {
+      "corner": "tt",
+      "dev_counts": {
+        "cell": 1294,
+        "pc": 44,
+        "per": 1790
+      },
+      "P_total_uW": 35.374662,
+      "P_cell_array_uW": 0.016615962,
+      "P_bitline_pc_uW": 0.125065242,
+      "P_periphery_uW": 35.233002
+    },
+    "branch_diagnosis_ff": {
+      "corner": "ff",
+      "dev_counts": {
+        "cell": 1294,
+        "pc": 44,
+        "per": 1790
+      },
+      "P_total_uW": 937.2981599999999,
+      "P_cell_array_uW": 0.23781348,
+      "P_bitline_pc_uW": 8.2142064,
+      "P_periphery_uW": 928.84608
+    }
+  },
+  "retention_power_uW_per_32KiB_head": {
+    "latch_tt_25C_1v80": 5.0482,
+    "latch_ff_scaled_n40C_1v95": 15.4238,
+    "sram22_tt_25C_1v80": 141.4066,
+    "sram22_ff_25C_1v80": 3749.2733
+  },
+  "head_step_active_energy": {
+    "P64": {
+      "dn": {
+        "cycles_per_head_step": 620.826,
+        "R_beats_per_head_step": 345.16,
+        "W_beats_per_head_step": 174.992,
+        "tile_P_tt_mW": 10.3012,
+        "tile_P_ff_mW": 11.9543,
+        "E_tile_tt_nJ": 255.81,
+        "E_tile_ff_nJ": 296.86,
+        "E_mem_latch_tt_nJ": 112.71,
+        "E_mem_latch_ff_nJ": 130.84,
+        "E_mem_sram_tt_nJ": 70.6,
+        "E_mem_sram_ff_nJ": 88.18,
+        "E_active_latch_tt_nJ": 372.98,
+        "E_active_latch_ff_nJ": 432.88,
+        "E_active_sram_tt_nJ": 326.41,
+        "E_active_sram_ff_nJ": 385.05
+      },
+      "gdn": {
+        "cycles_per_head_step": 6259.017,
+        "R_beats_per_head_step": 2056.0,
+        "W_beats_per_head_step": 2056.0,
+        "tile_P_tt_mW": 45.671,
+        "tile_P_ff_mW": 53.0331,
+        "E_tile_tt_nJ": 11434.21,
+        "E_tile_ff_nJ": 13277.41,
+        "E_mem_latch_tt_nJ": 1251.86,
+        "E_mem_latch_ff_nJ": 1453.21,
+        "E_mem_sram_tt_nJ": 583.34,
+        "E_mem_sram_ff_nJ": 722.29,
+        "E_active_latch_tt_nJ": 12731.01,
+        "E_active_latch_ff_nJ": 14782.78,
+        "E_active_sram_tt_nJ": 12017.55,
+        "E_active_sram_ff_nJ": 13999.71
+      }
+    },
+    "P128": {
+      "dn": {
+        "cycles_per_head_step": 638.083,
+        "R_beats_per_head_step": 358.721,
+        "W_beats_per_head_step": 177.31,
+        "tile_P_tt_mW": 10.3345,
+        "tile_P_ff_mW": 11.9931,
+        "E_tile_tt_nJ": 263.77,
+        "E_tile_ff_nJ": 306.1,
+        "E_mem_latch_tt_nJ": 114.61,
+        "E_mem_latch_ff_nJ": 133.04,
+        "E_mem_sram_tt_nJ": 72.64,
+        "E_mem_sram_ff_nJ": 90.76,
+        "E_active_latch_tt_nJ": 382.96,
+        "E_active_latch_ff_nJ": 444.46,
+        "E_active_sram_tt_nJ": 336.41,
+        "E_active_sram_ff_nJ": 396.87
+      },
+      "gdn": {
+        "cycles_per_head_step": 6253.678,
+        "R_beats_per_head_step": 2053.333,
+        "W_beats_per_head_step": 2053.333,
+        "tile_P_tt_mW": 45.8476,
+        "tile_P_ff_mW": 53.2378,
+        "E_tile_tt_nJ": 11468.63,
+        "E_tile_ff_nJ": 13317.27,
+        "E_mem_latch_tt_nJ": 1250.24,
+        "E_mem_latch_ff_nJ": 1451.32,
+        "E_mem_sram_tt_nJ": 582.58,
+        "E_mem_sram_ff_nJ": 721.36,
+        "E_active_latch_tt_nJ": 12763.77,
+        "E_active_latch_ff_nJ": 14820.72,
+        "E_active_sram_tt_nJ": 12051.21,
+        "E_active_sram_ff_nJ": 14038.63
+      }
+    }
+  },
+  "operating_point_sweep_P64": [
+    {
+      "rate_tok_s": 1,
+      "dn_latch_tt": 5.4212,
+      "dn_latch_ff": 15.8567,
+      "dn_sram_tt": 141.733,
+      "dn_sram_ff": 3749.6583,
+      "gdn_latch_tt": 17.7793,
+      "gdn_latch_ff": 30.2066,
+      "gdn_sram_tt": 153.4241,
+      "gdn_sram_ff": 3763.273,
+      "ratio_latch_tt": 3.28,
+      "ratio_latch_ff": 1.905,
+      "ratio_both_sram_tt": 1.082,
+      "ratio_both_sram_ff": 1.004,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.008,
+      "kill_1p5x_both_sram_ff": "TRIPS_KILL",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 2,
+      "dn_latch_tt": 2.8971,
+      "dn_latch_ff": 8.1448,
+      "dn_sram_tt": 71.0297,
+      "dn_sram_ff": 1875.0217,
+      "gdn_latch_tt": 15.2551,
+      "gdn_latch_ff": 22.4947,
+      "gdn_sram_tt": 82.7208,
+      "gdn_sram_ff": 1888.6364,
+      "ratio_latch_tt": 5.266,
+      "ratio_latch_ff": 2.762,
+      "ratio_both_sram_tt": 1.165,
+      "ratio_both_sram_ff": 1.007,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.012,
+      "kill_1p5x_both_sram_ff": "TRIPS_KILL",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 5,
+      "dn_latch_tt": 1.3826,
+      "dn_latch_ff": 3.5176,
+      "dn_sram_tt": 28.6077,
+      "dn_sram_ff": 750.2397,
+      "gdn_latch_tt": 13.7407,
+      "gdn_latch_ff": 17.8675,
+      "gdn_sram_tt": 40.2989,
+      "gdn_sram_ff": 763.8544,
+      "ratio_latch_tt": 9.938,
+      "ratio_latch_ff": 5.079,
+      "ratio_both_sram_tt": 1.409,
+      "ratio_both_sram_ff": 1.018,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.024,
+      "kill_1p5x_both_sram_ff": "TRIPS_KILL",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 10,
+      "dn_latch_tt": 0.8778,
+      "dn_latch_ff": 1.9753,
+      "dn_sram_tt": 14.4671,
+      "dn_sram_ff": 375.3124,
+      "gdn_latch_tt": 13.2358,
+      "gdn_latch_ff": 16.3252,
+      "gdn_sram_tt": 26.1582,
+      "gdn_sram_ff": 388.927,
+      "ratio_latch_tt": 15.078,
+      "ratio_latch_ff": 8.265,
+      "ratio_both_sram_tt": 1.808,
+      "ratio_both_sram_ff": 1.036,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.043,
+      "kill_1p5x_both_sram_ff": "TRIPS_KILL",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 20,
+      "dn_latch_tt": 0.6254,
+      "dn_latch_ff": 1.2041,
+      "dn_sram_tt": 7.3967,
+      "dn_sram_ff": 187.8487,
+      "gdn_latch_tt": 12.9834,
+      "gdn_latch_ff": 15.554,
+      "gdn_sram_tt": 19.0879,
+      "gdn_sram_ff": 201.4634,
+      "ratio_latch_tt": 20.76,
+      "ratio_latch_ff": 12.918,
+      "ratio_both_sram_tt": 2.581,
+      "ratio_both_sram_ff": 1.072,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.083,
+      "kill_1p5x_both_sram_ff": "TRIPS_KILL",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 50,
+      "dn_latch_tt": 0.4739,
+      "dn_latch_ff": 0.7414,
+      "dn_sram_tt": 3.1545,
+      "dn_sram_ff": 75.3705,
+      "gdn_latch_tt": 12.832,
+      "gdn_latch_ff": 15.0913,
+      "gdn_sram_tt": 14.8457,
+      "gdn_sram_ff": 88.9852,
+      "ratio_latch_tt": 27.075,
+      "ratio_latch_ff": 20.356,
+      "ratio_both_sram_tt": 4.706,
+      "ratio_both_sram_ff": 1.181,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.2,
+      "kill_1p5x_both_sram_ff": "TRIPS_KILL",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 100,
+      "dn_latch_tt": 0.4235,
+      "dn_latch_ff": 0.5871,
+      "dn_sram_tt": 1.7405,
+      "dn_sram_ff": 37.8778,
+      "gdn_latch_tt": 12.7815,
+      "gdn_latch_ff": 14.937,
+      "gdn_sram_tt": 13.4316,
+      "gdn_sram_ff": 51.4924,
+      "ratio_latch_tt": 30.183,
+      "ratio_latch_ff": 25.441,
+      "ratio_both_sram_tt": 7.717,
+      "ratio_both_sram_ff": 1.359,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.394,
+      "kill_1p5x_both_sram_ff": "TRIPS_KILL",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 160,
+      "dn_latch_tt": 0.4045,
+      "dn_latch_ff": 0.5293,
+      "dn_sram_tt": 1.2102,
+      "dn_sram_ff": 23.818,
+      "gdn_latch_tt": 12.7626,
+      "gdn_latch_ff": 14.8792,
+      "gdn_sram_tt": 12.9013,
+      "gdn_sram_ff": 37.4327,
+      "ratio_latch_tt": 31.549,
+      "ratio_latch_ff": 28.112,
+      "ratio_both_sram_tt": 10.66,
+      "ratio_both_sram_ff": 1.572,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.625,
+      "kill_1p5x_both_sram_ff": "PASS",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 200,
+      "dn_latch_tt": 0.3982,
+      "dn_latch_ff": 0.51,
+      "dn_sram_tt": 1.0334,
+      "dn_sram_ff": 19.1314,
+      "gdn_latch_tt": 12.7563,
+      "gdn_latch_ff": 14.8599,
+      "gdn_sram_tt": 12.7246,
+      "gdn_sram_ff": 32.7461,
+      "ratio_latch_tt": 32.033,
+      "ratio_latch_ff": 29.137,
+      "ratio_both_sram_tt": 12.313,
+      "ratio_both_sram_ff": 1.712,
+      "ratio_dn_sram_vs_gdn_latch_ff": 0.777,
+      "kill_1p5x_both_sram_ff": "PASS",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "TRIPS_KILL"
+    },
+    {
+      "rate_tok_s": 500,
+      "dn_latch_tt": 0.3831,
+      "dn_latch_ff": 0.4637,
+      "dn_sram_tt": 0.6092,
+      "dn_sram_ff": 7.8836,
+      "gdn_latch_tt": 12.7411,
+      "gdn_latch_ff": 14.8136,
+      "gdn_sram_tt": 12.3004,
+      "gdn_sram_ff": 21.4983,
+      "ratio_latch_tt": 33.26,
+      "ratio_latch_ff": 31.945,
+      "ratio_both_sram_tt": 20.19,
+      "ratio_both_sram_ff": 2.727,
+      "ratio_dn_sram_vs_gdn_latch_ff": 1.879,
+      "kill_1p5x_both_sram_ff": "PASS",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "PASS"
+    },
+    {
+      "rate_tok_s": 1000,
+      "dn_latch_tt": 0.378,
+      "dn_latch_ff": 0.4483,
+      "dn_sram_tt": 0.4678,
+      "dn_sram_ff": 4.1343,
+      "gdn_latch_tt": 12.7361,
+      "gdn_latch_ff": 14.7982,
+      "gdn_sram_tt": 12.159,
+      "gdn_sram_ff": 17.749,
+      "ratio_latch_tt": 33.691,
+      "ratio_latch_ff": 33.009,
+      "ratio_both_sram_tt": 25.991,
+      "ratio_both_sram_ff": 4.293,
+      "ratio_dn_sram_vs_gdn_latch_ff": 3.579,
+      "kill_1p5x_both_sram_ff": "PASS",
+      "kill_1p5x_dn_sram_vs_gdn_latch_ff": "PASS"
+    }
+  ],
+  "dropped_or_unclosed_items": [
+    "OpenRAM 512x32 retention claim dropped in Stage-0 (idle bitline drift to mW at 1.8V)",
+    "SRAM22 8-head 256 KiB floorplan (h8, 24.843 mm^2): 16 overlaps (DPL-0033), NOT legal, area gate unresolved",
+    "h1 (dn_head32k single-head macro PnR) not routed within VM cutoff",
+    "ASAP7 7nm detailed route/GL not completed within VM cutoff (no 7nm memory or logic claim made)",
+    "gdn40_cg full-trace anchors & SAIF-vs-VCD xchk not run (covered by 32x8-step GL P64/P128 + latchchk 0.000% + routed X-prop 16,595 cyc; v2 anchors showed +1.9% prefix bias)"
+  ],
+  "external_routed_archives_sha256": {
+    "t1c_routed_archive.tar.gz": "f5bb4f235f7ad96f48aeb889f45123def06bc29117187cbebc9dbdf0935b57c5",
+    "t1c_wake_routed.tar.gz": "5918f97b0a6b8d3a7a07002d545d049ba06cb30a0f8eb798e42b69f488286cf7"
+  }
+}

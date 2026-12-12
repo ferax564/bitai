@@ -1,0 +1,531 @@
+{
+  "budget_ladder": [
+    {
+      "budget_mib": 16,
+      "cases_touched": [
+        "arithmetic",
+        "fox",
+        "france",
+        "unknown_once"
+      ],
+      "mass_covered": 2.5010470747947693,
+      "mass_fraction": 0.13030644198535693,
+      "q4_bytes": 15925248,
+      "slots": 9,
+      "top1_use_fraction": 0.3888888888888889,
+      "top1_uses_covered": 7
+    },
+    {
+      "budget_mib": 32,
+      "cases_touched": [
+        "arithmetic",
+        "fox",
+        "france",
+        "unknown_once"
+      ],
+      "mass_covered": 4.350493811070919,
+      "mass_fraction": 0.22666401408957307,
+      "q4_bytes": 31850496,
+      "slots": 18,
+      "top1_use_fraction": 0.6666666666666666,
+      "top1_uses_covered": 12
+    },
+    {
+      "budget_mib": 64,
+      "cases_touched": [
+        "arithmetic",
+        "fox",
+        "france",
+        "unknown_once"
+      ],
+      "mass_covered": 7.376697599887848,
+      "mass_fraction": 0.3843315175993575,
+      "q4_bytes": 65470464,
+      "slots": 37,
+      "top1_use_fraction": 1.0,
+      "top1_uses_covered": 18
+    },
+    {
+      "budget_mib": 128,
+      "cases_touched": [
+        "arithmetic",
+        "fox",
+        "france",
+        "unknown_once"
+      ],
+      "mass_covered": 12.004547521471977,
+      "mass_fraction": 0.625445994572297,
+      "q4_bytes": 132710400,
+      "slots": 75,
+      "top1_use_fraction": 1.0,
+      "top1_uses_covered": 18
+    },
+    {
+      "budget_mib": 192,
+      "cases_touched": [
+        "arithmetic",
+        "fox",
+        "france",
+        "unknown_once"
+      ],
+      "mass_covered": 15.650275886058807,
+      "mass_fraction": 0.8153911964927313,
+      "q4_bytes": 199950336,
+      "slots": 113,
+      "top1_use_fraction": 1.0,
+      "top1_uses_covered": 18
+    },
+    {
+      "budget_mib": 256,
+      "cases_touched": [
+        "arithmetic",
+        "fox",
+        "france",
+        "unknown_once"
+      ],
+      "mass_covered": 18.490846171975136,
+      "mass_fraction": 0.9633870542666031,
+      "q4_bytes": 267190272,
+      "slots": 151,
+      "top1_use_fraction": 1.0,
+      "top1_uses_covered": 18
+    },
+    {
+      "budget_mib": 512,
+      "cases_touched": [
+        "arithmetic",
+        "fox",
+        "france",
+        "unknown_once"
+      ],
+      "mass_covered": 19.19357966259122,
+      "mass_fraction": 1.0,
+      "q4_bytes": 291962880,
+      "slots": 165,
+      "top1_use_fraction": 1.0,
+      "top1_uses_covered": 18
+    }
+  ],
+  "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "kind": "qwen_auto_policy_first_token_k192_gap_budget",
+  "missing_q4_bytes_exact_once": 291962880,
+  "missing_q4_mib_exact_once": 278.4375,
+  "missing_slots": 165,
+  "missing_summed_weight": 19.19357966259122,
+  "missing_top1_uses": 18,
+  "q4_bytes_per_expert": 1769472,
+  "recommended_exact_cache_floor_mib": 256,
+  "recommended_reason": "256 MiB covers 151 of 165 missing selected slots, about 96.3% of missing summed route weight and all 18 missing top-1 route uses; all missing slots need about 279 MiB.",
+  "scope": "Budget ladder for exact q4 caching/prefetch of K192-missing selected experts in the auto-policy first-token routes.",
+  "source": "docs/plans/qwen3.6-auto-policy-first-token-k192-coverage.json",
+  "top_missing_slots_by_weight": [
+    {
+      "case_count": 2,
+      "cases": [
+        "arithmetic",
+        "france"
+      ],
+      "expert": 152,
+      "layer": 35,
+      "summed_weight": 0.4245521202683449,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "unknown_once"
+      ],
+      "expert": 180,
+      "layer": 0,
+      "summed_weight": 0.4069977104663849,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        "fox",
+        "france"
+      ],
+      "expert": 232,
+      "layer": 29,
+      "summed_weight": 0.27906515449285507,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 12,
+      "layer": 4,
+      "summed_weight": 0.24929654598236084,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 235,
+      "layer": 30,
+      "summed_weight": 0.24222229421138763,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 169,
+      "layer": 4,
+      "summed_weight": 0.23322254419326782,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        "arithmetic",
+        "france"
+      ],
+      "expert": 122,
+      "layer": 30,
+      "summed_weight": 0.2231324166059494,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 181,
+      "layer": 2,
+      "summed_weight": 0.22209839522838593,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 210,
+      "layer": 27,
+      "summed_weight": 0.22045989334583282,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 49,
+      "layer": 36,
+      "summed_weight": 0.21571165323257446,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        "fox",
+        "france"
+      ],
+      "expert": 195,
+      "layer": 36,
+      "summed_weight": 0.2153874635696411,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 2,
+      "layer": 17,
+      "summed_weight": 0.21062657237052917,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 121,
+      "layer": 9,
+      "summed_weight": 0.20885753631591797,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 74,
+      "layer": 2,
+      "summed_weight": 0.20740975439548492,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 129,
+      "layer": 34,
+      "summed_weight": 0.2052626758813858,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        "fox",
+        "france"
+      ],
+      "expert": 46,
+      "layer": 23,
+      "summed_weight": 0.20337460190057755,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 147,
+      "layer": 32,
+      "summed_weight": 0.1923246830701828,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "unknown_once"
+      ],
+      "expert": 167,
+      "layer": 2,
+      "summed_weight": 0.19049179553985596,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 236,
+      "layer": 35,
+      "summed_weight": 0.1821717470884323,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 95,
+      "layer": 5,
+      "summed_weight": 0.1789873242378235,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        "fox",
+        "france"
+      ],
+      "expert": 65,
+      "layer": 9,
+      "summed_weight": 0.17884399741888046,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        "fox",
+        "france"
+      ],
+      "expert": 182,
+      "layer": 18,
+      "summed_weight": 0.1787838488817215,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 11,
+      "layer": 11,
+      "summed_weight": 0.17396827042102814,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 94,
+      "layer": 7,
+      "summed_weight": 0.16257525980472565,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 126,
+      "layer": 15,
+      "summed_weight": 0.16229934990406036,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 246,
+      "layer": 39,
+      "summed_weight": 0.16139408946037292,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 171,
+      "layer": 32,
+      "summed_weight": 0.15777482092380524,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 85,
+      "layer": 6,
+      "summed_weight": 0.15422171354293823,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 218,
+      "layer": 10,
+      "summed_weight": 0.1536017656326294,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 201,
+      "layer": 5,
+      "summed_weight": 0.15245117247104645,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 230,
+      "layer": 12,
+      "summed_weight": 0.15056808292865753,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "fox"
+      ],
+      "expert": 242,
+      "layer": 6,
+      "summed_weight": 0.15023395419120789,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 110,
+      "layer": 3,
+      "summed_weight": 0.1485832929611206,
+      "top1_uses": 1
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 183,
+      "layer": 20,
+      "summed_weight": 0.14691859483718872,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 139,
+      "layer": 9,
+      "summed_weight": 0.14498946070671082,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 104,
+      "layer": 14,
+      "summed_weight": 0.14454960823059082,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 172,
+      "layer": 33,
+      "summed_weight": 0.14328743517398834,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 82,
+      "layer": 8,
+      "summed_weight": 0.14273372292518616,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "france"
+      ],
+      "expert": 180,
+      "layer": 29,
+      "summed_weight": 0.13943736255168915,
+      "top1_uses": 0
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        "arithmetic"
+      ],
+      "expert": 203,
+      "layer": 3,
+      "summed_weight": 0.13926775753498077,
+      "top1_uses": 0
+    }
+  ],
+  "warning": "Cache sizing only. These experts were selected by router top-8 and are not safe drops."
+}

@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BitAi XRAC — Visual 2-Page Breakthrough Summary</title>
+<style>
+  :root {
+    --ink: #0f172a;
+    --muted: #475569;
+    --subtle: #64748b;
+    --line: #e2e8f0;
+    --bg: #e2e8f0;
+    --paper: #ffffff;
+    --accent: #0f766e;
+    --accent-mid: #14b8a6;
+    --accent-soft: #f0fdfa;
+    --accent-border: #99f6e4;
+    --amber: #b45309;
+    --amber-soft: #fffbeb;
+    --red: #b91c1c;
+    --red-soft: #fef2f2;
+    --green: #15803d;
+    --green-soft: #f0fdf4;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.42;
+    padding: 24px 16px 48px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .toolbar {
+    max-width: 210mm;
+    margin: 0 auto 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #334155;
+  }
+  .toolbar button {
+    background: var(--ink);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .toolbar button:hover { background: var(--accent); }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 22px;
+    background: var(--paper);
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+    padding: 13mm 14.5mm 11mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 11px;
+  }
+  .brand {
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .meta { font-size: 10px; color: var(--subtle); font-weight: 500; }
+
+  h1 {
+    font-size: 21.5px;
+    line-height: 1.16;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+  .subtitle {
+    font-size: 11.8px;
+    color: var(--muted);
+    line-height: 1.44;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 10px 0 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  p { font-size: 10.8px; color: #1e293b; margin-bottom: 6px; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 9.8px;
+    background: #f1f5f9;
+    padding: 1px 4px;
+    border-radius: 3px;
+    color: #0f172a;
+  }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 8px 0 10px;
+  }
+  .kpi {
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    border-radius: 6px;
+    padding: 7px 9px;
+    background: #f8fafc;
+  }
+  .kpi-val { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); line-height: 1.1; }
+  .kpi-lbl { font-size: 9.3px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin-top: 2px; }
+  .kpi-sub { font-size: 9.1px; color: var(--subtle); margin-top: 2px; line-height: 1.25; }
+
+  .vis-box {
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 8px 10px 6px;
+    background: #fcfdfe;
+    margin: 6px 0 8px;
+  }
+  .vis-title {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #334155;
+    margin-bottom: 4px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .vis-cap {
+    font-size: 9.2px;
+    color: var(--subtle);
+    margin-top: 4px;
+    line-height: 1.3;
+  }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0; }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 8px 10px;
+    background: #fff;
+  }
+  .card h3 { font-size: 11px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+  .card ul { padding-left: 14px; font-size: 10px; color: #334155; }
+  .card li { margin-bottom: 3px; }
+
+  .eq-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin: 5px 0 7px; }
+  .eq-box { border: 1px solid var(--accent-border); border-radius: 6px; padding: 6px 8px; background: var(--accent-soft); }
+  .eq-tag { font-size: 9px; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; }
+  .eq-math { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.5px; font-weight: 700; color: var(--ink); margin: 2px 0; }
+  .eq-desc { font-size: 9.2px; color: var(--muted); line-height: 1.28; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 9.8px; margin: 5px 0 7px; }
+  th {
+    text-align: left; font-size: 9px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.04em; color: var(--subtle); border-bottom: 1.5px solid var(--ink);
+    padding: 4px 5px; background: #f8fafc;
+  }
+  td { padding: 4px 5px; border-bottom: 1px solid var(--line); vertical-align: top; color: #1e293b; }
+  tr:last-child td { border-bottom: none; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+  .badge {
+    display: inline-block; font-size: 8.5px; font-weight: 800; letter-spacing: 0.04em;
+    text-transform: uppercase; padding: 1.5px 5px; border-radius: 999px; white-space: nowrap;
+  }
+  .b-win { background: var(--green-soft); color: var(--green); border: 1px solid #bbf7d0; }
+  .b-no  { background: var(--red-soft); color: var(--red); border: 1px solid #fecaca; }
+  .b-run { background: var(--amber-soft); color: var(--amber); border: 1px solid #fde68a; }
+
+  .footer {
+    border-top: 1px solid var(--line);
+    padding-top: 5px;
+    margin-top: 6px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9.2px;
+    color: var(--subtle);
+  }
+
+  @media print {
+    @page { size: A4 portrait; margin: 0; }
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none; }
+    .page {
+      margin: 0; box-shadow: none; width: 210mm; height: 297mm;
+      page-break-after: always; break-after: page;
+    }
+    .page:last-child { page-break-after: auto; break-after: auto; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <span><strong>BitAi Research Brief</strong> — Visual 2-Page Executive Summary (A4 Print-Ready)</span>
+  <button onclick="window.print()">Print / Save 2-Page PDF</button>
+</div>
+
+<!-- ===================================================================== PAGE 1 -->
+<section class="page">
+  <div>
+    <div class="masthead">
+      <div class="brand">BitAi Research Brief · Visual Technical Summary (Rounds 1–7 + M1–M8B)</div>
+      <div class="meta">Dec 2026 · <code>BitAi</code> (<code>main</code>)</div>
+    </div>
+
+    <h1>XRAC &amp; Shift-DeltaNet: Bit-Exact, Zero-Multiply Silicon From MCU &amp; iCE40 FPGA to Sky130 ASIC</h1>
+    <p class="subtitle">
+      <strong>XRAC</strong> and <strong>Shift-DeltaNet (DN4)</strong> are <strong>PyTorch-trained (float STE), 0-multiply, 0-float, <code>O(1)</code>-state</strong> (constant in sequence length) models with bit-exact integer inference across three separate stacks: M6 <code>DN4</code> (Python/x86/<code>RV32IC</code>, 4,480 tok), M7 KWS (Python/x86/<code>RV32IC</code>/<code>wasm32</code>/Verilator <code>kws_system</code>, 20 PDM clips), and M5A/M6 Sky130HD RTL (<code>0 $mul</code>, <strong>3.22&times; fewer logical state-SRAM row transactions</strong> on a paired head-step trace).
+    </p>
+
+    <div class="kpis">
+      <div class="kpi">
+        <div class="kpi-val">3.22&times;</div>
+        <div class="kpi-lbl">Fewer DN4 Row Transactions</div>
+        <div class="kpi-sub">Paired trace: 39.8 vs 128 1024b rows; 4.45&times; est. head E (0 vs 64 <code>$mul</code>)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">0 / 29.2M</div>
+        <div class="kpi-lbl">XRAC-I8 RTL Mismatches</div>
+        <div class="kpi-sub">Python &harr; Sky130 RTL (M5A); separate 5-target KWS hash (M7) &amp; 3-target DN4 hash (M6)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">95.49%</div>
+        <div class="kpi-lbl">MQAR P=128 OOD (int16)</div>
+        <div class="kpi-sub">128-seq subset (sim 95.54% / 99.99% P=64, 1 seed, <code>d_k=128 + conv4</code>)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">95.24%</div>
+        <div class="kpi-lbl">iCE40 0-DSP Speech KWS</div>
+        <div class="kpi-sub">Integer eval (94.79% PDM&rarr;CIC); routed <code>kws_top_up5k</code> 14.6 MHz est. (0/8 DSP)</div>
+      </div>
+    </div>
+
+    <h2>1. Why Previous Zero-Multiply Models Failed — And How XRAC Fixed It</h2>
+
+    <!-- VISUAL 1: Retention Number Line + Lag-256 Recall Chart -->
+    <div class="vis-box">
+      <div class="vis-title">
+        <span>Diagram 1 · Solving the Memory Resolution Hole (Retention Spectrum &amp; Lag-256 Recall)</span>
+        <span style="color:#0f766e;">Measured on text8 + 512-query recall</span>
+      </div>
+      <svg viewBox="0 0 740 162" width="100%" height="155" xmlns="http://www.w3.org/2000/svg">
+        <!-- LEFT PANEL: Retention Spectrum -->
+        <text x="8" y="14" font-size="9.5" font-weight="800" fill="#334155">A. Available Memory Retention Values (a = how much past state is kept)</text>
+        <!-- Axis labels -->
+        <text x="115" y="145" font-size="8.5" fill="#64748b" text-anchor="middle">0.0 (forget)</text>
+        <text x="200" y="145" font-size="8.5" fill="#64748b" text-anchor="middle">0.25</text>
+        <text x="285" y="145" font-size="8.5" fill="#64748b" text-anchor="middle">0.50</text>
+        <text x="370" y="145" font-size="8.5" fill="#64748b" text-anchor="middle">0.75</text>
+        <text x="455" y="145" font-size="8.5" fill="#0f766e" font-weight="700" text-anchor="middle">1.0 (remember)</text>
+
+        <!-- Vertical guide lines -->
+        <line x1="115" y1="24" x2="115" y2="132" stroke="#e2e8f0" stroke-dasharray="2,2"/>
+        <line x1="200" y1="24" x2="200" y2="132" stroke="#e2e8f0" stroke-dasharray="2,2"/>
+        <line x1="285" y1="24" x2="285" y2="132" stroke="#e2e8f0" stroke-dasharray="2,2"/>
+        <line x1="370" y1="24" x2="370" y2="132" stroke="#e2e8f0" stroke-dasharray="2,2"/>
+        <line x1="455" y1="24" x2="455" y2="132" stroke="#cbd5e1" stroke-dasharray="2,2"/>
+
+        <!-- Row 1: Naive M2 -->
+        <text x="8" y="42" font-size="9" font-weight="700" fill="#b91c1c">Naive M2 (h&gt;&gt;k)</text>
+        <line x1="115" y1="39" x2="455" y2="39" stroke="#cbd5e1" stroke-width="2"/>
+        <!-- Giant dead zone highlight -->
+        <rect x="290" y="29" width="160" height="20" rx="3" fill="#fef2f2" stroke="#fca5a5" stroke-dasharray="3,2"/>
+        <text x="370" y="42" font-size="8.5" font-weight="700" fill="#b91c1c" text-anchor="middle">DEAD ZONE (no long memory!)</text>
+        <circle cx="118" cy="39" r="3.5" fill="#b91c1c"/><circle cx="126" cy="39" r="3.5" fill="#b91c1c"/>
+        <circle cx="137" cy="39" r="3.5" fill="#b91c1c"/><circle cx="158" cy="39" r="3.5" fill="#b91c1c"/>
+        <circle cx="200" cy="39" r="4" fill="#b91c1c"/><circle cx="285" cy="39" r="4.5" fill="#b91c1c"/>
+        <circle cx="455" cy="39" r="4" fill="#b91c1c"/>
+
+        <!-- Row 2: Original M3 -->
+        <text x="8" y="81" font-size="9" font-weight="700" fill="#b45309">Orig M3 (1&minus;2⁻ᵏ)</text>
+        <line x1="115" y1="78" x2="455" y2="78" stroke="#cbd5e1" stroke-width="2"/>
+        <rect x="118" y="68" width="160" height="20" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-dasharray="3,2"/>
+        <text x="198" y="81" font-size="8.2" font-weight="700" fill="#b45309" text-anchor="middle">Missing fast-forget (65% jam at 0.5)</text>
+        <circle cx="285" cy="78" r="5" fill="#d97706"/><circle cx="370" cy="78" r="4" fill="#d97706"/>
+        <circle cx="412" cy="78" r="3.8" fill="#d97706"/><circle cx="434" cy="78" r="3.5" fill="#d97706"/>
+        <circle cx="444" cy="78" r="3.2" fill="#d97706"/><circle cx="450" cy="78" r="3" fill="#d97706"/>
+        <circle cx="454" cy="78" r="3" fill="#d97706"/>
+
+        <!-- Row 3: XRAC fixR -->
+        <text x="8" y="120" font-size="9.5" font-weight="800" fill="#0f766e">XRAC fixR (2-shift)</text>
+        <line x1="115" y1="117" x2="455" y2="117" stroke="#99f6e4" stroke-width="3"/>
+        <rect x="196" y="106" width="260" height="22" rx="4" fill="#f0fdfa" stroke="#5eead4"/>
+        <!-- 16 smooth points from 0.25 to 0.996 -->
+        <circle cx="200" cy="117" r="4.5" fill="#0f766e"/>
+        <circle cx="285" cy="117" r="4" fill="#0f766e"/>
+        <circle cx="328" cy="117" r="3.8" fill="#0f766e"/>
+        <circle cx="370" cy="117" r="3.8" fill="#0f766e"/>
+        <circle cx="391" cy="117" r="3.6" fill="#0f766e"/>
+        <circle cx="412" cy="117" r="3.5" fill="#0f766e"/>
+        <circle cx="423" cy="117" r="3.3" fill="#0f766e"/>
+        <circle cx="434" cy="117" r="3.2" fill="#0f766e"/>
+        <circle cx="440" cy="117" r="3" fill="#0f766e"/>
+        <circle cx="445" cy="117" r="2.8" fill="#0f766e"/>
+        <circle cx="449" cy="117" r="2.6" fill="#0f766e"/>
+        <circle cx="453" cy="117" r="2.6" fill="#0f766e"/>
+        <text x="328" y="102" font-size="8.3" font-weight="700" fill="#0f766e" text-anchor="middle">16 half-octave levels [0.25 &rarr; 0.996] · 0 multiplies</text>
+
+        <!-- Divider -->
+        <line x1="478" y1="8" x2="478" y2="152" stroke="#e2e8f0" stroke-width="1.2"/>
+
+        <!-- RIGHT PANEL: Lag-256 Recall Bar Chart -->
+        <text x="492" y="14" font-size="9.5" font-weight="800" fill="#334155">B. Lag-256 Recall Accuracy (2 Seeds)</text>
+
+        <!-- Bar 1: Naive M2 -->
+        <text x="492" y="42" font-size="9" font-weight="700" fill="#b91c1c">Naive M2 (0 mul)</text>
+        <rect x="492" y="47" width="232" height="16" rx="3" fill="#f1f5f9"/>
+        <rect x="492" y="47" width="16" height="16" rx="3" fill="#dc2626"/>
+        <text x="514" y="58.5" font-size="9" font-weight="800" fill="#b91c1c">7.0% (random chance)</text>
+
+        <!-- Bar 2: FP-gated M1 -->
+        <text x="492" y="83" font-size="9" font-weight="700" fill="#b45309">M1 (FP16 gate + mul)</text>
+        <rect x="492" y="88" width="232" height="16" rx="3" fill="#f1f5f9"/>
+        <rect x="492" y="88" width="162" height="16" rx="3" fill="#f59e0b"/>
+        <text x="660" y="99.5" font-size="8.8" font-weight="700" fill="#92400e">92% / 48%</text>
+
+        <!-- Bar 3: XRAC -->
+        <text x="492" y="124" font-size="9.5" font-weight="800" fill="#0f766e">XRAC (0 multiplies)</text>
+        <rect x="492" y="129" width="232" height="18" rx="3" fill="#f1f5f9"/>
+        <rect x="492" y="129" width="230" height="18" rx="3" fill="#0f766e"/>
+        <text x="607" y="141.5" font-size="9.5" font-weight="800" fill="#ffffff" text-anchor="middle">98.8% (s0) · 100.0% (s1)</text>
+      </svg>
+      <div class="vis-cap">
+        <strong>Why this matters:</strong> Adding just one extra shift term (<code>fixR</code>) fills both the long-memory hole near 1.0 and the fast-forgetting slot at 0.25—jumping 256-step memory from 7% to 100% while cutting the language-modeling penalty by 86% (from +0.060 to +0.0085 BPB).
+      </div>
+    </div>
+
+    <h2>2. Inside One XRAC Layer — Pure Integer Add/Shift Dataflow</h2>
+
+    <!-- VISUAL 2: Block Diagram of One XRAC Inference Step -->
+    <div class="vis-box">
+      <div class="vis-title">
+        <span>Diagram 2 · One Token Step Inside an XRAC Zero-Multiply Hardware Tile</span>
+        <span style="color:#b91c1c;">No &times; · No FP16 · No rsqrt · No KV DRAM</span>
+      </div>
+      <svg viewBox="0 0 740 124" width="100%" height="118" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+          </marker>
+          <marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+          </marker>
+        </defs>
+
+        <!-- Step 1 -->
+        <rect x="4" y="28" width="76" height="52" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+        <text x="42" y="49" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0f172a">Token xₜ</text>
+        <text x="42" y="62" text-anchor="middle" font-size="8.2" fill="#475569">Q16 int32</text>
+        <text x="42" y="73" text-anchor="middle" font-size="8" fill="#64748b">vector</text>
+
+        <line x1="80" y1="54" x2="98" y2="54" stroke="#0f766e" stroke-width="1.5" marker-end="url(#ag)"/>
+
+        <!-- Step 2: fixA -->
+        <rect x="100" y="20" width="122" height="68" rx="6" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.4"/>
+        <text x="161" y="35" text-anchor="middle" font-size="8.5" font-weight="800" fill="#0f766e">STEP 1 · fixA NORM</text>
+        <text x="161" y="49" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0f172a">L1 Shift-Norm</text>
+        <text x="161" y="62" text-anchor="middle" font-size="8.2" fill="#334155">sum|x| &gt;&gt; p, &times;0.75</text>
+        <text x="161" y="74" text-anchor="middle" font-size="8" fill="#0f766e">+ CSD gain (no rsqrt)</text>
+
+        <line x1="222" y1="54" x2="240" y2="54" stroke="#0f766e" stroke-width="1.5" marker-end="url(#ag)"/>
+
+        <!-- Step 3: Ternary + fixC -->
+        <rect x="242" y="20" width="146" height="68" rx="6" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.4"/>
+        <text x="315" y="35" text-anchor="middle" font-size="8.5" font-weight="800" fill="#0f766e">STEP 2 · MATVEC + fixC</text>
+        <text x="315" y="49" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0f172a">Ternary {-1, 0, +1}</text>
+        <text x="315" y="62" text-anchor="middle" font-size="8.2" fill="#334155">Add/Sub only (2b SRAM)</text>
+        <text x="315" y="74" text-anchor="middle" font-size="8" fill="#0f766e">Scale: 2ᵉ¹ &plusmn; 2ᵉ² (2 shifts)</text>
+
+        <line x1="388" y1="54" x2="406" y2="54" stroke="#0f766e" stroke-width="1.5" marker-end="url(#ag)"/>
+
+        <!-- Step 4: fixR State -->
+        <rect x="408" y="14" width="166" height="80" rx="6" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.8"/>
+        <text x="491" y="29" text-anchor="middle" font-size="8.5" font-weight="800" fill="#0f766e">STEP 3 · fixR MEMORY</text>
+        <text x="491" y="44" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0f172a">Complementary Shift-Leak</text>
+        <text x="491" y="58" text-anchor="middle" font-size="8.4" font-family="monospace" fill="#0f172a">h &larr; h+((u&minus;h)&gt;&gt;k₁)+&gt;&gt;k₂</text>
+        <rect x="424" y="66" width="134" height="20" rx="4" fill="#0f766e"/>
+        <text x="491" y="79.5" text-anchor="middle" font-size="8.3" font-weight="800" fill="#ffffff">O(1) State in Registers (0 KV!)</text>
+
+        <!-- Recurrent loop arrow -->
+        <path d="M 538 14 C 538 3, 444 3, 444 14" fill="none" stroke="#0f766e" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#ag)"/>
+        <text x="491" y="9" text-anchor="middle" font-size="7.5" font-weight="700" fill="#0f766e">hₜ₋₁ &rarr; hₜ</text>
+
+        <line x1="574" y1="54" x2="592" y2="54" stroke="#0f766e" stroke-width="1.5" marker-end="url(#ag)"/>
+
+        <!-- Step 5: Gate & Output -->
+        <rect x="594" y="20" width="142" height="68" rx="6" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.4"/>
+        <text x="665" y="35" text-anchor="middle" font-size="8.5" font-weight="800" fill="#0f766e">STEP 4 · GATE + MLP</text>
+        <text x="665" y="49" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0f172a">Shift Gate + ReLU</text>
+        <text x="665" y="62" text-anchor="middle" font-size="8.2" fill="#334155">h &gt;&gt; j (j &isin; 0..3 or 0)</text>
+        <text x="665" y="74" text-anchor="middle" font-size="8" fill="#0f766e">Bit-exact int32 logits</text>
+
+        <!-- Residual skip line -->
+        <path d="M 42 80 L 42 110 L 665 110 L 665 88" fill="none" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#as)"/>
+        <text x="355" y="106" text-anchor="middle" font-size="8.2" font-weight="600" fill="#475569">Residual Skip Connection (pure integer addition) — max |int32| measured at 22.7M (1.06% of 2³¹)</text>
+      </svg>
+    </div>
+
+    <div class="eq-row">
+      <div class="eq-box">
+        <div class="eq-tag">Verified Proof #1 · Quality</div>
+        <div class="eq-math">2.1303 vs 2.1272 BPB</div>
+        <div class="eq-desc">2-seed mean indistinguishable from FP-gated ternary <code>M1</code> (+0.0031, inside 0.015–0.021 spread).</div>
+      </div>
+      <div class="eq-box">
+        <div class="eq-tag">Verified Proof #2 · Hardware Safe</div>
+        <div class="eq-math">&Delta;BPB = &minus;0.00006 (int32)</div>
+        <div class="eq-desc">99.92% argmax match between PyTorch STE sim and explicit zero-multiply <code>int32</code> execution.</div>
+      </div>
+      <div class="eq-box">
+        <div class="eq-tag">Bonus · Apple Silicon T128</div>
+        <div class="eq-math">1.20&times; MLX 4-bit (1.75 bpw)</div>
+        <div class="eq-desc">Single-launch Metal kernel beats MLX 4-bit on Qwen3-4B+ shapes (4.3&times; FP16, 2.6&times; less RAM).</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>BitAi · Zero-Multiply Neural LMs &amp; Edge Silicon (103/103 Rust Tests + Python Self-Tests Green)</span>
+    <span>Page 1 of 2</span>
+  </div>
+</section>
+
+<!-- ===================================================================== PAGE 2 -->
+<section class="page">
+  <div>
+    <div class="masthead">
+      <div class="brand">BitAi Research Brief · Hardware Physics, Falsification &amp; Roadmap</div>
+      <div class="meta">Page 2 · Where XRAC Wins (Edge / iPhone Co-Processor vs Nvidia)</div>
+    </div>
+
+    <h2>3. The Energy Physics — Why XRAC Wins on Always-On Edge, Not Datacenter GPUs</h2>
+
+    <!-- VISUAL 3: Energy Bar Chart (Log Scale) + Hardware Positioning Map -->
+    <div class="vis-box">
+      <div class="vis-title">
+        <span>Diagram 3 · Energy Cost per Operation (Log Scale) &amp; Where XRAC Silicon Fits</span>
+        <span style="color:#475569;">Horowitz physics + Fable chip-architect priors</span>
+      </div>
+      <svg viewBox="0 0 740 168" width="100%" height="162" xmlns="http://www.w3.org/2000/svg">
+        <!-- LEFT PANEL: Horowitz Log-Scale Energy -->
+        <text x="8" y="14" font-size="9.5" font-weight="800" fill="#334155">A. Energy per Operation (pJ, log scale)</text>
+
+        <!-- DRAM -->
+        <text x="8" y="37" font-size="8.8" font-weight="700" fill="#991b1b">Off-Chip DRAM (32b)</text>
+        <rect x="135" y="26" width="205" height="15" rx="3" fill="#dc2626"/>
+        <text x="335" y="37" text-anchor="end" font-size="8.8" font-weight="800" fill="#fff">640 pJ (6,400&times;)</text>
+
+        <!-- SRAM -->
+        <text x="8" y="64" font-size="8.8" font-weight="700" fill="#92400e">On-Chip SRAM (32b)</text>
+        <rect x="135" y="53" width="128" height="15" rx="3" fill="#f59e0b"/>
+        <text x="268" y="64" font-size="8.6" font-weight="700" fill="#92400e">5–20 pJ</text>
+
+        <!-- INT32 MUL -->
+        <text x="8" y="91" font-size="8.8" font-weight="700" fill="#c2410c">INT32 Multiply</text>
+        <rect x="135" y="80" width="84" height="15" rx="3" fill="#fb923c"/>
+        <text x="224" y="91" font-size="8.6" font-weight="700" fill="#c2410c">3.1 pJ (31&times;)</text>
+
+        <!-- XRAC ADD/SHIFT -->
+        <text x="8" y="118" font-size="9" font-weight="800" fill="#0f766e">XRAC Add / Shift</text>
+        <rect x="135" y="107" width="26" height="16" rx="3" fill="#0f766e"/>
+        <text x="166" y="118.5" font-size="9" font-weight="800" fill="#0f766e">0.1 pJ (1&times;)</text>
+
+        <!-- Takeaway box inside left panel -->
+        <rect x="8" y="132" width="340" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="15" y="144" font-size="8.3" font-weight="700" fill="#0f172a">Key Law: Removing multipliers only delivers huge system energy wins</text>
+        <text x="15" y="156" font-size="8.3" fill="#475569">when weights (1.6–2b) &amp; O(1) state live in on-chip SRAM—zero DRAM!</text>
+
+        <!-- Divider -->
+        <line x1="364" y1="8" x2="364" y2="162" stroke="#e2e8f0" stroke-width="1.2"/>
+
+        <!-- RIGHT PANEL: 2D Silicon Positioning Map -->
+        <text x="380" y="14" font-size="9.5" font-weight="800" fill="#334155">B. Honest Hardware Positioning (Power vs Model Tier)</text>
+
+        <!-- Axes -->
+        <line x1="408" y1="26" x2="408" y2="142" stroke="#94a3b8" stroke-width="1.2"/>
+        <line x1="408" y1="142" x2="725" y2="142" stroke="#94a3b8" stroke-width="1.2"/>
+        <text x="382" y="88" font-size="8.3" font-weight="700" fill="#64748b" transform="rotate(-90 382 88)" text-anchor="middle">Power Budget (log)</text>
+        <text x="566" y="158" font-size="8.3" font-weight="700" fill="#64748b" text-anchor="middle">Model Size &amp; Memory Tier</text>
+
+        <!-- Y ticks -->
+        <text x="403" y="36" text-anchor="end" font-size="7.8" fill="#64748b">1 kW</text>
+        <text x="403" y="80" text-anchor="end" font-size="7.8" fill="#64748b">5 W</text>
+        <text x="403" y="128" text-anchor="end" font-size="7.8" fill="#0f766e" font-weight="700">100 &mu;W</text>
+
+        <!-- Bubble 1: Nvidia Blackwell -->
+        <rect x="602" y="25" width="122" height="36" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+        <text x="663" y="40" text-anchor="middle" font-size="8.8" font-weight="800" fill="#991b1b">Nvidia Blackwell B200</text>
+        <text x="663" y="52" text-anchor="middle" font-size="7.8" fill="#b91c1c">Batched HBM3e · XRAC NO</text>
+
+        <!-- Bubble 2: iPhone Main NPU -->
+        <rect x="518" y="67" width="142" height="34" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+        <text x="589" y="81" text-anchor="middle" font-size="8.8" font-weight="800" fill="#92400e">iPhone A18/19 Main NPU</text>
+        <text x="589" y="93" text-anchor="middle" font-size="7.8" fill="#b45309">3B LPDDR DRAM · XRAC NO</text>
+
+        <!-- Bubble 3: XRAC Edge Sweet Spot -->
+        <rect x="416" y="105" width="194" height="33" rx="6" fill="#0f766e"/>
+        <text x="513" y="119" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">XRAC / DN4 ALWAYS-ON EDGE SILICON</text>
+        <text x="513" y="131" text-anchor="middle" font-size="7.6" fill="#ccfbf1">Est. Sky130: 4.45&times; head &middot; 2.35–3.06&times; XRAC-I8</text>
+      </svg>
+      <div class="vis-cap">
+        <strong>Hardware positioning:</strong> Strict 0-multiply targets <strong>SRAM-resident edge ASICs (&le;100M params), multiplier-less MCUs, and 0-DSP sensors</strong>—not DRAM-bound CPU/GPU LLMs (real <code>bitnet.cpp</code> 2B4T <code>ffn_down</code> skip lost at 4T: 0.93–0.97&times;, and tied FP16 <code>lm_head</code> is 55.3% of bytes). All Sky130/iCE40 power figures are simulated/modeled; no silicon has been taped out or board-measured yet.
+      </div>
+    </div>
+
+    <h2>4. Scientific Discipline — Falsification &amp; Retractions Across Rounds 1–7 &amp; M1–M8B</h2>
+
+    <!-- VISUAL 4: 7-Round Scientific Funnel -->
+    <div class="vis-box">
+      <div class="vis-title">
+        <span>Diagram 4 · The BitAi Experimental Funnel (Code-Audited by Astra; Strategic Reviews by Fable, Grok &amp; Opus)</span>
+        <span style="color:#0f766e;">Pre-registered gates · Falsified claims retracted</span>
+      </div>
+      <svg viewBox="0 0 740 116" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="af" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+          </marker>
+        </defs>
+
+        <!-- Stage 1 -->
+        <rect x="4" y="10" width="144" height="96" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+        <text x="76" y="27" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0f172a">~25 HYPOTHESES</text>
+        <text x="76" y="42" text-anchor="middle" font-size="8.2" fill="#475569">Rounds 1–7 &amp; M1–M8B</text>
+        <text x="76" y="54" text-anchor="middle" font-size="8.2" fill="#475569">Sky130, iCE40, RV32IC,</text>
+        <text x="76" y="66" text-anchor="middle" font-size="8.2" fill="#475569">WASM &amp; FineWeb-Edu</text>
+        <rect x="14" y="77" width="124" height="19" rx="4" fill="#e2e8f0"/>
+        <text x="76" y="89.5" text-anchor="middle" font-size="8.1" font-weight="700" fill="#334155">Pre-registered gates</text>
+
+        <line x1="148" y1="58" x2="166" y2="58" stroke="#475569" stroke-width="1.5" marker-end="url(#af)"/>
+
+        <!-- Stage 2: Killed / Retracted -->
+        <rect x="168" y="10" width="222" height="96" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+        <text x="279" y="26" text-anchor="middle" font-size="9.3" font-weight="800" fill="#991b1b">KILLED &amp; RETRACTED</text>
+        <text x="177" y="41" font-size="8.0" fill="#7f1d1d">&times; CPU ReLU&sup2; skipping (0.93&times; @4T on 2B4T)</text>
+        <text x="177" y="53" font-size="8.0" fill="#7f1d1d">&times; Pure DN4 LM scaling (+35% vs FPGDN @33M)</text>
+        <text x="177" y="65" font-size="8.0" fill="#7f1d1d">&times; Demo B GRU acc gap (12K GRU hit 98–100%)</text>
+        <text x="177" y="77" font-size="8.0" fill="#7f1d1d">&times; Apple ANE / AirPods host-CPU demos</text>
+        <text x="177" y="89" font-size="8.0" fill="#7f1d1d">&times; iCE40 LUT/FAR win (1-MAC INT8 smaller)</text>
+        <text x="177" y="100" font-size="7.7" fill="#b91c1c" font-style="italic">(+ 18 R1–R7 ideas killed by hard gates)</text>
+
+        <line x1="390" y1="58" x2="408" y2="58" stroke="#0f766e" stroke-width="1.6" marker-end="url(#af)"/>
+
+        <!-- Stage 3: Core Track -->
+        <rect x="410" y="10" width="154" height="96" rx="6" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.5"/>
+        <text x="487" y="26" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0f766e">TRACK 1 CORE</text>
+        <rect x="418" y="33" width="138" height="33" rx="4" fill="#0f766e"/>
+        <text x="487" y="47" text-anchor="middle" font-size="8.8" font-weight="800" fill="#fff">0-Mul DN4 + XRAC-I8</text>
+        <text x="487" y="59" text-anchor="middle" font-size="7.4" fill="#ccfbf1">3.22&times; rows &middot; int16 &middot; 0 $mul</text>
+        <rect x="418" y="73" width="138" height="25" rx="4" fill="#ffffff" stroke="#5eead4"/>
+        <text x="487" y="88" text-anchor="middle" font-size="7.9" font-weight="700" fill="#0f766e">Bit-Exact Cross-Stack Hashes</text>
+
+        <line x1="564" y1="58" x2="582" y2="58" stroke="#15803d" stroke-width="1.6" marker-end="url(#af)"/>
+
+        <!-- Stage 4: Verified Artifacts -->
+        <rect x="584" y="10" width="152" height="96" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+        <text x="660" y="26" text-anchor="middle" font-size="9.1" font-weight="800" fill="#15803d">M5–M8B ARTIFACTS</text>
+        <text x="592" y="43" font-size="8.0" font-weight="700" fill="#166534">M6 · DN4 RTL + RV32</text>
+        <text x="592" y="54" font-size="7.6" fill="#15803d">4.45&times; head E est., 3.22&times; rows</text>
+        <text x="592" y="68" font-size="8.0" font-weight="700" fill="#166534">M7 · iCE40UP5K (0 DSP)</text>
+        <text x="592" y="79" font-size="7.6" fill="#15803d">95.24% int eval; 14.6 MHz fit</text>
+        <text x="592" y="93" font-size="8.0" font-weight="700" fill="#166534">M8B · Recall + int16</text>
+        <text x="592" y="103" font-size="7.6" fill="#15803d">99.99% sim P=64; 95.49% i16</text>
+      </svg>
+    </div>
+
+    <h2>5. Verified Simulation, FPGA, Recall &amp; LM Results (M5A–M8B)</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Track 1: 0-Mul Silicon &amp; Edge <span class="badge b-win">7 / 10</span></h3>
+        <ul>
+          <li><strong>M6 <code>dn_head_tile</code> (Sky130HD, head-step):</strong> <strong>0 vs 64 <code>$mul</code></strong>, <strong>0 / 10,752</strong> RTL mismatches, <strong>2.4&times;</strong> area, <strong>3.22&times;</strong> fewer row transactions, <strong>7.66&times;</strong> est. logic E, <strong>4.45&times;</strong> est. head-step E (paired trace; M10 hardens control + lazy decay).</li>
+          <li><strong>M7 <code>iCE40UP5K</code> KWS (<code>0/8</code> DSP):</strong> Routed <code>kws_top_up5k</code> (<code>5,079/5,280</code> LCs, <code>14.6 MHz</code> est., <code>kw_valid</code> / 64 frames), <strong>95.24%</strong> int eval (94.79% PDM), 5-target hash <code>f911ab07d533187b</code> (<code>kws_system</code>). <em>Caveat: 1-MAC INT8 fewer LCs; DS-CNN-144 wins FAR.</em></li>
+          <li><strong>M8B Recall &amp; <code>int16</code> State:</strong> <code>d_k=128 + conv4</code> (5.33&times; wider state, 1 seed) scores <strong>99.99% (P=64) / 95.69% (P=128 OOD)</strong> sim; 128-seq subset <strong>95.48% int32 / 95.49% int16</strong> (half mantissa B + 1 B/head).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Track 2: Scaled LLM Reality Check <span class="badge b-run">3 / 10</span></h3>
+        <ul>
+          <li><strong>M8A FineWeb-Edu (32.77M pos-disjoint tok, 4.2M, 1 seed):</strong> <code>FPTF</code> <strong>45.82</strong>, <code>FPGDN</code> <strong>45.87</strong>, <code>BitNet</code> <strong>52.72</strong>, <code>DN4</code> <strong>62.08</strong> PPL (+17.8% vs BitNet, +35.3% vs FPGDN &rarr; <strong>KILL</strong> pure-DN4 GPU scaling).</li>
+          <li><strong>Position Buckets (<code>T=256&rarr;2048</code>, 16 docs):</strong> <code>DN4</code> <strong>&minus;1.2%</strong> &amp; <code>FPGDN</code> <strong>&minus;1.8%</strong> vs RoPE <strong>+275%</strong> &amp; BitNet <strong>+149%</strong>; pure-int <code>|&Delta;BPB| &le; 0.00073</code> (paired suffix-history check in M9).</li>
+          <li><strong>M9 Running (2026-12-02):</strong> Comparing 4 FineWeb-Edu recipes (incl. <code>BitNet-1.58</code> + float GDN and 0-mul body + int8/float head) + zero-clip pre-write <code>int16</code> state.</li>
+        </ul>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Post-Placement Gate-Level Sky130HD Estimates (130 nm, 1.8 V, OpenSTA VCD + Modeled SRAM)</th>
+          <th class="num"><code>$mul</code></th>
+          <th class="num">Yosys Area (&mu;m&sup2;)</th>
+          <th class="num">Placed f<sub>max</sub></th>
+          <th class="num">Est. Logic E</th>
+          <th class="num">Est. Memory-Inclusive E*</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdfa;">
+          <td><strong><code>dn_head_tile</code> (M6 0-mul Shift-DeltaNet, head-step)</strong></td>
+          <td class="num" style="font-weight:800;color:#0f766e;">0</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">640,343 (1.0&times;)</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">44.6 MHz</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">28.2 nJ / step</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">101.8 nJ / step (1.0&times;)</td>
+        </tr>
+        <tr>
+          <td><strong><code>gdn_head_tile</code> (M6 Fixed-Point GDN, paired trace)</strong></td>
+          <td class="num">64</td>
+          <td class="num">1,521,745 (2.38&times;)</td>
+          <td class="num">40.2 MHz</td>
+          <td class="num">216.3 nJ (7.66&times;)</td>
+          <td class="num">453.0 nJ / step (4.45&times;)</td>
+        </tr>
+        <tr style="background:#f0fdfa;">
+          <td><strong><code>xrac_tile_i8</code> (M5A 8-bit pow2 XRAC, <code>L=16</code>, full tok)</strong></td>
+          <td class="num" style="font-weight:800;color:#0f766e;">0</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">543,549 (1.0&times;)</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">69.5 MHz</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">21.0 / 6.4 &mu;J/tok</td>
+          <td class="num" style="font-weight:800;color:#0f766e;">31.9 / 17.4 &mu;J (1.0&times;)</td>
+        </tr>
+        <tr>
+          <td><strong><code>m1_tile</code> / <code>int8_tile</code> (M2 Controls, <code>L=16</code>, full tok)</strong></td>
+          <td class="num">85 / 101</td>
+          <td class="num">1.99M / 2.03M (3.7&times;)</td>
+          <td class="num">33.0 / 31.9 MHz</td>
+          <td class="num">32.2 / 37.7 &mu;J/tok</td>
+          <td class="num">1.40–1.44&times; / 2.35–3.06&times;</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:9.3px; color:#64748b; margin-bottom:0;">
+      *Post-placement ideal clock (no CTS, routing, or extracted SPEF) + Horowitz-scaled modeled SRAM; GDN VCD covers 112.8 steps (heads 0–2); <code>3.06&times;</code> includes projected clock gating. No physical silicon measured yet.
+    </p>
+  </div>
+
+  <div class="footer">
+    <span>BitAi · Open-Source Research</span>
+    <span>Page 2 of 2</span>
+  </div>
+</section>
+
+</body>
+</html>

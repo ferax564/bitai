@@ -1,0 +1,17 @@
+# Copyright 2026 BitAi Contributors
+# SPDX-License-Identifier: Apache-2.0
+# M10b-route-v2: formal RTL equivalence (NMUL_PER_LANE=5) between the RTL the routed gdn40 netlist was synthesized from
+# (@OLD@) and the final RTL (@NEW@, whose v2c changes are NMUL=1-only). Fails (equiv_status -assert) on any difference.
+read_slang -DSYNTHESIS @OLD@ --top gdn_head_tile_v2 -G NMUL_PER_LANE=5
+proc; flatten; memory -nomap; memory_map; opt -fast; rename gdn_head_tile_v2 gold; design -stash gold
+read_slang -DSYNTHESIS @NEW@ --top gdn_head_tile_v2 -G NMUL_PER_LANE=5
+proc; flatten; memory -nomap; memory_map; opt -fast; rename gdn_head_tile_v2 gate; design -stash gate
+design -copy-from gold -as gold gold
+design -copy-from gate -as gate gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+async2sync
+equiv_struct
+equiv_simple -seq 2
+equiv_induct -seq 1
+equiv_status -assert

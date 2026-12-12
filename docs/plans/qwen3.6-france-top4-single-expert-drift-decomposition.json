@@ -1,0 +1,499 @@
+{
+  "all_within_8gb": true,
+  "baseline_artifact": "docs/plans/qwen3.6-drift-baseline-raw-france-generate8.json",
+  "bundle": {
+    "artifact": "docs/plans/qwen3.6-drift-feedback-ablate-raw-france-top4-generate8.json",
+    "first_token_diff_step": 8,
+    "label": "bundle:6:100,12:3,22:181,21:0",
+    "max_abs_baseline_token_score_delta": 0.31247901916503906,
+    "max_hidden_rel_l2": 0.07364585759510933,
+    "max_rss_bytes": 3809460224,
+    "max_rss_within_limit": true,
+    "max_top256_js": 0.0035829040816034866,
+    "min_top20_overlap": 0.95,
+    "rows": [
+      {
+        "ablated_text": " Paris",
+        "baseline_text": " Paris",
+        "baseline_token_score_delta": 0.0,
+        "hidden_rel_l2": 0.0,
+        "same_token": true,
+        "step": 1,
+        "top20_overlap": 1.0,
+        "top256_js": 0.0
+      },
+      {
+        "ablated_text": ",",
+        "baseline_text": ",",
+        "baseline_token_score_delta": 0.019666671752929688,
+        "hidden_rel_l2": 0.015351923557466668,
+        "same_token": true,
+        "step": 2,
+        "top20_overlap": 1.0,
+        "top256_js": 1.6339967308121522e-05
+      },
+      {
+        "ablated_text": " a",
+        "baseline_text": " a",
+        "baseline_token_score_delta": 0.16160964965820312,
+        "hidden_rel_l2": 0.04316803921370678,
+        "same_token": true,
+        "step": 3,
+        "top20_overlap": 1.0,
+        "top256_js": 0.0010215944179615135
+      },
+      {
+        "ablated_text": " city",
+        "baseline_text": " city",
+        "baseline_token_score_delta": 0.10161590576171875,
+        "hidden_rel_l2": 0.04652856545652318,
+        "same_token": true,
+        "step": 4,
+        "top20_overlap": 0.95,
+        "top256_js": 0.0008818051024797606
+      },
+      {
+        "ablated_text": " renowned",
+        "baseline_text": " renowned",
+        "baseline_token_score_delta": 0.07038497924804688,
+        "hidden_rel_l2": 0.04264627816957333,
+        "same_token": true,
+        "step": 5,
+        "top20_overlap": 0.95,
+        "top256_js": 0.0006506692693535854
+      },
+      {
+        "ablated_text": " for",
+        "baseline_text": " for",
+        "baseline_token_score_delta": 0.04012298583984375,
+        "hidden_rel_l2": 0.052820908471627556,
+        "same_token": true,
+        "step": 6,
+        "top20_overlap": 1.0,
+        "top256_js": 0.00017262925759898667
+      },
+      {
+        "ablated_text": " its",
+        "baseline_text": " its",
+        "baseline_token_score_delta": -0.026580810546875,
+        "hidden_rel_l2": 0.07364585759510933,
+        "same_token": true,
+        "step": 7,
+        "top20_overlap": 1.0,
+        "top256_js": 0.00021307723267618094
+      },
+      {
+        "ablated_text": " rich",
+        "baseline_text": " iconic",
+        "baseline_token_score_delta": -0.31247901916503906,
+        "hidden_rel_l2": 0.06316650649008904,
+        "same_token": false,
+        "step": 8,
+        "top20_overlap": 1.0,
+        "top256_js": 0.0035829040816034866
+      }
+    ],
+    "same_all_tokens": false,
+    "skipped_feedback_count": 28,
+    "skipped_feedback_mass": 5.081855900585651,
+    "step8_baseline_token_score_delta": -0.31247901916503906,
+    "text": "The capital of France is Paris, a city renowned for its rich"
+  },
+  "interpretation": "Expert 22:181 is the smallest tested causal member of the France top-4 feedback circuit: dropping it alone changes token 8 from iconic to rich and lowers the baseline token score by about 0.322. The other three individual drops preserve greedy tokens but still create non-trivial hidden/logit drift. The full bundle is therefore mostly explained by 22:181 for this prompt, with the other experts shaping hidden state rather than the final greedy choice.",
+  "kind": "qwen_france_top4_single_expert_drift_decomposition",
+  "single_experts": [
+    {
+      "artifact": "docs/plans/qwen3.6-drift-feedback-ablate-raw-france-l6-e100-generate8.json",
+      "first_token_diff_step": null,
+      "label": "6:100",
+      "max_abs_baseline_token_score_delta": 0.13838768005371094,
+      "max_hidden_rel_l2": 0.04297914917385033,
+      "max_rss_bytes": 3793633280,
+      "max_rss_within_limit": true,
+      "max_top256_js": 0.0005731679366494241,
+      "min_top20_overlap": 0.95,
+      "rows": [
+        {
+          "ablated_text": " Paris",
+          "baseline_text": " Paris",
+          "baseline_token_score_delta": 0.0,
+          "hidden_rel_l2": 0.0,
+          "same_token": true,
+          "step": 1,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0
+        },
+        {
+          "ablated_text": ",",
+          "baseline_text": ",",
+          "baseline_token_score_delta": 0.0,
+          "hidden_rel_l2": 0.0,
+          "same_token": true,
+          "step": 2,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0
+        },
+        {
+          "ablated_text": " a",
+          "baseline_text": " a",
+          "baseline_token_score_delta": 0.13838768005371094,
+          "hidden_rel_l2": 0.0313773171848559,
+          "same_token": true,
+          "step": 3,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0005382185650631343
+        },
+        {
+          "ablated_text": " city",
+          "baseline_text": " city",
+          "baseline_token_score_delta": 0.10465240478515625,
+          "hidden_rel_l2": 0.04297914917385033,
+          "same_token": true,
+          "step": 4,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0004720656764307367
+        },
+        {
+          "ablated_text": " renowned",
+          "baseline_text": " renowned",
+          "baseline_token_score_delta": 0.12202072143554688,
+          "hidden_rel_l2": 0.031631130656602564,
+          "same_token": true,
+          "step": 5,
+          "top20_overlap": 0.95,
+          "top256_js": 0.0005731679366494241
+        },
+        {
+          "ablated_text": " for",
+          "baseline_text": " for",
+          "baseline_token_score_delta": 0.0076446533203125,
+          "hidden_rel_l2": 0.02059606589775972,
+          "same_token": true,
+          "step": 6,
+          "top20_overlap": 1.0,
+          "top256_js": 0.00024227539334857192
+        },
+        {
+          "ablated_text": " its",
+          "baseline_text": " its",
+          "baseline_token_score_delta": 0.019102096557617188,
+          "hidden_rel_l2": 0.02905741752061821,
+          "same_token": true,
+          "step": 7,
+          "top20_overlap": 1.0,
+          "top256_js": 7.35776252417375e-05
+        },
+        {
+          "ablated_text": " iconic",
+          "baseline_text": " iconic",
+          "baseline_token_score_delta": 0.07527732849121094,
+          "hidden_rel_l2": 0.01679158218563154,
+          "same_token": true,
+          "step": 8,
+          "top20_overlap": 1.0,
+          "top256_js": 0.00022932865736271659
+        }
+      ],
+      "same_all_tokens": true,
+      "skipped_feedback_count": 7,
+      "skipped_feedback_mass": 1.1822873875498772,
+      "step8_baseline_token_score_delta": 0.07527732849121094,
+      "text": "The capital of France is Paris, a city renowned for its iconic"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-drift-feedback-ablate-raw-france-l12-e3-generate8.json",
+      "first_token_diff_step": null,
+      "label": "12:3",
+      "max_abs_baseline_token_score_delta": 0.08466911315917969,
+      "max_hidden_rel_l2": 0.06409049807409427,
+      "max_rss_bytes": 3785506816,
+      "max_rss_within_limit": true,
+      "max_top256_js": 0.0009635853244260306,
+      "min_top20_overlap": 0.95,
+      "rows": [
+        {
+          "ablated_text": " Paris",
+          "baseline_text": " Paris",
+          "baseline_token_score_delta": 0.0,
+          "hidden_rel_l2": 0.0,
+          "same_token": true,
+          "step": 1,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0
+        },
+        {
+          "ablated_text": ",",
+          "baseline_text": ",",
+          "baseline_token_score_delta": 0.0,
+          "hidden_rel_l2": 0.0,
+          "same_token": true,
+          "step": 2,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0
+        },
+        {
+          "ablated_text": " a",
+          "baseline_text": " a",
+          "baseline_token_score_delta": 0.05260467529296875,
+          "hidden_rel_l2": 0.03148324933436349,
+          "same_token": true,
+          "step": 3,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0007032981974630011
+        },
+        {
+          "ablated_text": " city",
+          "baseline_text": " city",
+          "baseline_token_score_delta": 0.08466911315917969,
+          "hidden_rel_l2": 0.06409049807409427,
+          "same_token": true,
+          "step": 4,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0009635853244260306
+        },
+        {
+          "ablated_text": " renowned",
+          "baseline_text": " renowned",
+          "baseline_token_score_delta": 0.008901596069335938,
+          "hidden_rel_l2": 0.02928821356139518,
+          "same_token": true,
+          "step": 5,
+          "top20_overlap": 0.95,
+          "top256_js": 0.0005257424553842114
+        },
+        {
+          "ablated_text": " for",
+          "baseline_text": " for",
+          "baseline_token_score_delta": -0.009838104248046875,
+          "hidden_rel_l2": 0.03143614360506881,
+          "same_token": true,
+          "step": 6,
+          "top20_overlap": 1.0,
+          "top256_js": 5.886307336262095e-06
+        },
+        {
+          "ablated_text": " its",
+          "baseline_text": " its",
+          "baseline_token_score_delta": -0.0052471160888671875,
+          "hidden_rel_l2": 0.03341666435583811,
+          "same_token": true,
+          "step": 7,
+          "top20_overlap": 1.0,
+          "top256_js": 4.179690001427051e-05
+        },
+        {
+          "ablated_text": " iconic",
+          "baseline_text": " iconic",
+          "baseline_token_score_delta": 0.012218475341796875,
+          "hidden_rel_l2": 0.02866787034847377,
+          "same_token": true,
+          "step": 8,
+          "top20_overlap": 1.0,
+          "top256_js": 0.00039623685035953995
+        }
+      ],
+      "same_all_tokens": true,
+      "skipped_feedback_count": 7,
+      "skipped_feedback_mass": 1.349598467350006,
+      "step8_baseline_token_score_delta": 0.012218475341796875,
+      "text": "The capital of France is Paris, a city renowned for its iconic"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-drift-feedback-ablate-raw-france-l22-e181-generate8.json",
+      "first_token_diff_step": 8,
+      "label": "22:181",
+      "max_abs_baseline_token_score_delta": 0.3223247528076172,
+      "max_hidden_rel_l2": 0.05859999111604349,
+      "max_rss_bytes": 3791552512,
+      "max_rss_within_limit": true,
+      "max_top256_js": 0.0022487057799364003,
+      "min_top20_overlap": 0.95,
+      "rows": [
+        {
+          "ablated_text": " Paris",
+          "baseline_text": " Paris",
+          "baseline_token_score_delta": 0.0,
+          "hidden_rel_l2": 0.0,
+          "same_token": true,
+          "step": 1,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0
+        },
+        {
+          "ablated_text": ",",
+          "baseline_text": ",",
+          "baseline_token_score_delta": 0.0058002471923828125,
+          "hidden_rel_l2": 0.020677212201179,
+          "same_token": true,
+          "step": 2,
+          "top20_overlap": 1.0,
+          "top256_js": 2.1797117955957432e-05
+        },
+        {
+          "ablated_text": " a",
+          "baseline_text": " a",
+          "baseline_token_score_delta": 0.049274444580078125,
+          "hidden_rel_l2": 0.01898290526142325,
+          "same_token": true,
+          "step": 3,
+          "top20_overlap": 1.0,
+          "top256_js": 0.00016048098389692477
+        },
+        {
+          "ablated_text": " city",
+          "baseline_text": " city",
+          "baseline_token_score_delta": 0.04885673522949219,
+          "hidden_rel_l2": 0.027148867509670153,
+          "same_token": true,
+          "step": 4,
+          "top20_overlap": 1.0,
+          "top256_js": 0.00015651410844180787
+        },
+        {
+          "ablated_text": " renowned",
+          "baseline_text": " renowned",
+          "baseline_token_score_delta": 0.028614044189453125,
+          "hidden_rel_l2": 0.050305230039900804,
+          "same_token": true,
+          "step": 5,
+          "top20_overlap": 1.0,
+          "top256_js": 0.00044670776457488216
+        },
+        {
+          "ablated_text": " for",
+          "baseline_text": " for",
+          "baseline_token_score_delta": -0.006671905517578125,
+          "hidden_rel_l2": 0.033752752933270284,
+          "same_token": true,
+          "step": 6,
+          "top20_overlap": 0.95,
+          "top256_js": 1.7794377065409884e-05
+        },
+        {
+          "ablated_text": " its",
+          "baseline_text": " its",
+          "baseline_token_score_delta": -0.0518646240234375,
+          "hidden_rel_l2": 0.05859999111604349,
+          "same_token": true,
+          "step": 7,
+          "top20_overlap": 1.0,
+          "top256_js": 0.00011120567118642468
+        },
+        {
+          "ablated_text": " rich",
+          "baseline_text": " iconic",
+          "baseline_token_score_delta": -0.3223247528076172,
+          "hidden_rel_l2": 0.03787021941136917,
+          "same_token": false,
+          "step": 8,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0022487057799364003
+        }
+      ],
+      "same_all_tokens": false,
+      "skipped_feedback_count": 8,
+      "skipped_feedback_mass": 1.3180757761001587,
+      "step8_baseline_token_score_delta": -0.3223247528076172,
+      "text": "The capital of France is Paris, a city renowned for its rich"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-drift-feedback-ablate-raw-france-l21-e0-generate8.json",
+      "first_token_diff_step": null,
+      "label": "21:0",
+      "max_abs_baseline_token_score_delta": 0.11403083801269531,
+      "max_hidden_rel_l2": 0.055802032954401344,
+      "max_rss_bytes": 3784982528,
+      "max_rss_within_limit": true,
+      "max_top256_js": 0.0019016525639478034,
+      "min_top20_overlap": 0.95,
+      "rows": [
+        {
+          "ablated_text": " Paris",
+          "baseline_text": " Paris",
+          "baseline_token_score_delta": 0.0,
+          "hidden_rel_l2": 0.0,
+          "same_token": true,
+          "step": 1,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0
+        },
+        {
+          "ablated_text": ",",
+          "baseline_text": ",",
+          "baseline_token_score_delta": 0.00048065185546875,
+          "hidden_rel_l2": 0.006492204321187114,
+          "same_token": true,
+          "step": 2,
+          "top20_overlap": 1.0,
+          "top256_js": 6.282655175052365e-07
+        },
+        {
+          "ablated_text": " a",
+          "baseline_text": " a",
+          "baseline_token_score_delta": 0.027162551879882812,
+          "hidden_rel_l2": 0.014871843930269022,
+          "same_token": true,
+          "step": 3,
+          "top20_overlap": 1.0,
+          "top256_js": 7.031749132499711e-05
+        },
+        {
+          "ablated_text": " city",
+          "baseline_text": " city",
+          "baseline_token_score_delta": -0.0665740966796875,
+          "hidden_rel_l2": 0.055802032954401344,
+          "same_token": true,
+          "step": 4,
+          "top20_overlap": 0.95,
+          "top256_js": 0.0004965491615644749
+        },
+        {
+          "ablated_text": " renowned",
+          "baseline_text": " renowned",
+          "baseline_token_score_delta": -0.09711837768554688,
+          "hidden_rel_l2": 0.0496300945586087,
+          "same_token": true,
+          "step": 5,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0009070792573659274
+        },
+        {
+          "ablated_text": " for",
+          "baseline_text": " for",
+          "baseline_token_score_delta": 0.030733108520507812,
+          "hidden_rel_l2": 0.031532578270545675,
+          "same_token": true,
+          "step": 6,
+          "top20_overlap": 0.95,
+          "top256_js": 0.00011856627680511277
+        },
+        {
+          "ablated_text": " its",
+          "baseline_text": " its",
+          "baseline_token_score_delta": 0.016962051391601562,
+          "hidden_rel_l2": 0.04113748187165301,
+          "same_token": true,
+          "step": 7,
+          "top20_overlap": 1.0,
+          "top256_js": 4.566532773550112e-05
+        },
+        {
+          "ablated_text": " iconic",
+          "baseline_text": " iconic",
+          "baseline_token_score_delta": 0.11403083801269531,
+          "hidden_rel_l2": 0.04503704738140514,
+          "same_token": true,
+          "step": 8,
+          "top20_overlap": 1.0,
+          "top256_js": 0.0019016525639478034
+        }
+      ],
+      "same_all_tokens": true,
+      "skipped_feedback_count": 8,
+      "skipped_feedback_mass": 1.3896625936031342,
+      "step8_baseline_token_score_delta": 0.11403083801269531,
+      "text": "The capital of France is Paris, a city renowned for its iconic"
+    }
+  ],
+  "warning": "Per-expert generated-feedback ablation drift under exact local-source sparse path; interpretation evidence only, not pruning approval."
+}

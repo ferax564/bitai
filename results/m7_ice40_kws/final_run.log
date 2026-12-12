@@ -1,0 +1,133 @@
+{"clips": ["_silence_/1024.wav", "_silence_/3774.wav", "_unknown_/follow_b7e9f841_nohash_0.wav.wav", "_unknown_/visual_8769c34c_nohash_2.wav.wav", "yes/9a356ab9_nohash_0.wav", "no/2c6d3924_nohash_0.wav", "no/c7dc7278_nohash_1.wav", "up/83957201_nohash_0.wav", "up/fb7eb481_nohash_2.wav", "down/aa80f517_nohash_0.wav", "left/563aa4e6_nohash_1.wav", "left/e0c782d5_nohash_1.wav", "right/964e8cfd_nohash_0.wav", "on/4c6167ca_nohash_4.wav", "on/d103dd6e_nohash_0.wav", "off/8fe67225_nohash_0.wav", "stop/2fa39636_nohash_0.wav", "stop/c7124b73_nohash_0.wav", "go/692a88e6_nohash_2.wav", "go/ffa76c4a_nohash_0.wav"], "labels": [0, 0, 1, 1, 2, 3, 3, 4, 4, 5, 6, 6, 7, 8, 8, 9, 10, 10, 11, 11], "pdm_bits_per_clip": 1064960, "python_hash": "f911ab07d533187b", "c_twin_pcm_eq": true, "c_twin_feat_eq": true, "img_words": 36248, "prog_len": 32}
+== x86_64
+FINAL_HASH f911ab07d533187b
+== rv32ic bare metal
+readelf arch:  Tag_RISCV_arch: "rv32i2p1_c2p0"
+undefined symbols: 0
+instructions: 1325
+mul/div/rem/float: 0
+helper-call sites: 0
+mnemonic histogram: addi:162 lw:155 sw:139 li:125 add:125 mv:77 lui:68 bne:47 slli:46 beqz:34 sub:30 j:30 andi:30 sll:27 lbu:27 sb:14 blez:14 jal:13 srai:12 sra:12 bnez:12 blt:12 srli:11 lb:11 beq:10 
+.text                  3952   2147483648
+.rodata             2743436   2147487600
+.data                    12   2150231036
+.bss                 148104   2150231048
+.stack               262144   2150379152
+qemu wall s: 4
+FINAL_HASH f911ab07d533187b
+== wasm32
+wasm bytes: 2751021
+instructions: 3637
+mul/div/rem: 0
+float ops: 0
+Section not found: Import
+imports: 0
+FINAL_HASH f911ab07d533187b
+wasm_ms 439
+== Verilator kws_system (PDM_DIV=12: 12 MHz clock / 1 MHz PDM)
+core_cycles_per_frame mean 96012.3 max 96019 | frontend_cycles_per_frame mean 42802.0 max 42802 | frames 1280
+sim_cycles 258389500 pdm_div 12 errors 0
+FINAL_HASH f911ab07d533187b
+verilator wall s: 37
+== hash audit
+{"hashes": {"python_int_ref": "f911ab07d533187b", "x86_64": "f911ab07d533187b", "rv32ic_qemu": "f911ab07d533187b", "wasm32_node": "f911ab07d533187b", "verilator_rtl": "f911ab07d533187b"}, "all_equal": true, "mismatching_targets": [], "preds": [0, 0, 3, 1, 2, 3, 11, 4, 4, 11, 6, 6, 7, 8, 8, 9, 10, 10, 11, 11], "labels": [0, 0, 1, 1, 2, 3, 3, 4, 4, 5, 6, 6, 7, 8, 8, 9, 10, 10, 11, 11], "pred_correct": 17, "clip0_fe_words_py_rtl": [3072, 3072], "clip0_fe_first_mismatch": null, "clip0_core_words_py_rtl": [17920, 17920], "clip0_core_first_mismatch": null}
+== yosys (synth_ice40, no -dsp)
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 17 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+Warning: Replacing memory \acc with list of registers. See ../rtl/xrac_kws_core.sv:206
+pre-techmap $mul cells: 0
+      566   SB_DFFE
+      441   SB_DFFER
+        7   SB_DFFES
+      172   SB_DFFESR
+       11   SB_DFFESS
+       21   SB_DFFR
+        1   SB_DFFS
+        4   SB_DFFSR
+        1   SB_DFFSS
+     4015   SB_LUT4
+       27   SB_RAM40_4K
+        4   SB_SPRAM256KA
+== nextpnr-ice40 --up5k --package sg48
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    5079/   5280    96%
+Info: 	        ICESTORM_RAM:      27/     30    90%
+Info: 	               SB_IO:      12/     39    30%
+Info: 	               SB_GB:       8/      8   100%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       1/      1   100%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: Max frequency for clock 'clk': 14.68 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock 'clk': 15.20 MHz (PASS at 12.00 MHz)
+== icetime / icepack
+Warning: timing analysis not supported for cell type HFOSC
+// Timing estimate: 68.51 ns (14.60 MHz)
+// Checking 83.33 ns (12.00 MHz) clock constraint: PASSED.
+== XRAC core alone (apples-to-apples with the INT8 control core)
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 17 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+Warning: Replacing memory \acc with list of registers. See ../rtl/xrac_kws_core.sv:206
+Warning: Replacing memory \dout with list of registers. See ../rtl/kws_mem.sv:48
+== xrac core only
+Info: 	         ICESTORM_LC:    2753/   5280    52%
+Info: 	        ICESTORM_RAM:       9/     30    30%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: Max frequency for clock 'clk': 14.94 MHz (PASS at 12.00 MHz)
+-rw-r--r-- 1 user user 104090 Dec  2 00:04 kws_top_up5k.bin
+93e2197b80fec82d20f17fed6d5f5e682b72926d4570e4ee425786ad7c587f43  kws_top_up5k.bin
+c6f4da5b5d745d80889981eea1c4650b01ff7b24442098e6dff1dc255e9a8f4a  kws_flash.bin
+== int8 control: soft (MULT=0 )
+     2058   SB_LUT4
+      479   SB_CARRY
+     2058   SB_LUT4
+Info: 	         ICESTORM_LC:    2501/   5280    47%
+Info: 	        ICESTORM_RAM:       2/     30     6%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: Max frequency for clock 'clk': 23.72 MHz (PASS at 12.00 MHz)
+// Timing estimate: 42.55 ns (23.50 MHz)
+== int8 control: mac16 (MULT=0 -dsp)
+      455   SB_CARRY
+     1290   SB_LUT4
+        1   SB_MAC16
+Info: 	         ICESTORM_LC:    1768/   5280    33%
+Info: 	        ICESTORM_RAM:       2/     30     6%
+Info: 	        ICESTORM_DSP:       1/      8    12%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: Max frequency for clock 'clk': 23.09 MHz (PASS at 12.00 MHz)
+// Timing estimate: 44.97 ns (22.24 MHz)
+== int8 control: serial (MULT=1 )
+     1620   SB_LUT4
+      575   SB_CARRY
+     1620   SB_LUT4
+Info: 	         ICESTORM_LC:    2070/   5280    39%
+Info: 	        ICESTORM_RAM:       2/     30     6%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: Max frequency for clock 'clk': 24.07 MHz (PASS at 12.00 MHz)
+// Timing estimate: 42.12 ns (23.74 MHz)
+== int8 functional + cycle checks (Verilator vs exact Python reference)
+MULT=0 (parallel) {"net": "small", "bit_exact": true, "n_out": 12, "cycles": 29350, "macs": 17952, "cycles_per_mac": 1.635, "weight_bytes": 1600}
+MULT=0 (parallel) {"net": "dscnn64", "bit_exact": true, "n_out": 12, "cycles": 3747322, "macs": 2664768, "cycles_per_mac": 1.406, "weight_bytes": 30016}
+MULT=1 (bit-serial) {"net": "small", "bit_exact": true, "n_out": 12, "cycles": 170652, "macs": 17952, "cycles_per_mac": 9.506, "weight_bytes": 1600}
+MULT=1 (bit-serial) {"net": "dscnn64", "bit_exact": true, "n_out": 12, "cycles": 23152998, "macs": 2664768, "cycles_per_mac": 8.689, "weight_bytes": 30016}
+test int 0.9523517382413088 float 0.9517382413087935 agree 0.9983640081799591
+FAR int {'TAR@0.1FA/hr': 0.16887579774177713, 'TAR@0.5FA/hr': 0.17722140402552775, 'TAR@1.0FA/hr': 0.22876779577810505}
+PDM e2e 0.9478527607361963
+{"ckpt": "results/m7_ice40_kws/xrac_fft/model.pt", "feat_c_eq_python_200": true, "test_int": {"acc": 0.9523517382413088, "macro_f1": 0.9527481347198851, "n": 4890, "per_class_acc": [1.0, 0.928921568627451, 0.9761336515513126, 0.9654320987654321, 0.9317647058823529, 0.9261083743842364, 0.9733009708737864, 0.9444444444444444, 0.9191919191919192, 0.9427860696517413, 0.9829683698296837, 0.9353233830845771]}, "test_float_sim": {"acc": 0.9517382413087935, "macro_f1": 0.9521962000385865, "n": 4890, "per_class_acc": [1.0, 0.9264705882352942, 0.9761336515513126, 0.9629629629629629, 0.9317647058823529, 0.9236453201970444, 0.9733009708737864, 0.9444444444444444, 0.9191919191919192, 0.9427860696517413, 0.9805352798053528, 0.9378109452736318]}, "int_vs_float_argmax_agree": 0.9983640081799591, "int_vs_float_max_abs_frame_logit": 13.515628814697266, "int_vs_float_mean_abs_frame_logit": 0.05749041870624978, "test_eval_s": 56.25194978713989, "test_int_pdm_end_to_end": {"acc": 0.9478527607361963, "macro_f1": 0.9481944634685809, "n": 4890, "per_class_acc": [0.9754901960784313, 0.9093137254901961, 0.9713603818615751, 0.9506172839506173, 0.9388235294117647, 0.9261083743842364, 0.9733009708737864, 0.946969696969697, 0.9191919191919192, 0.9402985074626866, 0.9781021897810219, 0.9427860696517413]}, "pdm_vs_pcm_feature_equal_frac": 0.37551031548227676, "pdm_vs_pcm_pred_agree": 0.9758691206543967, "pdm_eval_s": 90.99570775032043, "range_peaks": {"mv_in": 127, "mv_acc": 6469, "csd_in": 1786115, "csd_t1": 2121728, "csd_t2": 857573, "csd_out": 2652160, "bias_add": 2651263, "h": 1786115, "norm_sum": 114956607, "q8_in": 1387428, "rec_dd": 262144, "hs": 131072}, "range_ok_lt_2^30": true}
+{"label": "DATASHEET ESTIMATE, pending physical board measurement", "core_cycles_per_frame": 96012.3, "frontend_cycles_per_frame": 42802.0, "core_duty_at_12MHz": 0.5, "frontend_duty_at_12MHz": 0.223, "caveats": ["CR2032 cannot source ~1 mA continuously without large capacity loss (rated ~0.2 mA);", "current is drawn from each rail through regulators (UPduino LDOs ~ tens of uA Iq) - not included;", "dynamic uA/MHz is an assumed bracket, not a datasheet value."]}
+{'dyn_uA_per_MHz': 40.0, 'mic': 'MP34DT01 (0.6 mA)', 'fpga_uA': 475.0, 'mic_uA': 600.0, 'total_uA': 1075.0, 'power_mW_ideal_rails': 1.65, 'hours_CR2032 (225 mAh)': 209.3, 'hours_2xAAA (1000 mAh)': 930.2, 'dominant': 'mic'}
+{'dyn_uA_per_MHz': 40.0, 'mic': 'low-power PDM mic (~150 uA class)', 'fpga_uA': 475.0, 'mic_uA': 150.0, 'total_uA': 625.0, 'power_mW_ideal_rails': 0.84, 'hours_CR2032 (225 mAh)': 360.0, 'hours_2xAAA (1000 mAh)': 1599.9, 'dominant': 'FPGA (static+osc+dynamic)'}
+{'dyn_uA_per_MHz': 100.0, 'mic': 'MP34DT01 (0.6 mA)', 'fpga_uA': 925.1, 'mic_uA': 600.0, 'total_uA': 1525.1, 'power_mW_ideal_rails': 2.19, 'hours_CR2032 (225 mAh)': 147.5, 'hours_2xAAA (1000 mAh)': 655.7, 'dominant': 'FPGA (static+osc+dynamic)'}
+{'dyn_uA_per_MHz': 100.0, 'mic': 'low-power PDM mic (~150 uA class)', 'fpga_uA': 925.1, 'mic_uA': 150.0, 'total_uA': 1075.1, 'power_mW_ideal_rails': 1.38, 'hours_CR2032 (225 mAh)': 209.3, 'hours_2xAAA (1000 mAh)': 930.2, 'dominant': 'FPGA (static+osc+dynamic)'}
+{'dyn_uA_per_MHz': 200.0, 'mic': 'MP34DT01 (0.6 mA)', 'fpga_uA': 1675.1, 'mic_uA': 600.0, 'total_uA': 2275.1, 'power_mW_ideal_rails': 3.09, 'hours_CR2032 (225 mAh)': 98.9, 'hours_2xAAA (1000 mAh)': 439.5, 'dominant': 'FPGA (static+osc+dynamic)'}
+{'dyn_uA_per_MHz': 200.0, 'mic': 'low-power PDM mic (~150 uA class)', 'fpga_uA': 1675.1, 'mic_uA': 150.0, 'total_uA': 1825.1, 'power_mW_ideal_rails': 2.28, 'hours_CR2032 (225 mAh)': 123.3, 'hours_2xAAA (1000 mAh)': 547.9, 'dominant': 'FPGA (static+osc+dynamic)'}
+FINAL_DONE

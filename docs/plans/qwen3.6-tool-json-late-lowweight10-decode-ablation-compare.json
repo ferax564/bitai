@@ -1,0 +1,1330 @@
+{
+  "ablation": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-ablate-late-lowweight10-rssguard.json",
+  "ablation_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "ablation_max_rss_bytes": 2054520832,
+  "ablation_max_rss_within_limit": true,
+  "ablation_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 434,
+    "hits": 1388,
+    "loaded_bytes": 1304100864,
+    "loaded_entries": 737,
+    "misses": 737,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "ablation_scope": "feedback token processing, all generated steps; experts skipped only if selected in layer route",
+  "ablation_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "ablation_wall_s": 170.16837000008672,
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "baseline_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "baseline_max_rss_bytes": 1981644800,
+  "baseline_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 432,
+    "hits": 1390,
+    "loaded_bytes": 1300561920,
+    "loaded_entries": 735,
+    "misses": 735,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "baseline_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "baseline_wall_s": 167.05549337505363,
+  "candidate_reason": "10 lowest-weight late-layer single-use baseline slots below route weight 0.10",
+  "caveat": "Local-source cumulative ablation only; passing this does not accept pre-use pruning without broader fidelity gates and a trusted teacher.",
+  "first_diff_step": null,
+  "kind": "qwen_tool_json_late_lowweight10_decode_ablation_compare",
+  "max_abs_selected_token_score_delta": 0.2766838073730469,
+  "not_selected_under_perturbation": [
+    [
+      27,
+      1
+    ],
+    [
+      34,
+      83
+    ]
+  ],
+  "requested_count": 10,
+  "requested_layer_experts": [
+    [
+      26,
+      61
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      28,
+      61
+    ],
+    [
+      31,
+      194
+    ],
+    [
+      32,
+      130
+    ],
+    [
+      32,
+      160
+    ],
+    [
+      33,
+      130
+    ],
+    [
+      34,
+      83
+    ],
+    [
+      34,
+      108
+    ],
+    [
+      36,
+      252
+    ]
+  ],
+  "requested_rows": [
+    {
+      "expert": 61,
+      "layer": 26,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.047783542424440384,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.05690903216600418,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "rank": 7,
+      "skipped": true,
+      "skipped_weight_mass": 0.061044156551361084,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.05707298591732979,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.054616015404462814,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.054616015404462814,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "rank": 6,
+      "skipped": true,
+      "skipped_weight_mass": 0.06126384437084198,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.06126384437084198,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.05874349921941757,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "rank": 7,
+      "skipped": true,
+      "skipped_weight_mass": 0.05874349921941757,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "rank": 6,
+      "skipped": true,
+      "skipped_weight_mass": 0.05443844199180603,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "expert": 61,
+      "layer": 26,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 1,
+      "layer": 27,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 83,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "skipped": false,
+      "skipped_weight_mass": 0.0,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    }
+  ],
+  "selected_and_skipped_steps": [
+    {
+      "expert": 61,
+      "layer": 26,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.047783542424440384,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 130,
+      "layer": 33,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.05690903216600418,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "expert": 61,
+      "layer": 28,
+      "rank": 7,
+      "skipped": true,
+      "skipped_weight_mass": 0.061044156551361084,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 194,
+      "layer": 31,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.05707298591732979,
+      "step": 2,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "expert": 108,
+      "layer": 34,
+      "rank": 8,
+      "skipped": true,
+      "skipped_weight_mass": 0.054616015404462814,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "expert": 130,
+      "layer": 32,
+      "rank": 6,
+      "skipped": true,
+      "skipped_weight_mass": 0.06126384437084198,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "expert": 160,
+      "layer": 32,
+      "rank": 7,
+      "skipped": true,
+      "skipped_weight_mass": 0.05874349921941757,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "expert": 252,
+      "layer": 36,
+      "rank": 6,
+      "skipped": true,
+      "skipped_weight_mass": 0.05443844199180603,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    }
+  ],
+  "selected_token_score_deltas": [
+    0.0,
+    0.2766838073730469,
+    0.040618896484375,
+    0.04643821716308594,
+    0.0064983367919921875,
+    0.014196395874023438,
+    0.018884658813476562,
+    -0.0016021728515625,
+    -0.03928375244140625,
+    0.0046901702880859375,
+    0.050167083740234375,
+    -0.005039215087890625
+  ],
+  "skipped_count": 8,
+  "skipped_weight_sum": 0.45187151804566383,
+  "token_ids_match": true,
+  "unique_skipped_count": 8
+}

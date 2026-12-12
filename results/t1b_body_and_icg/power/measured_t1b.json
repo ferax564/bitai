@@ -1,0 +1,844 @@
+{
+ "f_hz": 25000000.0,
+ "milestone": "t1b_body_and_icg",
+ "designs": {
+  "dn_cg": {
+   "name": "dn_head_tile_cg",
+   "windows": {
+    "P64": {
+     "head_steps": 8192,
+     "tokens": 1024,
+     "cycles": 5085810,
+     "sim_time_s": 0.2034324,
+     "R_beats": 2827552,
+     "W_beats": 1433536,
+     "init_clear_W_beats": 0,
+     "drain_W_beats": 0,
+     "power_W": {
+      "internal": 0.0134590026,
+      "switching": 0.01347891428,
+      "leakage": 5.129675174e-07,
+      "total": 0.0269384291,
+      "groups": {
+       "Sequential": {
+        "internal": 0.001419634209,
+        "switching": 0.0001890617859,
+        "leakage": 1.526276918e-07,
+        "total": 0.001608848572
+       },
+       "Combinational": {
+        "internal": 0.001434765523,
+        "switching": 0.004313846584,
+        "leakage": 2.31441291e-07,
+        "total": 0.005748843309
+       },
+       "Clock": {
+        "internal": 0.01060457714,
+        "switching": 0.008976036683,
+        "leakage": 1.288932907e-07,
+        "total": 0.01958074234
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 451880,
+       "unannotated": 959
+      },
+      "coverage_pct": 99.78822495412277
+     },
+     "activity_window": {
+      "sampled": false,
+      "tmax_steps": null,
+      "gl_head_steps": 8192,
+      "gl_cycles": 5085818,
+      "gl_vs_rtl_cycle_fraction": 1.0000015730041036
+     }
+    },
+    "P128": {
+     "head_steps": 12288,
+     "tokens": 1536,
+     "cycles": 7840767,
+     "sim_time_s": 0.31363068,
+     "R_beats": 4407968,
+     "W_beats": 2178784,
+     "init_clear_W_beats": 0,
+     "drain_W_beats": 0,
+     "power_W": {
+      "internal": 0.01346935891,
+      "switching": 0.01350058801,
+      "leakage": 5.126775591e-07,
+      "total": 0.02697045915,
+      "groups": {
+       "Sequential": {
+        "internal": 0.001423109556,
+        "switching": 0.0001917352347,
+        "leakage": 1.523234658e-07,
+        "total": 0.001614997047
+       },
+       "Combinational": {
+        "internal": 0.001440902241,
+        "switching": 0.004333031364,
+        "leakage": 2.314539955e-07,
+        "total": 0.005774165038
+       },
+       "Clock": {
+        "internal": 0.01060529891,
+        "switching": 0.008975882083,
+        "leakage": 1.288928644e-07,
+        "total": 0.01958130859
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 451880,
+       "unannotated": 959
+      },
+      "coverage_pct": 99.78822495412277
+     },
+     "activity_window": {
+      "sampled": false,
+      "tmax_steps": null,
+      "gl_head_steps": 12288,
+      "gl_cycles": 7840791,
+      "gl_vs_rtl_cycle_fraction": 1.0000030609250345
+     }
+    }
+   },
+   "leak_W": 5.126775591e-07,
+   "idle_W": 0.018881571477000002,
+   "idle_power_W": {
+    "internal": 0.01025050692,
+    "switching": 0.008631064557,
+    "leakage": 5.130294198e-07,
+    "total": 0.01888208278,
+    "groups": {
+     "Sequential": {
+      "internal": 6.626280538e-07,
+      "switching": 2.807559554e-07,
+      "leakage": 1.505589466e-07,
+      "total": 1.093942956e-06
+     },
+     "Combinational": {
+      "internal": 8.352143936e-07,
+      "switching": 2.914376637e-06,
+      "leakage": 2.323901356e-07,
+      "total": 3.981981081e-06
+     },
+     "Clock": {
+      "internal": 0.01024924126,
+      "switching": 0.008628114127,
+      "leakage": 1.300339108e-07,
+      "total": 0.01887748577
+     },
+     "Macro": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     },
+     "Pad": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     }
+    },
+    "annotation": {
+     "saif": 451880,
+     "unannotated": 959
+    },
+    "coverage_pct": 99.78822495412277
+   }
+  },
+  "gdn40_cg": {
+   "name": "gdn_head_tile_cg",
+   "windows": {
+    "P64": {
+     "head_steps": 8192,
+     "tokens": 1024,
+     "cycles": 51273864,
+     "sim_time_s": 2.05095456,
+     "R_beats": 16842752,
+     "W_beats": 16842752,
+     "init_clear_W_beats": 65536,
+     "drain_W_beats": 65536,
+     "power_W": {
+      "internal": 0.04170596227,
+      "switching": 0.04421190545,
+      "leakage": 1.128480335e-06,
+      "total": 0.08591899276,
+      "groups": {
+       "Sequential": {
+        "internal": 0.004168613814,
+        "switching": 0.0005897286464,
+        "leakage": 2.841125593e-07,
+        "total": 0.004758626688
+       },
+       "Combinational": {
+        "internal": 0.009349877015,
+        "switching": 0.02392255887,
+        "leakage": 5.467432516e-07,
+        "total": 0.03327298537
+       },
+       "Clock": {
+        "internal": 0.02819093131,
+        "switching": 0.01970058307,
+        "leakage": 2.980138731e-07,
+        "total": 0.04789181054
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 903913,
+       "unannotated": 1773
+      },
+      "coverage_pct": 99.80423678846752
+     },
+     "activity_window": {
+      "sampled": true,
+      "tmax_steps": 8,
+      "gl_head_steps": 256,
+      "gl_cycles": 1729440,
+      "gl_vs_rtl_cycle_fraction": 0.03372946497654244
+     }
+    },
+    "P128": {
+     "head_steps": 12288,
+     "tokens": 1536,
+     "cycles": 76845192,
+     "sim_time_s": 3.0738076800000003,
+     "R_beats": 25231360,
+     "W_beats": 25231360,
+     "init_clear_W_beats": 65536,
+     "drain_W_beats": 65536,
+     "power_W": {
+      "internal": 0.04176426679,
+      "switching": 0.04432243109,
+      "leakage": 1.128758868e-06,
+      "total": 0.08608782291,
+      "groups": {
+       "Sequential": {
+        "internal": 0.004177167546,
+        "switching": 0.0005926975282,
+        "leakage": 2.840894524e-07,
+        "total": 0.004770149011
+       },
+       "Combinational": {
+        "internal": 0.009399516508,
+        "switching": 0.02402979136,
+        "leakage": 5.470377005e-07,
+        "total": 0.03342985734
+       },
+       "Clock": {
+        "internal": 0.02819093131,
+        "switching": 0.01970058307,
+        "leakage": 2.980138731e-07,
+        "total": 0.04789181054
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 903913,
+       "unannotated": 1773
+      },
+      "coverage_pct": 99.80423678846752
+     },
+     "activity_window": {
+      "sampled": true,
+      "tmax_steps": 8,
+      "gl_head_steps": 256,
+      "gl_cycles": 1729440,
+      "gl_vs_rtl_cycle_fraction": 0.02250550691577425
+     }
+    }
+   },
+   "leak_W": 1.128758868e-06,
+   "idle_W": 0.04566987604,
+   "idle_power_W": {
+    "internal": 0.02692078613,
+    "switching": 0.01874908991,
+    "leakage": 1.129441557e-06,
+    "total": 0.0456710048,
+    "groups": {
+     "Sequential": {
+      "internal": 1.379383548e-06,
+      "switching": 4.694191489e-07,
+      "leakage": 2.818713085e-07,
+      "total": 2.13067392e-06
+     },
+     "Combinational": {
+      "internal": 1.810244271e-06,
+      "switching": 5.778891591e-06,
+      "leakage": 5.457270049e-07,
+      "total": 8.134862583e-06
+     },
+     "Clock": {
+      "internal": 0.02691829391,
+      "switching": 0.01874552295,
+      "leakage": 3.02850566e-07,
+      "total": 0.04566412047
+     },
+     "Macro": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     },
+     "Pad": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     }
+    },
+    "annotation": {
+     "saif": 903913,
+     "unannotated": 1773
+    },
+    "coverage_pct": 99.80423678846752
+   }
+  },
+  "xrac": {
+   "name": "xrac_tile_i8",
+   "windows": {
+    "P64": {
+     "shards": [
+      "xrac/C128_P64_t127",
+      "xrac/C128_P64_t128"
+     ],
+     "tokens": 2,
+     "cycles": 308810,
+     "stream_cycles": 308802,
+     "sim_time_s": 0.0123524,
+     "useful_macs": 4858368,
+     "mac_slots": 4923392,
+     "power_W": {
+      "internal": 0.01048468519,
+      "switching": 0.003913666122,
+      "leakage": 2.252137961e-07,
+      "total": 0.01439857669,
+      "groups": {
+       "Sequential": {
+        "internal": 0.006343390793,
+        "switching": 3.308220039e-05,
+        "leakage": 5.357765076e-08,
+        "total": 0.006376526318
+       },
+       "Combinational": {
+        "internal": 0.0002662386105,
+        "switching": 0.000596406986,
+        "leakage": 1.584554923e-07,
+        "total": 0.0008628040086
+       },
+       "Clock": {
+        "internal": 0.003875114489,
+        "switching": 0.00328419893,
+        "leakage": 1.318058906e-08,
+        "total": 0.007159326226
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 260423,
+       "unannotated": 533
+      },
+      "coverage_pct": 99.79575100783273
+     },
+     "E_total_J": 0.000177856978705556,
+     "E_dyn_J": 0.0001778541947463488,
+     "E_per_token_J": 8.8928489352778e-05,
+     "E_dyn_per_token_J": 8.89270973731744e-05,
+     "cycles_per_token": 154405.0,
+     "pJ_per_useful_MAC": 36.6083793375792,
+     "pJ_per_MAC_slot": 36.12488680681043,
+     "pJ_dyn_per_MAC_slot": 36.124321351285616,
+     "outputs_checked": 1074,
+     "output_mismatches": 0
+    },
+    "P128": {
+     "shards": [
+      "xrac/C128_P128_t255",
+      "xrac/C128_P128_t256"
+     ],
+     "tokens": 2,
+     "cycles": 308810,
+     "stream_cycles": 308802,
+     "sim_time_s": 0.0123524,
+     "useful_macs": 4858368,
+     "mac_slots": 4923392,
+     "power_W": {
+      "internal": 0.01048345398,
+      "switching": 0.003911577631,
+      "leakage": 2.251994147e-07,
+      "total": 0.01439525746,
+      "groups": {
+       "Sequential": {
+        "internal": 0.006343069486,
+        "switching": 3.281202225e-05,
+        "leakage": 5.356168487e-08,
+        "total": 0.006375934929
+       },
+       "Combinational": {
+        "internal": 0.0002653191623,
+        "switching": 0.0005945810699,
+        "leakage": 1.584584766e-07,
+        "total": 0.0008600587025
+       },
+       "Clock": {
+        "internal": 0.003875114489,
+        "switching": 0.00328419893,
+        "leakage": 1.318058906e-08,
+        "total": 0.007159326226
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 260423,
+       "unannotated": 533
+      },
+      "coverage_pct": 99.79575100783273
+     },
+     "E_total_J": 0.00017781597824890398,
+     "E_dyn_J": 0.0001778131884717164,
+     "E_per_token_J": 8.890798912445199e-05,
+     "E_dyn_per_token_J": 8.89065942358582e-05,
+     "cycles_per_token": 154405.0,
+     "pJ_per_useful_MAC": 36.599940195741446,
+     "pJ_per_MAC_slot": 36.11655912202481,
+     "pJ_dyn_per_MAC_slot": 36.11599248479836,
+     "outputs_checked": 1074,
+     "output_mismatches": 0
+    },
+    "all": {
+     "shards": [
+      "xrac/C128_P128_t255",
+      "xrac/C128_P128_t256",
+      "xrac/C128_P64_t127",
+      "xrac/C128_P64_t128"
+     ],
+     "tokens": 4,
+     "cycles": 617620,
+     "stream_cycles": 617604,
+     "sim_time_s": 0.0247048,
+     "useful_macs": 9716736,
+     "mac_slots": 9846784,
+     "power_W": {
+      "internal": 0.01048407145,
+      "switching": 0.003912626766,
+      "leakage": 2.252050706e-07,
+      "total": 0.01439692359,
+      "groups": {
+       "Sequential": {
+        "internal": 0.00634323433,
+        "switching": 3.294708586e-05,
+        "leakage": 5.357028243e-08,
+        "total": 0.006376234815
+       },
+       "Combinational": {
+        "internal": 0.0002657780715,
+        "switching": 0.0005954941153,
+        "leakage": 1.584556912e-07,
+        "total": 0.0008614306571
+       },
+       "Clock": {
+        "internal": 0.003875114489,
+        "switching": 0.00328419893,
+        "leakage": 1.318058906e-08,
+        "total": 0.007159326226
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 260423,
+       "unannotated": 533
+      },
+      "coverage_pct": 99.79575100783273
+     },
+     "E_total_J": 0.00035567311790623196,
+     "E_dyn_J": 0.00035566755008663677,
+     "E_per_token_J": 8.891827947655799e-05,
+     "E_dyn_per_token_J": 8.891688752165919e-05,
+     "cycles_per_token": 154405.0,
+     "pJ_per_useful_MAC": 36.604176331046965,
+     "pJ_per_MAC_slot": 36.120739310035844,
+     "pJ_dyn_per_MAC_slot": 36.120173864546715,
+     "outputs_checked": 2148,
+     "output_mismatches": 0
+    }
+   },
+   "leak_W": 2.252050706e-07,
+   "idle_W": 0.013456957645,
+   "idle_power_W": {
+    "internal": 0.01017147768,
+    "switching": 0.003285479965,
+    "leakage": 2.220828037e-07,
+    "total": 0.01345717907,
+    "groups": {
+     "Sequential": {
+      "internal": 0.006296155043,
+      "switching": 2.139697557e-07,
+      "leakage": 5.048144303e-08,
+      "total": 0.006296419073
+     },
+     "Combinational": {
+      "internal": 2.944798325e-07,
+      "switching": 1.050594278e-06,
+      "leakage": 1.584334655e-07,
+      "total": 1.503507519e-06
+     },
+     "Clock": {
+      "internal": 0.003875114489,
+      "switching": 0.00328419893,
+      "leakage": 1.318058906e-08,
+      "total": 0.007159326226
+     },
+     "Macro": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     },
+     "Pad": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     }
+    },
+    "annotation": {
+     "saif": 260423,
+     "unannotated": 533
+    },
+    "coverage_pct": 99.79575100783273
+   }
+  },
+  "int8": {
+   "name": "int8_tile",
+   "windows": {
+    "P64": {
+     "shards": [
+      "int8/H128_P64_t127",
+      "int8/H128_P64_t128"
+     ],
+     "tokens": 2,
+     "cycles": 308810,
+     "stream_cycles": 308802,
+     "sim_time_s": 0.0123524,
+     "useful_macs": 4858368,
+     "mac_slots": 4923392,
+     "power_W": {
+      "internal": 0.01655235514,
+      "switching": 0.00794482138,
+      "leakage": 6.486868642e-07,
+      "total": 0.02449782565,
+      "groups": {
+       "Sequential": {
+        "internal": 0.008881052956,
+        "switching": 0.0001707818737,
+        "leakage": 7.375628286e-08,
+        "total": 0.009051908739
+       },
+       "Combinational": {
+        "internal": 0.0009313668124,
+        "switching": 0.00214519538,
+        "leakage": 5.527130043e-07,
+        "total": 0.003077114932
+       },
+       "Clock": {
+        "internal": 0.006739519071,
+        "switching": 0.005628913175,
+        "leakage": 2.222909323e-08,
+        "total": 0.0123684546
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 821863,
+       "unannotated": 1054
+      },
+      "coverage_pct": 99.87191903922266
+     },
+     "E_total_J": 0.00030260694155905996,
+     "E_dyn_J": 0.00030259892324564796,
+     "E_per_token_J": 0.00015130347077952998,
+     "E_dyn_per_token_J": 0.00015129946162282398,
+     "cycles_per_token": 154405.0,
+     "pJ_per_useful_MAC": 62.285718487990195,
+     "pJ_per_MAC_slot": 61.46310136569665,
+     "pJ_dyn_per_MAC_slot": 61.46147275001624,
+     "outputs_checked": 1074,
+     "output_mismatches": 0
+    },
+    "P128": {
+     "shards": [
+      "int8/H128_P128_t255",
+      "int8/H128_P128_t256"
+     ],
+     "tokens": 2,
+     "cycles": 308810,
+     "stream_cycles": 308802,
+     "sim_time_s": 0.0123524,
+     "useful_macs": 4858368,
+     "mac_slots": 4923392,
+     "power_W": {
+      "internal": 0.01654604822,
+      "switching": 0.00793436449,
+      "leakage": 6.491237627e-07,
+      "total": 0.02448106185,
+      "groups": {
+       "Sequential": {
+        "internal": 0.008879875764,
+        "switching": 0.0001692162041,
+        "leakage": 7.373013489e-08,
+        "total": 0.009049165994
+       },
+       "Combinational": {
+        "internal": 0.0009262298117,
+        "switching": 0.002136314753,
+        "leakage": 5.531721285e-07,
+        "total": 0.003063097829
+       },
+       "Clock": {
+        "internal": 0.006739519071,
+        "switching": 0.005628913175,
+        "leakage": 2.222909323e-08,
+        "total": 0.0123684546
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 821863,
+       "unannotated": 1054
+      },
+      "coverage_pct": 99.87191903922266
+     },
+     "E_total_J": 0.00030239986839593997,
+     "E_dyn_J": 0.000302391849959004,
+     "E_per_token_J": 0.00015119993419796999,
+     "E_dyn_per_token_J": 0.000151195924979502,
+     "cycles_per_token": 154405.0,
+     "pJ_per_useful_MAC": 62.24309652869852,
+     "pJ_per_MAC_slot": 61.421042321216746,
+     "pJ_dyn_per_MAC_slot": 61.41941368044714,
+     "outputs_checked": 1074,
+     "output_mismatches": 0
+    },
+    "all": {
+     "shards": [
+      "int8/H128_P128_t255",
+      "int8/H128_P128_t256",
+      "int8/H128_P64_t127",
+      "int8/H128_P64_t128"
+     ],
+     "tokens": 4,
+     "cycles": 617620,
+     "stream_cycles": 617604,
+     "sim_time_s": 0.0247048,
+     "useful_macs": 9716736,
+     "mac_slots": 9846784,
+     "power_W": {
+      "internal": 0.01654930599,
+      "switching": 0.007939588279,
+      "leakage": 6.488979238e-07,
+      "total": 0.02448954247,
+      "groups": {
+       "Sequential": {
+        "internal": 0.008880463429,
+        "switching": 0.000169999068,
+        "leakage": 7.374380573e-08,
+        "total": 0.009050535969
+       },
+       "Combinational": {
+        "internal": 0.0009287717985,
+        "switching": 0.002140754601,
+        "leakage": 5.529370242e-07,
+        "total": 0.003070079489
+       },
+       "Clock": {
+        "internal": 0.006739519071,
+        "switching": 0.005628913175,
+        "leakage": 2.222909323e-08,
+        "total": 0.0123684546
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 821863,
+       "unannotated": 1054
+      },
+      "coverage_pct": 99.87191903922266
+     },
+     "E_total_J": 0.000605009248812856,
+     "E_dyn_J": 0.0006049932351367912,
+     "E_per_token_J": 0.000151252312203214,
+     "E_dyn_per_token_J": 0.0001512483087841978,
+     "cycles_per_token": 154405.0,
+     "pJ_per_useful_MAC": 62.26465850393136,
+     "pJ_per_MAC_slot": 61.442319524106146,
+     "pJ_dyn_per_MAC_slot": 61.44069323921305,
+     "outputs_checked": 2148,
+     "output_mismatches": 0
+    }
+   },
+   "leak_W": 6.488979238e-07,
+   "idle_W": 0.021158053070000002,
+   "idle_power_W": {
+    "internal": 0.01552436966,
+    "switching": 0.00563368341,
+    "leakage": 6.430317399e-07,
+    "total": 0.02115869522,
+    "groups": {
+     "Sequential": {
+      "internal": 0.008783672936,
+      "switching": 7.598101774e-07,
+      "leakage": 7.114402223e-08,
+      "total": 0.008784503676
+     },
+     "Combinational": {
+      "internal": 1.569966685e-06,
+      "switching": 4.188201274e-06,
+      "leakage": 5.496402196e-07,
+      "total": 6.307808235e-06
+     },
+     "Clock": {
+      "internal": 0.006739519071,
+      "switching": 0.005628913175,
+      "leakage": 2.222909323e-08,
+      "total": 0.0123684546
+     },
+     "Macro": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     },
+     "Pad": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     }
+    },
+    "annotation": {
+     "saif": 821863,
+     "unannotated": 1054
+    },
+    "coverage_pct": 99.87191903922266
+   }
+  }
+ },
+ "body_model_macs_per_token": {
+  "C128": 2429184,
+  "H128": 2429184
+ }
+}

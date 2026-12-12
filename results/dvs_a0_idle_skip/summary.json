@@ -1,0 +1,33 @@
+{
+ "milestone": "Track 1 A0 DVS128 Gesture idle skip",
+ "stage": "stage0",
+ "verdict": "KILL",
+ "reasons": [
+  "median test silent-bin fraction 0.0136 < 0.5 under raw and every validated filter (best = sensor_gate: tau16)",
+  "projected skip-on/off ceiling 1.014x < 1.5x (L_f=0, clock-gated retention, best filter)"
+ ],
+ "trained": false,
+ "raw_median_silent_frac": 0.0,
+ "best_filter": "tau16",
+ "best_median_silent_frac": 0.013640275286282233,
+ "ceiling_Lf0_gated_x": 1.0137613704507116,
+ "ceiling_Lf0_ungated_x": 1.0003990303110672,
+ "proxy_raw_val_acc": 0.6704545454545454,
+ "selected": {
+  "tau": 16,
+  "cell": 1
+ },
+ "deadline": {
+  "busiest_stream": "ibmGestureTest/user25_led/10.npy",
+  "busiest_mean_ev_per_ms": 194.02853107344632,
+  "peak_bin_stream": "ibmGestureTest/user28_lab/10.npy",
+  "peak_ev_per_bin": 380,
+  "ingress_capacity_ev_per_ms_modeled": 25000.0,
+  "dn_step_us": 24.84,
+  "bin_us": 1000,
+  "peak_bin_service_us": 40.04,
+  "peak_bin_meets_1ms": true
+ },
+ "selftest_ok": true,
+ "energy_label": "post-route Sky130HD DN anchor; system-level ingress/projections modeled"
+}

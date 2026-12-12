@@ -1,0 +1,107 @@
+{
+  "candidate": "prompt-cache",
+  "cases": [
+    {
+      "candidate": "prompt-cache",
+      "pass": false,
+      "prompt": "The capital of France is",
+      "rank_regression": 117662,
+      "score_drop": 4.624217510223389,
+      "source": {
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 22836,
+        "target_score": 2.546252727508545,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 16.933914184570312,
+        "top_text": "ien",
+        "top_token_id": 3472
+      },
+      "sparse": {
+        "last_layer_retained_mass": 0.9515760496258736,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 140498,
+        "target_score": -2.0779647827148438,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 12.654651641845703,
+        "top_text": " entries",
+        "top_token_id": 10379
+      },
+      "target": " Paris",
+      "top_match": false
+    },
+    {
+      "candidate": "prompt-cache",
+      "pass": true,
+      "prompt": "The quick brown fox",
+      "rank_regression": 0,
+      "score_drop": 0.0,
+      "source": {
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 3827,
+        "target_score": 4.1087236404418945,
+        "target_text": " jumps",
+        "target_token_id": 33075,
+        "top_score": 13.524202346801758,
+        "top_text": " types",
+        "top_token_id": 4346
+      },
+      "sparse": {
+        "last_layer_retained_mass": 0.9999999962747097,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 3827,
+        "target_score": 4.1087236404418945,
+        "target_text": " jumps",
+        "target_token_id": 33075,
+        "top_score": 13.524202346801758,
+        "top_text": " types",
+        "top_token_id": 4346
+      },
+      "target": " jumps",
+      "top_match": true
+    },
+    {
+      "candidate": "prompt-cache",
+      "pass": false,
+      "prompt": "2 + 2 = ",
+      "rank_regression": 208202,
+      "score_drop": 16.228448152542114,
+      "source": {
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 14,
+        "target_score": 13.821697235107422,
+        "target_text": "4",
+        "target_token_id": 19,
+        "top_score": 16.405298233032227,
+        "top_text": " ",
+        "top_token_id": 220
+      },
+      "sparse": {
+        "last_layer_retained_mass": 0.9415381488700708,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 208216,
+        "target_score": -2.4067509174346924,
+        "target_text": "4",
+        "target_token_id": 19,
+        "top_score": 15.599665641784668,
+        "top_text": "iliz",
+        "top_token_id": 162898
+      },
+      "target": "4",
+      "top_match": false
+    }
+  ],
+  "kind": "qwen_sparse_fidelity_check",
+  "layers": 40,
+  "max_rank_regression": 1000,
+  "max_score_drop": 1.0,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pass": false,
+  "prompt_cache_k": 32,
+  "prompt_cache_layers": "",
+  "router_topk": 8
+}

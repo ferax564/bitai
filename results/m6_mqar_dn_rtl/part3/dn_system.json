@@ -1,0 +1,173 @@
+{
+ "period_ns_sim": 20.0,
+ "trace": {
+  "tokens_per_head": 1792,
+  "head_steps": 10752,
+  "nodecay_steps": 8910,
+  "union_rows_hist": {
+   "14": 3575,
+   "13": 2085,
+   "15": 3299,
+   "12": 598,
+   "16": 1101,
+   "11": 85,
+   "10": 9
+  },
+  "beta0_steps": 7245,
+  "groups": [
+   {
+    "P": 64,
+    "n": 4,
+    "T": 256,
+    "max_abs_S_dn": 722697,
+    "max_abs_q_raw": 664800,
+    "max_abs_S_gdn": 308297
+   },
+   {
+    "P": 128,
+    "n": 2,
+    "T": 384,
+    "max_abs_S_dn": 659173,
+    "max_abs_q_raw": 658080,
+    "max_abs_S_gdn": 245726
+   }
+  ],
+  "nodecay_frac": 0.8287,
+  "mean_union_rows": 14.179,
+  "gl_head_steps": 288,
+  "state_checked_vs_int_forward_v2": true
+ },
+ "dn": {
+  "coarse": {
+   "$mul": 0,
+   "$macc": 0,
+   "$add/$sub": 422,
+   "$shl/$shr/$sshr/$shift/$shiftx": 109,
+   "$lt/$le/$gt/$ge": 64
+  },
+  "mapped": {
+   "area_um2": 640342.8896,
+   "cells": 89859,
+   "flops": 4089
+  },
+  "pnr": {
+   "pp_slack_ns": -2.42,
+   "pp_area_um2": 1229449.0,
+   "fmax_MHz": 44.6
+  },
+  "power": {
+   "P_int_W": 0.02289219,
+   "P_sw_W": 0.01239212,
+   "P_leak_W": 4.492372e-07,
+   "P_tot_W": 0.03528477,
+   "annotated_pins": 351653
+  },
+  "rtl_full": {
+   "steps": 10752,
+   "bad_y": 0,
+   "bad_vold": 0,
+   "bad_S": 0,
+   "cycles": 422457,
+   "sram_row_reads": 282681,
+   "sram_row_writes": 144960,
+   "sim_ns": 8664200000
+  },
+  "gl": {
+   "steps": 288,
+   "bad_y": 0,
+   "bad_vold": 0,
+   "bad_S": 0,
+   "cycles": 11229,
+   "sram_row_reads": 7485,
+   "sram_row_writes": 3840,
+   "sim_ns": 230360000
+  },
+  "per_step": {
+   "steps": 10752,
+   "cycles": 39.291015625,
+   "reads": 26.291015625,
+   "writes": 13.482142857142858,
+   "decay_steps": 1842,
+   "decay_cycles": 59.1628664495114,
+   "decay_reads": 46.1628664495114,
+   "decay_writes": 40.0,
+   "nodecay_steps": 8910,
+   "nodecay_cycles": 35.18282828282828,
+   "nodecay_reads": 22.182828282828282,
+   "nodecay_writes": 8.0
+  },
+  "logic_pJ_per_step_130nm": 28222.9153375,
+  "logic_dyn_pJ_per_step_130nm": 28222.547401388885,
+  "logic_pJ_per_cycle_130nm": 705.6954000000001,
+  "sram_row_pJ_130nm": 1848.888888888889,
+  "sram_pJ_per_step_130nm": 73536.1507936508,
+  "sram_row_pJ_7nm": 17.28395061728395,
+  "sram_pJ_per_step_7nm": 687.4373070987655,
+  "total_pJ_per_step_130nm": 101759.0661311508,
+  "logic_pJ_per_step_7nm": 263.83601410590273,
+  "total_pJ_per_step_7nm": 951.2733212046683,
+  "ns_per_step_at_fmax": 880.9644758968609
+ },
+ "gdn": {
+  "coarse": {
+   "$mul": 64,
+   "$macc": 0,
+   "$add/$sub": 193,
+   "$shl/$shr/$sshr/$shift/$shiftx": 2,
+   "$lt/$le/$gt/$ge": 1
+  },
+  "mapped": {
+   "area_um2": 1521744.473601,
+   "cells": 198987,
+   "flops": 5601
+  },
+  "pnr": {
+   "pp_slack_ns": -4.9,
+   "pp_area_um2": 2999345.0,
+   "fmax_MHz": 40.2
+  },
+  "power": {
+   "P_int_W": 0.08095761,
+   "P_sw_W": 0.06924031,
+   "P_leak_W": 1.086042e-06,
+   "P_tot_W": 0.150199,
+   "annotated_pins": 731191
+  },
+  "rtl_full": {
+   "steps": 10752,
+   "bad_y": 0,
+   "bad_vold": 0,
+   "bad_S": 0,
+   "cycles": 763392,
+   "sram_row_reads": 688128,
+   "sram_row_writes": 688128,
+   "sim_ns": 15482900000
+  },
+  "gl": {
+   "steps": 112,
+   "steps_window": 112.78,
+   "partial": true,
+   "bad_vs_golden": 0,
+   "gl_equals_rtl_first_112": true,
+   "sim_ns": 162410000,
+   "note": "Icarus run stopped after ~2 h at t=162.41 us (1 s/cycle on the 1.5M-cell multiplier netlist); VCD window = 112.78 head-steps"
+  },
+  "per_step": {
+   "steps": 10752,
+   "cycles": 71.0,
+   "reads": 64.0,
+   "writes": 64.0
+  },
+  "logic_pJ_per_step_130nm": 216295.61615534668,
+  "logic_dyn_pJ_per_step_130nm": 216294.06089022872,
+  "logic_pJ_per_cycle_130nm": 3003.98,
+  "sram_row_pJ_130nm": 1848.888888888889,
+  "sram_pJ_per_step_130nm": 236657.77777777778,
+  "sram_row_pJ_7nm": 17.28395061728395,
+  "sram_pJ_per_step_7nm": 2212.3456790123455,
+  "total_pJ_per_step_130nm": 452953.3939331245,
+  "logic_pJ_per_step_7nm": 2021.9942749564989,
+  "total_pJ_per_step_7nm": 4234.339953968844,
+  "ns_per_step_at_fmax": 1766.1691542288556
+ }
+}

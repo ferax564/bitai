@@ -1,0 +1,251 @@
+{
+  "checks": [
+    {
+      "name": "raw_france",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 512 --q4-prefetch-profile docs/plans/qwen3.6-raw-france-32tok-route-hotspots-lowbitlinear1428.json --q4-prefetch-budget-mb 512 --q4-prefetch-pin",
+      "pass": true,
+      "prompt": "The capital of France is",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 512 --q4-prefetch-profile docs/plans/qwen3.6-raw-france-32tok-route-hotspots-lowbitlinear1428.json --q4-prefetch-budget-mb 512 --q4-prefetch-pin",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "name": "raw_fox",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 512",
+      "pass": true,
+      "prompt": "The quick brown fox",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 512",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "name": "raw_arithmetic",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 512",
+      "pass": true,
+      "prompt": "2 + 2 = ",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 512",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "name": "tool_json_no_thinking",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 512",
+      "pass": true,
+      "prompt": "Return only valid JSON with keys location and unit for the weather in Paris.",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 512",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "name": "chat_france_no_thinking",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 512",
+      "pass": true,
+      "prompt": "Answer with one word only. What is the capital of France?",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 512",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "name": "coding_completion",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 512",
+      "pass": true,
+      "prompt": "def add(a, b):\n    return",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 512",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "name": "unknown_prose",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 256",
+      "pass": true,
+      "prompt": "Once upon a time",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 256",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "name": "unknown_prompt",
+      "parse_command": "/opt/homebrew/opt/python@3.14/bin/python3.14 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 512",
+      "pass": true,
+      "prompt": "This prompt is not in the matrix",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 512",
+      "stderr": "",
+      "stdout": "self-test passed"
+    }
+  ],
+  "compression_approved": false,
+  "default_summary_used_by_generator": true,
+  "generator": "tools/qwen_sparse_cached_generate.py --auto-cache-policy",
+  "kind": "qwen_standard_runtime_cache_policy_selector_smoke",
+  "pass": true,
+  "selections": [
+    {
+      "cache_budget_mib": 512,
+      "case": "raw_france",
+      "cli_args": [
+        "--q4-cache-mb",
+        "512",
+        "--q4-prefetch-profile",
+        "docs/plans/qwen3.6-raw-france-32tok-route-hotspots-lowbitlinear1428.json",
+        "--q4-prefetch-budget-mb",
+        "512",
+        "--q4-prefetch-pin"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "matrix_case_policy": "profile_gated_prefetch512_32tok",
+      "name": "raw_france",
+      "policy": "profile_gated_prefetch512_32tok",
+      "prompt": "The capital of France is",
+      "q4_prefetch_budget_mib": 512,
+      "q4_prefetch_pin": true,
+      "q4_prefetch_profile": "docs/plans/qwen3.6-raw-france-32tok-route-hotspots-lowbitlinear1428.json",
+      "reason": "known prompt policy from standard runtime matrix",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    },
+    {
+      "cache_budget_mib": 512,
+      "case": "raw_fox",
+      "cli_args": [
+        "--q4-cache-mb",
+        "512"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "matrix_case_policy": "auto_profile_extension_32tok",
+      "name": "raw_fox",
+      "policy": "exact_lru_512_32tok",
+      "prompt": "The quick brown fox",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "matrix fastest policy is the auto-extension wrapper; q4-only selector falls back to aggregate q4-cache policy",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    },
+    {
+      "cache_budget_mib": 512,
+      "case": "raw_arithmetic",
+      "cli_args": [
+        "--q4-cache-mb",
+        "512"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "matrix_case_policy": "auto_profile_extension_32tok",
+      "name": "raw_arithmetic",
+      "policy": "exact_lru_512_32tok",
+      "prompt": "2 + 2 = ",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "matrix fastest policy is the auto-extension wrapper; q4-only selector falls back to aggregate q4-cache policy",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    },
+    {
+      "cache_budget_mib": 512,
+      "case": "tool_json_no_thinking",
+      "cli_args": [
+        "--q4-cache-mb",
+        "512"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "matrix_case_policy": "exact_lru_512_32tok",
+      "name": "tool_json_no_thinking",
+      "policy": "exact_lru_512_32tok",
+      "prompt": "Return only valid JSON with keys location and unit for the weather in Paris.",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "known prompt policy from standard runtime matrix",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    },
+    {
+      "cache_budget_mib": 512,
+      "case": "chat_france_no_thinking",
+      "cli_args": [
+        "--q4-cache-mb",
+        "512"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "matrix_case_policy": "exact_lru_512_32tok",
+      "name": "chat_france_no_thinking",
+      "policy": "exact_lru_512_32tok",
+      "prompt": "Answer with one word only. What is the capital of France?",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "known prompt policy from standard runtime matrix",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    },
+    {
+      "cache_budget_mib": 512,
+      "case": "coding_completion",
+      "cli_args": [
+        "--q4-cache-mb",
+        "512"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "matrix_case_policy": "exact_lru_512_32tok",
+      "name": "coding_completion",
+      "policy": "exact_lru_512_32tok",
+      "prompt": "def add(a, b):\n    return",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "known prompt policy from standard runtime matrix",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    },
+    {
+      "cache_budget_mib": 256,
+      "case": "unknown_prose",
+      "cli_args": [
+        "--q4-cache-mb",
+        "256"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": true,
+      "matrix_case_policy": "exact_lru_256_32tok",
+      "name": "unknown_prose",
+      "policy": "exact_lru_256_32tok",
+      "prompt": "Once upon a time",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "known prompt policy from standard runtime matrix",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    },
+    {
+      "cache_budget_mib": 512,
+      "case": "",
+      "cli_args": [
+        "--q4-cache-mb",
+        "512"
+      ],
+      "kind": "qwen_cache_policy_selection",
+      "known_prompt": false,
+      "matrix_case_policy": "exact_lru_512_32tok",
+      "name": "unknown_prompt",
+      "policy": "exact_lru_512_32tok",
+      "prompt": "This prompt is not in the matrix",
+      "q4_prefetch_budget_mib": 0,
+      "q4_prefetch_pin": false,
+      "q4_prefetch_profile": "",
+      "reason": "unknown prompt; defaulting to aggregate exact LRU policy",
+      "summary_kind": "qwen_standard_runtime_matrix_coverage"
+    }
+  ],
+  "selector": "tools/qwen_cache_policy_select.py",
+  "summary": "docs/plans/qwen3.6-standard-runtime-matrix-coverage.json",
+  "teacher_gate_required_for_compression": true
+}

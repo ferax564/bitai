@@ -1,0 +1,182 @@
+{
+  "baseline": "baseline_prefetch192_pin_shared256",
+  "interpretation": "All rows preserve the same local raw-France trajectory. Scheduled source pinning makes source fallback exact and bounded; layer-sharded packed cache size controls remaining packed-expert churn. This is exact cache-layout evidence, not compression acceptance.",
+  "kind": "qwen_scheduled_source_split_cache_compare",
+  "prompt": "The capital of France is",
+  "rows": [
+    {
+      "max_rss_bytes": 1713700864,
+      "max_rss_within_limit": true,
+      "name": "baseline_prefetch192_pin_shared256",
+      "packed_cache": {
+        "enabled": false
+      },
+      "path": "docs/plans/qwen3.6-nativeq4-route-timeline-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+      "route_timeline_match_baseline": true,
+      "source_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 190,
+        "hits": 660,
+        "loaded_bytes": 603389952,
+        "loaded_entries": 341,
+        "misses": 341,
+        "pinned_bytes": 199950336,
+        "pinned_entries": 113,
+        "resident_bytes": 267190272,
+        "skipped_insertions": 0
+      },
+      "source_cache_schedule": {
+        "enabled": false
+      },
+      "tokens_match_baseline": true,
+      "total_cache_hits": 660,
+      "total_cache_loaded_entries": 341
+    },
+    {
+      "max_rss_bytes": 1737768960,
+      "max_rss_within_limit": true,
+      "name": "scheduled_pinned_shared256",
+      "packed_cache": {
+        "enabled": false
+      },
+      "path": "docs/plans/qwen3.6-nativeq4-scheduled-source-cache-pinned-raw-france-8tok-rssguard.json",
+      "route_timeline_match_baseline": true,
+      "source_cache": {
+        "budget_bytes": 268435456,
+        "entries": 72,
+        "evictions": 3526,
+        "hits": 888,
+        "loaded_bytes": 6366560256,
+        "loaded_entries": 3598,
+        "misses": 3598,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 127401984,
+        "skipped_insertions": 0
+      },
+      "source_cache_schedule": {
+        "enabled": true,
+        "evict_misses": 0,
+        "evict_requests": 326,
+        "evicted": 326,
+        "load_disabled": 0,
+        "load_hits": 0,
+        "load_inserted": 326,
+        "load_requests": 326,
+        "load_skipped": 0,
+        "path": "docs/plans/qwen3.6-route-timeline-cache-floor-tool-summary.json",
+        "pin_loads": true,
+        "rows": 13,
+        "trace_name": "raw_france_8tok"
+      },
+      "tokens_match_baseline": true,
+      "total_cache_hits": 888,
+      "total_cache_loaded_entries": 3598
+    },
+    {
+      "max_rss_bytes": 1865203712,
+      "max_rss_within_limit": true,
+      "name": "scheduled_pinned_split_source256_packed_layer256",
+      "packed_cache": {
+        "budget_bytes": 268435440,
+        "enabled": true,
+        "entries": 120,
+        "evictions": 3051,
+        "hits": 101,
+        "layers": 40,
+        "loaded_bytes": 5610995712,
+        "loaded_entries": 3171,
+        "misses": 3171,
+        "per_layer_budget_bytes": 6710886,
+        "resident_bytes": 212336640,
+        "skipped_insertions": 0
+      },
+      "path": "docs/plans/qwen3.6-nativeq4-scheduled-source-cache-pinned-split256-raw-france-8tok-rssguard.json",
+      "route_timeline_match_baseline": true,
+      "source_cache": {
+        "budget_bytes": 268435456,
+        "entries": 0,
+        "evictions": 326,
+        "hits": 888,
+        "loaded_bytes": 576847872,
+        "loaded_entries": 326,
+        "misses": 326,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "source_cache_schedule": {
+        "enabled": true,
+        "evict_misses": 0,
+        "evict_requests": 326,
+        "evicted": 326,
+        "load_disabled": 0,
+        "load_hits": 0,
+        "load_inserted": 326,
+        "load_requests": 326,
+        "load_skipped": 0,
+        "path": "docs/plans/qwen3.6-route-timeline-cache-floor-tool-summary.json",
+        "pin_loads": true,
+        "rows": 13,
+        "trace_name": "raw_france_8tok"
+      },
+      "tokens_match_baseline": true,
+      "total_cache_hits": 989,
+      "total_cache_loaded_entries": 3497
+    },
+    {
+      "max_rss_bytes": 2692349952,
+      "max_rss_within_limit": true,
+      "name": "scheduled_pinned_split_source256_packed_layer1024",
+      "packed_cache": {
+        "budget_bytes": 1073741800,
+        "enabled": true,
+        "entries": 600,
+        "evictions": 1177,
+        "hits": 1495,
+        "layers": 40,
+        "loaded_bytes": 3144351744,
+        "loaded_entries": 1777,
+        "misses": 1777,
+        "per_layer_budget_bytes": 26843545,
+        "resident_bytes": 1061683200,
+        "skipped_insertions": 0
+      },
+      "path": "docs/plans/qwen3.6-nativeq4-scheduled-source-cache-pinned-split1024-raw-france-8tok-rssguard.json",
+      "route_timeline_match_baseline": true,
+      "source_cache": {
+        "budget_bytes": 268435456,
+        "entries": 0,
+        "evictions": 326,
+        "hits": 888,
+        "loaded_bytes": 576847872,
+        "loaded_entries": 326,
+        "misses": 326,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "source_cache_schedule": {
+        "enabled": true,
+        "evict_misses": 0,
+        "evict_requests": 326,
+        "evicted": 326,
+        "load_disabled": 0,
+        "load_hits": 0,
+        "load_inserted": 326,
+        "load_requests": 326,
+        "load_skipped": 0,
+        "path": "docs/plans/qwen3.6-route-timeline-cache-floor-tool-summary.json",
+        "pin_loads": true,
+        "rows": 13,
+        "trace_name": "raw_france_8tok"
+      },
+      "tokens_match_baseline": true,
+      "total_cache_hits": 2383,
+      "total_cache_loaded_entries": 2103
+    }
+  ]
+}

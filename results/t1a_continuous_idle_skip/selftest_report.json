@@ -1,0 +1,30 @@
+{
+ "tool_sha256": "b4b86e5374c75541bf08698fc8b94058fc2326154f6cfb5e48532e55db6d6b30",
+ "ok": true,
+ "problems": [],
+ "negative_regressions": {
+  "ecg_low_silence_kills": true,
+  "ecg_low_ceiling_kills": true,
+  "casas_unverified_blocks_training": true,
+  "missing_oracle_seed_rejected": true,
+  "corrupted_summary_gate_rejected": true,
+  "hidden_appledouble_rejected": true,
+  "planted_idle_drift_detected": true,
+  "unplanted_matches": true,
+  "drift_check_mode": "scalar_numpy_no_torch"
+ },
+ "summary_gates_seen": [
+  "stage0_ecg",
+  "stage0_casas",
+  "stage0_casas_detail",
+  "casas_raw_crosscheck",
+  "step1_oracle_bit_exact",
+  "step1_scope",
+  "oracle_totals",
+  "step2_accuracy",
+  "step3_energy",
+  "step3_physical_gate",
+  "deadline_misses_modeled",
+  "audit_sensitivities"
+ ]
+}

@@ -1,0 +1,952 @@
+{
+ "f_hz": 25000000.0,
+ "f_sweep_MHz": [
+  10.0,
+  20.0
+ ],
+ "designs": {
+  "dn": {
+   "name": "dn_head_tile_v2",
+   "windows": {
+    "P64": {
+     "head_steps": 8192,
+     "tokens": 1024,
+     "cycles": 5085810,
+     "sim_time_s": 0.2034324,
+     "R_beats": 2827552,
+     "W_beats": 1433536,
+     "init_clear_W_beats": 0,
+     "drain_W_beats": 0,
+     "power_W": {
+      "internal": 0.03036944941,
+      "switching": 0.01287882775,
+      "leakage": 4.175345225e-07,
+      "total": 0.04324869439,
+      "groups": {
+       "Sequential": {
+        "internal": 0.01909042895,
+        "switching": 0.0002360922808,
+        "leakage": 1.592821945e-07,
+        "total": 0.01932668127
+       },
+       "Combinational": {
+        "internal": 0.001478116377,
+        "switching": 0.004238561727,
+        "leakage": 2.240337835e-07,
+        "total": 0.005716902204
+       },
+       "Clock": {
+        "internal": 0.009800591506,
+        "switching": 0.00840400625,
+        "leakage": 3.421267536e-08,
+        "total": 0.01820463128
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 418280,
+       "unannotated": 1088
+      },
+      "annotated_pin_activities": 418280
+     },
+     "activity_window": {
+      "sampled": false,
+      "tmax_steps": null,
+      "gl_head_steps": 8192,
+      "gl_cycles": 5085826,
+      "gl_vs_rtl_cycle_fraction": 1.000003146008207
+     }
+    },
+    "P128": {
+     "head_steps": 12288,
+     "tokens": 1536,
+     "cycles": 7840767,
+     "sim_time_s": 0.31363068,
+     "R_beats": 4407968,
+     "W_beats": 2178784,
+     "init_clear_W_beats": 0,
+     "drain_W_beats": 0,
+     "power_W": {
+      "internal": 0.03038400225,
+      "switching": 0.01291244291,
+      "leakage": 4.169922363e-07,
+      "total": 0.04329686239,
+      "groups": {
+       "Sequential": {
+        "internal": 0.01909500733,
+        "switching": 0.0002390456502,
+        "leakage": 1.588464045e-07,
+        "total": 0.01933421195
+       },
+       "Combinational": {
+        "internal": 0.001488151145,
+        "switching": 0.00426923763,
+        "leakage": 2.239272447e-07,
+        "total": 0.005757612642
+       },
+       "Clock": {
+        "internal": 0.009800591506,
+        "switching": 0.00840400625,
+        "leakage": 3.421267536e-08,
+        "total": 0.01820463128
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 418280,
+       "unannotated": 1088
+      },
+      "annotated_pin_activities": 418280
+     },
+     "activity_window": {
+      "sampled": false,
+      "tmax_steps": null,
+      "gl_head_steps": 12288,
+      "gl_cycles": 7840783,
+      "gl_vs_rtl_cycle_fraction": 1.0000020406166896
+     }
+    }
+   },
+   "leak_W": 4.169922363e-07,
+   "idle_W": 0.037010965873,
+   "idle_power_W": {
+    "internal": 0.02860572562,
+    "switching": 0.008405240253,
+    "leakage": 4.414555121e-07,
+    "total": 0.03701141104,
+    "groups": {
+     "Sequential": {
+      "internal": 0.01880474575,
+      "switching": 4.553804556e-10,
+      "leakage": 1.960257947e-07,
+      "total": 0.01880494133
+     },
+     "Combinational": {
+      "internal": 2.590998065e-07,
+      "switching": 1.52262885e-06,
+      "leakage": 2.113446129e-07,
+      "total": 1.993073283e-06
+     },
+     "Clock": {
+      "internal": 0.009800591506,
+      "switching": 0.00840400625,
+      "leakage": 3.421267536e-08,
+      "total": 0.01820463128
+     },
+     "Macro": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     },
+     "Pad": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     }
+    },
+    "annotation": {
+     "saif": 418280,
+     "unannotated": 1088
+    },
+    "annotated_pin_activities": 418280
+   }
+  },
+  "gdn40": {
+   "name": "gdn_head_tile_v2",
+   "windows": {
+    "P64": {
+     "head_steps": 8192,
+     "tokens": 1024,
+     "cycles": 51273864,
+     "sim_time_s": 2.05095456,
+     "R_beats": 16842752,
+     "W_beats": 16842752,
+     "init_clear_W_beats": 65536,
+     "drain_W_beats": 65536,
+     "power_W": {
+      "internal": 0.06590217352,
+      "switching": 0.03779463097,
+      "leakage": 8.10497454e-07,
+      "total": 0.1036976203,
+      "groups": {
+       "Sequential": {
+        "internal": 0.03753571957,
+        "switching": 0.0004507601261,
+        "leakage": 2.955979141e-07,
+        "total": 0.037986774
+       },
+       "Combinational": {
+        "internal": 0.008297111839,
+        "switching": 0.0209231358,
+        "leakage": 4.456926206e-07,
+        "total": 0.02922069281
+       },
+       "Clock": {
+        "internal": 0.02007598244,
+        "switching": 0.01642196998,
+        "leakage": 6.933215957e-08,
+        "total": 0.03649802133
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 745729,
+       "unannotated": 1487
+      },
+      "annotated_pin_activities": 745729
+     },
+     "activity_window": {
+      "sampled": true,
+      "tmax_steps": 8,
+      "gl_head_steps": 256,
+      "gl_cycles": 1729432,
+      "gl_vs_rtl_cycle_fraction": 0.033729308951632744
+     }
+    },
+    "P128": {
+     "head_steps": 12288,
+     "tokens": 1536,
+     "cycles": 76845192,
+     "sim_time_s": 3.0738076800000003,
+     "R_beats": 25231360,
+     "W_beats": 25231360,
+     "init_clear_W_beats": 65536,
+     "drain_W_beats": 65536,
+     "power_W": {
+      "internal": 0.06595267355,
+      "switching": 0.03789005801,
+      "leakage": 8.103814366e-07,
+      "total": 0.1038435474,
+      "groups": {
+       "Sequential": {
+        "internal": 0.0375440456,
+        "switching": 0.0004538740905,
+        "leakage": 2.953541411e-07,
+        "total": 0.03799821436
+       },
+       "Combinational": {
+        "internal": 0.008339587599,
+        "switching": 0.02101616375,
+        "leakage": 4.45807558e-07,
+        "total": 0.02935619652
+       },
+       "Clock": {
+        "internal": 0.02007598244,
+        "switching": 0.01642196998,
+        "leakage": 6.933215957e-08,
+        "total": 0.03649802133
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 745729,
+       "unannotated": 1487
+      },
+      "annotated_pin_activities": 745729
+     },
+     "activity_window": {
+      "sampled": true,
+      "tmax_steps": 8,
+      "gl_head_steps": 256,
+      "gl_cycles": 1729440,
+      "gl_vs_rtl_cycle_fraction": 0.02250550691577425
+     }
+    }
+   },
+   "leak_W": 8.103814366e-07,
+   "idle_W": 0.07284297422,
+   "idle_power_W": {
+    "internal": 0.05641939119,
+    "switching": 0.01642358303,
+    "leakage": 8.367239275e-07,
+    "total": 0.07284380496,
+    "groups": {
+     "Sequential": {
+      "internal": 0.03634560481,
+      "switching": 1.752227009e-11,
+      "leakage": 3.72393373e-07,
+      "total": 0.03634597734
+     },
+     "Combinational": {
+      "internal": 7.252811542e-07,
+      "switching": 3.115765594e-06,
+      "leakage": 3.947987466e-07,
+      "total": 4.235845608e-06
+     },
+     "Clock": {
+      "internal": 0.02007598244,
+      "switching": 0.01642196998,
+      "leakage": 6.933215957e-08,
+      "total": 0.03649802133
+     },
+     "Macro": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     },
+     "Pad": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     }
+    },
+    "annotation": {
+     "saif": 745729,
+     "unannotated": 1487
+    },
+    "annotated_pin_activities": 745729
+   }
+  },
+  "gdn8": {
+   "name": "gdn_head_tile_v2_m8",
+   "windows": {
+    "P64": {
+     "head_steps": 8192,
+     "tokens": 1024,
+     "cycles": 118505512,
+     "sim_time_s": 4.7402204800000005,
+     "R_beats": 16842752,
+     "W_beats": 16842752,
+     "init_clear_W_beats": 65536,
+     "drain_W_beats": 65536,
+     "power_W": {
+      "internal": 0.06258902699,
+      "switching": 0.03264178708,
+      "leakage": 7.065051477e-07,
+      "total": 0.0952315256,
+      "groups": {
+       "Sequential": {
+        "internal": 0.03744272143,
+        "switching": 0.0001699078421,
+        "leakage": 2.956622893e-07,
+        "total": 0.03761292249
+       },
+       "Combinational": {
+        "internal": 0.005786638707,
+        "switching": 0.01677388512,
+        "leakage": 3.435947065e-07,
+        "total": 0.02256086655
+       },
+       "Clock": {
+        "internal": 0.01936021633,
+        "switching": 0.01569970138,
+        "leakage": 6.737932523e-08,
+        "total": 0.03505998477
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 602865,
+       "unannotated": 1774
+      },
+      "annotated_pin_activities": 602865
+     },
+     "activity_window": {
+      "sampled": true,
+      "tmax_steps": 8,
+      "gl_head_steps": 256,
+      "gl_cycles": 3957296,
+      "gl_vs_rtl_cycle_fraction": 0.03339334966967612
+     }
+    },
+    "P128": {
+     "head_steps": 12288,
+     "tokens": 1536,
+     "cycles": 177627176,
+     "sim_time_s": 7.10508704,
+     "R_beats": 25231360,
+     "W_beats": 25231360,
+     "init_clear_W_beats": 65536,
+     "drain_W_beats": 65536,
+     "power_W": {
+      "internal": 0.06258974969,
+      "switching": 0.03263824061,
+      "leakage": 7.063898693e-07,
+      "total": 0.09522869438,
+      "groups": {
+       "Sequential": {
+        "internal": 0.03744189069,
+        "switching": 0.0001711205405,
+        "leakage": 2.954114393e-07,
+        "total": 0.03761330619
+       },
+       "Combinational": {
+        "internal": 0.005788143724,
+        "switching": 0.01676920429,
+        "leakage": 3.437290275e-07,
+        "total": 0.0225576926
+       },
+       "Clock": {
+        "internal": 0.01936021633,
+        "switching": 0.01569970138,
+        "leakage": 6.737932523e-08,
+        "total": 0.03505998477
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "annotation": {
+       "saif": 602865,
+       "unannotated": 1774
+      },
+      "annotated_pin_activities": 602865
+     },
+     "activity_window": {
+      "sampled": true,
+      "tmax_steps": 8,
+      "gl_head_steps": 256,
+      "gl_cycles": 3957312,
+      "gl_vs_rtl_cycle_fraction": 0.022278753111517124
+     }
+    }
+   },
+   "leak_W": 7.063898693e-07,
+   "idle_W": 0.07140621729,
+   "idle_power_W": {
+    "internal": 0.05570518598,
+    "switching": 0.01570103131,
+    "leakage": 7.415059144e-07,
+    "total": 0.07140696049,
+    "groups": {
+     "Sequential": {
+      "internal": 0.03634671122,
+      "switching": 4.171317805e-11,
+      "leakage": 3.724500743e-07,
+      "total": 0.03634708375
+     },
+     "Combinational": {
+      "internal": 6.337699006e-07,
+      "switching": 2.880048442e-06,
+      "leakage": 3.016590711e-07,
+      "total": 3.815477157e-06
+     },
+     "Clock": {
+      "internal": 0.01936021633,
+      "switching": 0.01569970138,
+      "leakage": 6.737932523e-08,
+      "total": 0.03505998477
+     },
+     "Macro": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     },
+     "Pad": {
+      "internal": 0.0,
+      "switching": 0.0,
+      "leakage": 0.0,
+      "total": 0.0
+     }
+    },
+    "annotation": {
+     "saif": 602865,
+     "unannotated": 1774
+    },
+    "annotated_pin_activities": 602865
+   }
+  }
+ },
+ "slice": {
+  "E_read_J": {
+   "dn": 1.0791128886862085e-11,
+   "gdn": 1.1045233560172208e-11
+  },
+  "E_write_J": {
+   "dn": 1.419727303901443e-10,
+   "gdn": 1.4351495219899858e-10
+  },
+  "runs": {
+   "idle": {
+    "mode": "idle",
+    "cycles": 100000,
+    "reads": 0,
+    "writes": 0,
+    "idle": 100000,
+    "read_mismatch": 0,
+    "sim_time_ps": 4000000000,
+    "E_dyn_J": 8.0384060872e-07,
+    "power_W": {
+     "internal": 9.324068378e-05,
+     "switching": 0.0001077194684,
+     "leakage": 4.027535638e-08,
+     "total": 0.0002010004246,
+     "groups": {
+      "Sequential": {
+       "internal": 1.320978186e-06,
+       "switching": 2.601472371e-09,
+       "leakage": 1.694789553e-08,
+       "total": 1.340527547e-06
+      },
+      "Combinational": {
+       "internal": 2.779007991e-05,
+       "switching": 9.143737407e-05,
+       "leakage": 3.704447415e-09,
+       "total": 0.0001192311538
+      },
+      "Clock": {
+       "internal": 6.412967923e-05,
+       "switching": 1.628135215e-05,
+       "leakage": 1.962308183e-08,
+       "total": 8.043065463e-05
+      },
+      "Macro": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      },
+      "Pad": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      }
+     },
+     "annotation": {
+      "saif": 18555,
+      "unannotated": 0
+     },
+     "annotated_pin_activities": 18555
+    }
+   },
+   "dn_all": {
+    "mode": "all",
+    "cycles": 400000,
+    "reads": 255688,
+    "writes": 90208,
+    "idle": 54104,
+    "read_mismatch": 0,
+    "sim_time_ps": 16000000000,
+    "E_dyn_J": 1.60011481488e-05,
+    "power_W": {
+     "internal": 0.0005805353867,
+     "switching": 0.0004195363726,
+     "leakage": 4.024795786e-08,
+     "total": 0.001000112039,
+     "groups": {
+      "Sequential": {
+       "internal": 7.360328891e-05,
+       "switching": 1.699639506e-05,
+       "leakage": 1.677637229e-08,
+       "total": 9.061646415e-05
+      },
+      "Combinational": {
+       "internal": 3.145466326e-05,
+       "switching": 0.0001236139797,
+       "leakage": 3.690842743e-09,
+       "total": 0.0001550723391
+      },
+      "Clock": {
+       "internal": 0.0004754770489,
+       "switching": 0.0002789250575,
+       "leakage": 1.978086139e-08,
+       "total": 0.0007544219261
+      },
+      "Macro": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      },
+      "Pad": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      }
+     },
+     "annotation": {
+      "saif": 18555,
+      "unannotated": 0
+     },
+     "annotated_pin_activities": 18555
+    }
+   },
+   "dn_wonly": {
+    "mode": "wonly",
+    "cycles": 400000,
+    "reads": 0,
+    "writes": 90208,
+    "idle": 309792,
+    "read_mismatch": 0,
+    "sim_time_ps": 16000000000,
+    "E_dyn_J": 1.52973099616e-05,
+    "power_W": {
+     "internal": 0.0005500575062,
+     "switching": 0.0004060243664,
+     "leakage": 4.026100342e-08,
+     "total": 0.0009561221814,
+     "groups": {
+      "Sequential": {
+       "internal": 4.821555558e-05,
+       "switching": 1.066856385e-05,
+       "leakage": 1.677824457e-08,
+       "total": 5.89008996e-05
+      },
+      "Combinational": {
+       "internal": 3.144158109e-05,
+       "switching": 0.0001226829481,
+       "leakage": 3.691671413e-09,
+       "total": 0.0001541282254
+      },
+      "Clock": {
+       "internal": 0.0004703999439,
+       "switching": 0.0002726719831,
+       "leakage": 1.979121578e-08,
+       "total": 0.0007430916885
+      },
+      "Macro": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      },
+      "Pad": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      }
+     },
+     "annotation": {
+      "saif": 18555,
+      "unannotated": 0
+     },
+     "annotated_pin_activities": 18555
+    }
+   },
+   "gdn40_all": {
+    "mode": "all",
+    "cycles": 399872,
+    "reads": 131430,
+    "writes": 131428,
+    "idle": 137014,
+    "read_mismatch": 0,
+    "sim_time_ps": 15994880000,
+    "E_dyn_J": 2.141493235605504e-05,
+    "power_W": {
+     "internal": 0.0007800820167,
+     "switching": 0.0005587796913,
+     "leakage": 4.03545819e-08,
+     "total": 0.001338902046,
+     "groups": {
+      "Sequential": {
+       "internal": 8.147666085e-05,
+       "switching": 1.825926302e-05,
+       "leakage": 1.680222539e-08,
+       "total": 9.975272405e-05
+      },
+      "Combinational": {
+       "internal": 3.639655188e-05,
+       "switching": 0.0001473559241,
+       "leakage": 3.691036587e-09,
+       "total": 0.0001837561722
+      },
+      "Clock": {
+       "internal": 0.0006622092915,
+       "switching": 0.0003931653628,
+       "leakage": 1.986177978e-08,
+       "total": 0.001055394532
+      },
+      "Macro": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      },
+      "Pad": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      }
+     },
+     "annotation": {
+      "saif": 18555,
+      "unannotated": 0
+     },
+     "annotated_pin_activities": 18555
+    }
+   },
+   "gdn40_wonly": {
+    "mode": "wonly",
+    "cycles": 399872,
+    "reads": 0,
+    "writes": 131428,
+    "idle": 268444,
+    "read_mismatch": 0,
+    "sim_time_ps": 15994880000,
+    "E_dyn_J": 2.1019745021282304e-05,
+    "power_W": {
+     "internal": 0.000763182994,
+     "switching": 0.0005509715993,
+     "leakage": 4.036180812e-08,
+     "total": 0.001314194989,
+     "groups": {
+      "Sequential": {
+       "internal": 6.850509089e-05,
+       "switching": 1.51090635e-05,
+       "leakage": 1.680361095e-08,
+       "total": 8.363095549e-05
+      },
+      "Combinational": {
+       "internal": 3.638767885e-05,
+       "switching": 0.0001459132473,
+       "leakage": 3.691338124e-09,
+       "total": 0.0001823046186
+      },
+      "Clock": {
+       "internal": 0.0006582909264,
+       "switching": 0.0003899500589,
+       "leakage": 1.986733622e-08,
+       "total": 0.00104826095
+      },
+      "Macro": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      },
+      "Pad": {
+       "internal": 0.0,
+       "switching": 0.0,
+       "leakage": 0.0,
+       "total": 0.0
+      }
+     },
+     "annotation": {
+      "saif": 18555,
+      "unannotated": 0
+     },
+     "annotated_pin_activities": 18555
+    }
+   }
+  },
+  "E_idle_cycle_J": 8.0384060872e-12,
+  "P_leak_W": 4.027535638e-08,
+  "area_um2": 81602.0
+ },
+ "macro_2k": {
+  "E_access_J_per_32b": 1.3808400000000001e-11,
+  "P_leak_W_per_2KiB": 1.7726e-05,
+  "tag": "analytical (OpenRAM), NOT credible"
+ },
+ "pnr": {
+  "dn": {
+   "die_area_um2": 4078481.225625,
+   "core_area_um2": 3991282.9568,
+   "design_area_um2": 1229991.0,
+   "utilization_pct": 31.0,
+   "droute_violations_final": 0,
+   "droute_iterations": 45,
+   "wirelength_um": 6980721.0,
+   "vias": 1025990,
+   "route_done": true,
+   "routed_cells": 115030,
+   "cts_clkbuf_cells": 4515,
+   "generic_mul_div_cells_in_routed_netlist": 0
+  },
+  "gdn40": {
+   "die_area_um2": 7934024.2276,
+   "core_area_um2": 7811408.0096,
+   "design_area_um2": 2444010.0,
+   "utilization_pct": 31.0,
+   "droute_violations_final": 2,
+   "droute_iterations": 56,
+   "wirelength_um": 13796629.0,
+   "vias": 1838164,
+   "route_done": true,
+   "routed_cells": 211568,
+   "cts_clkbuf_cells": 9649,
+   "generic_mul_div_cells_in_routed_netlist": 0
+  },
+  "gdn8": {
+   "die_area_um2": 6779227.653025,
+   "core_area_um2": 6668375.5008,
+   "design_area_um2": 2107544.0,
+   "utilization_pct": 32.0,
+   "droute_violations_final": 4,
+   "droute_iterations": 55,
+   "wirelength_um": 12277765.0,
+   "vias": 1591515,
+   "route_done": true,
+   "routed_cells": 169347,
+   "cts_clkbuf_cells": 9184,
+   "generic_mul_div_cells_in_routed_netlist": 0
+  },
+  "slice": {
+   "die_area_um2": 119477.379025,
+   "core_area_um2": 105267.2096,
+   "design_area_um2": 81602.0,
+   "utilization_pct": 78.0,
+   "droute_violations_final": 0,
+   "droute_iterations": 19,
+   "wirelength_um": 278737.0,
+   "vias": 49806,
+   "route_done": true,
+   "routed_cells": 5315,
+   "cts_clkbuf_cells": 169,
+   "generic_mul_div_cells_in_routed_netlist": 0
+  }
+ },
+ "sta": {
+  "dn": {
+   "by_MHz": {
+    "10": {
+     "period_ns": 100.0,
+     "setup_wns_ns": 55.4451,
+     "hold_wns_ns": 0.0996
+    },
+    "20": {
+     "period_ns": 50.0,
+     "setup_wns_ns": 9.1831,
+     "hold_wns_ns": 0.0996
+    },
+    "25": {
+     "period_ns": 40.0,
+     "setup_wns_ns": -0.8169,
+     "hold_wns_ns": 0.0996
+    }
+   },
+   "fmax_MHz": 24.499,
+   "fmax_period_ns": 40.8181,
+   "hold_wns_at_fmax_ns": 0.0996
+  },
+  "gdn40": {
+   "by_MHz": {
+    "10": {
+     "period_ns": 100.0,
+     "setup_wns_ns": 49.3797,
+     "hold_wns_ns": 0.0977
+    },
+    "20": {
+     "period_ns": 50.0,
+     "setup_wns_ns": 11.3023,
+     "hold_wns_ns": 0.0977
+    },
+    "25": {
+     "period_ns": 40.0,
+     "setup_wns_ns": 1.3023,
+     "hold_wns_ns": 0.0977
+    }
+   },
+   "fmax_MHz": 25.84,
+   "fmax_period_ns": 38.6992,
+   "hold_wns_at_fmax_ns": 0.0977
+  },
+  "gdn8": {
+   "by_MHz": {
+    "10": {
+     "period_ns": 100.0,
+     "setup_wns_ns": 49.6279,
+     "hold_wns_ns": 0.107
+    },
+    "20": {
+     "period_ns": 50.0,
+     "setup_wns_ns": 8.4375,
+     "hold_wns_ns": 0.107
+    },
+    "25": {
+     "period_ns": 40.0,
+     "setup_wns_ns": -1.5625,
+     "hold_wns_ns": 0.107
+    }
+   },
+   "fmax_MHz": 24.06,
+   "fmax_period_ns": 41.5628,
+   "hold_wns_at_fmax_ns": 0.107
+  },
+  "slice": {
+   "by_MHz": {
+    "10": {
+     "period_ns": 100.0,
+     "setup_wns_ns": 0.0,
+     "hold_wns_ns": 0.1877
+    },
+    "20": {
+     "period_ns": 50.0,
+     "setup_wns_ns": 0.0,
+     "hold_wns_ns": 0.1877
+    },
+    "25": {
+     "period_ns": 40.0,
+     "setup_wns_ns": 0.0,
+     "hold_wns_ns": 0.1877
+    }
+   },
+   "fmax_MHz": 213.963,
+   "fmax_period_ns": 4.6737,
+   "hold_wns_at_fmax_ns": -0.7247
+  }
+ }
+}

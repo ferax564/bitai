@@ -1,0 +1,44 @@
+{
+  "all_within_8gb": true,
+  "interpretation": "Native fused q4 expert calls are consistently faster than the Python direct-q4 path on two routed expert slots and remain numerically close. This supports native fused q4 kernels as the next speed path; it is not compression or teacher evidence.",
+  "kind": "qwen_q4_native_c_cross_expert_summary",
+  "max_native_expert_rel_l2": 8.821713208817528e-07,
+  "min_native_vs_python_direct_speedup": 3.1546650236145983,
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-q4-expert-native-c-fused-profile-layer30-expert160-batch1.json",
+      "dense_dequant_bytes": 12582912,
+      "dense_ms_per_call": 0.05553165916353464,
+      "expert": 160,
+      "iters": 50,
+      "layer": 30,
+      "max_rss_bytes": 286212096,
+      "max_rss_within_limit": true,
+      "native_expert_max_abs_diff": 9.452924132347107e-08,
+      "native_expert_rel_l2": 6.069241180739482e-07,
+      "native_fused_ms_per_call": 0.46455832198262215,
+      "native_stage_ms_per_call": 0.49067749874666333,
+      "native_vs_python_direct_speedup": 3.425456190532896,
+      "python_direct_q4_ms_per_call": 1.5913241798989475,
+      "q4_bytes": 1769472
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-q4-expert-native-c-fused-profile-layer35-expert152-batch1.json",
+      "dense_dequant_bytes": 12582912,
+      "dense_ms_per_call": 0.0550774997100234,
+      "expert": 152,
+      "iters": 50,
+      "layer": 35,
+      "max_rss_bytes": 285818880,
+      "max_rss_within_limit": true,
+      "native_expert_max_abs_diff": 1.1920928955078125e-07,
+      "native_expert_rel_l2": 8.821713208817528e-07,
+      "native_fused_ms_per_call": 0.47926166094839573,
+      "native_stage_ms_per_call": 0.6679366598837078,
+      "native_vs_python_direct_speedup": 3.1546650236145983,
+      "python_direct_q4_ms_per_call": 1.5119099989533424,
+      "q4_bytes": 1769472
+    }
+  ],
+  "runtime": "local Unsloth Qwen3.6-35B-A3B-UD-MLX-4bit source q4 expert microprobe"
+}

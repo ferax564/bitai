@@ -1,0 +1,69 @@
+{
+  "contexts": [
+    {
+      "context_tokens": 19,
+      "estimated_total_bytes": 1744072704,
+      "estimated_total_mib": 1664,
+      "full_attention_kv_bytes": 389120,
+      "hybrid_state_bytes": 32931840,
+      "q4_expert_cache_bytes": 637009920,
+      "scratch_bytes": 1073741824
+    },
+    {
+      "context_tokens": 64,
+      "estimated_total_bytes": 1744994304,
+      "estimated_total_mib": 1665,
+      "full_attention_kv_bytes": 1310720,
+      "hybrid_state_bytes": 32931840,
+      "q4_expert_cache_bytes": 637009920,
+      "scratch_bytes": 1073741824
+    },
+    {
+      "context_tokens": 512,
+      "estimated_total_bytes": 1754169344,
+      "estimated_total_mib": 1673,
+      "full_attention_kv_bytes": 10485760,
+      "hybrid_state_bytes": 32931840,
+      "q4_expert_cache_bytes": 637009920,
+      "scratch_bytes": 1073741824
+    },
+    {
+      "context_tokens": 2048,
+      "estimated_total_bytes": 1785626624,
+      "estimated_total_mib": 1703,
+      "full_attention_kv_bytes": 41943040,
+      "hybrid_state_bytes": 32931840,
+      "q4_expert_cache_bytes": 637009920,
+      "scratch_bytes": 1073741824
+    },
+    {
+      "context_tokens": 8192,
+      "estimated_total_bytes": 1911455744,
+      "estimated_total_mib": 1823,
+      "full_attention_kv_bytes": 167772160,
+      "hybrid_state_bytes": 32931840,
+      "q4_expert_cache_bytes": 637009920,
+      "scratch_bytes": 1073741824
+    },
+    {
+      "context_tokens": 32768,
+      "estimated_total_bytes": 2414772224,
+      "estimated_total_mib": 2303,
+      "full_attention_kv_bytes": 671088640,
+      "hybrid_state_bytes": 32931840,
+      "q4_expert_cache_bytes": 637009920,
+      "scratch_bytes": 1073741824
+    }
+  ],
+  "conv_bytes": 1474560,
+  "conv_tokens": 3,
+  "dtype": "fp16",
+  "full_attention_layers": 10,
+  "kind": "qwen_runtime_state_estimate",
+  "kv_bytes_per_token": 20480,
+  "linear_attention_layers": 30,
+  "note": "Estimates resident decode state only: full-attention K/V, Gated DeltaNet recurrent/conv state, optional q4 expert cache, and scratch. It excludes checkpoint files and per-layer temporary tensors.",
+  "q4_expert_cache_bytes": 637009920,
+  "recurrent_bytes": 31457280,
+  "scratch_bytes": 1073741824
+}

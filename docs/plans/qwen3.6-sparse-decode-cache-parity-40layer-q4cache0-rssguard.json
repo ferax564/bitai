@@ -1,0 +1,90 @@
+{
+  "allow_untrusted_compression": false,
+  "cache_packed_q4": false,
+  "compression_candidate": false,
+  "compression_gate": {
+    "compression_allowed": false,
+    "golden_dir": "golden/qwen3.6-official",
+    "golden_present": false,
+    "golden_sanity": {
+      "artifact": "docs/plans/qwen3.6-golden-sanity.json",
+      "pass": false,
+      "present": false
+    },
+    "next_step": "import_official_golden",
+    "official_cache_parity": {
+      "artifact": "docs/plans/qwen3.6-official-cache-parity.json",
+      "pass": false,
+      "present": false
+    },
+    "source_vs_golden": "docs/plans/qwen3.6-source-vs-golden.json",
+    "source_vs_golden_allow_incomplete": null,
+    "source_vs_golden_case_count": null,
+    "source_vs_golden_case_count_ok": false,
+    "source_vs_golden_golden_dir": null,
+    "source_vs_golden_golden_dir_ok": false,
+    "source_vs_golden_kind": null,
+    "source_vs_golden_kind_ok": false,
+    "source_vs_golden_local_dir": null,
+    "source_vs_golden_local_dir_ok": false,
+    "source_vs_golden_manifest_model_ok": false,
+    "source_vs_golden_pass": false,
+    "source_vs_golden_present": false,
+    "static_pack_generation": "frozen",
+    "status": "WAITING_FOR_GOLDEN_TEACHER"
+  },
+  "direct_q4_experts": true,
+  "final_hidden_max_abs": 5.054473876953125e-05,
+  "final_hidden_rel_l2": 4.251952304912265e-06,
+  "kind": "qwen_sparse_decode_cache_parity",
+  "last_tokens": 8,
+  "layers": 40,
+  "load_missing_experts": true,
+  "max_rss_bytes": 1198424064,
+  "max_rss_limit_bytes": 8589934592,
+  "max_rss_within_limit": true,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pass": true,
+  "prompt": "The capital of France is",
+  "q4_cache": {
+    "enabled": false,
+    "packed_cache": {
+      "enabled": false
+    }
+  },
+  "rmsnorm_mode": "plain",
+  "route_metrics": {
+    "exact_match_rate": 1.0,
+    "mean_overlap": 1.0,
+    "min_overlap": 1.0,
+    "route_count": 200,
+    "top1_match_rate": 1.0,
+    "worst": {
+      "cached": [
+        112,
+        106,
+        107,
+        238,
+        181,
+        57,
+        43,
+        200
+      ],
+      "full": [
+        112,
+        106,
+        107,
+        238,
+        181,
+        57,
+        43,
+        200
+      ],
+      "layer": 0,
+      "overlap": 1.0,
+      "token_index": 0
+    }
+  },
+  "router_topk": 8,
+  "tolerance": 0.0001
+}

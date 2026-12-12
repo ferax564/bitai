@@ -1,0 +1,31 @@
+# Copy this file to .github/workflows/ci.yml via GitHub UI or a git credential with `workflow` scope.
+name: BitAi Verification CI
+
+on:
+  push:
+    branches: [ main, "bitai/**" ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python and WABT (wasm-objdump)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq wabt python3-numpy python3-sklearn
+
+      - name: Run BitAi verification suite
+        run: bash tools/verify_ci.sh

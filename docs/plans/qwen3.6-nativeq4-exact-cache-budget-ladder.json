@@ -1,0 +1,142 @@
+{
+  "kind": "qwen_nativeq4_exact_cache_budget_ladder",
+  "date": "2026-07-02",
+  "scope": "Derived from native-q4 8-token exact sparse traces and hot expert firing summary; no new model execution.",
+  "source_artifacts": [
+    "docs/plans/qwen3.6-nativeq4-hot-expert-firing-summary.json",
+    "docs/plans/qwen3.6-nativeq4-route-firing-summary.json"
+  ],
+  "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "slot_unit": {
+    "description": "one exact q4 routed layer/expert slot",
+    "bytes": 1769472,
+    "mib": 1.6875
+  },
+  "interpretation": "The observed active-route sets are small enough for exact q4 prompt/decode caches under an 8 GiB RAM target, but route mass is broad: even 95% observed route mass costs about 1.69-1.70 GiB per 8-token raw prompt. Use this for exact cache sizing and prefetch priority, not pruning.",
+  "aggregate": {
+    "global_union_slots": 2834,
+    "global_union_bytes": 5014683648,
+    "global_union_mib": 4782.375,
+    "global_union_gib": 4.670288,
+    "shared_all_three_slots": 170,
+    "shared_all_three_bytes": 300810240,
+    "shared_all_three_mib": 286.875,
+    "shared_all_three_gib": 0.280151,
+    "one_prompt_only_slots": 2053,
+    "one_prompt_only_bytes": 3632726016,
+    "one_prompt_only_mib": 3464.4375,
+    "one_prompt_only_gib": 3.38324
+  },
+  "cases": [
+    {
+      "name": "raw_france_pinned192",
+      "prompt": "The capital of France is",
+      "full_observed_active_set": {
+        "slots": 1264,
+        "bytes": 2236612608,
+        "mib": 2133.0,
+        "gib": 2.083008
+      },
+      "route_mass_budget_ladder": {
+        "0.50": {
+          "slots": 206,
+          "bytes": 364511232,
+          "mib": 347.625,
+          "gib": 0.339478
+        },
+        "0.75": {
+          "slots": 513,
+          "bytes": 907739136,
+          "mib": 865.6875,
+          "gib": 0.845398
+        },
+        "0.90": {
+          "slots": 861,
+          "bytes": 1523515392,
+          "mib": 1452.9375,
+          "gib": 1.418884
+        },
+        "0.95": {
+          "slots": 1031,
+          "bytes": 1824325632,
+          "mib": 1739.8125,
+          "gib": 1.699036
+        }
+      }
+    },
+    {
+      "name": "raw_fox_pinned192",
+      "prompt": "The quick brown fox",
+      "full_observed_active_set": {
+        "slots": 1261,
+        "bytes": 2231304192,
+        "mib": 2127.9375,
+        "gib": 2.078064
+      },
+      "route_mass_budget_ladder": {
+        "0.50": {
+          "slots": 203,
+          "bytes": 359202816,
+          "mib": 342.5625,
+          "gib": 0.334534
+        },
+        "0.75": {
+          "slots": 496,
+          "bytes": 877658112,
+          "mib": 837.0,
+          "gib": 0.817383
+        },
+        "0.90": {
+          "slots": 853,
+          "bytes": 1509359616,
+          "mib": 1439.4375,
+          "gib": 1.405701
+        },
+        "0.95": {
+          "slots": 1028,
+          "bytes": 1819017216,
+          "mib": 1734.75,
+          "gib": 1.694092
+        }
+      }
+    },
+    {
+      "name": "raw_arithmetic_no_prefetch",
+      "prompt": "2 + 2 = ",
+      "full_observed_active_set": {
+        "slots": 1260,
+        "bytes": 2229534720,
+        "mib": 2126.25,
+        "gib": 2.076416
+      },
+      "route_mass_budget_ladder": {
+        "0.50": {
+          "slots": 208,
+          "bytes": 368050176,
+          "mib": 351.0,
+          "gib": 0.342773
+        },
+        "0.75": {
+          "slots": 500,
+          "bytes": 884736000,
+          "mib": 843.75,
+          "gib": 0.823975
+        },
+        "0.90": {
+          "slots": 853,
+          "bytes": 1509359616,
+          "mib": 1439.4375,
+          "gib": 1.405701
+        },
+        "0.95": {
+          "slots": 1028,
+          "bytes": 1819017216,
+          "mib": 1734.75,
+          "gib": 1.694092
+        }
+      },
+      "known_local_source_quality_failure": "The local untrusted source still emits 5 over 4 for this prompt."
+    }
+  ],
+  "caveat": "Exact cache budgets fit the 8 GiB target, but retained route mass alone is not a fidelity gate. Compression remains frozen until source-vs-golden passes."
+}

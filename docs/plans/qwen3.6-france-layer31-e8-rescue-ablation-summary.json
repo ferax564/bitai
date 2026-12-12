@@ -1,0 +1,306 @@
+{
+  "context": "The capital of France is Paris, a city renowned for its",
+  "interpretation": "Dropping layer-31 expert 8 improves the France iconic-rich margin. It also rescues the upstream 22:181 ablation on this prompt: the combined drop restores iconic as top-1 with margin about +0.123. This identifies expert 8 as a prompt-local rich-leaning counter-feature, not a compression-safe pruning rule.",
+  "kind": "qwen_france_layer31_e8_rescue_ablation_summary",
+  "runs": [
+    {
+      "artifact": "docs/plans/qwen3.6-france-e181-downstream-lens-baseline.json",
+      "drops": [],
+      "iconic": {
+        "rank": 1,
+        "score": 19.38926124572754,
+        "text": " iconic",
+        "token": "\u0120iconic",
+        "token_id": 25438
+      },
+      "iconic_minus_rich": 0.1571807861328125,
+      "margin_delta_vs_baseline": 0.0,
+      "max_rss_bytes": 1692057600,
+      "max_rss_within_limit": true,
+      "name": "baseline",
+      "rich": {
+        "rank": 2,
+        "score": 19.232080459594727,
+        "text": " rich",
+        "token": "\u0120rich",
+        "token_id": 8807
+      },
+      "top1": {
+        "score": 19.38926124572754,
+        "text": " iconic",
+        "token": "\u0120iconic",
+        "token_id": 25438
+      }
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-france-e181-downstream-lens-drop.json",
+      "drops": [
+        {
+          "drops": [
+            {
+              "contrib_norm": 0.3603835701942444,
+              "expert": 181,
+              "last_token_route": [
+                [
+                  181,
+                  0.25763416290283203
+                ],
+                [
+                  68,
+                  0.1682211011648178
+                ],
+                [
+                  128,
+                  0.15693363547325134
+                ],
+                [
+                  224,
+                  0.10490694642066956
+                ],
+                [
+                  59,
+                  0.08587164431810379
+                ],
+                [
+                  204,
+                  0.07935039699077606
+                ],
+                [
+                  117,
+                  0.07692426443099976
+                ],
+                [
+                  143,
+                  0.07015782594680786
+                ]
+              ],
+              "layer": 22,
+              "weight": 0.25763416290283203
+            }
+          ],
+          "layer": 22
+        }
+      ],
+      "iconic": {
+        "rank": 2,
+        "score": 19.178895950317383,
+        "text": " iconic",
+        "token": "\u0120iconic",
+        "token_id": 25438
+      },
+      "iconic_minus_rich": -0.002681732177734375,
+      "margin_delta_vs_baseline": -0.15986251831054688,
+      "max_rss_bytes": 1639481344,
+      "max_rss_within_limit": true,
+      "name": "drop_22_181",
+      "rich": {
+        "rank": 1,
+        "score": 19.181577682495117,
+        "text": " rich",
+        "token": "\u0120rich",
+        "token_id": 8807
+      },
+      "top1": {
+        "score": 19.181575775146484,
+        "text": " rich",
+        "token": "\u0120rich",
+        "token_id": 8807
+      }
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-france-layer31-e8-source-ablation.json",
+      "drops": [
+        {
+          "drops": [
+            {
+              "contrib_norm": 0.711854875087738,
+              "expert": 8,
+              "last_token_route": [
+                [
+                  8,
+                  0.20542742311954498
+                ],
+                [
+                  216,
+                  0.18016058206558228
+                ],
+                [
+                  14,
+                  0.14219574630260468
+                ],
+                [
+                  70,
+                  0.10732023417949677
+                ],
+                [
+                  94,
+                  0.1021370068192482
+                ],
+                [
+                  197,
+                  0.0992206335067749
+                ],
+                [
+                  40,
+                  0.08752936869859695
+                ],
+                [
+                  13,
+                  0.07600905746221542
+                ]
+              ],
+              "layer": 31,
+              "weight": 0.20542742311954498
+            }
+          ],
+          "layer": 31
+        }
+      ],
+      "iconic": {
+        "rank": 1,
+        "score": 19.43634033203125,
+        "text": " iconic",
+        "token": "\u0120iconic",
+        "token_id": 25438
+      },
+      "iconic_minus_rich": 0.2808418273925781,
+      "margin_delta_vs_baseline": 0.12366104125976562,
+      "max_rss_bytes": 1643823104,
+      "max_rss_within_limit": true,
+      "name": "drop_31_8",
+      "rich": {
+        "rank": 2,
+        "score": 19.155498504638672,
+        "text": " rich",
+        "token": "\u0120rich",
+        "token_id": 8807
+      },
+      "top1": {
+        "score": 19.43634033203125,
+        "text": " iconic",
+        "token": "\u0120iconic",
+        "token_id": 25438
+      }
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-france-e181-plus-layer31-e8-source-ablation.json",
+      "drops": [
+        {
+          "drops": [
+            {
+              "contrib_norm": 0.3603835701942444,
+              "expert": 181,
+              "last_token_route": [
+                [
+                  181,
+                  0.25763416290283203
+                ],
+                [
+                  68,
+                  0.1682211011648178
+                ],
+                [
+                  128,
+                  0.15693363547325134
+                ],
+                [
+                  224,
+                  0.10490694642066956
+                ],
+                [
+                  59,
+                  0.08587164431810379
+                ],
+                [
+                  204,
+                  0.07935039699077606
+                ],
+                [
+                  117,
+                  0.07692426443099976
+                ],
+                [
+                  143,
+                  0.07015782594680786
+                ]
+              ],
+              "layer": 22,
+              "weight": 0.25763416290283203
+            }
+          ],
+          "layer": 22
+        },
+        {
+          "drops": [
+            {
+              "contrib_norm": 0.7049241662025452,
+              "expert": 8,
+              "last_token_route": [
+                [
+                  8,
+                  0.2053518146276474
+                ],
+                [
+                  216,
+                  0.18137584626674652
+                ],
+                [
+                  14,
+                  0.14283034205436707
+                ],
+                [
+                  94,
+                  0.10370222479104996
+                ],
+                [
+                  197,
+                  0.10233558714389801
+                ],
+                [
+                  70,
+                  0.10226934403181076
+                ],
+                [
+                  40,
+                  0.08662232756614685
+                ],
+                [
+                  13,
+                  0.07551247626543045
+                ]
+              ],
+              "layer": 31,
+              "weight": 0.2053518146276474
+            }
+          ],
+          "layer": 31
+        }
+      ],
+      "iconic": {
+        "rank": 1,
+        "score": 19.225894927978516,
+        "text": " iconic",
+        "token": "\u0120iconic",
+        "token_id": 25438
+      },
+      "iconic_minus_rich": 0.12325477600097656,
+      "margin_delta_vs_baseline": -0.03392601013183594,
+      "max_rss_bytes": 1696645120,
+      "max_rss_within_limit": true,
+      "name": "drop_22_181_plus_31_8",
+      "rich": {
+        "rank": 2,
+        "score": 19.10264015197754,
+        "text": " rich",
+        "token": "\u0120rich",
+        "token_id": 8807
+      },
+      "top1": {
+        "score": 19.225894927978516,
+        "text": " iconic",
+        "token": "\u0120iconic",
+        "token_id": 25438
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+207 (git sha1 1813f7b2b, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `~/t1b/synth/gdn40_cg.ys' --
+
+1. Executing Liberty frontend: ~/pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing SLANG frontend.
+Top level design units:
+    gdn_head_tile_cg
+
+gdn_head_tile_cg.sv:521: Warning: asynchronous load value missing for variable '$274.t'
+        if (!rst_n) begin
+                    ^~~~~
+gdn_head_tile_cg.sv:520: NOTE: asynchronous load pattern implied by edge sensitivity on multiple signals
+    always_ff @(posedge gclk_root or negedge rst_n) begin
+               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Build succeeded: 0 errors, 1 warning
+
+2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `gdn_head_tile_cg.$8001'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$7858'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$7695'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$7554'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$7552'.
+Found and cleaned up 2 empty switches in `\gdn_head_tile_cg.$6886'.
+Removing empty process `gdn_head_tile_cg.$6749'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$6715'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$6710'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$6703'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$6701'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$6699'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_cg.$6697'.
+...
+[26327 lines total]
+...
+    12470 9.36E+04   sky130_fd_sc_hd__a22oi_1
+       47  411.645   sky130_fd_sc_hd__a2bb2oi_1
+       20  200.192   sky130_fd_sc_hd__a311o_1
+      164 1.44E+03   sky130_fd_sc_hd__a311oi_1
+       27  236.477   sky130_fd_sc_hd__a31o_1
+      957 5.99E+03   sky130_fd_sc_hd__a31oi_1
+       45  450.432   sky130_fd_sc_hd__a32o_1
+      264 2.31E+03   sky130_fd_sc_hd__a32oi_1
+        7   61.309   sky130_fd_sc_hd__a41oi_1
+     1073 6.71E+03   sky130_fd_sc_hd__and2_0
+      524 3.28E+03   sky130_fd_sc_hd__and3_1
+        3   26.275   sky130_fd_sc_hd__and3b_1
+        3   26.275   sky130_fd_sc_hd__and4_1
+        1    10.01   sky130_fd_sc_hd__and4b_1
+     3868 1.45E+04   sky130_fd_sc_hd__clkinv_1
+      814 2.04E+04   sky130_fd_sc_hd__dfrtp_1
+        1   26.275   sky130_fd_sc_hd__dfstp_1
+    11264 2.25E+05   sky130_fd_sc_hd__dfxtp_1
+      139 2.61E+03   sky130_fd_sc_hd__dlclkp_2
+        1    21.27   sky130_fd_sc_hd__dlclkp_4
+    20185 6.06E+05   sky130_fd_sc_hd__edfxtp_1
+     4800  4.8E+04   sky130_fd_sc_hd__maj3_1
+      539 6.07E+03   sky130_fd_sc_hd__mux2_1
+     3470 3.47E+04   sky130_fd_sc_hd__mux2i_1
+     4848 1.09E+05   sky130_fd_sc_hd__mux4_2
+    27781 1.04E+05   sky130_fd_sc_hd__nand2_1
+     2103 1.32E+04   sky130_fd_sc_hd__nand2b_1
+     1637 8.19E+03   sky130_fd_sc_hd__nand3_1
+       34  255.245   sky130_fd_sc_hd__nand3b_1
+      324 2.03E+03   sky130_fd_sc_hd__nand4_1
+       11   96.342   sky130_fd_sc_hd__nand4b_1
+        2   22.522   sky130_fd_sc_hd__nand4bb_1
+    19374 7.27E+04   sky130_fd_sc_hd__nor2_1
+     2033 1.27E+04   sky130_fd_sc_hd__nor2b_1
+     1376 6.89E+03   sky130_fd_sc_hd__nor3_1
+       42  315.302   sky130_fd_sc_hd__nor3b_1
+      245  1532.72   sky130_fd_sc_hd__nor4_1
+       51  446.678   sky130_fd_sc_hd__nor4b_1
+        4   40.038   sky130_fd_sc_hd__nor4bb_1
+        1   11.261   sky130_fd_sc_hd__o2111a_1
+       13  113.859   sky130_fd_sc_hd__o2111ai_1
+       17  170.163   sky130_fd_sc_hd__o211a_1
+      840 6.31E+03   sky130_fd_sc_hd__o211ai_1
+      428 3.21E+03   sky130_fd_sc_hd__o21a_1
+    28729 1.44E+05   sky130_fd_sc_hd__o21ai_0
+       10  100.096   sky130_fd_sc_hd__o21ba_1
+      138 1.04E+03   sky130_fd_sc_hd__o21bai_1
+       15  168.912   sky130_fd_sc_hd__o221a_1
+     1536 1.35E+04   sky130_fd_sc_hd__o221ai_1
+      277 2.43E+03   sky130_fd_sc_hd__o22a_1
+     4118 2.58E+04   sky130_fd_sc_hd__o22ai_1
+       19   166.41   sky130_fd_sc_hd__o2bb2ai_1
+       10  100.096   sky130_fd_sc_hd__o311a_1
+      146 1.28E+03   sky130_fd_sc_hd__o311ai_0
+       55  481.712   sky130_fd_sc_hd__o31a_1
+      267    2E+03   sky130_fd_sc_hd__o31ai_1
+       47  470.451   sky130_fd_sc_hd__o32a_1
+       79  691.914   sky130_fd_sc_hd__o32ai_1
+        3   33.782   sky130_fd_sc_hd__o41a_1
+       18  157.651   sky130_fd_sc_hd__o41ai_1
+      649 4.06E+03   sky130_fd_sc_hd__or2_0
+      702 4.39E+03   sky130_fd_sc_hd__or3_1
+       15  131.376   sky130_fd_sc_hd__or3b_1
+      508 3.81E+03   sky130_fd_sc_hd__or4_1
+        4   40.038   sky130_fd_sc_hd__or4b_1
+    20049 1.76E+05   sky130_fd_sc_hd__xnor2_1
+      108 2.43E+03   sky130_fd_sc_hd__xnor3_1
+     9327 8.17E+04   sky130_fd_sc_hd__xor2_1
+       33  784.502   sky130_fd_sc_hd__xor3_1
+
+   Chip area for module '\gdn_head_tile_cg': 2007323.932799
+     of which used for sequential elements: 852023.408000 (42.45%)
+
+25. Executing Verilog backend.
+Dumping module `\gdn_head_tile_cg'.
+
+Warnings: 1 unique messages, 1 total
+End of script. Logfile hash: a0b56aafd3, time: 1207.05s, user: 170.00s, system: 3.44s, MEM: 1188.59 MB peak
+Yosys 0.71+207 (git sha1 1813f7b2b, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 87% 2x abc (1086 sec), 3% 88x opt_clean (41 sec), ...

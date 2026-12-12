@@ -1,0 +1,69 @@
+{
+  "kind": "qwen3.6_shared_source_handles_and_suite_binding_smoke",
+  "date": "2026-07-16",
+  "compression_candidate": false,
+  "changes": [
+    "Reuse one safetensors handle per source shard within each sparse MoE layer call.",
+    "Bind persistent-suite native low-bit options by keyword and fail closed when a configured low-bit cache is disabled."
+  ],
+  "source_handle_microbenchmark": {
+    "layer": 30,
+    "experts": 8,
+    "runs": 5,
+    "separate_handle_median_s": 0.0862016249448061,
+    "shared_handle_median_s": 0.006767041981220245,
+    "speedup": 12.738449855052039
+  },
+  "end_to_end_ab": {
+    "prompt": "The capital of France is",
+    "last_tokens": 1,
+    "generated_tokens": 1,
+    "source_cache_misses_per_run": 39,
+    "old_safe_open_calls_estimate": 351,
+    "new_source_handle_opens_measured": 30,
+    "old_source_load_s": [
+      0.9017067486420274,
+      0.5421897540800273
+    ],
+    "new_source_load_s": [
+      0.549636997980997,
+      0.3106834590435028
+    ],
+    "mean_source_load_reduction_percent": 40.41675041094628,
+    "old_wall_s": [
+      33.62448162492365,
+      18.206805374938995
+    ],
+    "new_wall_s": [
+      28.625759583199397,
+      20.320626834174618
+    ],
+    "mean_wall_reduction_percent": 5.565944334927031,
+    "same_generated_token_ids": true,
+    "generated_token_ids": [264],
+    "exact_selected_slots": 640,
+    "missing_slots": 0,
+    "skipped_slots": 0,
+    "exact_top8_invariant_passed": true,
+    "note": "Wall time is noisy across alternating processes; the source-load reduction was present in both A/B pairs."
+  },
+  "persistent_suite_smoke": {
+    "trace": "raw_france_8tok",
+    "generated_tokens": 1,
+    "text": "The capital of France is Paris",
+    "generated_token_ids": [11751],
+    "native_lowbit_linear_enabled": true,
+    "lowbit_linear_cache_budget_bytes": 1610612736,
+    "lowbit_linear_cache_resident_bytes": 1497088000,
+    "lowbit_linear_cache_entries": 310,
+    "lowbit_linear_cache_hits": 1550,
+    "lowbit_linear_cache_misses": 310,
+    "max_rss_bytes": 2600075264,
+    "wall_s": 56.18073579086922,
+    "exact_selected_slots": 1920,
+    "missing_slots": 0,
+    "skipped_slots": 0,
+    "exact_top8_invariant_passed": true
+  },
+  "interpretation": "Exact local-source runtime evidence only. No routing, weights, expert count, quantization, or accumulation order changed; compression remains teacher-gated."
+}

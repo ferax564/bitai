@@ -1,0 +1,2470 @@
+{
+ "tool_sha256": "ac4037c505b9d30d2041e3e0b4888872788a8ca69a70785b33c0887d46bf8196",
+ "dataset": {
+  "name": "ORNL ROAD (Real ORNL Automotive Dynamometer) CAN IDS dataset",
+  "license": "CC BY 4.0 (per dataset readme/site)",
+  "citation": "Verma et al., arXiv:2012.14600",
+  "raw_archive": {
+   "url": "https://zenodo.org/records/10462796/files/road.zip?download=1",
+   "doi": "10.5281/zenodo.10462796",
+   "file": "road.zip",
+   "bytes": 556718276,
+   "md5": "cab184cfc2fe12c0834bc46188c0f330",
+   "md5_pinned": "cab184cfc2fe12c0834bc46188c0f330",
+   "sha256": "0e4fe6ed7f99b5cdabf6b772c91a2025c614a071ba8579c532904d0ef7aea5f6",
+   "md5_ok": true
+  },
+  "files_used": {
+   "road/ambient/ambient_dyno_drive_basic_long.log": {
+    "bytes": 137598512,
+    "sha256": "38b6cf1b806dbff515ce31f287d445ae6148db513d58c79509b2311d62bcffe7"
+   },
+   "road/ambient/ambient_dyno_drive_basic_short.log": {
+    "bytes": 48926704,
+    "sha256": "c9f65e0050dfbbce10105a48d7da6aae9facb1d3d499b8968262c29cff9612bb"
+   },
+   "road/ambient/ambient_dyno_drive_benign_anomaly.log": {
+    "bytes": 35489874,
+    "sha256": "2578f97340613b93b62a222769332019e78e4014278840c5e569f6b395b4d10d"
+   },
+   "road/ambient/ambient_dyno_drive_extended_long.log": {
+    "bytes": 65513568,
+    "sha256": "f06d22c9f67ce5bf42945441b9b0f48b677a4fc3004cb67147cffb1a58c72788"
+   },
+   "road/ambient/ambient_dyno_drive_extended_short.log": {
+    "bytes": 36360332,
+    "sha256": "ddc11a7ed5dcb85b7de063c609638b123eaf59b52939da55ea8a0cbfe6fe24b0"
+   },
+   "road/ambient/ambient_dyno_drive_radio_infotainment.log": {
+    "bytes": 42911192,
+    "sha256": "8e06679eaa54d627a9346ab400a6fc51bba9313ed3f50883aeb4ca9ad0365ff4"
+   },
+   "road/ambient/ambient_dyno_drive_winter.log": {
+    "bytes": 5250808,
+    "sha256": "29868df8bdab5380ed7b643ebc4bcfdd6c11cca3486830b7b326ff4745433894"
+   },
+   "road/ambient/ambient_dyno_exercise_all_bits.log": {
+    "bytes": 203293412,
+    "sha256": "710d0deff388686b05765573b36bccdbbc175fa693caafd6f18fadec0f226cd7"
+   },
+   "road/ambient/ambient_dyno_idle_radio_infotainment.log": {
+    "bytes": 72326628,
+    "sha256": "a410eb564cab15a3de84f97f4b8d84753c7fcaaed24da7eb05074ac7ef4d800c"
+   },
+   "road/ambient/ambient_dyno_reverse.log": {
+    "bytes": 5660162,
+    "sha256": "c21004cd476155bde8459d7a96b87a8eec996d7410d294f51ee66c3217a13001"
+   },
+   "road/ambient/ambient_highway_street_driving_diagnostics.log": {
+    "bytes": 51738546,
+    "sha256": "95ccdc033aadf9156dc055f09ede2ca849b7c69a889c61c74107016c4956fa54"
+   },
+   "road/ambient/ambient_highway_street_driving_long.log": {
+    "bytes": 405808136,
+    "sha256": "5d4d2715dfac8089fdea4e3bfd39609f1e863336657379a705c9ce790efcfc76"
+   },
+   "road/ambient/capture_metadata.json": {
+    "bytes": 2995,
+    "sha256": "a2fb03f861c241e2dfb564fff92006917e748d11a874af261aad5918c161f149"
+   }
+  },
+  "data_dir": "~/app_can/data",
+  "subset_used": "road/ambient/*.log (12 real ambient captures; no attack captures in primary task)"
+ },
+ "captures": {
+  "ambient_dyno_drive_basic_long": {
+   "frames": 2991272,
+   "elapsed_s_meta": 1250.943529,
+   "elapsed_s_log": 1250.943529,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2391.2126572102043,
+   "fps_1s_p5_med_p95": [
+    2389.0,
+    2391.0,
+    2395.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.177,
+    2.832,
+    6.691
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.014102032213062608,
+   "logger_batching": {
+    "batches": 1064223,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 12509439,
+   "silent_tick_frac": 0.76087880519662,
+   "tick_collisions_pushed": 1916865,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     1794763
+    ],
+    "val": [
+     1794763,
+     2393017
+    ],
+    "test": [
+     2393017,
+     2991272
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     750.558523
+    ],
+    "val": [
+     750.561359,
+     1000.754633
+    ],
+    "test": [
+     1000.754634,
+     1250.943529
+    ]
+   }
+  },
+  "ambient_dyno_drive_basic_short": {
+   "frames": 1063624,
+   "elapsed_s_meta": 444.75061,
+   "elapsed_s_log": 444.75061,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2391.5065568993823,
+   "fps_1s_p5_med_p95": [
+    2388.0,
+    2391.0,
+    2396.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.32,
+    2.762,
+    4.747
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.015644641005318614,
+   "logger_batching": {
+    "batches": 377819,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 4447510,
+   "silent_tick_frac": 0.7608495540201146,
+   "tick_collisions_pushed": 682527,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     638174
+    ],
+    "val": [
+     638174,
+     850899
+    ],
+    "test": [
+     850899,
+     1063624
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     266.848417
+    ],
+    "val": [
+     266.848418,
+     355.804527
+    ],
+    "test": [
+     355.805568,
+     444.75061
+    ]
+   }
+  },
+  "ambient_dyno_drive_benign_anomaly": {
+   "frames": 771519,
+   "elapsed_s_meta": 456.455964,
+   "elapsed_s_log": 456.455964,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 1690.2375274912608,
+   "fps_1s_p5_med_p95": [
+    9.600000000000009,
+    2389.0,
+    2394.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.935,
+    5.672,
+    18426.494
+   ],
+   "gaps_over_100ms": 5,
+   "zero_gap_frac": 0.012638720029863205,
+   "logger_batching": {
+    "batches": 287007,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     16
+    ],
+    "batch_period_us_median": 1021.0
+   },
+   "ticks": 4564560,
+   "silent_tick_frac": 0.8309762605815237,
+   "tick_collisions_pushed": 481861,
+   "tick_push_max_drift": 14,
+   "split_frames": {
+    "train": [
+     0,
+     462911
+    ],
+    "val": [
+     462911,
+     617215
+    ],
+    "test": [
+     617215,
+     771519
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     327.328427
+    ],
+    "val": [
+     327.328428,
+     391.882793
+    ],
+    "test": [
+     391.882794,
+     456.455964
+    ]
+   }
+  },
+  "ambient_dyno_drive_extended_long": {
+   "frames": 1424208,
+   "elapsed_s_meta": 657.876345,
+   "elapsed_s_log": 657.876345,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2164.8566798673996,
+   "fps_1s_p5_med_p95": [
+    797.0,
+    2391.0,
+    2397.15
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.383,
+    3.141,
+    19.722
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.014575830620127551,
+   "logger_batching": {
+    "batches": 523080,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 6578764,
+   "silent_tick_frac": 0.7835143501119664,
+   "tick_collisions_pushed": 896350,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     854524
+    ],
+    "val": [
+     854524,
+     1139366
+    ],
+    "test": [
+     1139366,
+     1424208
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     412.339217
+    ],
+    "val": [
+     412.339218,
+     531.471736
+    ],
+    "test": [
+     531.471737,
+     657.876345
+    ]
+   }
+  },
+  "ambient_dyno_drive_extended_short": {
+   "frames": 790442,
+   "elapsed_s_meta": 359.809907,
+   "elapsed_s_log": 359.809907,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2196.8322289691705,
+   "fps_1s_p5_med_p95": [
+    798.95,
+    2392.0,
+    2401.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.375,
+    3.649,
+    10.506
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.013617714668140948,
+   "logger_batching": {
+    "batches": 285495,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     9
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 3598103,
+   "silent_tick_frac": 0.7803170170503735,
+   "tick_collisions_pushed": 502349,
+   "tick_push_max_drift": 8,
+   "split_frames": {
+    "train": [
+     0,
+     474265
+    ],
+    "val": [
+     474265,
+     632353
+    ],
+    "test": [
+     632353,
+     790442
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     211.545464
+    ],
+    "val": [
+     211.548301,
+     277.562057
+    ],
+    "test": [
+     277.563072,
+     359.809907
+    ]
+   }
+  },
+  "ambient_dyno_drive_radio_infotainment": {
+   "frames": 932852,
+   "elapsed_s_meta": 390.45563,
+   "elapsed_s_log": 390.45563,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2389.1370192305844,
+   "fps_1s_p5_med_p95": [
+    2387.0,
+    2391.0,
+    2396.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.11,
+    2.598,
+    7.112
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.010887054845843548,
+   "logger_batching": {
+    "batches": 342630,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 3904557,
+   "silent_tick_frac": 0.7610863409088406,
+   "tick_collisions_pushed": 586564,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     559711
+    ],
+    "val": [
+     559711,
+     746281
+    ],
+    "test": [
+     746281,
+     932852
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     234.109315
+    ],
+    "val": [
+     234.109316,
+     312.121167
+    ],
+    "test": [
+     312.12117,
+     390.45563
+    ]
+   }
+  },
+  "ambient_dyno_drive_winter": {
+   "frames": 114148,
+   "elapsed_s_meta": 47.730522,
+   "elapsed_s_log": 47.730522,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2391.5095669810607,
+   "fps_1s_p5_med_p95": [
+    2385.05,
+    2391.0,
+    2395.3
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.256699999999997,
+    2.9495399999999936,
+    4.48
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.013167231727509264,
+   "logger_batching": {
+    "batches": 39316,
+    "frames_per_batch_p50_p90_p99_max": [
+     4.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 477306,
+   "silent_tick_frac": 0.7608494341156407,
+   "tick_collisions_pushed": 74394,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     68488
+    ],
+    "val": [
+     68488,
+     91318
+    ],
+    "test": [
+     91318,
+     114148
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     28.63917
+    ],
+    "val": [
+     28.639171,
+     38.183191
+    ],
+    "test": [
+     38.183191,
+     47.730522
+    ]
+   }
+  },
+  "ambient_dyno_exercise_all_bits": {
+   "frames": 4419422,
+   "elapsed_s_meta": 2172.804312,
+   "elapsed_s_log": 2172.804312,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2033.9714789741265,
+   "fps_1s_p5_med_p95": [
+    784.6,
+    2391.0,
+    2395.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.462,
+    3.935,
+    19759.822
+   ],
+   "gaps_over_100ms": 8,
+   "zero_gap_frac": 0.011218664164378094,
+   "logger_batching": {
+    "batches": 1614287,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 21728044,
+   "silent_tick_frac": 0.7966028603403049,
+   "tick_collisions_pushed": 2788058,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     2651653
+    ],
+    "val": [
+     2651653,
+     3535537
+    ],
+    "test": [
+     3535537,
+     4419422
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     1432.810936
+    ],
+    "val": [
+     1432.811936,
+     1802.454696
+    ],
+    "test": [
+     1802.454697,
+     2172.804312
+    ]
+   }
+  },
+  "ambient_dyno_idle_radio_infotainment": {
+   "frames": 1572318,
+   "elapsed_s_meta": 660.784025,
+   "elapsed_s_log": 660.784025,
+   "on_dyno": true,
+   "regime": "idle",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2379.473383909364,
+   "fps_1s_p5_med_p95": [
+    2387.0,
+    2391.0,
+    2395.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.145,
+    2.732,
+    2350.617
+   ],
+   "gaps_over_100ms": 4,
+   "zero_gap_frac": 0.010906833672853502,
+   "logger_batching": {
+    "batches": 567912,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 6607843,
+   "silent_tick_frac": 0.7620527606361107,
+   "tick_collisions_pushed": 998230,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     943390
+    ],
+    "val": [
+     943390,
+     1257854
+    ],
+    "test": [
+     1257854,
+     1572318
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     397.731266
+    ],
+    "val": [
+     397.731267,
+     529.249266
+    ],
+    "test": [
+     529.249267,
+     660.784025
+    ]
+   }
+  },
+  "ambient_dyno_reverse": {
+   "frames": 123047,
+   "elapsed_s_meta": 51.434144,
+   "elapsed_s_log": 51.434144,
+   "on_dyno": true,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2392.3213342483155,
+   "fps_1s_p5_med_p95": [
+    2389.0,
+    2393.0,
+    2396.45
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.002,
+    1.091,
+    2.2515500000000026,
+    3.966
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.008939746111210442,
+   "logger_batching": {
+    "batches": 45925,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     7
+    ],
+    "batch_period_us_median": 1019.0
+   },
+   "ticks": 514345,
+   "silent_tick_frac": 0.7607695224022786,
+   "tick_collisions_pushed": 76505,
+   "tick_push_max_drift": 6,
+   "split_frames": {
+    "train": [
+     0,
+     73828
+    ],
+    "val": [
+     73828,
+     98437
+    ],
+    "test": [
+     98437,
+     123047
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     30.861636
+    ],
+    "val": [
+     30.861637,
+     41.144169
+    ],
+    "test": [
+     41.145814,
+     51.434144
+    ]
+   }
+  },
+  "ambient_highway_street_driving_diagnostics": {
+   "frames": 1124751,
+   "elapsed_s_meta": 469.941703,
+   "elapsed_s_log": 469.941703,
+   "on_dyno": false,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2393.384100240195,
+   "fps_1s_p5_med_p95": [
+    2390.0,
+    2393.0,
+    2398.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.208,
+    2.92,
+    5.992
+   ],
+   "gaps_over_100ms": 0,
+   "zero_gap_frac": 0.012515670148921982,
+   "logger_batching": {
+    "batches": 391802,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     5
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 4699418,
+   "silent_tick_frac": 0.7606616393774719,
+   "tick_collisions_pushed": 728825,
+   "tick_push_max_drift": 4,
+   "split_frames": {
+    "train": [
+     0,
+     674850
+    ],
+    "val": [
+     674850,
+     899800
+    ],
+    "test": [
+     899800,
+     1124751
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     281.935904
+    ],
+    "val": [
+     281.935905,
+     375.963036
+    ],
+    "test": [
+     375.963037,
+     469.941703
+    ]
+   }
+  },
+  "ambient_highway_street_driving_long": {
+   "frames": 8821916,
+   "elapsed_s_meta": 3764.317591,
+   "elapsed_s_log": 3764.317591,
+   "on_dyno": false,
+   "regime": "drive",
+   "malformed_lines": 0,
+   "monotonic": true,
+   "distinct_arb_id": 106,
+   "frame_rate_hz_mean": 2343.5631523472057,
+   "fps_1s_p5_med_p95": [
+    2363.2,
+    2391.0,
+    2395.0
+   ],
+   "gap_ms_median_p95_p99_max": [
+    0.001,
+    1.157,
+    2.863,
+    6485.536
+   ],
+   "gaps_over_100ms": 67,
+   "zero_gap_frac": 0.011770460268547136,
+   "logger_batching": {
+    "batches": 3132871,
+    "frames_per_batch_p50_p90_p99_max": [
+     3.0,
+     4.0,
+     5.0,
+     16
+    ],
+    "batch_period_us_median": 1020.0
+   },
+   "ticks": 37643179,
+   "silent_tick_frac": 0.7656437040027889,
+   "tick_collisions_pushed": 5652981,
+   "tick_push_max_drift": 15,
+   "split_frames": {
+    "train": [
+     0,
+     5293149
+    ],
+    "val": [
+     5293149,
+     7057532
+    ],
+    "test": [
+     7057532,
+     8821916
+    ]
+   },
+   "split_t_s": {
+    "train": [
+     0.0,
+     2213.929983
+    ],
+    "val": [
+     2213.929984,
+     2951.692232
+    ],
+    "test": [
+     2951.692233,
+     3764.317591
+    ]
+   }
+  }
+ },
+ "pooled": {
+  "frames": 24149519,
+  "distinct_arb_id_all": 106,
+  "distinct_arb_id_train": 106,
+  "gap_ms_median_p95_max": [
+   0.001,
+   1.258,
+   19759.822
+  ],
+  "fps_1s_p5_median_p95": [
+   798.0,
+   2391.0,
+   2396.0
+  ],
+  "tick_us": 100,
+  "silent_tick_frac": 0.7748780803025043,
+  "regime_silent_tick_frac": {
+   "idle": 0.7620527606361107,
+   "drive": 0.7757199569166016
+  },
+  "tick_collisions_pushed_frac": 0.637093807127173
+ },
+ "timestamp_note": "ROAD logger stamps frames in ~1 ms batches (1-5 frames, us apart). Frames are re-serialized causally at one frame per 100 us tick (collision -> previous tick + 1); per-capture max drift is reported. Physical 8-byte frames at 500 kbit/s last ~230 us, so one frame per tick never exceeds wire rate.",
+ "split": {
+  "rule": "per-capture chronological by frame index 60/20/20 (train/val/test); vocab + dynamic pairs from train only",
+  "leakage": "train/val/test are disjoint, time-ordered intervals of each capture; blocks never straddle a split boundary"
+ },
+ "task_freeze": {
+  "tick_us": 100,
+  "block_frames": 1024,
+  "min_lag_frames": 16,
+  "dyn_majority_max": 0.9,
+  "dynamic_pairs": 347,
+  "dynamic_ids": 84,
+  "dynamic_pairs_list": [
+   [
+    "0xe",
+    1
+   ],
+   [
+    "0xe",
+    2
+   ],
+   [
+    "0xe",
+    6
+   ],
+   [
+    "0xe",
+    7
+   ],
+   [
+    "0x25",
+    2
+   ],
+   [
+    "0x25",
+    3
+   ],
+   [
+    "0x25",
+    5
+   ],
+   [
+    "0x25",
+    6
+   ],
+   [
+    "0x25",
+    7
+   ],
+   [
+    "0x33",
+    0
+   ],
+   [
+    "0x33",
+    1
+   ],
+   [
+    "0x33",
+    2
+   ],
+   [
+    "0x33",
+    3
+   ],
+   [
+    "0x33",
+    4
+   ],
+   [
+    "0x33",
+    5
+   ],
+   [
+    "0x33",
+    6
+   ],
+   [
+    "0x3a",
+    5
+   ],
+   [
+    "0x3a",
+    6
+   ],
+   [
+    "0x3c",
+    4
+   ],
+   [
+    "0x3d",
+    1
+   ],
+   [
+    "0x3d",
+    2
+   ],
+   [
+    "0x3d",
+    3
+   ],
+   [
+    "0x75",
+    1
+   ],
+   [
+    "0x75",
+    4
+   ],
+   [
+    "0x75",
+    6
+   ],
+   [
+    "0xa7",
+    0
+   ],
+   [
+    "0xa7",
+    1
+   ],
+   [
+    "0xa7",
+    2
+   ],
+   [
+    "0xa7",
+    3
+   ],
+   [
+    "0xa7",
+    4
+   ],
+   [
+    "0xa7",
+    5
+   ],
+   [
+    "0xa7",
+    6
+   ],
+   [
+    "0xba",
+    1
+   ],
+   [
+    "0xba",
+    2
+   ],
+   [
+    "0xba",
+    3
+   ],
+   [
+    "0xba",
+    4
+   ],
+   [
+    "0xba",
+    6
+   ],
+   [
+    "0xba",
+    7
+   ],
+   [
+    "0xc0",
+    0
+   ],
+   [
+    "0xcc",
+    1
+   ],
+   [
+    "0xcc",
+    2
+   ],
+   [
+    "0xcc",
+    3
+   ],
+   [
+    "0xcc",
+    4
+   ],
+   [
+    "0xcc",
+    5
+   ],
+   [
+    "0xcc",
+    6
+   ],
+   [
+    "0xcc",
+    7
+   ],
+   [
+    "0xd0",
+    0
+   ],
+   [
+    "0xd0",
+    1
+   ],
+   [
+    "0xd0",
+    4
+   ],
+   [
+    "0xd0",
+    5
+   ],
+   [
+    "0xd0",
+    6
+   ],
+   [
+    "0xd7",
+    3
+   ],
+   [
+    "0xf1",
+    0
+   ],
+   [
+    "0xf1",
+    1
+   ],
+   [
+    "0xf1",
+    2
+   ],
+   [
+    "0xf1",
+    3
+   ],
+   [
+    "0xf1",
+    5
+   ],
+   [
+    "0xf1",
+    6
+   ],
+   [
+    "0xf1",
+    7
+   ],
+   [
+    "0xf4",
+    5
+   ],
+   [
+    "0x125",
+    2
+   ],
+   [
+    "0x125",
+    3
+   ],
+   [
+    "0x125",
+    4
+   ],
+   [
+    "0x125",
+    5
+   ],
+   [
+    "0x125",
+    6
+   ],
+   [
+    "0x12c",
+    0
+   ],
+   [
+    "0x12c",
+    1
+   ],
+   [
+    "0x12c",
+    2
+   ],
+   [
+    "0x12c",
+    3
+   ],
+   [
+    "0x12c",
+    4
+   ],
+   [
+    "0x12c",
+    5
+   ],
+   [
+    "0x12c",
+    6
+   ],
+   [
+    "0x12c",
+    7
+   ],
+   [
+    "0x130",
+    2
+   ],
+   [
+    "0x162",
+    0
+   ],
+   [
+    "0x162",
+    1
+   ],
+   [
+    "0x162",
+    2
+   ],
+   [
+    "0x162",
+    3
+   ],
+   [
+    "0x162",
+    4
+   ],
+   [
+    "0x162",
+    6
+   ],
+   [
+    "0x193",
+    4
+   ],
+   [
+    "0x193",
+    5
+   ],
+   [
+    "0x19c",
+    0
+   ],
+   [
+    "0x19c",
+    1
+   ],
+   [
+    "0x19c",
+    2
+   ],
+   [
+    "0x19c",
+    3
+   ],
+   [
+    "0x19c",
+    4
+   ],
+   [
+    "0x19c",
+    7
+   ],
+   [
+    "0x1a4",
+    4
+   ],
+   [
+    "0x1a4",
+    5
+   ],
+   [
+    "0x1aa",
+    1
+   ],
+   [
+    "0x1c4",
+    1
+   ],
+   [
+    "0x1c4",
+    4
+   ],
+   [
+    "0x1c4",
+    5
+   ],
+   [
+    "0x1c4",
+    6
+   ],
+   [
+    "0x1ca",
+    7
+   ],
+   [
+    "0x1d6",
+    2
+   ],
+   [
+    "0x1d6",
+    5
+   ],
+   [
+    "0x1d6",
+    6
+   ],
+   [
+    "0x1d6",
+    7
+   ],
+   [
+    "0x207",
+    2
+   ],
+   [
+    "0x207",
+    4
+   ],
+   [
+    "0x207",
+    5
+   ],
+   [
+    "0x207",
+    6
+   ],
+   [
+    "0x207",
+    7
+   ],
+   [
+    "0x20e",
+    1
+   ],
+   [
+    "0x20e",
+    2
+   ],
+   [
+    "0x20e",
+    3
+   ],
+   [
+    "0x20e",
+    4
+   ],
+   [
+    "0x20e",
+    5
+   ],
+   [
+    "0x20e",
+    6
+   ],
+   [
+    "0x20e",
+    7
+   ],
+   [
+    "0x230",
+    0
+   ],
+   [
+    "0x230",
+    3
+   ],
+   [
+    "0x230",
+    4
+   ],
+   [
+    "0x230",
+    6
+   ],
+   [
+    "0x239",
+    3
+   ],
+   [
+    "0x239",
+    4
+   ],
+   [
+    "0x239",
+    6
+   ],
+   [
+    "0x239",
+    7
+   ],
+   [
+    "0x26e",
+    5
+   ],
+   [
+    "0x274",
+    0
+   ],
+   [
+    "0x274",
+    2
+   ],
+   [
+    "0x274",
+    3
+   ],
+   [
+    "0x274",
+    4
+   ],
+   [
+    "0x274",
+    7
+   ],
+   [
+    "0x277",
+    0
+   ],
+   [
+    "0x277",
+    2
+   ],
+   [
+    "0x277",
+    3
+   ],
+   [
+    "0x277",
+    7
+   ],
+   [
+    "0x280",
+    1
+   ],
+   [
+    "0x280",
+    3
+   ],
+   [
+    "0x295",
+    6
+   ],
+   [
+    "0x297",
+    0
+   ],
+   [
+    "0x297",
+    1
+   ],
+   [
+    "0x297",
+    3
+   ],
+   [
+    "0x297",
+    6
+   ],
+   [
+    "0x2a3",
+    0
+   ],
+   [
+    "0x2a3",
+    3
+   ],
+   [
+    "0x2a3",
+    4
+   ],
+   [
+    "0x2a3",
+    5
+   ],
+   [
+    "0x2a3",
+    6
+   ],
+   [
+    "0x2a3",
+    7
+   ],
+   [
+    "0x2a4",
+    0
+   ],
+   [
+    "0x2a4",
+    1
+   ],
+   [
+    "0x2ab",
+    0
+   ],
+   [
+    "0x2ab",
+    1
+   ],
+   [
+    "0x2ab",
+    2
+   ],
+   [
+    "0x2ab",
+    3
+   ],
+   [
+    "0x2ab",
+    4
+   ],
+   [
+    "0x2ab",
+    5
+   ],
+   [
+    "0x2ab",
+    6
+   ],
+   [
+    "0x2ab",
+    7
+   ],
+   [
+    "0x2b4",
+    0
+   ],
+   [
+    "0x2b4",
+    1
+   ],
+   [
+    "0x2b4",
+    2
+   ],
+   [
+    "0x2b4",
+    6
+   ],
+   [
+    "0x2c1",
+    2
+   ],
+   [
+    "0x2c1",
+    4
+   ],
+   [
+    "0x2c1",
+    5
+   ],
+   [
+    "0x2c1",
+    6
+   ],
+   [
+    "0x2c1",
+    7
+   ],
+   [
+    "0x2d2",
+    1
+   ],
+   [
+    "0x2d2",
+    2
+   ],
+   [
+    "0x2d2",
+    3
+   ],
+   [
+    "0x2d2",
+    4
+   ],
+   [
+    "0x2d2",
+    7
+   ],
+   [
+    "0x2e2",
+    3
+   ],
+   [
+    "0x2e2",
+    7
+   ],
+   [
+    "0x30a",
+    0
+   ],
+   [
+    "0x30a",
+    2
+   ],
+   [
+    "0x30a",
+    4
+   ],
+   [
+    "0x30a",
+    5
+   ],
+   [
+    "0x30a",
+    6
+   ],
+   [
+    "0x32d",
+    0
+   ],
+   [
+    "0x32d",
+    4
+   ],
+   [
+    "0x354",
+    0
+   ],
+   [
+    "0x354",
+    1
+   ],
+   [
+    "0x354",
+    2
+   ],
+   [
+    "0x354",
+    6
+   ],
+   [
+    "0x354",
+    7
+   ],
+   [
+    "0x366",
+    0
+   ],
+   [
+    "0x366",
+    1
+   ],
+   [
+    "0x366",
+    4
+   ],
+   [
+    "0x366",
+    7
+   ],
+   [
+    "0x3a2",
+    0
+   ],
+   [
+    "0x3a2",
+    1
+   ],
+   [
+    "0x3a2",
+    2
+   ],
+   [
+    "0x3a2",
+    4
+   ],
+   [
+    "0x3a2",
+    6
+   ],
+   [
+    "0x3b9",
+    4
+   ],
+   [
+    "0x3b9",
+    5
+   ],
+   [
+    "0x3b9",
+    6
+   ],
+   [
+    "0x3c1",
+    3
+   ],
+   [
+    "0x3c1",
+    4
+   ],
+   [
+    "0x3c1",
+    5
+   ],
+   [
+    "0x3c1",
+    6
+   ],
+   [
+    "0x3e4",
+    1
+   ],
+   [
+    "0x3e4",
+    4
+   ],
+   [
+    "0x407",
+    0
+   ],
+   [
+    "0x407",
+    1
+   ],
+   [
+    "0x407",
+    2
+   ],
+   [
+    "0x407",
+    3
+   ],
+   [
+    "0x407",
+    4
+   ],
+   [
+    "0x407",
+    5
+   ],
+   [
+    "0x407",
+    6
+   ],
+   [
+    "0x407",
+    7
+   ],
+   [
+    "0x419",
+    2
+   ],
+   [
+    "0x419",
+    7
+   ],
+   [
+    "0x430",
+    0
+   ],
+   [
+    "0x430",
+    1
+   ],
+   [
+    "0x430",
+    2
+   ],
+   [
+    "0x430",
+    3
+   ],
+   [
+    "0x430",
+    4
+   ],
+   [
+    "0x430",
+    6
+   ],
+   [
+    "0x430",
+    7
+   ],
+   [
+    "0x434",
+    1
+   ],
+   [
+    "0x434",
+    2
+   ],
+   [
+    "0x434",
+    4
+   ],
+   [
+    "0x434",
+    5
+   ],
+   [
+    "0x434",
+    6
+   ],
+   [
+    "0x434",
+    7
+   ],
+   [
+    "0x464",
+    4
+   ],
+   [
+    "0x464",
+    6
+   ],
+   [
+    "0x464",
+    7
+   ],
+   [
+    "0x498",
+    1
+   ],
+   [
+    "0x498",
+    2
+   ],
+   [
+    "0x498",
+    3
+   ],
+   [
+    "0x498",
+    4
+   ],
+   [
+    "0x498",
+    6
+   ],
+   [
+    "0x498",
+    7
+   ],
+   [
+    "0x4c9",
+    1
+   ],
+   [
+    "0x4c9",
+    2
+   ],
+   [
+    "0x4e7",
+    5
+   ],
+   [
+    "0x4ee",
+    1
+   ],
+   [
+    "0x4ee",
+    2
+   ],
+   [
+    "0x4ee",
+    4
+   ],
+   [
+    "0x4ee",
+    5
+   ],
+   [
+    "0x4ee",
+    6
+   ],
+   [
+    "0x4ee",
+    7
+   ],
+   [
+    "0x4fd",
+    1
+   ],
+   [
+    "0x4fd",
+    3
+   ],
+   [
+    "0x4fd",
+    4
+   ],
+   [
+    "0x4fd",
+    6
+   ],
+   [
+    "0x4fd",
+    7
+   ],
+   [
+    "0x51b",
+    0
+   ],
+   [
+    "0x51b",
+    1
+   ],
+   [
+    "0x51b",
+    2
+   ],
+   [
+    "0x51b",
+    3
+   ],
+   [
+    "0x51b",
+    4
+   ],
+   [
+    "0x51b",
+    5
+   ],
+   [
+    "0x51b",
+    6
+   ],
+   [
+    "0x51b",
+    7
+   ],
+   [
+    "0x522",
+    3
+   ],
+   [
+    "0x522",
+    4
+   ],
+   [
+    "0x522",
+    5
+   ],
+   [
+    "0x522",
+    6
+   ],
+   [
+    "0x522",
+    7
+   ],
+   [
+    "0x55c",
+    1
+   ],
+   [
+    "0x55c",
+    4
+   ],
+   [
+    "0x55c",
+    5
+   ],
+   [
+    "0x55c",
+    6
+   ],
+   [
+    "0x576",
+    0
+   ],
+   [
+    "0x576",
+    1
+   ],
+   [
+    "0x576",
+    4
+   ],
+   [
+    "0x576",
+    5
+   ],
+   [
+    "0x576",
+    6
+   ],
+   [
+    "0x576",
+    7
+   ],
+   [
+    "0x577",
+    7
+   ],
+   [
+    "0x580",
+    4
+   ],
+   [
+    "0x580",
+    5
+   ],
+   [
+    "0x580",
+    6
+   ],
+   [
+    "0x580",
+    7
+   ],
+   [
+    "0x5af",
+    1
+   ],
+   [
+    "0x5af",
+    6
+   ],
+   [
+    "0x5b3",
+    6
+   ],
+   [
+    "0x5e1",
+    1
+   ],
+   [
+    "0x5e1",
+    2
+   ],
+   [
+    "0x5e1",
+    5
+   ],
+   [
+    "0x5e1",
+    6
+   ],
+   [
+    "0x5e8",
+    0
+   ],
+   [
+    "0x5e8",
+    1
+   ],
+   [
+    "0x5e8",
+    2
+   ],
+   [
+    "0x5e8",
+    3
+   ],
+   [
+    "0x5e8",
+    5
+   ],
+   [
+    "0x5e8",
+    6
+   ],
+   [
+    "0x636",
+    1
+   ],
+   [
+    "0x636",
+    2
+   ],
+   [
+    "0x636",
+    3
+   ],
+   [
+    "0x636",
+    4
+   ],
+   [
+    "0x636",
+    5
+   ],
+   [
+    "0x636",
+    6
+   ],
+   [
+    "0x655",
+    0
+   ],
+   [
+    "0x655",
+    2
+   ],
+   [
+    "0x655",
+    4
+   ],
+   [
+    "0x655",
+    6
+   ],
+   [
+    "0x655",
+    7
+   ],
+   [
+    "0x65c",
+    1
+   ],
+   [
+    "0x65c",
+    2
+   ],
+   [
+    "0x65c",
+    3
+   ],
+   [
+    "0x65c",
+    4
+   ],
+   [
+    "0x65c",
+    5
+   ],
+   [
+    "0x662",
+    1
+   ],
+   [
+    "0x66c",
+    4
+   ],
+   [
+    "0x671",
+    1
+   ],
+   [
+    "0x67d",
+    1
+   ],
+   [
+    "0x67d",
+    2
+   ],
+   [
+    "0x67d",
+    6
+   ],
+   [
+    "0x684",
+    0
+   ],
+   [
+    "0x684",
+    1
+   ],
+   [
+    "0x684",
+    2
+   ],
+   [
+    "0x684",
+    3
+   ],
+   [
+    "0x684",
+    5
+   ],
+   [
+    "0x684",
+    6
+   ],
+   [
+    "0x684",
+    7
+   ],
+   [
+    "0x69d",
+    0
+   ],
+   [
+    "0x69d",
+    1
+   ],
+   [
+    "0x69d",
+    2
+   ],
+   [
+    "0x69d",
+    3
+   ],
+   [
+    "0x69d",
+    4
+   ],
+   [
+    "0x69d",
+    5
+   ],
+   [
+    "0x69d",
+    6
+   ],
+   [
+    "0x69d",
+    7
+   ],
+   [
+    "0x69e",
+    3
+   ],
+   [
+    "0x69e",
+    4
+   ],
+   [
+    "0x69e",
+    5
+   ],
+   [
+    "0x69e",
+    7
+   ],
+   [
+    "0x6d7",
+    0
+   ],
+   [
+    "0x6d7",
+    1
+   ],
+   [
+    "0x6d7",
+    2
+   ],
+   [
+    "0x6d7",
+    4
+   ],
+   [
+    "0x6d7",
+    5
+   ],
+   [
+    "0x6d7",
+    6
+   ],
+   [
+    "0x6d7",
+    7
+   ],
+   [
+    "0x6e0",
+    0
+   ],
+   [
+    "0x6e0",
+    1
+   ],
+   [
+    "0x6e0",
+    2
+   ],
+   [
+    "0x6e0",
+    3
+   ],
+   [
+    "0x6e0",
+    4
+   ],
+   [
+    "0x6e0",
+    5
+   ],
+   [
+    "0x6e0",
+    6
+   ],
+   [
+    "0x6e0",
+    7
+   ],
+   [
+    "0x6fc",
+    3
+   ],
+   [
+    "0x6fc",
+    4
+   ],
+   [
+    "0x6fc",
+    5
+   ],
+   [
+    "0x6fc",
+    6
+   ],
+   [
+    "0x6fc",
+    7
+   ]
+  ],
+  "vocab_ids": [
+   "0x6",
+   "0xe",
+   "0x25",
+   "0x33",
+   "0x3a",
+   "0x3c",
+   "0x3d",
+   "0x41",
+   "0x75",
+   "0xa7",
+   "0xba",
+   "0xc0",
+   "0xcc",
+   "0xd0",
+   "0xd7",
+   "0xf1",
+   "0xf4",
+   "0xf8",
+   "0xfd",
+   "0x107",
+   "0x125",
+   "0x12c",
+   "0x130",
+   "0x153",
+   "0x162",
+   "0x193",
+   "0x19c",
+   "0x1a4",
+   "0x1aa",
+   "0x1c4",
+   "0x1ca",
+   "0x1d6",
+   "0x1e5",
+   "0x207",
+   "0x20e",
+   "0x21d",
+   "0x230",
+   "0x239",
+   "0x26e",
+   "0x273",
+   "0x274",
+   "0x277",
+   "0x280",
+   "0x28b",
+   "0x295",
+   "0x297",
+   "0x2a3",
+   "0x2a4",
+   "0x2ab",
+   "0x2b4",
+   "0x2b7",
+   "0x2c1",
+   "0x2d2",
+   "0x2d7",
+   "0x2e1",
+   "0x2e2",
+   "0x30a",
+   "0x32d",
+   "0x345",
+   "0x354",
+   "0x366",
+   "0x371",
+   "0x3a2",
+   "0x3b9",
+   "0x3c1",
+   "0x3e4",
+   "0x407",
+   "0x419",
+   "0x430",
+   "0x434",
+   "0x464",
+   "0x497",
+   "0x498",
+   "0x4c9",
+   "0x4cb",
+   "0x4e7",
+   "0x4ee",
+   "0x4fd",
+   "0x51b",
+   "0x522",
+   "0x533",
+   "0x55c",
+   "0x576",
+   "0x577",
+   "0x580",
+   "0x585",
+   "0x5af",
+   "0x5b3",
+   "0x5e1",
+   "0x5e8",
+   "0x5fd",
+   "0x618",
+   "0x636",
+   "0x655",
+   "0x65c",
+   "0x662",
+   "0x66c",
+   "0x671",
+   "0x67d",
+   "0x684",
+   "0x69d",
+   "0x69e",
+   "0x6d7",
+   "0x6e0",
+   "0x6fc",
+   "0xfff"
+  ]
+ },
+ "query_stats": {
+  "train": {
+   "blocks": 2000,
+   "frames": 2048000,
+   "queries": 1466740,
+   "queries_per_block": 733.37,
+   "lag_frames_p5_med_p95_max": [
+    18.0,
+    43.0,
+    239.0,
+    1017
+   ],
+   "recall_age_ms_med_p95_max": [
+    19.8,
+    100.1,
+    1174.5
+   ],
+   "distinct_query_ids": 79,
+   "oov_frames_frac": 0.0,
+   "block_silent_tick_frac_mean": 0.7666803253760572
+  },
+  "val": {
+   "blocks": 32,
+   "frames": 32768,
+   "queries": 23982,
+   "queries_per_block": 749.4375,
+   "lag_frames_p5_med_p95_max": [
+    18.0,
+    43.0,
+    239.0,
+    974
+   ],
+   "recall_age_ms_med_p95_max": [
+    19.7,
+    100.1,
+    407.7
+   ],
+   "distinct_query_ids": 66,
+   "oov_frames_frac": 0.0,
+   "block_silent_tick_frac_mean": 0.7607230749399463
+  },
+  "test": {
+   "blocks": 64,
+   "frames": 65536,
+   "queries": 47969,
+   "queries_per_block": 749.515625,
+   "lag_frames_p5_med_p95_max": [
+    18.0,
+    42.0,
+    239.0,
+    866
+   ],
+   "recall_age_ms_med_p95_max": [
+    19.8,
+    100.1,
+    6441.1
+   ],
+   "distinct_query_ids": 66,
+   "oov_frames_frac": 0.0,
+   "block_silent_tick_frac_mean": 0.7704190947355022
+  }
+ },
+ "gate": {
+  "real_public_dataset": true,
+  "ecus_ge_25": true,
+  "dynamic_ids_ge_25": true,
+  "chronological_split": true,
+  "pass": true
+ }
+}

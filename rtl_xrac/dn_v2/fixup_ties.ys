@@ -1,0 +1,12 @@
+# Copyright 2026 BitAi Contributors
+# SPDX-License-Identifier: Apache-2.0
+# Tie-cell post-pass for netlists produced before synth.ys moved hilomap after setundef: maps every remaining
+# constant driver (assign x = 1'h0/1'h1) onto sky130_fd_sc_hd__conb_1 tie cells so no constant net reaches
+# OpenROAD (TritonRoute refuses a GROUND-typed signal net). Logic is unchanged. @IN@ @OUT@ @LIB@ @TOP@
+read_liberty -lib @LIB@
+read_verilog @IN@
+hierarchy -top @TOP@
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+opt_clean
+tee -o @OUT@.stat.txt stat -liberty @LIB@
+write_verilog -noattr -noexpr @OUT@

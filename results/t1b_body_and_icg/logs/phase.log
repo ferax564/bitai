@@ -1,0 +1,231 @@
+2026-12-05T13:25:59 RTL GATE (dn_cg x3, gdn40_cg x3, final T1-B RTL): runs=6 nonzero_mismatch_fields=0 M10B_OVF=0
+2026-12-05T13:34:56 RTL GATE (rerun) FAILED - stop
+2026-12-05T13:36:41 RTL GATE (dn_cg x3, gdn40_cg x3, final T1-B RTL): runs=6 nonzero_mismatch_fields=0 M10B_OVF=0
+2026-12-05T13:49:16 dn_cg route launched; env: "TOP=dn_head_tile_cg" "OUT=~/t1b/pnr/dn_cg" "PERIOD_NS=40" "PIN_MIN_DIST=4.0" "NET=~/t1b/synth/dn_cg_netlist.v" "UTIL=25" "DENS=0.4" "THREADS=6" 
+2026-12-05T13:49:16 dn_cg route launched; env: "TOP=dn_head_tile_cg" "OUT=~/t1b/pnr/dn_cg" "PERIOD_NS=40" "PIN_MIN_DIST=4.0" "NET=~/t1b/synth/dn_cg_netlist.v" "UTIL=25" "DENS=0.4" "THREADS=6" 
+2026-12-05T13:57:12 bodyvec rc=0 BODYVEC DONE {"C128": 2429184, "H128": 2429184}
+2026-12-05T15:15:14 dn_cg route exited
+2026-12-05T15:15:14 dn_cg route exited
+2026-12-05T15:15:14 dn_cg DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-05T15:15:14 dn_cg DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-05T15:15:14 route dn_cg PIN_MIN_DIST=4.0 rc=0
+TIMING f=10 MHz period=100.000 ns setup_wns=50.2886 hold_wns=0.1083
+TIMING f=20 MHz period=50.000 ns setup_wns=10.2886 hold_wns=0.1083
+TIMING f=25 MHz period=40.000 ns setup_wns=2.2886 hold_wns=0.1083
+ICG_COUNT 10358
+ICG_GATING_CHECK f=25 MHz setup_wns=2.2886 hold_wns=1.8806 (GATE pins of 10358 ICGs)
+FMAX period=37.1395 ns f_max=26.926 MHz setup_wns=0.0002 hold_wns=0.1083
+TIMING f=10 MHz period=100.000 ns setup_wns=50.2886 hold_wns=0.1083
+TIMING f=20 MHz period=50.000 ns setup_wns=10.2886 hold_wns=0.1083
+TIMING f=25 MHz period=40.000 ns setup_wns=2.2886 hold_wns=0.1083
+ICG_COUNT 10358
+ICG_GATING_CHECK f=25 MHz setup_wns=2.2886 hold_wns=1.8806 (GATE pins of 10358 ICGs)
+FMAX period=37.1395 ns f_max=26.926 MHz setup_wns=0.0002 hold_wns=0.1083
+2026-12-05T15:17:06 sta dn_cg rc=0
+Warning: Ignoring module dn_head_tile_cg because it contains processes (run 'proc' command first).
+Warning: Module dn_head_tile_cg contains RTLIL processes with sync rules. Such RTLIL processes can't always be mapped directly to Verilog always blocks. unintended changes in simulation behavior are possible! Use "proc" to convert processes to logic networks and registers.
+glbuild dn_cg saif OK
+2026-12-05T15:41:34 glbuild dn_cg saif rc=0
+glbuild dn_cg vcd OK
+2026-12-05T16:08:48 glbuild dn_cg vcd rc=0
+glbuild dn_cg hsaif OK
+2026-12-05T16:20:54 glbuild dn_cg hsaif rc=0
+glbuild dn_cg hvcd OK
+2026-12-05T16:34:16 glbuild dn_cg hvcd rc=0
+2026-12-05T16:35:17 xrac route launched; env: 
+2026-12-05T16:35:17 xrac route launched; env: 
+2026-12-05T16:35:17 xrac route exited
+2026-12-05T16:35:17 xrac route exited
+2026-12-05T16:35:17 xrac: no droute.odb - route failed
+2026-12-05T16:35:17 xrac: no droute.odb - route failed
+2026-12-05T16:35:17 route xrac PIN_MIN_DIST=4.0 rc=1
+2026-12-05T16:36:17 xrac route launched; env: 
+2026-12-05T16:36:17 xrac route launched; env: 
+2026-12-05T16:36:17 xrac route exited
+2026-12-05T16:36:17 xrac route exited
+2026-12-05T16:36:17 xrac: no droute.odb - route failed
+2026-12-05T16:36:17 xrac: no droute.odb - route failed
+2026-12-05T16:36:17 route xrac PIN_MIN_DIST=2.0 rc=1
+2026-12-05T16:37:18 xrac route launched; env: ["PERIOD_NS=40" "DENS=0.4" "THREADS=6" "PIN_MIN_DIST=1.2" "NET=~/t1b/synth/xrac_netlist.v" "TOP=xrac_tile_i8" "OUT=~/t1b/pnr/xrac" "UTIL=25" 
+2026-12-05T16:37:18 xrac route launched; env: ["PERIOD_NS=40" "DENS=0.4" "THREADS=6" "PIN_MIN_DIST=1.2" "NET=~/t1b/synth/xrac_netlist.v" "TOP=xrac_tile_i8" "OUT=~/t1b/pnr/xrac" "UTIL=25" 
+2026-12-05T17:16:24 xrac route exited
+2026-12-05T17:16:24 xrac route exited
+2026-12-05T17:16:24 xrac DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-05T17:16:24 xrac DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-05T17:16:24 route xrac PIN_MIN_DIST=1.2 rc=0
+TIMING f=10 MHz period=100.000 ns setup_wns=69.6605 hold_wns=0.0996
+TIMING f=20 MHz period=50.000 ns setup_wns=29.6605 hold_wns=0.0996
+TIMING f=25 MHz period=40.000 ns setup_wns=21.6605 hold_wns=0.0996
+ICG_COUNT 0
+FMAX period=16.0983 ns f_max=62.118 MHz setup_wns=0.0006 hold_wns=0.0996
+TIMING f=10 MHz period=100.000 ns setup_wns=69.6605 hold_wns=0.0996
+TIMING f=20 MHz period=50.000 ns setup_wns=29.6605 hold_wns=0.0996
+TIMING f=25 MHz period=40.000 ns setup_wns=21.6605 hold_wns=0.0996
+ICG_COUNT 0
+FMAX period=16.0983 ns f_max=62.118 MHz setup_wns=0.0006 hold_wns=0.0996
+2026-12-05T17:17:28 sta xrac rc=0
+2026-12-05T17:17:35 body_rtl xrac rc=0
+glbuild xrac saif OK
+2026-12-05T17:25:41 glbuild xrac saif rc=0
+glbuild xrac vcd OK
+2026-12-05T17:36:13 glbuild xrac vcd rc=0
+glbuild xrac hsaif OK
+2026-12-05T17:47:45 glbuild xrac hsaif rc=0
+glbuild xrac hvcd OK
+2026-12-05T17:58:32 glbuild xrac hvcd rc=0
+2026-12-05T18:02:54 body_gl xrac rc=0
+2026-12-05T18:03:56 body_power xrac rc=0
+2026-12-05T18:04:44 xchk xrac rc=0
+2026-12-05T18:06:21 xchkpw xrac rc=0
+{"stim": "~/t1b/bodyvec/xrac/C128_P128_t255.stim", "records": 3000, "expected_outputs": 11, "cycles_checked": 3008, "xz_cycles": 0, "outputs_checked": 11, "y0_mismatches": 0, "y0_x_before_first_write_cycles": 259, "pass": true}
+2026-12-05T18:09:51 body_xprop xrac rc=0
+2026-12-05T18:10:51 int8 route launched; env: 
+2026-12-05T18:10:51 int8 route launched; env: 
+2026-12-05T18:10:51 int8 route exited
+2026-12-05T18:10:51 int8 route exited
+2026-12-05T18:10:51 int8: no droute.odb - route failed
+2026-12-05T18:10:51 int8: no droute.odb - route failed
+2026-12-05T18:10:51 route int8 PIN_MIN_DIST=4.0 rc=1
+2026-12-05T18:11:52 int8 route launched; env: ["DENS=0.4" "THREADS=6" "PIN_MIN_DIST=2.0" "NET=~/t1b/synth/int8_netlist.v" "OUT=~/t1b/pnr/int8" "PERIOD_NS=40" "UTIL=25" "TOP=int8_tile" 
+2026-12-05T18:11:52 int8 route launched; env: ["DENS=0.4" "THREADS=6" "PIN_MIN_DIST=2.0" "NET=~/t1b/synth/int8_netlist.v" "OUT=~/t1b/pnr/int8" "PERIOD_NS=40" "UTIL=25" "TOP=int8_tile" 
+2026-12-05T18:22:21 int8 route exited
+2026-12-05T18:22:21 int8 route exited
+2026-12-05T18:22:21 int8: no droute.odb - route failed
+2026-12-05T18:22:21 int8: no droute.odb - route failed
+2026-12-05T18:22:21 route int8 PIN_MIN_DIST=2.0 rc=1
+2026-12-05T18:23:22 gdn40_cg route launched; env: "TOP=gdn_head_tile_cg" "OUT=~/t1b/pnr/gdn40_cg" "THREADS=6" "NET=~/t1b/synth/gdn40_cg_netlist.v" "PERIOD_NS=40" "UTIL=25" "DENS=0.4" "PIN_MIN_DIST=4.0" 
+2026-12-05T18:23:22 gdn40_cg route launched; env: "TOP=gdn_head_tile_cg" "OUT=~/t1b/pnr/gdn40_cg" "THREADS=6" "NET=~/t1b/synth/gdn40_cg_netlist.v" "PERIOD_NS=40" "UTIL=25" "DENS=0.4" "PIN_MIN_DIST=4.0" 
+2026-12-05T18:37:13 gdn40_cg route exited
+2026-12-05T18:37:13 gdn40_cg route exited
+2026-12-05T18:37:13 gdn40_cg: no droute.odb - route failed
+2026-12-05T18:37:13 gdn40_cg: no droute.odb - route failed
+2026-12-05T18:37:13 route gdn40_cg PIN_MIN_DIST=4.0 rc=1
+2026-12-05T21:29:45 icgfix glbuild dn_cg saif rc=0
+2026-12-05T21:39:30 icgfix directed rc=0 wall_s=585
+2026-12-05T21:43:13 int8 route launched; env: "TOP=int8_tile" "PERIOD_NS=40" "UTIL=25" "DENS=0.4" "THREADS=4" "PIN_MIN_DIST=2.0" "NET=~/t1b/synth/int8_netlist.v" "OUT=~/t1b/pnr/int8" 
+2026-12-05T21:43:13 int8 route launched; env: "TOP=int8_tile" "PERIOD_NS=40" "UTIL=25" "DENS=0.4" "THREADS=4" "PIN_MIN_DIST=2.0" "NET=~/t1b/synth/int8_netlist.v" "OUT=~/t1b/pnr/int8" 
+2026-12-05T21:57:30 int8 route exited
+2026-12-05T21:57:30 int8 route exited
+2026-12-05T21:57:30 int8: no droute.odb - route failed
+2026-12-05T21:57:30 int8: no droute.odb - route failed
+2026-12-05T21:57:30 route int8 PIN_MIN_DIST=2.0 rc=1
+2026-12-05T21:58:30 gdn40_cg route launched; env: "NET=~/t1b/synth/gdn40_cg_netlist.v" "PERIOD_NS=40" "DENS=0.4" "THREADS=4" "TOP=gdn_head_tile_cg" "OUT=~/t1b/pnr/gdn40_cg" "UTIL=25" "PIN_MIN_DIST=4.0" 
+2026-12-05T21:58:30 gdn40_cg route launched; env: "NET=~/t1b/synth/gdn40_cg_netlist.v" "PERIOD_NS=40" "DENS=0.4" "THREADS=4" "TOP=gdn_head_tile_cg" "OUT=~/t1b/pnr/gdn40_cg" "UTIL=25" "PIN_MIN_DIST=4.0" 
+2026-12-06T01:54:23 gdn40_cg route exited
+2026-12-06T01:54:23 gdn40_cg route exited
+2026-12-06T01:54:23 gdn40_cg DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-06T01:54:23 gdn40_cg DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-06T01:54:23 route gdn40_cg PIN_MIN_DIST=4.0 rc=0
+TIMING f=10 MHz period=100.000 ns setup_wns=50.5382 hold_wns=0.0502
+TIMING f=20 MHz period=50.000 ns setup_wns=3.0600 hold_wns=0.0502
+TIMING f=25 MHz period=40.000 ns setup_wns=-6.9400 hold_wns=0.0502
+ICG_COUNT 23733
+ICG_GATING_CHECK f=25 MHz setup_wns=-6.9400 hold_wns=0.6983 (GATE pins of 23733 ICGs)
+FMAX period=46.9401 ns f_max=21.304 MHz setup_wns=0.0001 hold_wns=0.0502
+TIMING f=10 MHz period=100.000 ns setup_wns=50.5382 hold_wns=0.0502
+TIMING f=20 MHz period=50.000 ns setup_wns=3.0600 hold_wns=0.0502
+TIMING f=25 MHz period=40.000 ns setup_wns=-6.9400 hold_wns=0.0502
+ICG_COUNT 23733
+ICG_GATING_CHECK f=25 MHz setup_wns=-6.9400 hold_wns=0.6983 (GATE pins of 23733 ICGs)
+FMAX period=46.9401 ns f_max=21.304 MHz setup_wns=0.0001 hold_wns=0.0502
+2026-12-06T01:58:03 sta gdn40_cg rc=0
+Warning: Ignoring module gdn_head_tile_cg because it contains processes (run 'proc' command first).
+Warning: Module gdn_head_tile_cg contains RTLIL processes with sync rules. Such RTLIL processes can't always be mapped directly to Verilog always blocks. unintended changes in simulation behavior are possible! Use "proc" to convert processes to logic networks and registers.
+2026-12-06T02:01:16 gdn40_cg route launched; env: ["DENS=0.4" "THREADS=4" "POST_CTS_REPAIR=1" "NET=~/t1b/synth/gdn40_cg_netlist.v" "OUT=~/t1b/pnr/gdn40_cg" "PIN_MIN_DIST=4.0" "TOP=gdn_head_tile_cg" "PERIOD_NS=40" "UTIL=25" 
+2026-12-06T02:01:16 gdn40_cg route launched; env: ["DENS=0.4" "THREADS=4" "POST_CTS_REPAIR=1" "NET=~/t1b/synth/gdn40_cg_netlist.v" "OUT=~/t1b/pnr/gdn40_cg" "PIN_MIN_DIST=4.0" "TOP=gdn_head_tile_cg" "PERIOD_NS=40" "UTIL=25" 
+2026-12-06T06:31:26 gdn40_cg route exited
+2026-12-06T06:31:26 gdn40_cg route exited
+2026-12-06T06:31:26 gdn40_cg DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-06T06:31:26 gdn40_cg DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-06T06:31:26 route gdn40_cg PIN_MIN_DIST=4.0 rc=0
+TIMING f=10 MHz period=100.000 ns setup_wns=50.4242 hold_wns=0.0726
+TIMING f=20 MHz period=50.000 ns setup_wns=10.8906 hold_wns=0.0726
+TIMING f=25 MHz period=40.000 ns setup_wns=0.8906 hold_wns=0.0726
+ICG_COUNT 23733
+ICG_GATING_CHECK f=25 MHz setup_wns=24.0444 hold_wns=0.7031 (GATE pins of 23733 ICGs)
+FMAX period=39.1104 ns f_max=25.569 MHz setup_wns=0.0010 hold_wns=0.0726
+TIMING f=10 MHz period=100.000 ns setup_wns=50.4242 hold_wns=0.0726
+TIMING f=20 MHz period=50.000 ns setup_wns=10.8906 hold_wns=0.0726
+TIMING f=25 MHz period=40.000 ns setup_wns=0.8906 hold_wns=0.0726
+ICG_COUNT 23733
+ICG_GATING_CHECK f=25 MHz setup_wns=24.0444 hold_wns=0.7031 (GATE pins of 23733 ICGs)
+FMAX period=39.1104 ns f_max=25.569 MHz setup_wns=0.0010 hold_wns=0.0726
+2026-12-06T06:34:45 sta gdn40_cg rc=0
+Warning: Ignoring module gdn_head_tile_cg because it contains processes (run 'proc' command first).
+Warning: Module gdn_head_tile_cg contains RTLIL processes with sync rules. Such RTLIL processes can't always be mapped directly to Verilog always blocks. unintended changes in simulation behavior are possible! Use "proc" to convert processes to logic networks and registers.
+glbuild gdn40_cg saif OK
+2026-12-06T07:04:33 glbuild gdn40_cg saif rc=0
+2026-12-06T07:04:33 dn_cg P128 GL shards rc=0 ({"tmax": -1, "shard": [0, 32], "archive": "C128_s0_P128", "kind": "dn", "head_traces": 32, "head_steps": 12288, "y_hash_mismatch": 0, "state_hash_mismatch": 0, "beats_rw_mismatch": 0, "read_addr_mismatch": 0, "write_addr_mismatch": 0, "bank_enable_violations": 0, "dense_ctrl_y_mismatch": 0, "dense_ctrl_state_mismatch": 0, "R_beats": 4407968, "W_beats": 2178784, "bank_enables": 26347008, "step_cycl)
+2026-12-06T07:05:34 int8 route launched; env: ["UTIL=25" "DENS=0.4" "POST_CTS_REPAIR=0" "OUT=~/t1b/pnr/int8" "THREADS=4" "PIN_MIN_DIST=2.0" "NET=~/t1b/synth/int8_netlist.v" "TOP=int8_tile" "PERIOD_NS=40" 
+2026-12-06T07:05:34 int8 route launched; env: ["UTIL=25" "DENS=0.4" "POST_CTS_REPAIR=0" "OUT=~/t1b/pnr/int8" "THREADS=4" "PIN_MIN_DIST=2.0" "NET=~/t1b/synth/int8_netlist.v" "TOP=int8_tile" "PERIOD_NS=40" 
+2026-12-06T08:48:03 int8 route exited
+2026-12-06T08:48:03 int8 route exited
+2026-12-06T08:48:03 int8 DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+2026-12-06T08:48:03 int8 DRC: [INFO DRT-0199]   Number of violations = 0. ; drc.rpt lines 0
+TIMING f=10 MHz period=100.000 ns setup_wns=56.5890 hold_wns=0.0435
+TIMING f=20 MHz period=50.000 ns setup_wns=11.1071 hold_wns=0.0435
+TIMING f=25 MHz period=40.000 ns setup_wns=1.1071 hold_wns=0.0435
+ICG_COUNT 0
+FMAX period=38.8936 ns f_max=25.711 MHz setup_wns=0.0006 hold_wns=0.0435
+TIMING f=10 MHz period=100.000 ns setup_wns=56.5890 hold_wns=0.0435
+TIMING f=20 MHz period=50.000 ns setup_wns=11.1071 hold_wns=0.0435
+TIMING f=25 MHz period=40.000 ns setup_wns=1.1071 hold_wns=0.0435
+ICG_COUNT 0
+FMAX period=38.8936 ns f_max=25.711 MHz setup_wns=0.0006 hold_wns=0.0435
+2026-12-06T08:51:21 sta int8 rc=0
+2026-12-06T08:51:32 body_rtl int8 rc=0
+glbuild dn_cg vcd FAILED
+%Error: Verilator threw signal 9. Suggest trying --debug --gdbbt
+%Error: Command Failed ulimit -s unlimited 2>/dev/null; exec ~/oss-cad-suite/bin/verilator_bin --cc --exe -O3 --output-split 20000 --output-split-cfuncs 1000 -Wno-fatal -Wno-lint -Wno-style -Wno-UNOPTFLAT -Wno-MULTIDRIVEN --x-assign unique --x-initial unique -CFLAGS -O2 -CFLAGS -I~/BitAi/rtl_xrac/t1b_body_icg -LDFLAGS -lcrypto --trace-vcd --trace-underscore -CFLAGS -DTRACE_VCD --top-module dn_head_tile_cg --prefix Vdn_head_tile_v2 ~/t1b/gl/dn_cg.flat.v tb_dn_v2.cpp -Mdir ~/t1b/gl/obj_dn_cg_vcd -o Vtb
+2026-12-06T08:53:52 glbuild dn_cg vcd rc=1
+2026-12-06T08:54:26 dn lane killed (OOM risk: user cgroup swap.max=0); re-run after gdn shards
+glbuild int8 saif FAILED
+%Error: Verilator threw signal 9. Suggest trying --debug --gdbbt
+%Error: Command Failed ulimit -s unlimited 2>/dev/null; exec ~/oss-cad-suite/bin/verilator_bin --cc --exe -O3 --output-split 20000 --output-split-cfuncs 1000 -Wno-fatal -Wno-lint -Wno-style -Wno-UNOPTFLAT -Wno-MULTIDRIVEN --x-assign unique --x-initial unique -CFLAGS -O2 -CFLAGS -I~/BitAi/rtl_xrac/t1b_body_icg -LDFLAGS -lcrypto --trace-saif --trace-underscore -CFLAGS -DTRACE_SAIF -CFLAGS -DTOPC=Vbody -CFLAGS -DLANES=16 -CFLAGS -DWB=8 --top-module int8_tile --prefix Vbody ~/t1b/gl/int8.flat.v tb_body.cpp -Mdir ~/t1b/gl/obj_int8_saif -o Vtb
+2026-12-06T09:05:44 glbuild int8 saif rc=1
+2026-12-06T09:06:34 int8 lane killed after its saif Verilator build was OOM-killed (9 GB); tail5 runs int8 body_work, dn checks, gdn40 power/anchorpw serially
+2026-12-06T13:03:31 resume4/tail5 replaced by tail6 (gdn40_cg anchors at ~32 cycles/s cannot finish full traces in the VM TTL; partial clear+t0+s1 anchors)
+2026-12-06T14:32:21 anchors gdn40_cg stopped after s1 (partial-trace anchors)
+~/t1b/gl/anchors/gdn40_cg_H128_s0_P64_j0_clear.fix.saif nets 2450547 t_start_ps 0
+~/t1b/gl/anchors/gdn40_cg_H128_s0_P64_j0_t0.fix.saif nets 2450547 t_start_ps 82100000
+~/t1b/gl/anchors/gdn40_cg_H128_s0_P64_j0_s1.fix.saif nets 2450547 t_start_ps 249780000
+2026-12-06T14:35:53 anchorpw_partial gdn40_cg H128_s0_P64:0 rc=0
+~/t1b/gl/anchors/gdn40_cg_H128_s0_P128_j9_clear.fix.saif nets 2450547 t_start_ps 0
+~/t1b/gl/anchors/gdn40_cg_H128_s0_P128_j9_t0.fix.saif nets 2450547 t_start_ps 82100000
+~/t1b/gl/anchors/gdn40_cg_H128_s0_P128_j9_s1.fix.saif nets 2450547 t_start_ps 249780000
+2026-12-06T14:38:45 anchorpw_partial gdn40_cg H128_s0_P128:9 rc=0
+glbuild dn_cg vcd OK
+2026-12-06T14:51:42 glbuild dn_cg vcd rc=0
+glbuild dn_cg hsaif OK
+2026-12-06T15:05:30 glbuild dn_cg hsaif rc=0
+glbuild dn_cg hvcd OK
+2026-12-06T15:19:38 glbuild dn_cg hvcd rc=0
+2026-12-06T15:21:47 xchk dn_cg rc=0
+2026-12-06T16:29:54 gdn_gl done (all shards finished by 16:20; tail6 replaced by tail7: 3 parallel lanes + heavy-job flock)
+glbuild int8 saif FAILED
+%Error: Verilator threw signal 9. Suggest trying --debug --gdbbt
+%Error: Command Failed ulimit -s unlimited 2>/dev/null; exec ~/oss-cad-suite/bin/verilator_bin --cc --exe -O3 --output-split 20000 --output-split-cfuncs 1000 -Wno-fatal -Wno-lint -Wno-style -Wno-UNOPTFLAT -Wno-MULTIDRIVEN --x-assign unique --x-initial unique -CFLAGS -O2 -CFLAGS -I~/BitAi/rtl_xrac/t1b_body_icg -LDFLAGS -lcrypto --trace-saif --trace-underscore -CFLAGS -DTRACE_SAIF -CFLAGS -DTOPC=Vbody -CFLAGS -DLANES=16 -CFLAGS -DWB=8 --top-module int8_tile --prefix Vbody ~/t1b/gl/int8.flat.v tb_body.cpp -Mdir ~/t1b/gl/obj_int8_saif -o Vtb
+2026-12-06T16:33:00 glbuild int8 saif rc=1
+2026-12-06T16:34:04 glbuild int8 saif OOM-killed again (tail7 gdn40_cg xprop iverilog compile 6.7 GB ran outside the lock); int8 + gdn40_cg xprop lanes killed, re-run by tail8 under the lock
+glbuild gdn40_cg vcd OK
+2026-12-06T17:11:46 glbuild gdn40_cg vcd rc=0
+2026-12-06T18:32:03 tail7/tail8 killed (gdn40_cg xprop compile held the lock 80 min); tail9: strict serial priority order with a 21:30 deadline; gdn40_cg xprop dropped (time)
+2026-12-06T18:35:24 power dn_cg rc=0
+2026-12-06T18:40:12 power gdn40_cg rc=0
+glbuild int8 saif OK
+2026-12-06T19:23:33 glbuild int8 saif rc=0
+2026-12-06T19:46:13 body_gl int8 rc=0
+2026-12-06T19:49:18 body_power int8 rc=0
+glbuild int8 hsaif OK
+2026-12-06T20:23:22 glbuild int8 hsaif rc=0
+2026-12-06T20:29:32 tail9 replaced by tail10 (gdn40_cg SAIF-vs-VCD dropped: time budget)
+glbuild int8 hvcd OK
+2026-12-06T20:58:32 glbuild int8 hvcd finished (started by tail9; status in logs/glbuild_int8_hvcd.log)
+2026-12-06T21:03:47 xchk int8 rc=0
+2026-12-06T21:05:46 xchkpw int8 rc=1
+2026-12-06T21:07:42 xchkpw dn_cg rc=0
+{"stim": "~/t1b/bodyvec/int8/H128_P128_t255.stim", "records": 3000, "expected_outputs": 11, "cycles_checked": 3008, "xz_cycles": 0, "outputs_checked": 11, "y0_mismatches": 0, "y0_x_before_first_write_cycles": 259, "pass": true}
+2026-12-06T21:16:17 body_xprop int8 rc=0
+2026-12-06T21:16:17 TAIL10 done
+2026-12-06T21:19:10 int8 xchk hier reports re-run by hand (xchkpw aborted on the skipped flat VCD); xprop dn_cg vvp stopped after 5 h without output (not completed)
+2026-12-06T21:25:27 saif_pinscope.py instance regex fixed; int8 body_power + flat xchk re-run (coverage 24% -> 99.87%)

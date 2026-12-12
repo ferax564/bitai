@@ -1,0 +1,110 @@
+{
+  "accepted_block_sparse_replacement_allowed": false,
+  "case_rows": [
+    {
+      "case": "raw_france_smoke",
+      "generated_suffix": " Paris",
+      "missing_leads": [],
+      "present_leads": [
+        {
+          "resident_in_pack": false,
+          "slot": "14:104",
+          "weight": 0.14454957842826843
+        },
+        {
+          "resident_in_pack": false,
+          "slot": "6:187",
+          "weight": 0.09192657470703125
+        }
+      ],
+      "prompt": "The capital of France is"
+    },
+    {
+      "case": "unknown_prose_smoke",
+      "generated_suffix": ",",
+      "missing_leads": [
+        "14:104",
+        "6:187"
+      ],
+      "present_leads": [],
+      "prompt": "Once upon a time"
+    }
+  ],
+  "compression_approved": false,
+  "current_decision": "Both leads can be observed in exact raw-France smoke as K192-missing source-fallback slots, but no approximation is allowed until trusted teacher and fidelity gates pass.",
+  "date": "2026-07-03",
+  "exact_runtime_only_now": true,
+  "inputs": {
+    "dryrun_estimate": "docs/plans/qwen3.6-block-sparse-dryrun-estimate.json",
+    "pack_manifest": "generated_packs/qwen3.6-k192-rolling-routed/routed-pack-manifest.json",
+    "probe_plan": "docs/plans/qwen3.6-block-sparse-probe-plan.json",
+    "route_overlap": "docs/plans/qwen3.6-runtime-benchmark-smoke-current-last-token-route-overlap.json",
+    "smoke_benchmark": "docs/plans/qwen3.6-runtime-benchmark-smoke-current-lowbitlinear1428.json"
+  },
+  "kind": "qwen_smoke_block_sparse_lead_route_presence",
+  "lead_slots": [
+    "14:104",
+    "6:187"
+  ],
+  "rows": [
+    {
+      "accepted_block_sparse_replacement_allowed": false,
+      "cases_present": [
+        "raw_france_smoke"
+      ],
+      "compression_approved": false,
+      "exact_runtime_only_now": true,
+      "high_priority_projection_dryrun": [
+        {
+          "blocks16x64": 1024,
+          "dense_q4_projection_payload_bytes": 589824,
+          "estimated_bsr16x64_payload_bytes": 107328,
+          "estimated_dropped_blocks": 817,
+          "estimated_kept_blocks": 207,
+          "estimated_payload_ratio_vs_dense_projection": 0.18196614583333334,
+          "estimated_payload_savings_fraction": 0.8180338541666666,
+          "low_rms_lt_1e_2_fraction": 0.7978515625,
+          "probe_priority": "high",
+          "projection": "down_proj",
+          "slot": "14:104"
+        }
+      ],
+      "max_weight": 0.14454957842826843,
+      "policy_decision": "blocked_for_pruning",
+      "resident_in_pack": false,
+      "slot": "14:104",
+      "summed_weight": 0.14454957842826843,
+      "uses": 1
+    },
+    {
+      "accepted_block_sparse_replacement_allowed": false,
+      "cases_present": [
+        "raw_france_smoke"
+      ],
+      "compression_approved": false,
+      "exact_runtime_only_now": true,
+      "high_priority_projection_dryrun": [
+        {
+          "blocks16x64": 1024,
+          "dense_q4_projection_payload_bytes": 589824,
+          "estimated_bsr16x64_payload_bytes": 27480,
+          "estimated_dropped_blocks": 971,
+          "estimated_kept_blocks": 53,
+          "estimated_payload_ratio_vs_dense_projection": 0.046590169270833336,
+          "estimated_payload_savings_fraction": 0.9534098307291666,
+          "low_rms_lt_1e_2_fraction": 0.9482421875,
+          "probe_priority": "high",
+          "projection": "up_proj",
+          "slot": "6:187"
+        }
+      ],
+      "max_weight": 0.09192657470703125,
+      "policy_decision": "unknown_requires_fidelity_gate",
+      "resident_in_pack": false,
+      "slot": "6:187",
+      "summed_weight": 0.09192657470703125,
+      "uses": 1
+    }
+  ],
+  "scope": "Presence of future block-sparse probe leads in the current exact two-prompt smoke. This is route evidence only, not compression approval."
+}

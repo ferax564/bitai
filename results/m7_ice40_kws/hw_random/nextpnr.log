@@ -1,0 +1,438 @@
+Info: constrained 'spi_sck' to bel 'X24/Y0/io0'
+Info: constrained 'spi_ss_n' to bel 'X24/Y0/io1'
+Info: constrained 'spi_mosi' to bel 'X23/Y0/io0'
+Info: constrained 'spi_miso' to bel 'X23/Y0/io1'
+Info: constrained 'mic_clk' to bel 'X8/Y0/io0'
+Info: constrained 'mic_data' to bel 'X9/Y0/io1'
+Info: constrained 'kw_class[0]' to bel 'X9/Y0/io0'
+Info: constrained 'kw_class[1]' to bel 'X13/Y0/io1'
+Info: constrained 'kw_class[2]' to bel 'X15/Y0/io0'
+Info: constrained 'kw_class[3]' to bel 'X16/Y0/io0'
+Info: constrained 'kw_valid' to bel 'X17/Y0/io0'
+Info: constrained 'led_err' to bel 'X18/Y0/io0'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     3234 LCs used as LUT4 only
+Info:      781 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      826 LCs used as DFF only
+Info: Packing carries..
+Info:      308 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:      139 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info:   constrained ICESTORM_HFOSC 'u_osc_OSC' to X0/Y31/hfosc_1
+Info:     Derived frequency constraint of 12.0 MHz for net clk
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting rst_n_SB_LUT4_I3_O [reset] (fanout 470)
+Info: promoting u_sys.u_core.acc[0]_SB_DFFESR_Q_R[1] [reset] (fanout 54)
+Info: promoting u_sys.u_fe.u_im.waddr_SB_DFFE_Q_1_D_SB_LUT4_O_I3_SB_LUT4_O_1_I2_SB_LUT4_I2_O [cen] (fanout 89)
+Info: promoting rst_n_SB_LUT4_I0_O [cen] (fanout 72)
+Info: promoting mic_clk_SB_DFFR_Q_D_SB_LUT4_O_I2_SB_LUT4_I1_O_SB_DFFR_D_Q_SB_LUT4_I1_O [cen] (fanout 66)
+Info: promoting u_sys.u_fe.ld_v2_SB_LUT4_I0_O_SB_LUT4_I3_O [cen] (fanout 65)
+Info: promoting $PACKER_GND_NET (fanout 3)
+Info: Constraining chains...
+Info:       65 LCs used to legalise carry chains.
+Info: Checksum: 0x9edcd391
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    5079/   5280    96%
+Info: 	        ICESTORM_RAM:      27/     30    90%
+Info: 	               SB_IO:      12/     39    30%
+Info: 	               SB_GB:       8/      8   100%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       1/      1   100%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: 	      SB_FILTER_50NS:       0/      2     0%
+
+Info: Placed 14 cells based on constraints.
+Info: Creating initial analytic placement for 4064 cells, random placement wirelen = 122565.
+Info:     at initial placer iter 0, wirelen = 1781
+Info:     at initial placer iter 1, wirelen = 1507
+Info:     at initial placer iter 2, wirelen = 1573
+Info:     at initial placer iter 3, wirelen = 1515
+Info: Running main analytical placer, max placement attempts per cell = 3290895.
+Info:     at iteration #1, type ALL: wirelen solved = 1586, spread = 43562, legal = 50778; time = 0.35s
+Info:     at iteration #2, type ALL: wirelen solved = 2534, spread = 36490, legal = 46693; time = 0.45s
+Info:     at iteration #3, type ALL: wirelen solved = 3539, spread = 32393, legal = 40970; time = 0.35s
+Info:     at iteration #4, type ALL: wirelen solved = 4974, spread = 29082, legal = 37627; time = 0.29s
+Info:     at iteration #5, type ALL: wirelen solved = 6046, spread = 27588, legal = 35930; time = 0.37s
+Info:     at iteration #6, type ALL: wirelen solved = 6814, spread = 25770, legal = 34257; time = 0.37s
+Info:     at iteration #7, type ALL: wirelen solved = 7736, spread = 24437, legal = 32907; time = 0.31s
+Info:     at iteration #8, type ALL: wirelen solved = 8136, spread = 24130, legal = 32206; time = 0.34s
+Info:     at iteration #9, type ALL: wirelen solved = 8987, spread = 23121, legal = 31029; time = 0.34s
+Info:     at iteration #10, type ALL: wirelen solved = 9165, spread = 23175, legal = 31027; time = 0.23s
+Info:     at iteration #11, type ALL: wirelen solved = 9779, spread = 22885, legal = 33474; time = 0.36s
+Info:     at iteration #12, type ALL: wirelen solved = 10037, spread = 23090, legal = 31424; time = 0.28s
+Info:     at iteration #13, type ALL: wirelen solved = 10384, spread = 22875, legal = 31070; time = 0.32s
+Info:     at iteration #14, type ALL: wirelen solved = 10887, spread = 22789, legal = 31887; time = 0.29s
+Info:     at iteration #15, type ALL: wirelen solved = 11122, spread = 22678, legal = 31537; time = 0.29s
+Info: HeAP Placer Time: 7.99s
+Info:   of which solving equations: 4.19s
+Info:   of which spreading cells: 0.12s
+Info:   of which strict legalisation: 1.14s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 2689, wirelen = 31027
+Info:   at iteration #5: temp = 0.000000, timing cost = 2466, wirelen = 24902
+Info:   at iteration #10: temp = 0.000000, timing cost = 2849, wirelen = 23497
+Info:   at iteration #15: temp = 0.000000, timing cost = 2783, wirelen = 22900
+Info:   at iteration #20: temp = 0.000000, timing cost = 2826, wirelen = 22389
+Info:   at iteration #25: temp = 0.000000, timing cost = 2804, wirelen = 22295
+Info:   at iteration #30: temp = 0.000000, timing cost = 2800, wirelen = 22227
+Info:   at iteration #34: temp = 0.000000, timing cost = 2858, wirelen = 22203 
+Info: SA placement time 36.24s
+
+Info: Max frequency for clock 'clk': 14.68 MHz (PASS at 12.00 MHz)
+
+Info: Clock '$PACKER_GND_NET_$glb_clk' has no interior paths
+
+Info: Max delay <async>     -> posedge clk: 4.54 ns
+Info: Max delay posedge clk -> <async>    : 11.48 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 23 endpoint(s)
+Info:          + represents [1,23) endpoint(s)
+Info: [ 15193,  18451) |+
+Info: [ 18451,  21709) |+
+Info: [ 21709,  24967) |+
+Info: [ 24967,  28225) |*+
+Info: [ 28225,  31483) |+
+Info: [ 31483,  34741) | 
+Info: [ 34741,  37999) |+
+Info: [ 37999,  41257) |*+
+Info: [ 41257,  44515) |***+
+Info: [ 44515,  47773) |********+
+Info: [ 47773,  51031) |****+
+Info: [ 51031,  54289) |**********+
+Info: [ 54289,  57547) |*********+
+Info: [ 57547,  60805) |***********************+
+Info: [ 60805,  64063) |****************+
+Info: [ 64063,  67321) |**********************+
+Info: [ 67321,  70579) |*******************+
+Info: [ 70579,  73837) |**************************************+
+Info: [ 73837,  77095) |******************+
+Info: [ 77095,  80353) |************************************************************ 
+Info: Checksum: 0x69bb9cdb
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 16291 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      172        827 |  172   827 |     15513|       2.11       2.11|
+Info:       2000 |      407       1592 |  235   765 |     14868|       0.67       2.77|
+Info:       3000 |      586       2385 |  179   793 |     14127|       1.02       3.79|
+Info:       4000 |      872       3099 |  286   714 |     13574|       0.62       4.42|
+Info:       5000 |     1379       3591 |  507   492 |     13198|       0.61       5.02|
+Info:       6000 |     1836       4119 |  457   528 |     12733|       1.10       6.12|
+Info:       7000 |     2189       4731 |  353   612 |     12232|       1.06       7.18|
+Info:       8000 |     2484       5426 |  295   695 |     11698|       0.84       8.03|
+Info:       9000 |     2934       5974 |  450   548 |     11453|       1.36       9.38|
+Info:      10000 |     3407       6500 |  473   526 |     11240|       0.89      10.28|
+Info:      11000 |     3818       7058 |  411   558 |     10878|       0.78      11.06|
+Info:      12000 |     4192       7642 |  374   584 |     10466|       1.01      12.07|
+Info:      13000 |     4516       8239 |  324   597 |      9949|       1.23      13.29|
+Info:      14000 |     4910       8833 |  394   594 |      9608|       0.95      14.25|
+Info:      15000 |     5202       9519 |  292   686 |      9087|       0.70      14.95|
+Info:      16000 |     5647      10060 |  445   541 |      8781|       2.20      17.15|
+Info:      17000 |     6135      10572 |  488   512 |      8491|       1.25      18.41|
+Info:      18000 |     6396      11213 |  261   641 |      7924|       0.86      19.27|
+Info:      19000 |     6747      11826 |  351   613 |      7501|       0.91      20.18|
+Info:      20000 |     7213      12326 |  466   500 |      7201|       1.96      22.14|
+Info:      21000 |     7550      12903 |  337   577 |      6756|       1.00      23.13|
+Info:      22000 |     8064      13378 |  514   475 |      6562|       1.42      24.55|
+Info:      23000 |     8402      13976 |  338   598 |      6091|       1.12      25.67|
+Info:      24000 |     8743      14600 |  341   624 |      5608|       0.86      26.53|
+Info:      25000 |     9091      15200 |  348   600 |      5153|       1.14      27.67|
+Info:      26000 |     9558      15733 |  467   533 |      4883|       0.93      28.60|
+Info:      27000 |    10034      16248 |  476   515 |      4711|       1.40      30.00|
+Info:      28000 |    10577      16705 |  543   457 |      4636|       1.79      31.79|
+Info:      29000 |    11141      17141 |  564   436 |      4612|       1.66      33.46|
+Info:      30000 |    11670      17604 |  529   463 |      4383|       1.63      35.09|
+Info:      31000 |    12130      18124 |  460   520 |      4082|       1.23      36.32|
+Info:      32000 |    12597      18646 |  467   522 |      3823|       1.53      37.86|
+Info:      33000 |    13172      19070 |  575   424 |      3673|       1.88      39.74|
+Info:      34000 |    13690      19545 |  518   475 |      3546|       1.72      41.46|
+Info:      35000 |    14046      20162 |  356   617 |      3103|       0.93      42.39|
+Info:      36000 |    14500      20697 |  454   535 |      2832|       1.45      43.83|
+Info:      37000 |    14897      21298 |  397   601 |      2593|       2.17      46.00|
+Info:      38000 |    15415      21780 |  518   482 |      2477|       2.21      48.21|
+Info:      39000 |    15779      22395 |  364   615 |      2056|       1.07      49.27|
+Info:      40000 |    16212      22962 |  433   567 |      1837|       2.08      51.36|
+Info:      41000 |    16724      23446 |  512   484 |      1684|       1.76      53.11|
+Info:      42000 |    17358      23805 |  634   359 |      1630|       2.25      55.36|
+Info:      43000 |    17953      24210 |  595   405 |      1545|       2.00      57.36|
+Info:      44000 |    18533      24607 |  580   397 |      1365|       1.43      58.79|
+Info:      45000 |    18835      25282 |  302   675 |       765|       0.58      59.37|
+Info:      46000 |    19128      25986 |  293   704 |       253|       1.59      60.96|
+Info:      46895 |    19551      26454 |  423   468 |         0|       1.78      62.74|
+Info: Routing complete.
+Info: Router1 time 62.74s
+Info: Checksum: 0x98c33eea
+
+Info: Critical path report for clock 'clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source u_sys.u_core.nbig_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_I0_1_O_SB_DFFER_D_Q_SB_DFFER_Q_D_SB_LUT4_O_LC.O
+Info:    routing  4.25  5.64 Net u_sys.u_core.nbig_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_I0_1_O_SB_DFFER_D_Q[0] (21,17) -> (16,9)
+Info:                          Sink u_sys.u_core.nbig_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_I0_1_O_SB_DFFER_D_Q_SB_LUT4_I3_1_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  6.84 Source u_sys.u_core.nbig_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_I0_1_O_SB_DFFER_D_Q_SB_LUT4_I3_1_LC.O
+Info:    routing  1.76  8.60 Net u_sys.u_core.nbig_SB_DFFE_Q_E_SB_LUT4_O_I3_SB_LUT4_I0_1_O_SB_DFFER_D_Q_SB_LUT4_I3_1_O[3] (16,9) -> (16,8)
+Info:                          Sink u_sys.u_core.jj_SB_DFFESR_Q_2_D_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I0_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  9.48 Source u_sys.u_core.jj_SB_DFFESR_Q_2_D_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I0_I1_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  3.70  13.18 Net spi_ss_n_SB_DFFES_Q_E_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I2_SB_LUT4_I1_I3_SB_LUT4_O_I1_SB_LUT4_O_I1[0] (16,8) -> (17,17)
+Info:                          Sink u_sys.u_core.nbig_SB_LUT4_I0_I1_SB_LUT4_I1_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  14.39 Source u_sys.u_core.nbig_SB_LUT4_I0_I1_SB_LUT4_I1_LC.O
+Info:    routing  4.25  18.64 Net u_sys.u_core.nbig_SB_LUT4_I0_I1_SB_LUT4_I1_O[2] (17,17) -> (20,27)
+Info:                          Sink u_sys.u_core.u_d.mem.0.3_RDATA_4_SB_LUT4_I3_O_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  19.84 Source u_sys.u_core.u_d.mem.0.3_RDATA_4_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  3.60  23.44 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_1_I3[1] (20,27) -> (17,19)
+Info:                          Sink u_sys.u_core.u_d.mem.0.2_RDATA_4_SB_LUT4_I3_O_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.23  24.67 Source u_sys.u_core.u_d.mem.0.2_RDATA_4_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  26.43 Net u_sys.u_core.u_d.mem.0.0_RDATA_2_SB_LUT4_I3_O[3] (17,19) -> (16,19)
+Info:                          Sink u_sys.u_core.u_d.mem.0.1_RDATA_2_SB_LUT4_I3_O_SB_LUT4_I2_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  27.31 Source u_sys.u_core.u_d.mem.0.1_RDATA_2_SB_LUT4_I3_O_SB_LUT4_I2_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  29.07 Net u_sys.u_core.u_d.mem.0.1_RDATA_2_SB_LUT4_I3_O_SB_LUT4_I2_O[1] (16,19) -> (17,18)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  30.27 Source u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  2.95  33.22 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3[2] (17,18) -> (20,19)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  34.10 Source u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_I3_LC.O
+Info:    routing  3.60  37.70 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_1_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_I3_O[1] (20,19) -> (20,27)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_I3_SB_LUT4_O_I3_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  38.90 Source u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_I3_SB_LUT4_O_I3_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.76  40.67 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_I3[3] (20,27) -> (20,28)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  41.54 Source u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  43.30 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O[3] (20,28) -> (20,29)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_I3_LC.I2
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.21  44.51 Source u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_I3_LC.O
+Info:    routing  3.60  48.10 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_I3_O[2] (20,29) -> (20,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_I3_O_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  48.98 Source u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_I3_O_SB_LUT4_I3_LC.O
+Info:    routing  2.95  51.93 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_I3_SB_LUT4_I3_O_SB_LUT4_I3_O[2] (20,21) -> (18,20)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_22_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.61  52.54 Source u_sys.u_core.xr_SB_DFFE_Q_22_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  52.54 Net u_sys.u_core.xr_SB_DFFE_Q_21_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,20) -> (18,20)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_21_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  52.82 Source u_sys.u_core.xr_SB_DFFE_Q_21_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  52.82 Net u_sys.u_core.xr_SB_DFFE_Q_20_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,20) -> (18,20)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_20_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  53.10 Source u_sys.u_core.xr_SB_DFFE_Q_20_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  53.10 Net u_sys.u_core.xr_SB_DFFE_Q_19_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,20) -> (18,20)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_19_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  53.37 Source u_sys.u_core.xr_SB_DFFE_Q_19_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  53.37 Net u_sys.u_core.xr_SB_DFFE_Q_18_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,20) -> (18,20)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_18_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  53.65 Source u_sys.u_core.xr_SB_DFFE_Q_18_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  53.65 Net u_sys.u_core.xr_SB_DFFE_Q_17_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,20) -> (18,20)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_17_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  53.93 Source u_sys.u_core.xr_SB_DFFE_Q_17_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.56  54.49 Net u_sys.u_core.xr_SB_DFFE_Q_16_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,20) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_16_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  54.76 Source u_sys.u_core.xr_SB_DFFE_Q_16_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  54.76 Net u_sys.u_core.xr_SB_DFFE_Q_15_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,21) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_15_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  55.04 Source u_sys.u_core.xr_SB_DFFE_Q_15_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  55.04 Net u_sys.u_core.xr_SB_DFFE_Q_14_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,21) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_14_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  55.32 Source u_sys.u_core.xr_SB_DFFE_Q_14_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  55.32 Net u_sys.u_core.xr_SB_DFFE_Q_13_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I2[3] (18,21) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_13_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  55.60 Source u_sys.u_core.xr_SB_DFFE_Q_13_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  55.60 Net u_sys.u_core.xr_SB_DFFE_Q_12_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,21) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_12_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.28  55.88 Source u_sys.u_core.xr_SB_DFFE_Q_12_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  55.88 Net u_sys.u_core.xr_SB_DFFE_Q_11_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I2[3] (18,21) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_11_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  56.15 Source u_sys.u_core.xr_SB_DFFE_Q_11_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  56.15 Net u_sys.u_core.xr_SB_DFFE_Q_10_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I2[3] (18,21) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_10_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  56.43 Source u_sys.u_core.xr_SB_DFFE_Q_10_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  56.43 Net u_sys.u_core.xr_SB_DFFE_Q_9_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I2[3] (18,21) -> (18,21)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_9_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  56.71 Source u_sys.u_core.xr_SB_DFFE_Q_9_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.56  57.27 Net u_sys.u_core.xr_SB_DFFE_Q_24_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_1_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_I3_O[3] (18,21) -> (18,22)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_8_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  57.54 Source u_sys.u_core.xr_SB_DFFE_Q_8_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.00  57.54 Net u_sys.u_core.xr_SB_DFFE_Q_7_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3 (18,22) -> (18,22)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_7_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.CIN
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.28  57.82 Source u_sys.u_core.xr_SB_DFFE_Q_7_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  58.48 Net u_sys.u_core.xr_SB_DFFE_Q_30_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_LUT4_O_I3_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I1_O_SB_LUT4_I2_O_SB_LUT4_I3_O[3] (18,22) -> (18,22)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               ../rtl/xrac_kws_core.sv:72.13-72.54
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.87  59.36 Source u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  2.99  62.35 Net u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_I3_SB_LUT4_O_I3[3] (18,22) -> (18,27)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  63.22 Source u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  64.99 Net u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_I3[2] (18,27) -> (17,27)
+Info:                          Sink u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      setup  0.82  65.81 Source u_sys.u_core.xr_SB_DFFE_Q_6_D_SB_LUT4_O_LC.I3
+Info: 21.57 ns logic, 44.24 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source mic_data$sb_io.D_IN_0
+Info:    routing  3.60  3.60 Net mic_data$SB_IO_IN (9,0) -> (4,2)
+Info:                          Sink mic_data_SB_DFFR_D_DFFLC.I0
+Info:                          Defined in:
+Info:                               ../rtl/kws_top_up5k.sv:63.22-63.30
+Info:      setup  1.23  4.83 Source mic_data_SB_DFFR_D_DFFLC.I0
+Info: 1.23 ns logic, 3.60 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source led_err_SB_LUT4_O_I3_SB_DFFER_Q_DFFLC.O
+Info:    routing  5.72  7.11 Net led_err_SB_LUT4_O_I3[1] (2,18) -> (12,5)
+Info:                          Sink led_err_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/user/tools/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  7.98 Source led_err_SB_LUT4_O_LC.O
+Info:    routing  4.22  12.20 Net led_err$SB_IO_OUT (12,5) -> (18,0)
+Info:                          Sink led_err$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               ../rtl/kws_top_up5k.sv:66.22-66.29
+Info: 2.26 ns logic, 9.94 ns routing
+
+Info: Max frequency for clock 'clk': 15.20 MHz (PASS at 12.00 MHz)
+
+Info: Clock '$PACKER_GND_NET_$glb_clk' has no interior paths
+
+Info: Max delay <async>     -> posedge clk: 4.83 ns
+Info: Max delay posedge clk -> <async>    : 12.20 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 20 endpoint(s)
+Info:          + represents [1,20) endpoint(s)
+Info: [ 17524,  20652) |*+
+Info: [ 20652,  23780) |+
+Info: [ 23780,  26908) |*+
+Info: [ 26908,  30036) |*+
+Info: [ 30036,  33164) |+
+Info: [ 33164,  36292) |+
+Info: [ 36292,  39420) |*+
+Info: [ 39420,  42548) |*+
+Info: [ 42548,  45676) |****+
+Info: [ 45676,  48804) |*****+
+Info: [ 48804,  51932) |*******+
+Info: [ 51932,  55060) |*********+
+Info: [ 55060,  58188) |***************+
+Info: [ 58188,  61316) |****************+
+Info: [ 61316,  64444) |********************+
+Info: [ 64444,  67572) |********************************+
+Info: [ 67572,  70700) |*********************+
+Info: [ 70700,  73828) |*******************+
+Info: [ 73828,  76956) |*************************************************+
+Info: [ 76956,  80084) |************************************************************ 
+
+Info: Program finished normally.

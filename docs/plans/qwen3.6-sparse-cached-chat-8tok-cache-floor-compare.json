@@ -1,0 +1,35 @@
+{
+  "baseline_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-chat-8tok-q4cache6144.json",
+  "baseline_budget_mib": 6144,
+  "baseline_cache": {
+    "budget_bytes": 6442450944,
+    "enabled": true,
+    "entries": 2789,
+    "evictions": 0,
+    "hits": 5851,
+    "misses": 2789,
+    "resident_bytes": 4935057408
+  },
+  "budget_mib_saved": 1437,
+  "cache_observation": "4707 MiB is the integer-MiB no-eviction q4 cache floor for this 8-token cached chat run.",
+  "generated_text": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **Paris**.",
+  "kind": "qwen_sparse_cached_cache_floor_compare",
+  "max_abs_score_delta": 0.0,
+  "text_match": true,
+  "tight_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-chat-8tok-q4cache4707.json",
+  "tight_budget_mib": 4707,
+  "tight_cache": {
+    "budget_bytes": 4935647232,
+    "enabled": true,
+    "entries": 2789,
+    "evictions": 0,
+    "hits": 5851,
+    "misses": 2789,
+    "resident_bytes": 4935057408
+  },
+  "tight_max_rss_bytes": 4479647744,
+  "tight_max_rss_gib": 4.1719970703125,
+  "tight_under_8gib": true,
+  "token_ids_match": true,
+  "warning": "Prompt/window-specific cache floor; not a general bound."
+}

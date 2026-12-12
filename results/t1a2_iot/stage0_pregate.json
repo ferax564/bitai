@@ -1,0 +1,360 @@
+{
+ "tool_sha256": "87df1b2409edcfdb510cdf91ace9fc7acd7d7b8ca2abb3d815fdfe06ccb63432",
+ "dataset": {
+  "name": "Intel Berkeley Research Lab 54-mote sensor data (2004)",
+  "primary_url": "http://db.csail.mit.edu/labdata/data.txt.gz",
+  "primary_status_2026_12_05": "TCP connect refused on 80 and 443 from the VM and from the workstation (host resolves to 128.52.128.91)",
+  "mirror_url": "https://raw.githubusercontent.com/linsea423/Intel_Lab_Data/master/data.zip",
+  "mirror_commit": "f46a8102e0ae93c98969e919c0b68897a202e0f3",
+  "pinned": {
+   "zip_bytes": 33045295,
+   "zip_sha256": "95219595c1f3893b2d695ac8f0e3a4d646036fb2325cb9a37750761c24f8638e",
+   "zip_md5": "8c525f7c95d4d5f58a8356cc150e810c",
+   "txt_bytes": 150910946
+  },
+  "measured": {
+   "zip_bytes": 33045295,
+   "zip_sha256": "95219595c1f3893b2d695ac8f0e3a4d646036fb2325cb9a37750761c24f8638e",
+   "zip_md5": "8c525f7c95d4d5f58a8356cc150e810c",
+   "txt_bytes": 150910946,
+   "txt_member_date": "2004-05-26 13:41:02",
+   "txt_sha256": "21d156880db48eb140390beffc18b017282777cdc41e30e665072544ecf0913e",
+   "lines": 2313682,
+   "dropped_not_8_fields": 93879,
+   "dropped_unparseable": 0,
+   "dropped_moteid_outside_1_54": 9719,
+   "kept": 2210084
+  },
+  "integrity_ok": true,
+  "cross_check": "no publisher checksum exists; member date 2004-05-26 and ~2.3 M rows match labdata.html description; mirror is a third-party copy (UNVERIFIED against the CSAIL original bytes)",
+  "raw_data_committed": false
+ },
+ "cleaning": {
+  "rule": "8 fields, numeric, moteid in 1..54; faulty readings (e.g. 122.153 C stuck-high) KEPT as real gateway input",
+  "distinct_sensor_ids": 52,
+  "sensor_ids": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54
+  ],
+  "fifo_shifted_packets": 518461,
+  "fifo_shifted_frac": 0.2345888210583851,
+  "fifo_max_shift_ticks": 55
+ },
+ "protocol": {
+  "tick_s": 0.1,
+  "split_by_packet_count": [
+   0.6,
+   0.8
+  ],
+  "lag_packets": [
+   16,
+   128
+  ],
+  "query_prob": 0.5,
+  "query_seed": 20041,
+  "bins": 16,
+  "bins_fitted_on": "train",
+  "state_reset_at_split_boundaries": true
+ },
+ "channel_selection": {
+  "rule": "argmin over channels of best non-associative TRAIN baseline",
+  "per_channel": {
+   "temperature": {
+    "effective_bins": 16,
+    "train_baselines": {
+     "n_queries": 391564,
+     "global_majority": 0.0620434973593078,
+     "last_global_packet": 0.17196677937706223,
+     "sensor_prior_train_majority": 0.13691503815468226,
+     "global_level_plus_sensor_offset": 0.25628249788029545,
+     "recent_global_mean_bin": 0.19777354404388556,
+     "per_sensor_memory_oracle": 1.0,
+     "best_non_associative": 0.25628249788029545,
+     "best_non_associative_name": "global_level_plus_sensor_offset"
+    }
+   },
+   "humidity": {
+    "effective_bins": 16,
+    "train_baselines": {
+     "n_queries": 391564,
+     "global_majority": 0.07188096964991675,
+     "last_global_packet": 0.15882205718605388,
+     "sensor_prior_train_majority": 0.2419604458019634,
+     "global_level_plus_sensor_offset": 0.15113238193500936,
+     "recent_global_mean_bin": 0.17748311897927285,
+     "per_sensor_memory_oracle": 1.0,
+     "best_non_associative": 0.2419604458019634,
+     "best_non_associative_name": "sensor_prior_train_majority"
+    }
+   },
+   "light": {
+    "effective_bins": 15,
+    "train_baselines": {
+     "n_queries": 391564,
+     "global_majority": 0.11529405154712895,
+     "last_global_packet": 0.20721006016896343,
+     "sensor_prior_train_majority": 0.16709401272844285,
+     "global_level_plus_sensor_offset": 0.4321209304226129,
+     "recent_global_mean_bin": 0.16507646259615286,
+     "per_sensor_memory_oracle": 1.0,
+     "best_non_associative": 0.4321209304226129,
+     "best_non_associative_name": "global_level_plus_sensor_offset"
+    }
+   }
+  },
+  "chosen": "humidity",
+  "bin_edges": [
+   0.92,
+   1.84,
+   14.72,
+   45.08,
+   75.44,
+   101.2,
+   121.44,
+   158.24,
+   202.4,
+   294.4,
+   397.44,
+   537.28,
+   743.36,
+   1140.8,
+   1788.48
+  ]
+ },
+ "splits": {
+  "train": {
+   "packets": 1326050,
+   "queries": 391564,
+   "ticks": 13651694,
+   "hours": 379.21372222222226,
+   "start": "2004-02-28T00:58:46.002832",
+   "end": "2004-03-14T20:11:35.164280",
+   "distinct_sensors_packets": 52,
+   "distinct_sensors_queried": 52,
+   "packets_per_s": 0.9713446551028758,
+   "queries_per_s": 0.28682447760695484,
+   "silent_tick_frac_packets_only": 0.9028655344897124,
+   "silent_tick_frac_with_queries": 0.8741830867290169,
+   "skip_ceiling_retention_adjusted_x": 2.492212508926474,
+   "skip_ceiling_packets_only_x": 2.620513772761046,
+   "retention_share_of_skip_on_energy": 0.7852085896692161,
+   "gap_ticks_pct_50_90_99_max": [
+    1.0,
+    11.0,
+    207.0,
+    880675
+   ],
+   "query_lag_packets_pct_5_50_95": [
+    17.0,
+    37.0,
+    101.0
+   ],
+   "query_idle_ticks_pct_50_95": [
+    2.0,
+    22.0
+   ],
+   "label_hist": [
+    24279,
+    24442,
+    28146,
+    24563,
+    25456,
+    20042,
+    25941,
+    23902,
+    25447,
+    22965,
+    25524,
+    20675,
+    24565,
+    24020,
+    25493,
+    26104
+   ],
+   "days": 16
+  },
+  "val": {
+   "packets": 442017,
+   "queries": 147639,
+   "ticks": 5828673,
+   "hours": 161.90758333333335,
+   "start": "2004-03-14T20:11:35.504556",
+   "end": "2004-03-21T14:06:02.745317",
+   "distinct_sensors_packets": 49,
+   "distinct_sensors_queried": 49,
+   "packets_per_s": 0.7583492846484954,
+   "queries_per_s": 0.2532977917958341,
+   "silent_tick_frac_packets_only": 0.9241650715351505,
+   "silent_tick_frac_with_queries": 0.898835292355567,
+   "skip_ceiling_retention_adjusted_x": 2.6016938868138415,
+   "skip_ceiling_packets_only_x": 2.7246771033325645,
+   "retention_share_of_skip_on_energy": 0.8197073429373655,
+   "gap_ticks_pct_50_90_99_max": [
+    3.0,
+    17.0,
+    163.0,
+    683074
+   ],
+   "query_lag_packets_pct_5_50_95": [
+    17.0,
+    35.0,
+    102.0
+   ],
+   "query_idle_ticks_pct_50_95": [
+    3.0,
+    27.0
+   ],
+   "label_hist": [
+    11728,
+    13449,
+    13494,
+    6301,
+    7142,
+    6498,
+    5812,
+    10033,
+    8118,
+    9342,
+    8196,
+    7872,
+    8754,
+    9623,
+    10517,
+    10760
+   ],
+   "days": 8,
+   "baselines": {
+    "n_queries": 147639,
+    "global_majority": 0.09139861418730823,
+    "last_global_packet": 0.17575301918869676,
+    "sensor_prior_train_majority": 0.15676752077703046,
+    "global_level_plus_sensor_offset": 0.16182038621231518,
+    "recent_global_mean_bin": 0.1907693766552198,
+    "per_sensor_memory_oracle": 1.0,
+    "best_non_associative": 0.1907693766552198,
+    "best_non_associative_name": "recent_global_mean_bin"
+   }
+  },
+  "test": {
+   "packets": 442017,
+   "queries": 139152,
+   "ticks": 11005611,
+   "hours": 305.7114166666667,
+   "start": "2004-03-21T14:06:03.925242",
+   "end": "2004-04-03T07:48:44.916920",
+   "distinct_sensors_packets": 46,
+   "distinct_sensors_queried": 46,
+   "packets_per_s": 0.4016287691796484,
+   "queries_per_s": 0.12643732365245328,
+   "silent_tick_frac_packets_only": 0.9598371230820352,
+   "silent_tick_frac_with_queries": 0.9471933907167899,
+   "skip_ceiling_retention_adjusted_x": 2.8470294923233745,
+   "skip_ceiling_packets_only_x": 2.91899829997066,
+   "retention_share_of_skip_on_energy": 0.8970152165290989,
+   "gap_ticks_pct_50_90_99_max": [
+    3.0,
+    53.0,
+    235.0,
+    637172
+   ],
+   "query_lag_packets_pct_5_50_95": [
+    17.0,
+    37.0,
+    107.0
+   ],
+   "query_idle_ticks_pct_50_95": [
+    5.0,
+    94.0
+   ],
+   "label_hist": [
+    10608,
+    11500,
+    14580,
+    5287,
+    6893,
+    5597,
+    4814,
+    10285,
+    6933,
+    11072,
+    6948,
+    8052,
+    8892,
+    9135,
+    7829,
+    10727
+   ],
+   "days": 14,
+   "baselines": {
+    "n_queries": 139152,
+    "global_majority": 0.10477750948602967,
+    "last_global_packet": 0.17056168793836957,
+    "sensor_prior_train_majority": 0.12912498562722777,
+    "global_level_plus_sensor_offset": 0.14952713579395194,
+    "recent_global_mean_bin": 0.18311630447280672,
+    "per_sensor_memory_oracle": 1.0,
+    "best_non_associative": 0.18311630447280672,
+    "best_non_associative_name": "recent_global_mean_bin"
+   }
+  }
+ },
+ "gate": {
+  "distinct_sensors_ge_30": true,
+  "chronological_zero_leakage": true,
+  "val_headroom_pp_over_best_non_associative": 80.92306233447802,
+  "headroom_min_pp": 25.0,
+  "task_requires_per_sensor_memory": true,
+  "verdict": "PASS"
+ },
+ "wall_s": 23.0
+}

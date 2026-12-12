@@ -1,0 +1,122 @@
+{
+  "answer_token": "Paris",
+  "answer_token_reached": true,
+  "cache_observation": "A 6 GiB q4 cache preserves cached sparse chat generation through the Paris answer token with zero evictions and under the 8 GiB RAM target.",
+  "cached_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-chat-7tok-q4cache6144.json",
+  "cached_max_rss_bytes": 4345757696,
+  "cached_max_rss_gib": 4.04730224609375,
+  "cached_q4_cache": {
+    "budget_bytes": 6442450944,
+    "enabled": true,
+    "entries": 2706,
+    "evictions": 0,
+    "hits": 5614,
+    "misses": 2706,
+    "resident_bytes": 4788191232
+  },
+  "cached_text": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **Paris",
+  "cached_under_8gib": true,
+  "generated": [
+    {
+      "abs_score_delta": 1.9073486328125e-06,
+      "cached_score": 28.876333236694336,
+      "cached_text": "The",
+      "cached_token_id": 760,
+      "recompute_score": 28.876331329345703,
+      "recompute_text": "The",
+      "recompute_token_id": 760,
+      "score_delta": 1.9073486328125e-06,
+      "step": 1,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 1.33514404296875e-05,
+      "cached_score": 31.517763137817383,
+      "cached_text": " capital",
+      "cached_token_id": 6511,
+      "recompute_score": 31.517749786376953,
+      "recompute_text": " capital",
+      "recompute_token_id": 6511,
+      "score_delta": 1.33514404296875e-05,
+      "step": 2,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 3.814697265625e-06,
+      "cached_score": 34.173221588134766,
+      "cached_text": " of",
+      "cached_token_id": 314,
+      "recompute_score": 34.1732177734375,
+      "recompute_text": " of",
+      "recompute_token_id": 314,
+      "score_delta": 3.814697265625e-06,
+      "step": 3,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 1.52587890625e-05,
+      "cached_score": 34.28321838378906,
+      "cached_text": " France",
+      "cached_token_id": 9338,
+      "recompute_score": 34.283203125,
+      "recompute_text": " France",
+      "recompute_token_id": 9338,
+      "score_delta": 1.52587890625e-05,
+      "step": 4,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 7.62939453125e-06,
+      "cached_score": 33.512001037597656,
+      "cached_text": " is",
+      "cached_token_id": 369,
+      "recompute_score": 33.511993408203125,
+      "recompute_text": " is",
+      "recompute_token_id": 369,
+      "score_delta": 7.62939453125e-06,
+      "step": 5,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 1.52587890625e-05,
+      "cached_score": 32.090789794921875,
+      "cached_text": " **",
+      "cached_token_id": 2972,
+      "recompute_score": 32.09080505371094,
+      "recompute_text": " **",
+      "recompute_token_id": 2972,
+      "score_delta": -1.52587890625e-05,
+      "step": 6,
+      "token_match": true
+    },
+    {
+      "abs_score_delta": 7.62939453125e-06,
+      "cached_score": 35.07910919189453,
+      "cached_text": "Paris",
+      "cached_token_id": 57590,
+      "recompute_score": 35.0791015625,
+      "recompute_text": "Paris",
+      "recompute_token_id": 57590,
+      "score_delta": 7.62939453125e-06,
+      "step": 7,
+      "token_match": true
+    }
+  ],
+  "kind": "qwen_sparse_cached_vs_recompute_generate_compare",
+  "max_abs_score_delta": 1.52587890625e-05,
+  "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "recompute_artifact": "docs/plans/qwen3.6-sparse-recompute-greedy-chat-7tok-q4cache6144-for-cached-compare.json",
+  "recompute_q4_cache": {
+    "budget_bytes": 6442450944,
+    "enabled": true,
+    "entries": 2657,
+    "evictions": 0,
+    "hits": 42277,
+    "misses": 2657,
+    "resident_bytes": 4701487104
+  },
+  "recompute_text": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **Paris",
+  "text_match": true,
+  "token_match": true,
+  "warning": "This compares cached sparse decode to the local sparse recompute path. It is not an official teacher-quality proof."
+}

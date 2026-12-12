@@ -1,0 +1,104 @@
+{
+ "bit_exact": {
+  "prompts": 510,
+  "int32_logits_hashed": 5344384,
+  "hash_mismatches": 0,
+  "greedy_token_mismatches": 0,
+  "int_maxabs": 16008920
+ },
+ "qemu_int_all": {
+  "n": 500,
+  "valid_json": 1.0,
+  "exact": 0.992,
+  "acc_room": 0.998,
+  "acc_dev": 1.0,
+  "acc_op": 0.996,
+  "acc_val": 0.998,
+  "acc_at": 1.0
+ },
+ "qemu_int_held_pairs": {
+  "n": 125,
+  "valid_json": 1.0,
+  "exact": 0.992,
+  "acc_room": 1.0,
+  "acc_dev": 1.0,
+  "acc_op": 0.992,
+  "acc_val": 1.0,
+  "acc_at": 1.0
+ },
+ "qemu_int_seen_pairs": {
+  "n": 375,
+  "valid_json": 1.0,
+  "exact": 0.992,
+  "acc_room": 0.9973,
+  "acc_dev": 1.0,
+  "acc_op": 0.9973,
+  "acc_val": 0.9973,
+  "acc_at": 1.0
+ },
+ "demo": [
+  {
+   "prompt": "please dim the bedroom lights to 30 percent",
+   "qemu_json": "{\"room\":\"bedroom\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":30}"
+  },
+  {
+   "prompt": "turn off kitchen ac",
+   "qemu_json": "{\"room\":\"kitchen\",\"dev\":\"ac\",\"op\":\"off\"}"
+  },
+  {
+   "prompt": "hey can you lock the garage door",
+   "qemu_json": "{\"room\":\"garage\",\"dev\":\"lock\",\"op\":\"lock\"}"
+  },
+  {
+   "prompt": "set the living room ac to 21 degrees",
+   "qemu_json": "{\"room\":\"living\",\"dev\":\"ac\",\"op\":\"set\",\"val\":21}"
+  },
+  {
+   "prompt": "open the patio blinds",
+   "qemu_json": "{\"room\":\"patio\",\"dev\":\"blinds\",\"op\":\"open\"}"
+  },
+  {
+   "prompt": "office tv volume 15",
+   "qemu_json": "{\"room\":\"office\",\"dev\":\"tv\",\"op\":\"set\",\"val\":15}"
+  },
+  {
+   "prompt": "turn on the hallway lamps at 07:30",
+   "qemu_json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\",\"at\":\"07:30\"}"
+  },
+  {
+   "prompt": "kill the bathroom fan",
+   "qemu_json": "{\"room\":\"bath\",\"dev\":\"fan\",\"op\":\"off\"}"
+  },
+  {
+   "prompt": "unlock the hall door lock now",
+   "qemu_json": "{\"room\":\"hall\",\"dev\":\"lock\",\"op\":\"unlock\"}"
+  },
+  {
+   "prompt": "set lounge blinds to 65%",
+   "qemu_json": "{\"room\":\"living\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":65}"
+  }
+ ],
+ "failures": [
+  {
+   "prompt": "pls power down the tv in the garage at 11:00",
+   "gold": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\",\"at\":\"11:00\"}",
+   "pred": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\",\"at\":\"11:00\"}"
+  },
+  {
+   "prompt": "pls bath tv off pease",
+   "gold": "{\"room\":\"bath\",\"dev\":\"tv\",\"op\":\"off\"}",
+   "pred": "{\"room\":\"bath\",\"dev\":\"tv\",\"op\":\"on\"}"
+  },
+  {
+   "prompt": "patio lamps 3%",
+   "gold": "{\"room\":\"patio\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":3}",
+   "pred": "{\"room\":\"patio\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":33}"
+  },
+  {
+   "prompt": "liing room air conditioner to 26c now",
+   "gold": "{\"room\":\"living\",\"dev\":\"ac\",\"op\":\"set\",\"val\":26}",
+   "pred": "{\"room\":\"office\",\"dev\":\"ac\",\"op\":\"set\",\"val\":26}"
+  }
+ ]
+}
+CHECK_RC 0

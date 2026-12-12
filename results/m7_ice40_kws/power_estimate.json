@@ -1,0 +1,80 @@
+{
+ "label": "DATASHEET ESTIMATE, pending physical board measurement",
+ "core_cycles_per_frame": 96012.3,
+ "frontend_cycles_per_frame": 42802.0,
+ "core_duty_at_12MHz": 0.5,
+ "frontend_duty_at_12MHz": 0.223,
+ "rows": [
+  {
+   "dyn_uA_per_MHz": 40.0,
+   "mic": "MP34DT01 (0.6 mA)",
+   "fpga_uA": 475.0,
+   "mic_uA": 600.0,
+   "total_uA": 1075.0,
+   "power_mW_ideal_rails": 1.65,
+   "hours_CR2032 (225 mAh)": 209.3,
+   "hours_2xAAA (1000 mAh)": 930.2,
+   "dominant": "mic"
+  },
+  {
+   "dyn_uA_per_MHz": 40.0,
+   "mic": "low-power PDM mic (~150 uA class)",
+   "fpga_uA": 475.0,
+   "mic_uA": 150.0,
+   "total_uA": 625.0,
+   "power_mW_ideal_rails": 0.84,
+   "hours_CR2032 (225 mAh)": 360.0,
+   "hours_2xAAA (1000 mAh)": 1599.9,
+   "dominant": "FPGA (static+osc+dynamic)"
+  },
+  {
+   "dyn_uA_per_MHz": 100.0,
+   "mic": "MP34DT01 (0.6 mA)",
+   "fpga_uA": 925.1,
+   "mic_uA": 600.0,
+   "total_uA": 1525.1,
+   "power_mW_ideal_rails": 2.19,
+   "hours_CR2032 (225 mAh)": 147.5,
+   "hours_2xAAA (1000 mAh)": 655.7,
+   "dominant": "FPGA (static+osc+dynamic)"
+  },
+  {
+   "dyn_uA_per_MHz": 100.0,
+   "mic": "low-power PDM mic (~150 uA class)",
+   "fpga_uA": 925.1,
+   "mic_uA": 150.0,
+   "total_uA": 1075.1,
+   "power_mW_ideal_rails": 1.38,
+   "hours_CR2032 (225 mAh)": 209.3,
+   "hours_2xAAA (1000 mAh)": 930.2,
+   "dominant": "FPGA (static+osc+dynamic)"
+  },
+  {
+   "dyn_uA_per_MHz": 200.0,
+   "mic": "MP34DT01 (0.6 mA)",
+   "fpga_uA": 1675.1,
+   "mic_uA": 600.0,
+   "total_uA": 2275.1,
+   "power_mW_ideal_rails": 3.09,
+   "hours_CR2032 (225 mAh)": 98.9,
+   "hours_2xAAA (1000 mAh)": 439.5,
+   "dominant": "FPGA (static+osc+dynamic)"
+  },
+  {
+   "dyn_uA_per_MHz": 200.0,
+   "mic": "low-power PDM mic (~150 uA class)",
+   "fpga_uA": 1675.1,
+   "mic_uA": 150.0,
+   "total_uA": 1825.1,
+   "power_mW_ideal_rails": 2.28,
+   "hours_CR2032 (225 mAh)": 123.3,
+   "hours_2xAAA (1000 mAh)": 547.9,
+   "dominant": "FPGA (static+osc+dynamic)"
+  }
+ ],
+ "caveats": [
+  "CR2032 cannot source ~1 mA continuously without large capacity loss (rated ~0.2 mA);",
+  "current is drawn from each rail through regulators (UPduino LDOs ~ tens of uA Iq) - not included;",
+  "dynamic uA/MHz is an assumed bracket, not a datasheet value."
+ ]
+}

@@ -1,0 +1,89 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-q4cache256-current.json",
+  "generated_count": 8,
+  "interpretation": "Native q4 preserves the exact 8-token arithmetic trajectory under the selected no-prefetch exact-cache policy. This compares runtime mechanics only; it deliberately preserves the known local source-quality failure where 5 beats 4.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "2 + 2 = ",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-q4cache256-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": "5 is a famous example of a mathematical",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 2019508224,
+      "max_rss_gib": 1.881,
+      "miss_delta_vs_baseline": 0,
+      "name": "arithmetic_no_prefetch",
+      "native_q4_experts": null,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 131,
+        "hits": 315,
+        "loaded_bytes": null,
+        "misses": 282,
+        "native_q4": null,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        20,
+        369,
+        264,
+        10919,
+        3010,
+        314,
+        264,
+        34780
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 0.0,
+      "wall_s": 57.83354816690553
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-nativeq4-q4cache256-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": "5 is a famous example of a mathematical",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1744535552,
+      "max_rss_gib": 1.625,
+      "miss_delta_vs_baseline": 0,
+      "name": "arithmetic_nativeq4_no_prefetch",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 131,
+        "hits": 315,
+        "loaded_bytes": 498991104,
+        "misses": 282,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true
+        },
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": -274972672,
+      "token_ids": [
+        20,
+        369,
+        264,
+        10919,
+        3010,
+        314,
+        264,
+        34780
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": -6.116235791821964,
+      "wall_s": 51.717312375083566
+    }
+  ],
+  "warning": "Compression and teacher gates remain closed."
+}

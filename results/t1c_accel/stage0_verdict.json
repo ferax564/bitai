@@ -1,0 +1,201 @@
+{
+ "milestone": "T1-C Stage 0",
+ "started_utc": "2026-12-07T07:41Z",
+ "finished_utc": "2026-12-07T09:36Z",
+ "cap_h": 4,
+ "vm": "bx_zjjx29pg (left running)",
+ "s0_1_sram": {
+  "status": "PIVOT_AREA_ONLY",
+  "why": "At 1.8 V no real SRAM option meets 1.19 uW/head: OpenRAM SPICE 6.39 uW/head at best (and rising to mW), SRAM22 Liberty 5.5-11.6 uW/head. Latch baseline is 5.465 uW/head.",
+  "bank_org": "OpenRAM v1.2.50 sky130 1rw 512x32 (2 KiB), column mux 4, 129 rows x 129 cols incl. spares; 16 banks = 32 KiB head (2048x128), 4 banks active per beat",
+  "pvt_corner": "TT 1.8 V 25 C (primary); FF 1.8 V 25 C also run; SS did not find an operating point",
+  "method": "ngspice-42 + sky130A transistor models, full periphery; rows 0-1 cell by cell, the other 127 lumped per column with device m (63 hold 0, 64 hold 1). Bit/word-line wire capacitance ESTIMATED (no layout extraction; OpenRAM DRC/LVS off). No mismatch.",
+  "functional": {
+   "reads_correct": "8/8 in each of 3 runs (tt wirecap 1, tt wirecap 0, ff wirecap 1), incl. 2 reads after a 2 ms dip to 0.8 V"
+  },
+  "bank_area_mm2": 0.14333,
+  "area_256KiB_mm2": 18.35,
+  "projected_8head_area_mm2": 22.4,
+  "area_note": "128 banks + ONE time-multiplexed dn_cg die (4.056 mm2), as in the T1-B ledger. Raw sum: no halo, channels or top-level routing. One engine per head would be ~50.8 mm2, over 25.",
+  "projected_1head_retention_uW": 6.391,
+  "f_knee_tok_s": 8.13,
+  "f_knee_basis": "P_ret / 786.26 nJ (T1-B P64 dn_cg step, latch memory)",
+  "retention_detail_uW_per_head": {
+   "tt_1v8_first_0.2ms": 6.391,
+   "tt_1v8_after_4_to_5ms_still_rising": 2192.0,
+   "ff_1v8_settled": 19512.0,
+   "tt_0v8_sensitivity_0.1_to_0.2ms": 0.363,
+   "tt_0v8_sensitivity_1_to_2ms_not_settled": 0.776,
+   "tt_0v8_wirecap0": 0.281,
+   "ff_0v8": 8.79,
+   "cells_only_tt_1v8": 0.517
+  },
+  "idle_hazard": "With cs=0 OpenRAM never precharges: bit lines drift to mid-rail and supply current rises to 137 uW/bank (tt, 5 ms) / 1,220 uW/bank (ff). INFERRED cause: sense-amp output inverters see a floating input. As generated, the bank is not usable for retention at 1.8 V.",
+  "v_ret_note": "0.8 V is SENSITIVITY ONLY: whole macro on one lowered rail, TT, no mismatch, regulator and rail switching not counted, and it fails 1.19 uW at FF. Not a GO claim.",
+  "threshold_note": "The plan's 1.19 uW uses the old 1,188.1 nJ step. With 786 nJ a 1 tok/s knee needs 0.786 uW (Astra P0). The PIVOT result holds under both.",
+  "read_pJ": 44.04,
+  "read_pJ_per_bit": 1.376,
+  "write_pJ": 48.06,
+  "write_pJ_per_bit": 1.502,
+  "energy_without_estimated_wirecap_pJ": {
+   "read": 19.04,
+   "write": 24.24
+  },
+  "deselected_clocked_pJ_per_cycle": 8.74,
+  "deselected_bus_toggling_pJ_per_cycle": [
+   12.43,
+   8.32
+  ],
+  "cross_check": "Read and write per bit fall in the 0.5-3 pJ/bit window. Versus the latch slice (read 10.8 / write 142 pJ per 32 b): reads ~4x worse, writes ~3x better.",
+  "sram22_alternative": {
+   "commit": "de0a9a7cdabf941c807a5ab35864f80d97fccfea",
+   "recommended": "sram22_512x128m4w8, 4 per head",
+   "area_256KiB_mm2": 18.05,
+   "projected_8head_area_mm2": 22.11,
+   "tt_retention_uW_per_head": 7.46,
+   "f_knee_tok_s": 9.49,
+   "range_uW_per_head": {
+    "2048x64": 5.53,
+    "256x128": 6.27,
+    "512x128": 7.46,
+    "2048x32": 9.35,
+    "512x32": 11.55
+   },
+   "caveat": "Vendor Liberty, TT only: FF/SS leakage is 0 (not characterized) and some sizes are outliers. Idle bit-line behaviour not checked."
+  },
+  "superseded": "Files named INVALID_* come from a netlist bug: OpenRAM's sp_lib view wires the 'noblcon' dummy row to the bit lines, so every access also selected it and corrupted data. Fixed in char_openram.py.",
+  "elapsed": "~1 h 50 min wall, interleaved with S0.2"
+ },
+ "s0_2_asap7_and_cts": {
+  "asap7_status": "PASS",
+  "asap7_scope": "Views verified, synth + place + CTS clean. No detailed route, no SPEF. Timing does NOT close at the 2 ns target.",
+  "fakeram_audit": "PROXY ONLY. All 20 FakeRAM Liberty views carry identical leakage/power/delay regardless of size, and fakeram.cfg says values are not realistic. Floorplan use only; never 7 nm retention.",
+  "asap7_dn_cg": {
+   "corner": "RVT TT 0.70 V 25 C (ORFS default would be FF 0.77 V)",
+   "synth_cells": 201707,
+   "synth_area_um2": 22980,
+   "placed_cells": 215606,
+   "placed_area_um2": 24205.2,
+   "utilization": 0.422,
+   "placement_violations": 0,
+   "icg_pre_cts": 70,
+   "icg_post_cts": 70,
+   "post_cts_slew_cap_fanout_violations": [
+    0,
+    0,
+    0
+   ],
+   "target_period_ps": 2000,
+   "post_cts_setup_wns_ps": -1166.4,
+   "post_cts_hold_wns_ps": 0.359,
+   "est_fmax_MHz": 315.8,
+   "cts_repair_equivalence": "IDENTICAL (SAT UNSAT)",
+   "elapsed": {
+    "synth": "10m30s",
+    "floorplan": "4m17s",
+    "place": "8m50s",
+    "cts": "6m51s",
+    "total": "30m28s"
+   }
+  },
+  "sky130_cts": {
+   "recipe": "no -sink_clustering_enable; post-CTS repair_design with 20 % slew/cap margin; global-route repair loop until 0 violators (2 rounds). Baked into rtl_xrac/t1c_banked_wake/route_sky130.tcl for every arm.",
+   "rtl_icg": 70,
+   "post_cts_icg": 70,
+   "baseline_post_cts_icg": 10358,
+   "max_slew_ns": 1.4,
+   "max_slew_limit_ns": 1.49,
+   "baseline_max_slew_ns": 31.94,
+   "electrical_drc_violators": 0,
+   "setup_wns_ns": 0.0,
+   "setup_worst_slack_ns": 10.27,
+   "hold_worst_slack_ns": 0.05,
+   "icg_gating_setup_hold_ns": [
+    28.65,
+    1.297
+   ],
+   "clock_skew_ns": 2.2,
+   "parasitics": "global-route estimate; no detailed route or SPEF yet",
+   "failed_option": "dont_touch on ICGs: CTS aborts with CTS-0137",
+   "not_tested": "gdn40_cg with this recipe",
+   "setup_wns_note": "tool clips WNS at 0 when all paths meet; see setup_worst_slack_ns"
+  },
+  "pre_cts_latch_xprop_smoke": {
+   "result": "PASS",
+   "icg_model": "true transparent-low latch",
+   "steps": 40,
+   "cycles": 13860,
+   "x_or_z_cycles": 0,
+   "y_hash_mismatch": 0,
+   "elapsed": "~6 min",
+   "note": "dn_cg only. T1-B's hang was the flattened single-module compile; hierarchical compile takes 14 s."
+  },
+  "electrical_report": "report_check_types -max_slew -max_capacitance -max_fanout -violators added to sta_power.tcl; command verified on the CTS database"
+ },
+ "overall_stage0_decision": "PROCEED_PIVOTED_T1C",
+ "claims": {
+  "dropped": [
+   "retention-floor reduction",
+   "low-duty / interactive persistence"
+  ],
+  "kept_conditional": [
+   "8-head area <= 25 mm2 (raw sum 22.1 mm2, margin 2.9 mm2, must be floorplanned)",
+   "high-rate sequence-model energy"
+  ],
+  "kill_rule": "8-head area > 25 mm2: not triggered by the raw sum. Native win < 1.5x at the worst corner: NOT evaluated in Stage 0 (no credible FF macro leakage); check in Phase 2."
+ },
+ "recommended_phase2_plan": {
+  "ttl": "VM hard stop 2026-12-10T07:27Z, ~69.8 h after Stage 0. Planned work 47 h; everything off the VM by 2026-12-10T01:00Z.",
+  "oom_rule": "One heavy job at a time, 4 threads. Never a route beside another route or a >5 GB Verilator build.",
+  "estimates": "Hour values are caps, not measurements; Stage 0 timed no detailed route.",
+  "steps": [
+   {
+    "n": 1,
+    "cap_h": 2,
+    "do": "SRAM22 512x128 idle check in ngspice on its shipped netlist (5 ms, TT + FF)",
+    "gate": "Current keeps rising when idle: reject the macro, keep latch memory, drop the area claim"
+   },
+   {
+    "n": 2,
+    "cap_h": 10,
+    "do": "Sky130 dn_cg then gdn40_cg detailed route + SPEF with the CTS recipe, one after the other",
+    "gate": "0 DRC, 0 electrical violators, setup/hold/gating >= 0 at 25 MHz"
+   },
+   {
+    "n": 3,
+    "cap_h": 6,
+    "do": "Both heads: X-prop, gate-level replay, SAIF vs VCD",
+    "gate": "0 X/Z, 0 mismatch, >= 95 % coverage, <= 1 % SAIF-vs-VCD"
+   },
+   {
+    "n": 4,
+    "cap_h": 10,
+    "do": "One 32 KiB head: dn_cg + 4 SRAM22 512x128 + operand isolation, routed; four SAIF traces; 8-head floorplan",
+    "gate": "Area <= 25 mm2 placed, not summed"
+   },
+   {
+    "n": 5,
+    "cap_h": 5,
+    "do": "di=17 wake controller: RTL, route, X-prop",
+    "gate": "0 mismatch, no multiplier or divider"
+   },
+   {
+    "n": 6,
+    "cap_h": 10,
+    "do": "ASAP7 dn_cg vs gdn40_cg at 4 ns, seed 1; seed 2 only if time remains. Logic only, no memory claim",
+    "gate": "0 DRC, setup/hold >= 0"
+   },
+   {
+    "n": 7,
+    "cap_h": 4,
+    "do": "MQAR ledger and figure, manifest, hygiene",
+    "gate": "C3 ratios including the 1.5x kill check"
+   }
+  ],
+  "cut_order_if_late": [
+   "ASAP7 seed 2",
+   "ASAP7 body tiles (not scheduled)",
+   "step 5"
+  ]
+ }
+}

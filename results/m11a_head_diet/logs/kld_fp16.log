@@ -1,0 +1,12 @@
+###  taskset -c 0-7 /home/user/m11a/bin_stock/llama-perplexity --override-kv tokenizer.ggml.pre=str:llama-bpe -m /home/user/BitNet/models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf -f /home/user/data/wikitext-2-raw/wiki.test.raw -c 512 --chunks 40 -t 8 --kl-divergence-base /home/user/m11a/kld_base_fp16.bin
+0.00.597.975 I 
+0.00.598.115 I system_info: n_threads = 8 (n_threads_batch = 8) / 8 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.598.211 I perplexity: saving all logits to /home/user/m11a/kld_base_fp16.bin
+0.00.598.220 I perplexity: tokenizing the input ..
+0.00.753.371 I perplexity: tokenization took 155.136 ms
+0.00.753.753 I perplexity: calculating perplexity over 40 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.05.269.363 I perplexity: 4.44 seconds per pass - ETA 0.73 minutes
+[1]33.2317,[2]50.1677,[3]67.8226,[4]74.8865,[5]74.9091,[6]75.5492,[7]81.9117,[8]86.1756,[9]92.6496,[10]94.2676,[11]96.3659,[12]97.4986,[13]102.5101,[14]100.6612,[15]98.3966,[16]94.4627,[17]94.7317,[18]99.4855,[19]100.1431,[20]96.8673,[21]95.4898,[22]91.1064,[23]87.0250,[24]84.4708,[25]80.0607,[26]78.2026,[27]76.3813,[28]74.7878,[29]75.8653,[30]74.6184,[31]74.4308,[32]73.7528,[33]74.4135,[34]74.0975,[35]74.8136,[36]75.5529,[37]75.1936,[38]76.1084,[39]76.1443,[40]76.6421,
+0.50.084.410 I Final estimate: PPL = 76.6421 +/- 2.66032
+
+### rc=0 wall_s=50.2

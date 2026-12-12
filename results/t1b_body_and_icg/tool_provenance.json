@@ -1,0 +1,118 @@
+{
+ "orfs_image": {
+  "ref": "openroad/orfs@sha256:1293f4c35c3035974dbd9cc4ef9e78796e78ccc28eb513ab1e351f24573c7490",
+  "repo_digests": "[\"openroad/orfs@sha256:1293f4c35c3035974dbd9cc4ef9e78796e78ccc28eb513ab1e351f24573c7490\"]",
+  "openroad_version": "26Q4-2853-g93e80ffb10"
+ },
+ "opensta": {
+  "version": "3.2.0",
+  "git_commit": "e2115821206855472602ab60bb0197f88d309ed0"
+ },
+ "yosys": "Yosys 0.71+207 (git sha1 1813f7b2b, Release, Clang /usr/bin/clang++ 21.1.8)",
+ "yosys_slang": "oss-cad-suite bundled (yosys -m slang)",
+ "verilator": "Verilator 5.055 devel rev v5.054-536-ged8c2485b (mod)",
+ "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-1388-g904417064-dirty)",
+ "oss_cad_suite_version": "20261205",
+ "python_numpy": "3.12.3 2.5.5",
+ "pdk_views_sha256": {
+  "config.mk": "d5a55363b23a156fbe1cac79f39a0d030cc22dcd4b7b72ad4865109910049b86",
+  "make_tracks.tcl": "b4b280f0d5f3d52007e2531d2abd74d7f4aa600ceb9fffdf3041c781fe82ad8c",
+  "pdn.tcl": "9eaae847e8a513ab9b167ad23e81d44f3d8685e84f7f0e44592fbbecb3c01716",
+  "rcx_patterns.rules": "d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476",
+  "setRC.tcl": "6aeade350bf498177ea61506db8849a064a71848b05c18ad6a6e1fc5d62c962a",
+  "sky130_fd_sc_hd.tlef": "8e99b4e8b016db0713029ebcae6b2cc2aedd9c2c49682e2f23521dd0b1a2085e",
+  "sky130_fd_sc_hd__tt_025C_1v80.lib": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9",
+  "sky130_fd_sc_hd_merged.lef": "44180aaa0068b1fcb0789f128b090304c01ad48f511d3f7afa66c90b3e176ec5",
+  "tapcell.tcl": "7f25277b66bcbc7d7cb9f0984d4df759f3f8d7cf59badbb07ce742a265507fcf"
+ },
+ "pnr_env": {
+  "dn_cg": {
+   "UTIL": 25,
+   "DENS": 0.4,
+   "PIN_MIN_DIST": "4.0 (spec; see pnr_env_captured for the value actually used)",
+   "PERIOD_NS": 40
+  },
+  "gdn40_cg": {
+   "UTIL": 25,
+   "DENS": 0.4,
+   "PIN_MIN_DIST": "4.0 (spec; see pnr_env_captured for the value actually used)",
+   "PERIOD_NS": 40
+  },
+  "xrac": {
+   "UTIL": 25,
+   "DENS": 0.4,
+   "PIN_MIN_DIST": "4.0 (spec; see pnr_env_captured for the value actually used)",
+   "PERIOD_NS": 40
+  },
+  "int8": {
+   "UTIL": 25,
+   "DENS": 0.4,
+   "PIN_MIN_DIST": "4.0 (spec; see pnr_env_captured for the value actually used)",
+   "PERIOD_NS": 40
+  }
+ },
+ "pnr_env_source": "set per block by t1b.sh route (UTIL/DENS/PIN_MIN_DIST/THREADS env) and passed into the ORFS container by or_docker.sh -e; container env captured live with docker inspect (pnr_env_captured, logs/pnr_env_<d>.txt). t1b_phase.sh retries PIN_MIN_DIST 2.0 then 1.2 um ONLY if I/O pin placement (PPL) fails",
+ "pnr_env_captured": {
+  "dn_cg": [
+   "\"TOP=dn_head_tile_cg\"",
+   "\"OUT=~/t1b/pnr/dn_cg\"",
+   "\"PERIOD_NS=40\"",
+   "\"PIN_MIN_DIST=4.0\"",
+   "\"NET=~/t1b/synth/dn_cg_netlist.v\"",
+   "\"UTIL=25\"",
+   "\"DENS=0.4\"",
+   "\"THREADS=6\""
+  ],
+  "gdn40_cg": [
+   "[\"DENS=0.4\"",
+   "\"THREADS=4\"",
+   "\"POST_CTS_REPAIR=1\"",
+   "\"NET=~/t1b/synth/gdn40_cg_netlist.v\"",
+   "\"OUT=~/t1b/pnr/gdn40_cg\"",
+   "\"PIN_MIN_DIST=4.0\"",
+   "\"TOP=gdn_head_tile_cg\"",
+   "\"PERIOD_NS=40\"",
+   "\"UTIL=25\""
+  ],
+  "gdn40_cg_noPostCtsRepair": [
+   "\"NET=~/t1b/synth/gdn40_cg_netlist.v\"",
+   "\"PERIOD_NS=40\"",
+   "\"DENS=0.4\"",
+   "\"THREADS=4\"",
+   "\"TOP=gdn_head_tile_cg\"",
+   "\"OUT=~/t1b/pnr/gdn40_cg\"",
+   "\"UTIL=25\"",
+   "\"PIN_MIN_DIST=4.0\""
+  ],
+  "int8": [
+   "[\"UTIL=25\"",
+   "\"DENS=0.4\"",
+   "\"POST_CTS_REPAIR=0\"",
+   "\"OUT=~/t1b/pnr/int8\"",
+   "\"THREADS=4\"",
+   "\"PIN_MIN_DIST=2.0\"",
+   "\"NET=~/t1b/synth/int8_netlist.v\"",
+   "\"TOP=int8_tile\"",
+   "\"PERIOD_NS=40\""
+  ],
+  "xrac": [
+   "[\"PERIOD_NS=40\"",
+   "\"DENS=0.4\"",
+   "\"THREADS=6\"",
+   "\"PIN_MIN_DIST=1.2\"",
+   "\"NET=~/t1b/synth/xrac_netlist.v\"",
+   "\"TOP=xrac_tile_i8\"",
+   "\"OUT=~/t1b/pnr/xrac\"",
+   "\"UTIL=25\""
+  ]
+ },
+ "post_route_resume": "if the route log lacks ROUTE_DONE, the post-route tail runs from <d>.droute.odb via post_route.tcl",
+ "python_torch": "2.15.0+cpu",
+ "pnr_threads": {
+  "dn_cg": 6,
+  "gdn40_cg": 4,
+  "xrac": 6,
+  "int8": 4
+ },
+ "sta_constraints": "constraints.sdc / sta_power.tcl: 40 ns, 0.25 ns uncertainty, I/O delay 0.2 T, buf_2 driver, 0.01 pF load, TT 1.8 V 25 C"
+}

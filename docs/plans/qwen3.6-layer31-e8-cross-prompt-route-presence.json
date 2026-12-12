@@ -1,0 +1,434 @@
+{
+  "expert": 8,
+  "interpretation": "Layer-31 expert 8 is not isolated to the France adjective prompt. It appears in multiple saved traces, sometimes as top-1 or mid-rank. The France rescue ablation is therefore prompt-local causal evidence, not pruning approval.",
+  "kind": "qwen_layer31_expert8_cross_prompt_route_presence",
+  "layer": 31,
+  "source": "existing local-source/sparse route artifacts only; no new model run",
+  "totals": {
+    "positions_checked": 114,
+    "selected_count": 15,
+    "top1_count": 3,
+    "trace_count_selected": 4,
+    "traces": 7
+  },
+  "traces": [
+    {
+      "artifact": "docs/plans/qwen3.6-nativeq4-route-timeline-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+      "avg_weight_when_selected": 0.13487126901745797,
+      "generated_text": "The capital of France is Paris, a city renowned for its iconic",
+      "hits": [
+        {
+          "phase": "prefill",
+          "position": 1,
+          "position_index": 1,
+          "rank": 7,
+          "step": 2,
+          "text": " capital",
+          "token_id": 6511,
+          "top_experts": [
+            247,
+            172,
+            83,
+            64,
+            35,
+            13,
+            8,
+            75
+          ],
+          "weight": 0.09271004796028137
+        },
+        {
+          "phase": "prefill",
+          "position": 3,
+          "position_index": 3,
+          "rank": 8,
+          "step": 4,
+          "text": " France",
+          "token_id": 9338,
+          "top_experts": [
+            162,
+            197,
+            114,
+            35,
+            132,
+            16,
+            14,
+            8
+          ],
+          "weight": 0.070497065782547
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 5,
+          "position_index": 5,
+          "rank": 8,
+          "step": 1,
+          "text": " Paris",
+          "token_id": 11751,
+          "top_experts": [
+            197,
+            162,
+            114,
+            194,
+            47,
+            215,
+            16,
+            8
+          ],
+          "weight": 0.0761343240737915
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 6,
+          "position_index": 6,
+          "rank": 3,
+          "step": 2,
+          "text": ",",
+          "token_id": 11,
+          "top_experts": [
+            197,
+            130,
+            8,
+            216,
+            14,
+            53,
+            132,
+            162
+          ],
+          "weight": 0.12758098542690277
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 7,
+          "position_index": 7,
+          "rank": 4,
+          "step": 3,
+          "text": " a",
+          "token_id": 264,
+          "top_experts": [
+            94,
+            14,
+            197,
+            8,
+            216,
+            132,
+            13,
+            190
+          ],
+          "weight": 0.15021353960037231
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 8,
+          "position_index": 8,
+          "rank": 2,
+          "step": 4,
+          "text": " city",
+          "token_id": 3177,
+          "top_experts": [
+            197,
+            8,
+            216,
+            14,
+            94,
+            252,
+            162,
+            13
+          ],
+          "weight": 0.1685664802789688
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 9,
+          "position_index": 9,
+          "rank": 1,
+          "step": 5,
+          "text": " renowned",
+          "token_id": 34756,
+          "top_experts": [
+            8,
+            14,
+            216,
+            197,
+            190,
+            94,
+            51,
+            70
+          ],
+          "weight": 0.18183839321136475
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 10,
+          "position_index": 10,
+          "rank": 2,
+          "step": 6,
+          "text": " for",
+          "token_id": 364,
+          "top_experts": [
+            216,
+            8,
+            70,
+            197,
+            14,
+            94,
+            40,
+            51
+          ],
+          "weight": 0.16476240754127502
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 11,
+          "position_index": 11,
+          "rank": 1,
+          "step": 7,
+          "text": " its",
+          "token_id": 1141,
+          "top_experts": [
+            8,
+            216,
+            14,
+            70,
+            94,
+            197,
+            40,
+            13
+          ],
+          "weight": 0.2054273635149002
+        },
+        {
+          "phase": "generated_feedback",
+          "position": 12,
+          "position_index": 12,
+          "rank": 5,
+          "step": 8,
+          "text": " iconic",
+          "token_id": 25438,
+          "top_experts": [
+            216,
+            70,
+            14,
+            247,
+            8,
+            40,
+            197,
+            94
+          ],
+          "weight": 0.11098208278417587
+        }
+      ],
+      "max_weight": 0.2054273635149002,
+      "name": "raw_france_timeline",
+      "positions_checked": 13,
+      "prompt": "The capital of France is",
+      "rank_histogram": {
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "7": 1,
+        "8": 2
+      },
+      "selected_count": 10,
+      "summed_weight": 1.3487126901745796,
+      "top1_count": 2
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-fox-8tok-rssguard.json",
+      "avg_weight_when_selected": 0.0,
+      "generated_text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "hits": [],
+      "max_weight": 0.0,
+      "name": "raw_fox_timeline",
+      "positions_checked": 12,
+      "prompt": "The quick brown fox",
+      "rank_histogram": {},
+      "selected_count": 0,
+      "summed_weight": 0,
+      "top1_count": 0
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-code-add-8tok-rssguard.json",
+      "avg_weight_when_selected": 0.0,
+      "generated_text": "def add(a, b):\n    return a + b\n\ndef subtract(a,",
+      "hits": [],
+      "max_weight": 0.0,
+      "name": "raw_code_add_timeline",
+      "positions_checked": 17,
+      "prompt": "def add(a, b):\n    return",
+      "rank_histogram": {},
+      "selected_count": 0,
+      "summed_weight": 0,
+      "top1_count": 0
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-arithmetic-8tok-rssguard.json",
+      "avg_weight_when_selected": 0.0,
+      "generated_text": "2 + 2 = 5 is a famous example of a mathematical",
+      "hits": [],
+      "max_weight": 0.0,
+      "name": "raw_arithmetic_control_timeline",
+      "positions_checked": 14,
+      "prompt": "2 + 2 = ",
+      "rank_histogram": {},
+      "selected_count": 0,
+      "summed_weight": 0,
+      "top1_count": 0
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-nativeq4-route-timeline-tool-json-no-thinking-12tok-q4cache512-rssguard.json",
+      "avg_weight_when_selected": 0.09335526078939438,
+      "generated_text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris\",\n  \"",
+      "hits": [
+        {
+          "phase": "generated_feedback",
+          "position": 45,
+          "position_index": 45,
+          "rank": 8,
+          "step": 9,
+          "text": "\",",
+          "token_id": 487,
+          "top_experts": [
+            163,
+            132,
+            66,
+            172,
+            101,
+            123,
+            198,
+            8
+          ],
+          "weight": 0.09335526078939438
+        }
+      ],
+      "max_weight": 0.09335526078939438,
+      "name": "tool_json_timeline",
+      "positions_checked": 49,
+      "prompt": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "rank_histogram": {
+        "8": 1
+      },
+      "selected_count": 1,
+      "summed_weight": 0.09335526078939438,
+      "top1_count": 0
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-chat-8tok-q4cache0.json",
+      "avg_weight_when_selected": 0.09158321470022202,
+      "generated_text": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **Paris**.",
+      "hits": [
+        {
+          "phase": "generated_last_token",
+          "position": null,
+          "position_index": 1,
+          "rank": 6,
+          "step": 2,
+          "text": " capital",
+          "token_id": 6511,
+          "top_experts": [
+            237,
+            197,
+            94,
+            14,
+            229,
+            8,
+            172,
+            13
+          ],
+          "weight": 0.08912190794944763
+        },
+        {
+          "phase": "generated_last_token",
+          "position": null,
+          "position_index": 2,
+          "rank": 7,
+          "step": 3,
+          "text": " of",
+          "token_id": 314,
+          "top_experts": [
+            197,
+            229,
+            132,
+            94,
+            16,
+            14,
+            8,
+            247
+          ],
+          "weight": 0.09364555031061172
+        },
+        {
+          "phase": "generated_last_token",
+          "position": null,
+          "position_index": 7,
+          "rank": 8,
+          "step": 8,
+          "text": "**.",
+          "token_id": 159034,
+          "top_experts": [
+            197,
+            49,
+            94,
+            253,
+            47,
+            205,
+            4,
+            8
+          ],
+          "weight": 0.09198218584060669
+        }
+      ],
+      "max_weight": 0.09364555031061172,
+      "name": "chat_decode_generated_only",
+      "positions_checked": 8,
+      "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "rank_histogram": {
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "selected_count": 3,
+      "summed_weight": 0.27474964410066605,
+      "top1_count": 0
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-france-e181-layer31-contrib-baseline.json",
+      "avg_weight_when_selected": 0.20542742311954498,
+      "generated_text": null,
+      "hits": [
+        {
+          "phase": "single_context_last_token",
+          "position": null,
+          "position_index": 0,
+          "rank": 1,
+          "step": null,
+          "text": null,
+          "token_id": null,
+          "top_experts": [
+            8,
+            216,
+            14,
+            70,
+            94,
+            197,
+            40,
+            13
+          ],
+          "weight": 0.20542742311954498
+        }
+      ],
+      "max_weight": 0.20542742311954498,
+      "name": "france_adjective_source_last_token",
+      "positions_checked": 1,
+      "prompt": "The capital of France is Paris, a city renowned for its",
+      "rank_histogram": {
+        "1": 1
+      },
+      "selected_count": 1,
+      "summed_weight": 0.20542742311954498,
+      "top1_count": 1
+    }
+  ]
+}

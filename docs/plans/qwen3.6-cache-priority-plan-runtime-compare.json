@@ -1,0 +1,145 @@
+{
+  "kind": "qwen_cache_priority_plan_runtime_compare",
+  "date": "2026-07-02",
+  "scope": "One-token raw France exact sparse MLX q4 smoke, same cache budgets, with and without exact cache-priority preload.",
+  "inputs": {
+    "baseline": "docs/plans/qwen3.6-cache-priority-plan-baseline-smoke.json",
+    "priority": "docs/plans/qwen3.6-cache-priority-plan-runtime-smoke.json",
+    "priority_plan": "docs/plans/qwen3.6-current-cache-priority-plan.json"
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "baseline": {
+    "text": "The capital of France is Paris",
+    "generated_token_ids": [
+      11751
+    ],
+    "max_rss_bytes": 1482997760,
+    "max_rss_within_limit": true,
+    "wall_s": 31.713217332959175,
+    "source_q4": {
+      "hits": 119,
+      "misses": 216,
+      "evictions": 141,
+      "resident_bytes": 132710400,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 216,
+      "loaded_bytes": 382205952
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 1585,
+      "evictions": 1576,
+      "resident_bytes": 15925248,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 1585,
+      "loaded_bytes": 2804613120
+    },
+    "cache_priority": {
+      "available_rows": 0,
+      "budget_mib": 0,
+      "enabled": false,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 0,
+      "load_requests": 0,
+      "load_skipped": 0,
+      "path": "",
+      "selected_packed_slots": 0,
+      "selected_slots": 0,
+      "selected_source_slots": 0,
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "compression_candidate": false,
+    "compression_allowed": false
+  },
+  "priority": {
+    "text": "The capital of France is Paris",
+    "generated_token_ids": [
+      11751
+    ],
+    "max_rss_bytes": 1456717824,
+    "max_rss_within_limit": true,
+    "wall_s": 31.689596832962707,
+    "source_q4": {
+      "hits": 102,
+      "misses": 241,
+      "evictions": 166,
+      "resident_bytes": 132710400,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 241,
+      "loaded_bytes": 426442752
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 1587,
+      "evictions": 1578,
+      "resident_bytes": 15925248,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 1587,
+      "loaded_bytes": 2808152064
+    },
+    "cache_priority": {
+      "available_rows": 10,
+      "budget_mib": 32,
+      "enabled": true,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 10,
+      "load_requests": 10,
+      "load_skipped": 0,
+      "packed_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 2,
+        "requests": 2,
+        "skipped": 0
+      },
+      "path": "docs/plans/qwen3.6-current-cache-priority-plan.json",
+      "selected_packed_slots": 2,
+      "selected_slots": 10,
+      "selected_source_slots": 8,
+      "source_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 8,
+        "requests": 8,
+        "skipped": 0
+      },
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "compression_candidate": false,
+    "compression_allowed": false
+  },
+  "delta_priority_minus_baseline": {
+    "same_generated_token_ids": true,
+    "same_text": true,
+    "max_rss_bytes": -26279936,
+    "wall_s": -0.023620499996468425,
+    "source_q4": {
+      "hits": -17,
+      "misses": 25,
+      "evictions": 25,
+      "resident_bytes": 0,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 25,
+      "loaded_bytes": 44236800
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2,
+      "evictions": 2,
+      "resident_bytes": 0,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 2,
+      "loaded_bytes": 3538944
+    }
+  },
+  "decision": "The priority plan is accepted as an exact-cache pin/prefetch hint only. It preserves the one-token output and stays under 8 GiB, but this single smoke does not prove a speed win or any compression safety."
+}

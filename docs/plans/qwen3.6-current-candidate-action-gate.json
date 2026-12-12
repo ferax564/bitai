@@ -1,0 +1,271 @@
+{
+  "kind": "qwen_current_candidate_action_gate",
+  "date": "2026-07-02",
+  "scope": "local MLX/Unsloth q4 runtime evidence; official teacher gate still closed",
+  "inputs": {
+    "status": "docs/plans/qwen3.6-current-plain-status.json",
+    "policy_ledger": "docs/plans/qwen3.6-current-expert-policy-ledger.json",
+    "policy_check": "docs/plans/qwen3.6-policy-check-smoke.json",
+    "hot_missing_policy_check": "docs/plans/qwen3.6-current-hot-missing-policy-check.json",
+    "cache_coverage": "docs/plans/qwen3.6-action-gate-cache-coverage.json",
+    "candidate_rank": "docs/plans/qwen3.6-gated-candidate-compression-rank.json"
+  },
+  "compression_gate": {
+    "status": "WAITING_FOR_GOLDEN_TEACHER",
+    "compression_allowed": false,
+    "accepted_compression_action_allowed": false,
+    "reason": "No official golden teacher artifact is present locally, so candidate evidence can rank next local probes but cannot approve pruning, low-rank replacement, or static compression."
+  },
+  "default_runtime_policy": "Use the exact sparse MLX runtime: route replay or online routing, exact top-8 selected routed experts, shared experts exact, and on-demand exact source fallback for any selected missing expert. Never drop selected top-8 experts in accepted exact mode.",
+  "rows": [
+    {
+      "slot": "22:181",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "protect_exact_when_selected",
+      "runtime_role": "protected exact route when selected",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "prompt_local_route_replay",
+        "cache_or_prefetch_observation",
+        "annotated_interpretability_ablation_only"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "post_use_eviction_rule"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-circuit-summary.json",
+        "docs/plans/qwen3.6-france-e181-margin-propagation-ledger.json",
+        "docs/plans/qwen3.6-protected-expert-circuit-card.json"
+      ],
+      "reason": "Causal France trace: dropping this top route flips the local adjective path from iconic to rich through downstream amplification."
+    },
+    {
+      "slot": "31:8",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "prompt_local_causal_cache_only",
+      "runtime_role": "exact when selected; prompt-local causal diagnostic",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "prompt_local_route_replay",
+        "cache_or_prefetch_observation",
+        "annotated_prompt_local_ablation_only"
+      ],
+      "blocked_now": [
+        "accepted_global_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-france-layer31-e8-rescue-ablation-summary.json",
+        "docs/plans/qwen3.6-layer31-e8-cross-prompt-route-presence.json",
+        "docs/plans/qwen3.6-protected-expert-circuit-card.json"
+      ],
+      "reason": "It rescues one France ablation but also appears across saved traces, including top-1 uses, so it is not globally prunable."
+    },
+    {
+      "slot": "39:110",
+      "policy_decision": "prompt_or_teacher_gated_only",
+      "ledger_policy": "low_priority_pruning_candidate_only_after_teacher_gate",
+      "runtime_role": "first local low-rank experiment target, exact in accepted runtime",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "prompt_local_route_replay",
+        "local_untrusted_lowrank_probe_with_explicit_bypass",
+        "cache_or_prefetch_observation"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "global_static_pack_claim",
+        "drop_without_prompt_specific_fidelity_gate"
+      ],
+      "candidate_card": "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-rank-ladder-summary.json",
+      "evidence": [
+        "docs/plans/qwen3.6-answer-paris-layer39-ablation-summary.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-rank-ladder-summary.json",
+        "docs/plans/qwen3.6-gated-candidate-compression-rank.json"
+      ],
+      "reason": "Local Paris probes keep the top token under drop and rank-16 through rank-256 replacements, but scores still move and this is one untrusted local prompt."
+    },
+    {
+      "slot": "26:61",
+      "policy_decision": "prompt_or_teacher_gated_only",
+      "ledger_policy": "post_use_eviction_hint",
+      "runtime_role": "post-use cache eviction hint, exact before selected use",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "prompt_local_route_replay",
+        "post_use_eviction_hint_after_selected_fire",
+        "local_untrusted_ablation_probe_with_explicit_bypass"
+      ],
+      "blocked_now": [
+        "pre_use_pruning",
+        "accepted_lowrank_replacement",
+        "accepted_global_pruning",
+        "static_pack_exclusion"
+      ],
+      "candidate_card": "docs/plans/qwen3.6-tool-json-layer26-expert61-candidate-card.json",
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-late-lowweight100-ablation-gate.json",
+        "docs/plans/qwen3.6-tool-json-layer26-expert61-candidate-card.json"
+      ],
+      "reason": "One structured prompt shows tiny score movement after a single low-weight use, but cross-prompt low-weight policy fails and matrix stats do not support low-rank replacement."
+    },
+    {
+      "slot": "21:171",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "cache_prefetch_signal",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "exact_cache_prefetch",
+        "route_timeline_schedule_input",
+        "annotated_interpretability_ablation_only"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer21-expert171-decode-ablation-compare.json"
+      ],
+      "reason": "Highest current K192-missing decode-mass slot; decode ablation preserved the prefix but moved selected-token scores, so this remains exact cache/prefetch only."
+    },
+    {
+      "slot": "20:183",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "cache_prefetch_signal",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "exact_cache_prefetch",
+        "route_timeline_schedule_input"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer20-expert183-decode-ablation-compare.json"
+      ],
+      "reason": "High K192-missing decode mass across saved traces; decode ablation moved selected-token scores, so matrix stats only support exact fallback/cache use."
+    },
+    {
+      "slot": "7:125",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "cache_prefetch_signal",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "exact_cache_prefetch",
+        "route_timeline_schedule_input"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer7-expert125-decode-ablation-compare.json"
+      ],
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation moved selected-token scores, so low-RMS blocks are only a later fidelity-gated block-sparse lead."
+    },
+    {
+      "slot": "5:102",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "cache_prefetch_signal",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "exact_cache_prefetch",
+        "route_timeline_schedule_input"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer5-expert102-decode-ablation-compare.json"
+      ],
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation moved selected-token scores, so matrix stats only support exact fallback/cache use."
+    },
+    {
+      "slot": "14:104",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "cache_prefetch_signal",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "exact_cache_prefetch",
+        "route_timeline_schedule_input"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer14-expert104-decode-ablation-compare.json"
+      ],
+      "reason": "High K192-missing decode mass in saved traces; decode ablation preserved the prefix but matrix stats and the closed teacher gate only support exact fallback/cache use."
+    },
+    {
+      "slot": "30:223",
+      "policy_decision": "blocked_for_pruning",
+      "ledger_policy": "cache_prefetch_signal",
+      "runtime_role": "exact cache residency lead",
+      "compression_approved": false,
+      "allowed_now": [
+        "exact_top8_execution",
+        "exact_cache_prefetch",
+        "route_timeline_schedule_input"
+      ],
+      "blocked_now": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-tool-json-layer30-expert223-decode-ablation-compare.json",
+        "docs/plans/qwen3.6-current-hot-missing-policy-check.json"
+      ],
+      "reason": "Repeated route use ablation preserved the prefix but moved selected-token scores, so this remains exact cache residency evidence only."
+    }
+  ],
+  "current_decision": "No listed slot has an accepted compression action. Use these rows only to choose exact caching, prefetching, route replay, annotated ablations, and next local untrusted probes until the teacher/source/sparse gates pass."
+}

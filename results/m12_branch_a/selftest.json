@@ -1,0 +1,179 @@
+{
+ "prep_fields_match_m8a": {
+  "val": {
+   "tokens": 50000,
+   "bytes": 176294,
+   "bytes_per_token": 3.5259
+  },
+  "test": {
+   "tokens": 50000,
+   "bytes": 169592,
+   "bytes_per_token": 3.3918
+  },
+  "long_test": {
+   "tokens": 32784,
+   "bytes": 113803,
+   "bytes_per_token": 3.4713
+  },
+  "train": {
+   "tokens": 86521468,
+   "bytes": 297122651,
+   "bytes_per_token": 3.4341
+  },
+  "bytes": 300000061,
+  "tok_train_bytes": 20032114
+ },
+ "corpus_sha256_prefix": {
+  "val": "2a1cfa7b6e66d8b0",
+  "test": "56e1c1476e1669bc",
+  "long_test": "1038b77eee00f4d3",
+  "train": "429cfbfdf1ca4117",
+  "bpe4096.json": "cdb95b2130835931"
+ },
+ "params": {
+  "A1": 4217120,
+  "A1_shift": 4204832,
+  "FPGDN": 4205088,
+  "L0": 4204832,
+  "L1": 4204832,
+  "LM": 4204832,
+  "C0": 4217120,
+  "A1_shift_qkv_only": 4204832,
+  "FPGDN_plus_A1conv4": 4205088,
+  "A1_plus_SiLU": 4217120,
+  "A1_plus_headnorm": 4217376
+ },
+ "params_pct_vs_4.21M": {
+  "A1": 0.169,
+  "A1_shift": -0.123,
+  "FPGDN": -0.117,
+  "L0": -0.123,
+  "L1": -0.123,
+  "LM": -0.123,
+  "C0": 0.169,
+  "A1_shift_qkv_only": -0.123,
+  "FPGDN_plus_A1conv4": -0.117,
+  "A1_plus_SiLU": 0.169,
+  "A1_plus_headnorm": 0.175
+ },
+ "param_diff_vs_A1": {
+  "A1_shift": -12288,
+  "FPGDN": -12032,
+  "L0": -12288,
+  "L1": -12288,
+  "LM": -12288,
+  "C0": 0,
+  "A1_shift_qkv_only": -12288,
+  "FPGDN_plus_A1conv4": -12032,
+  "A1_plus_SiLU": 0,
+  "A1_plus_headnorm": 256
+ },
+ "a1_anchor_bit_exact": {
+  "A1_vs_M11b_GLM_s0": true,
+  "A1_vs_M12_MLM_s0": true,
+  "A1_shift_vs_M12_MLM_s0": true,
+  "A1_vs_M11b_GLM_s1": true,
+  "A1_vs_M12_MLM_s1": true,
+  "A1_shift_vs_M12_MLM_s1": true
+ },
+ "init_pairing": {
+  "s0": true,
+  "s1": true,
+  "FPGDN_plus_A1conv4_impulse_lags_q0_k1_v0": true
+ },
+ "lag_wiring": {
+  "zero_param_difference_L0_L1_LM": true,
+  "impulse_response_k_lag_per_head": {
+   "L0": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "L1": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "LM": [
+    1,
+    1,
+    2,
+    4
+   ]
+  },
+  "q_v_pointwise_and_gates_unshifted": true
+ },
+ "gate_input_wiring": {
+  "A1_shift_qkv_only": {
+   "wq_wk_wv": "m4.tshift(xn)",
+   "wa_wb_wg": "xn"
+  },
+  "A1_shift_4e3": {
+   "wq_wk_wv": "m4.tshift(xn)",
+   "wa_wb_wg": "m4.tshift(xn)",
+   "source": "m11b.GLM(CFG['A1_shift'])"
+  }
+ },
+ "causality_init": {
+  "arms": [
+   "A1",
+   "A1_shift",
+   "FPGDN",
+   "L0",
+   "L1",
+   "LM",
+   "C0",
+   "A1_shift_qkv_only",
+   "FPGDN_plus_A1conv4",
+   "A1_plus_SiLU",
+   "A1_plus_headnorm"
+  ],
+  "max_abs_pre41_logit_diff": {
+   "A1": 0.0,
+   "A1_shift": 0.0,
+   "FPGDN": 0.0,
+   "L0": 0.0,
+   "L1": 0.0,
+   "LM": 0.0,
+   "C0": 0.0,
+   "A1_shift_qkv_only": 0.0,
+   "FPGDN_plus_A1conv4": 0.0,
+   "A1_plus_SiLU": 0.0,
+   "A1_plus_headnorm": 0.0
+  }
+ },
+ "window_streams": {
+  "0": "128000 non-overlapping windows, each used once",
+  "1": "128000 non-overlapping windows, each used once",
+  "2": "128000 non-overlapping windows, each used once"
+ },
+ "eval_shapes": {
+  "test_windows_T256": 195,
+  "long_docs": 16,
+  "long_T": 2048,
+  "suffix_targets": "[1024,2048)"
+ },
+ "archived_refs": {
+  "M11b_A1_s0": "1b01fad27633c45b6035b04ce813ce517e1e6244055e0cdc9dc91809a68c024f",
+  "M11b_A1_s1": "282cbbfb9067924705e996b48979ec0054a24f4696984c29c6e6ade76b65b992",
+  "M11b_A1_s2": "a1efbf228f0ca876610769ac89435eb755d44c160da765525df3f6644261051c",
+  "M11b_FPGDN_s0": "39ecf788b7417263ebd2d2dc80777490aa6d9d0c405c828c8d8d9402fac98272",
+  "M11b_FPGDN_s1": "918d52a4c18dcebc9d5ddbfd7acb8e82a6c328852ae1bf550f4598c297be3b9d",
+  "M11b_FPGDN_s2": "fc1a107a6ef53afdb35396d0c51d6914e7a4f6b867c5f680e98074402ef9e686",
+  "M11b_A1_shift_8e3_s0": "c0fe5df4f0fd58bc31bc32f89667444530866e6b4b4f90d750c50d682740dadd"
+ },
+ "m8a_dn4_repro": {
+  "val_bpb": 2.1156,
+  "expected": 2.1156,
+  "lr": 0.003,
+  "steps": 300
+ },
+ "pass": true,
+ "selftest_s": 217.3,
+ "torch": "2.15.0+cpu",
+ "numpy": "2.5.5",
+ "threads": 2,
+ "tool_sha256": "9b2ddbeffdb6ee400de9d12477f87163e15ac2a41e626f4faa4e23554f3ec55e"
+}

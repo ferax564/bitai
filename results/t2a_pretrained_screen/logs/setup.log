@@ -1,0 +1,73 @@
++ sudo swapoff -a
++ sudo sysctl -w kernel.perf_event_paranoid=-1
+kernel.perf_event_paranoid = -1
++ mkdir -p ~/t2a
++ cd ~/t2a
++ python3 -m venv venv
++ . venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV=~/t2a/venv
+++ VIRTUAL_ENV=~/t2a/venv
+++ _OLD_VIRTUAL_PATH=~/.ascii:/usr/local/cargo/bin:/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=~/t2a/venv/bin:~/.ascii:/usr/local/cargo/bin:/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ pip install -q --upgrade pip
++ pip install -q torch --index-url https://download.pytorch.org/whl/cpu
++ pip install -q 'transformers>=5' safetensors huggingface_hub datasets numpy sentencepiece einops psutil gguf hf_transfer
++ tail -3
++ pip install -q flash-linear-attention
++ tail -3
++ git clone -q https://github.com/ggml-org/llama.cpp
++ cd llama.cpp
++ git log -1 '--format=%H %cd'
+0a069810e605f3d5486bfea489164dba46647614 Sat Dec 5 09:45:20 2026 +0200
++ cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON -DLLAMA_CURL=OFF '-DCMAKE_C_FLAGS=-O3 -march=native' '-DCMAKE_CXX_FLAGS=-O3 -march=native'
+CMAKE_BUILD_TYPE=Release
++ tail -3
++ cmake --build build -j8 --target llama-bench llama-perplexity llama-cli llama-quantize llama-batched-bench test-backend-ops
+[100%] Building CXX object tests/CMakeFiles/test-backend-ops.dir/test-backend-ops.cpp.o
+[100%] Linking CXX executable ../bin/test-backend-ops
+[100%] Built target test-backend-ops
++ cd ~/t2a
++ export HF_HUB_ENABLE_HF_TRANSFER=1
++ HF_HUB_ENABLE_HF_TRANSFER=1
++ for r in Qwen/Qwen3.5-2B-Base m-a-p/1.3B-100B-GatedDeltaNet-pure fla-hub/delta_net-1.3B-100B
++ python - Qwen/Qwen3.5-2B-Base
+~/t2a/venv/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:00,  8.35it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:00<00:00, 27.77it/s]Fetching 9 files: 100%|██████████| 9/9 [00:07<00:00,  1.16it/s]
+OK Qwen/Qwen3.5-2B-Base b1485b2fa6dfa1287294f269f5fb618e03d52d7c 4.571206192 GB
++ for r in Qwen/Qwen3.5-2B-Base m-a-p/1.3B-100B-GatedDeltaNet-pure fla-hub/delta_net-1.3B-100B
++ python - m-a-p/1.3B-100B-GatedDeltaNet-pure
+~/t2a/venv/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:01,  4.75it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:07<00:01,  1.06s/it]Fetching 8 files: 100%|██████████| 8/8 [00:17<00:00,  2.62s/it]Fetching 8 files: 100%|██████████| 8/8 [00:17<00:00,  2.14s/it]
+OK m-a-p/1.3B-100B-GatedDeltaNet-pure 930ed6ae4ac629c86cb9855bb3dcb0a0974a29aa 5.86897013 GB
++ for r in Qwen/Qwen3.5-2B-Base m-a-p/1.3B-100B-GatedDeltaNet-pure fla-hub/delta_net-1.3B-100B
++ python - fla-hub/delta_net-1.3B-100B
+~/t2a/venv/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:00,  7.01it/s]Fetching 7 files:  71%|███████▏  | 5/7 [00:00<00:00, 21.88it/s]Fetching 7 files: 100%|██████████| 7/7 [00:07<00:00,  1.11s/it]
+OK fla-hub/delta_net-1.3B-100B b4dcbbafd4fde802717bdec3008d4aba9cb3a1f8 2.735399939 GB
++ echo SETUP_DONE
+SETUP_DONE

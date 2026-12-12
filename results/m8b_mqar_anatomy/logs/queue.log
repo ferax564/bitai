@@ -1,0 +1,48 @@
+21:39:38 START wHYB_DN4 HYB_DN4 0
+21:39:38 START wG_DN4_conv4 G_DN4_conv4 0
+21:39:38 START wHYB_FPGDN HYB_FPGDN 0
+21:39:38 START wG_DN4_shift G_DN4_shift 0
+22:10:42 END rc=0 HYB_FPGDN 0
+22:10:42 START wG_FDN4_fconv4 G_FDN4_fconv4 0
+22:12:28 KILLED v1 workers + G_FDN4_fconv4 s0 (lr 2e-3 gap protocol stuck at ln(P) plateau); v1 jobs.txt remainder dropped -> queue2
+22:12:28 START HYB_FPGDN 0 1e-3
+22:14:52 START HYB_DN4 0 1e-3
+22:18:05 START G_DN4_conv4 0 1e-3
+22:20:48 KILLED lr1e-3 rescue runs (same ln(P) plateau as lr 2e-3) -> v2 gap-mix arms M*; seed-1 tail dropped for time
+22:20:48 END rc=0 G_DN4_conv4 0 1e-3
+22:20:48 END rc=0 HYB_DN4 0 1e-3
+22:20:48 END rc=0 HYB_FPGDN 0 1e-3
+22:20:49 START MHYB_FPGDN 0
+22:20:49 START MHYB_DN4 0
+22:20:51 START MG_DN4_conv4 0
+22:23:02 START MG_DN4_shift 0
+22:29:40 END rc=0 MG_DN4_conv4 0
+22:29:40 START DN_dk128_K8_conv4 0
+22:29:55 KILLED MG_DN4_conv4 + MHYB_DN4 (conv-tap grad 8.6e9: m4.tern_topk normalize() at all-zero k, t=0) -> fixed with tern_topk_safe (conv arms only), requeued
+22:29:55 END rc=0 MHYB_DN4 0
+22:29:58 START MG_DN4_conv4 0
+22:46:00 END rc=0 MHYB_FPGDN 0
+22:46:04 START MHYB_DN4 0
+22:54:56 END rc=0 MG_DN4_shift 0
+22:54:56 START DN_dk128_K16_conv4 0
+23:05:17 END rc=0 MG_DN4_conv4 0
+23:05:17 START DN_dk128_K32_conv4 0
+23:10:15 END rc=0 DN_dk128_K8_conv4 0
+23:10:16 START FDN_dk128 0
+23:15:10 END rc=0 MHYB_DN4 0
+23:15:10 START Q_all_dn4 0
+23:35:57 END rc=0 FDN_dk128 0
+23:35:58 START Q0_float 0
+23:38:19 END rc=0 DN_dk128_K16_conv4 0
+23:38:21 START Q1_tern_qk 0
+23:39:52 END rc=0 Q_all_dn4 0
+23:39:55 START Q2_shift_ab 0
+23:51:11 END rc=0 DN_dk128_K32_conv4 0
+23:51:15 START Q3_i8_act 0
+23:51:52 END rc=0 Q0_float 0
+23:51:55 START Q4_tern_w 0
+23:56:38 END rc=0 Q1_tern_qk 0
+23:56:48 END rc=0 Q2_shift_ab 0
+00:08:12 END rc=0 Q3_i8_act 0
+00:08:31 END rc=0 Q4_tern_w 0
+00:08:32 QUEUE2_DONE

@@ -1,0 +1,40 @@
+{
+  "batch_size": 1,
+  "dense_dequant_bytes": 12582912,
+  "dense_seconds": 0.002776582958176732,
+  "dequant_each_seconds": 0.09217795799486339,
+  "dequant_only_seconds": 0.12843866704497486,
+  "direct_seconds": 0.07956620899494737,
+  "direct_stage_seconds": {
+    "down_proj": 0.030229708994738758,
+    "gate_proj": 0.030086750048212707,
+    "sum": 0.09082800103351474,
+    "up_proj": 0.030511541990563273
+  },
+  "direct_vs_dense_matvec_speedup": 0.03489650937564527,
+  "direct_vs_dequant_each_speedup": 1.158506345334574,
+  "expert": 160,
+  "iters": 50,
+  "kind": "qwen_q4_matvec_probe",
+  "layer": 30,
+  "max_abs_diff": 7.450580596923828e-08,
+  "max_rss_bytes": 286212096,
+  "max_rss_limit_bytes": 8589934592,
+  "max_rss_within_limit": true,
+  "native_c": {
+    "enabled": true,
+    "expert_max_abs_diff": 9.452924132347107e-08,
+    "expert_rel_l2": 6.069241180739482e-07,
+    "expert_seconds": 0.023227916099131107,
+    "max_abs_diff": 1.0058283805847168e-07,
+    "rel_l2": 6.219751753633318e-07,
+    "stage_seconds": {
+      "down_proj": 0.007823082967661321,
+      "gate_proj": 0.00925029197242111,
+      "sum": 0.024533874937333167,
+      "up_proj": 0.007460499997250736
+    }
+  },
+  "q4_bytes": 1769472,
+  "rel_l2": 5.046062483415881e-07
+}

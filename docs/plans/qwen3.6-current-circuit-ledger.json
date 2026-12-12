@@ -1,0 +1,443 @@
+{
+  "circuits": [
+    {
+      "ablation_text": "The capital of France is Paris, a city renowned for its rich",
+      "baseline_text": "The capital of France is Paris, a city renowned for its iconic",
+      "counter_feature": {
+        "combined_drop_margin": 0.12325477600097656,
+        "combined_drop_top1": " iconic",
+        "drop_31_8_margin_delta_vs_baseline": 0.12366104125976562,
+        "interpretation": "Dropping layer-31 expert 8 improves the France iconic-rich margin. It also rescues the upstream 22:181 ablation on this prompt: the combined drop restores iconic as top-1 with margin about +0.123. This identifies expert 8 as a prompt-local rich-leaning counter-feature, not a compression-safe pruning rule.",
+        "slot": "31:8"
+      },
+      "dropped_feedback_layer_experts": [
+        [
+          6,
+          100
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          22,
+          181
+        ],
+        [
+          21,
+          0
+        ]
+      ],
+      "evidence": [
+        "docs/plans/qwen3.6-feedback-top4-ablation-drift-summary.json",
+        "docs/plans/qwen3.6-protected-expert-circuit-card.json",
+        "docs/plans/qwen3.6-france-e181-margin-propagation-ledger.json",
+        "docs/plans/qwen3.6-france-e181-layer26-amplifier-summary.json",
+        "docs/plans/qwen3.6-france-e181-layer27-attn-head-summary.json",
+        "docs/plans/qwen3.6-france-layer31-e8-rescue-ablation-summary.json"
+      ],
+      "first_token_diff_step": 8,
+      "margin_propagation": {
+        "final_delta_at_layer39_post_layer": -0.15986251831054688,
+        "interpretation": "The local-source 22:181 drop is inserted at layer-22 MoE. The largest damaging transforms are layer-22 MoE, layer-26 MoE, and layer-31 MoE. Layer-27 MoE is the strongest compensator, and later mixers recover part of the gap; the final layer-39 post-layer margin delta is only about -0.160, but that is enough to flip iconic vs rich.",
+        "largest_compensating_transforms": [
+          {
+            "baseline_effect": -0.8254733085632324,
+            "component": "moe",
+            "drop_effect": -0.6214847564697266,
+            "effect_delta_drop_minus_baseline": 0.20398855209350586,
+            "layer": 27,
+            "post_component_delta_drop_minus_baseline": -0.5974292755126953
+          },
+          {
+            "baseline_effect": 0.14530277252197266,
+            "component": "mixer",
+            "drop_effect": 0.2611417770385742,
+            "effect_delta_drop_minus_baseline": 0.11583900451660156,
+            "layer": 38,
+            "post_component_delta_drop_minus_baseline": -0.26547718048095703
+          },
+          {
+            "baseline_effect": -2.443643569946289,
+            "component": "moe",
+            "drop_effect": -2.331256866455078,
+            "effect_delta_drop_minus_baseline": 0.11238670349121094,
+            "layer": 39,
+            "post_component_delta_drop_minus_baseline": -0.15986251831054688
+          }
+        ],
+        "largest_damaging_transforms": [
+          {
+            "baseline_effect": 0.6656346321105957,
+            "component": "moe",
+            "drop_effect": 0.3124833106994629,
+            "effect_delta_drop_minus_baseline": -0.3531513214111328,
+            "layer": 22,
+            "post_component_delta_drop_minus_baseline": -0.3531513214111328
+          },
+          {
+            "baseline_effect": 0.10649728775024414,
+            "component": "moe",
+            "drop_effect": -0.21953105926513672,
+            "effect_delta_drop_minus_baseline": -0.32602834701538086,
+            "layer": 26,
+            "post_component_delta_drop_minus_baseline": -0.784386157989502
+          },
+          {
+            "baseline_effect": -0.7919301986694336,
+            "component": "moe",
+            "drop_effect": -0.9874849319458008,
+            "effect_delta_drop_minus_baseline": -0.1955547332763672,
+            "layer": 31,
+            "post_component_delta_drop_minus_baseline": -0.6841840744018555
+          }
+        ]
+      },
+      "max_hidden_rel_l2_before_or_at_flip": 0.07364585759510933,
+      "max_top256_js": 0.0035829040816034866,
+      "name": "raw_france_adjective_iconic_vs_rich",
+      "phase_and_component_notes": {
+        "layer26_interpretation": "The layer-26 mixer receives an already damaged iconic-over-rich margin after dropping 22:181. Layer-26 MoE mostly keeps the same top route, but the route swap is meaningful: baseline expert 135 is removed and drop expert 70 appears. Expert 135 has a positive direct iconic-over-rich margin (+0.0086), while expert 70 has a negative margin (-0.0051). Shared expert 27 remains the strongest iconic-positive direction but is slightly weakened. The MoE adds roughly another -0.326 margin loss beyond the post-mixer loss, so layer 26 amplifies the upstream perturbation through both changed state and a small route substitution.",
+        "layer26_replaced_experts": {
+          "baseline_only": [
+            135
+          ],
+          "drop_only": [
+            70
+          ]
+        },
+        "layer26_route_overlap": 0.875,
+        "layer27_attention_interpretation": "The layer-27 post-mixer margin loss is already present in the residual state entering attention; the summed attention output is small and slightly compensatory on direct iconic-minus-rich projection."
+      },
+      "policy": "Protect 22:181 and 31:8 exact when selected on this prompt-local circuit; this is not a pruning rule.",
+      "prompt_context": "The capital of France is Paris, a city renowned for its",
+      "skipped_feedback_count": 28,
+      "skipped_feedback_mass": 5.081855900585651,
+      "step8": {
+        "ablated_text": " rich",
+        "baseline_text": " iconic",
+        "baseline_token_score_under_ablation_delta": -0.31247901916503906,
+        "hidden_rel_l2": 0.06316650649008904,
+        "top20_overlap": 1.0,
+        "top256_js": 0.0035829040816034866
+      },
+      "upstream_feature": {
+        "direct_iconic_minus_rich": 0.011826823465526104,
+        "drop_first_diff_step": 8,
+        "drop_margin_delta_vs_baseline": -0.15986251831054688,
+        "drop_top1": " rich",
+        "role": "upstream France adjective iconic feature",
+        "route_rank": 1,
+        "route_weight": 0.25763416290283203,
+        "slot": "22:181"
+      }
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-hot-missing-policy-check.json",
+        "docs/plans/qwen3.6-current-candidate-action-gate.json",
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json"
+      ],
+      "hot_slots": [
+        {
+          "compare_artifact": "docs/plans/qwen3.6-tool-json-layer21-expert171-decode-ablation-compare.json",
+          "decision": "blocked_for_pruning",
+          "max_abs_selected_token_score_delta": 0.8604373931884766,
+          "policy": "cache_prefetch_signal",
+          "role": "exact_cache_prefetch_only",
+          "skipped_count": 11,
+          "skipped_weight_sum": 4.755703650414944,
+          "slot": "21:171",
+          "token_ids_match": true
+        },
+        {
+          "compare_artifact": "docs/plans/qwen3.6-tool-json-layer20-expert183-decode-ablation-compare.json",
+          "decision": "blocked_for_pruning",
+          "max_abs_selected_token_score_delta": 0.3710441589355469,
+          "policy": "cache_prefetch_signal",
+          "role": "exact_cache_prefetch_only",
+          "skipped_count": 9,
+          "skipped_weight_sum": 2.4602825045585632,
+          "slot": "20:183",
+          "token_ids_match": true
+        },
+        {
+          "compare_artifact": "docs/plans/qwen3.6-tool-json-layer7-expert125-decode-ablation-compare.json",
+          "decision": "blocked_for_pruning",
+          "max_abs_selected_token_score_delta": 0.5997848510742188,
+          "policy": "cache_prefetch_signal",
+          "role": "exact_cache_prefetch_only",
+          "skipped_count": 11,
+          "skipped_weight_sum": 3.7033857852220535,
+          "slot": "7:125",
+          "token_ids_match": true
+        },
+        {
+          "compare_artifact": "docs/plans/qwen3.6-tool-json-layer5-expert102-decode-ablation-compare.json",
+          "decision": "blocked_for_pruning",
+          "max_abs_selected_token_score_delta": 0.4205436706542969,
+          "policy": "cache_prefetch_signal",
+          "role": "exact_cache_prefetch_only",
+          "skipped_count": 8,
+          "skipped_weight_sum": 2.29233355820179,
+          "slot": "5:102",
+          "token_ids_match": true
+        },
+        {
+          "compare_artifact": "docs/plans/qwen3.6-tool-json-layer14-expert104-decode-ablation-compare.json",
+          "decision": "blocked_for_pruning",
+          "max_abs_selected_token_score_delta": 0.06632804870605469,
+          "policy": "cache_prefetch_signal",
+          "role": "exact_cache_prefetch_only",
+          "skipped_count": 3,
+          "skipped_weight_sum": 0.4851124808192253,
+          "slot": "14:104",
+          "token_ids_match": true
+        },
+        {
+          "compare_artifact": "docs/plans/qwen3.6-tool-json-layer30-expert223-decode-ablation-compare.json",
+          "decision": "blocked_for_pruning",
+          "max_abs_selected_token_score_delta": 0.6961193084716797,
+          "policy": "cache_prefetch_signal",
+          "role": "exact_cache_prefetch_only",
+          "skipped_count": 12,
+          "skipped_weight_sum": 2.186353139579296,
+          "slot": "30:223",
+          "token_ids_match": true
+        }
+      ],
+      "name": "tool_json_cache_hotspots",
+      "policy": "Route mass/reuse are exact cache and prefetch signals only. They are not compression gates.",
+      "prompt_context": "No-thinking tool JSON weather prompt"
+    },
+    {
+      "case_count": 4,
+      "evidence": [
+        "docs/plans/qwen3.6-late-lowweight100-ablation-gate.json"
+      ],
+      "failed_cases": [
+        {
+          "ablation_text": "5\n\n<think>\nHere's a thinking",
+          "artifact": "docs/plans/qwen3.6-raw-arithmetic-late-lowweight100-decode-ablation-compare.json",
+          "baseline_text": "5 is a famous example of a mathematical",
+          "first_diff_step": 2,
+          "max_abs_selected_token_score_delta": 19.725439071655273,
+          "skipped_weight_sum": 6.532956989482045
+        }
+      ],
+      "name": "late_lowweight_batch_pruning_probe",
+      "pass": false,
+      "pass_count": 3,
+      "policy": "rejected as a general policy; use per-prompt gates only"
+    }
+  ],
+  "compression_gate": {
+    "action_gate_approved": 0,
+    "action_gate_rows": 10,
+    "compression_allowed": false,
+    "next_gate": "Import a sane official golden teacher dump.",
+    "status": "WAITING_FOR_GOLDEN_TEACHER"
+  },
+  "current_decision": "Continue exact sparse MLX q4 execution and circuit tracing under 8 GiB. Do not approve pruning, low-rank replacement, or static packs until a trusted teacher and fidelity gate pass.",
+  "inputs": {
+    "action_gate": "docs/plans/qwen3.6-current-candidate-action-gate.json",
+    "status": "docs/plans/qwen3.6-current-plain-status.json"
+  },
+  "kind": "qwen_current_circuit_ledger",
+  "matrix_compression_readout": {
+    "block_sparse_dryrun_estimate": {
+      "accepted_block_sparse_replacement_allowed": false,
+      "all_payload_ratio_vs_dense": 0.398345947265625,
+      "artifact": "docs/plans/qwen3.6-block-sparse-dryrun-estimate.json",
+      "candidate_count": 6,
+      "compression_approved": false,
+      "exact_runtime_only_now": true,
+      "high_priority_payload_ratio_vs_dense": 0.11427815755208333,
+      "kind": "qwen_block_sparse_dryrun_estimate",
+      "policy": "storage sizing only; exact runtime now"
+    },
+    "block_sparse_probe_plan": {
+      "accepted_block_sparse_replacement_allowed": false,
+      "artifact": "docs/plans/qwen3.6-block-sparse-probe-plan.json",
+      "compression_allowed": false,
+      "compression_approved": false,
+      "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+      "high_priority_projection_probes": [
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.7978515625,
+          "projection": "down_proj",
+          "slot": "14:104"
+        },
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.9482421875,
+          "projection": "up_proj",
+          "slot": "6:187"
+        }
+      ],
+      "kind": "qwen_block_sparse_probe_plan",
+      "policy": "future teacher-gated probes only; exact runtime now",
+      "slots": [
+        "14:104",
+        "6:187"
+      ]
+    },
+    "gated_candidates": {
+      "artifact": "docs/plans/qwen3.6-gated-candidate-expert-matrix-card.json",
+      "policy": "candidate triage only; no accepted replacement",
+      "q4_entropy_bits_range": [
+        3.681824207305908,
+        3.7167229652404785
+      ],
+      "rank128_energy_range": [
+        0.4832507073879242,
+        0.6304270625114441
+      ],
+      "rank256_energy_range": [
+        0.7488340139389038,
+        0.8534379601478577
+      ],
+      "slots": [
+        "39:110",
+        "26:61"
+      ],
+      "zero_code_fraction_range": [
+        0.0184326171875,
+        0.01893329620361328
+      ]
+    },
+    "hot_missing_cache_slots": {
+      "artifact": "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+      "policy": "exact fallback/cache targets only",
+      "q4_entropy_bits_range": [
+        3.7114193439483643,
+        3.723694324493408
+      ],
+      "rank128_energy_range": [
+        0.4335951805114746,
+        0.5194182395935059
+      ],
+      "rank256_energy_range": [
+        0.7147039175033569,
+        0.7678472995758057
+      ],
+      "slots": [
+        "21:171",
+        "20:183",
+        "7:125",
+        "5:102",
+        "14:104"
+      ],
+      "zero_code_fraction_range": [
+        0.018819808959960938,
+        0.01901721954345703
+      ]
+    },
+    "last_token_missing_top5": {
+      "artifact": "docs/plans/qwen3.6-last-token-missing-top5-matrix-summary.json",
+      "block_sparse_probe_leads_after_teacher": [
+        "14:104",
+        "6:187"
+      ],
+      "compression_approved": false,
+      "kind": "qwen_last_token_missing_top5_matrix_summary",
+      "policy": "exact source/extension fallback or future exact cache-extension candidates only; block-sparse/low-rank probes stay teacher-gated",
+      "ranges": {
+        "block16x64_low_rms_lt_1e_2_fraction": [
+          0.0,
+          0.9482421875
+        ],
+        "q_code_entropy_bits": [
+          3.70682954788208,
+          3.722731590270996
+        ],
+        "rank128_energy_fraction": [
+          0.43581849336624146,
+          0.564234733581543
+        ],
+        "rank256_energy_fraction": [
+          0.7166486382484436,
+          0.7899425625801086
+        ],
+        "zero_code_fraction": [
+          0.01873302459716797,
+          0.018983840942382812
+        ]
+      },
+      "slots": [
+        "16:231",
+        "21:9",
+        "14:104",
+        "6:187",
+        "29:232"
+      ]
+    },
+    "last_token_sharedish_top5": {
+      "artifact": "docs/plans/qwen3.6-last-token-sharedish-top5-matrix-summary.json",
+      "block_sparse_probe_leads_after_teacher": [],
+      "compression_approved": false,
+      "kind": "qwen_last_token_sharedish_top5_matrix_summary",
+      "policy": "exact cache/protection anchors only; no pruning, low-rank, or block-sparse approval without trusted teacher and fidelity gate",
+      "ranges": {
+        "block16x64_low_rms_lt_1e_2_fraction": [
+          0.0,
+          0.3251953125
+        ],
+        "q_code_entropy_bits": [
+          3.6869943141937256,
+          3.7230257987976074
+        ],
+        "rank128_energy_fraction": [
+          0.4479008913040161,
+          0.5821664929389954
+        ],
+        "rank256_energy_fraction": [
+          0.724032998085022,
+          0.805095911026001
+        ],
+        "zero_code_fraction": [
+          0.018489837646484375,
+          0.018995285034179688
+        ]
+      },
+      "slots": [
+        "16:130",
+        "18:30",
+        "26:54",
+        "20:72",
+        "36:73"
+      ]
+    },
+    "protected_slots": {
+      "artifact": "docs/plans/qwen3.6-protected-expert-matrix-card.json",
+      "policy": "dense-looking q4; exact protection only",
+      "q4_entropy_bits_range": [
+        3.6946253776550293,
+        3.7191739082336426
+      ],
+      "rank128_energy_range": [
+        0.5021891593933105,
+        0.5677328705787659
+      ],
+      "rank256_energy_range": [
+        0.7617974877357483,
+        0.7991656064987183
+      ],
+      "slots": [
+        "22:181",
+        "31:8"
+      ],
+      "zero_code_fraction_range": [
+        0.018677711486816406,
+        0.018965721130371094
+      ]
+    }
+  },
+  "runtime_status": {
+    "max_rss_note": "All referenced ablation/runtime artifacts recorded max_rss_within_limit=true under 8 GiB unless noted per row.",
+    "source_status": "LOCAL_SOURCE_OK_UNTRUSTED",
+    "source_target_rank": 1,
+    "source_top_text": " Paris",
+    "sparse_status": "SPARSE_OK_AGAINST_LOCAL_SOURCE"
+  },
+  "scope": "Local Unsloth MLX q4 source/sparse evidence only; not official teacher evidence."
+}

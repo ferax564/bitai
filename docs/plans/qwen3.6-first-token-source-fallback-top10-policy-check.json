@@ -1,0 +1,85 @@
+{
+  "candidate_count": 10,
+  "compression_gate": "closed_until_official_teacher_parity",
+  "kind": "qwen_policy_check",
+  "ledger_kind": "qwen_current_expert_policy_ledger",
+  "pruning_allowed": false,
+  "rows": [
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "35:152"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "9:121"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "4:187"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "0:180"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "decision": "blocked_for_pruning",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer5-expert102-decode-ablation-compare.json"
+      ],
+      "policy": "cache_prefetch_signal",
+      "pruning_allowed": false,
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation preserved the greedy prefix but moved selected-token scores, so this remains an exact fallback/cache target only.",
+      "slot": "5:102"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "6:85"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "11:194"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "6:187"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "2:181"
+    },
+    {
+      "decision": "unknown_requires_fidelity_gate",
+      "policy": "unknown",
+      "pruning_allowed": false,
+      "reason": "No slot-specific evidence in the current ledger.",
+      "slot": "8:82"
+    }
+  ]
+}

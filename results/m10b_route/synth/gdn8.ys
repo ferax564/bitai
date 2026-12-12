@@ -1,0 +1,34 @@
+# Copyright 2026 BitAi Contributors
+# Frontend (read_slang -DSYNTHESIS -I. gdn_head_tile_v2.sv --top gdn_head_tile_v2 -G NMUL_PER_LANE=1): yosys-slang for the three tiles (full IEEE 1800; Yosys' built-in parser lacks function `return`);
+# dont_use = ORFS sky130hd DONT_USE_CELLS (lpflow_* low-power/isolation cells, probes) for dfflibmap and abc.
+# synth -booth: radix-4 Booth + adder-tree $mul mapping (affects only $mul cells; DN has none).
+# the plain-Verilog latch_bank_slice (explicit sky130 ICG/latch instances = Liberty blackboxes) uses read_verilog.
+# SPDX-License-Identifier: Apache-2.0
+# M10b-route Yosys recipe, IDENTICAL for dn_head_tile_v2, gdn_head_tile_v2 (40-mul) and gdn_head_tile_v2_m8 (8-mul).
+# run_m10b_route.sh substitutes @SRC@ gdn_head_tile_v2 @PARAM@ gdn_head_tile_v2_m8 $PDK/sky130_fd_sc_hd__tt_025C_1v80.lib $W/synth/gdn8 40000.
+read_liberty -lib $PDK/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_slang -DSYNTHESIS -I. gdn_head_tile_v2.sv --top gdn_head_tile_v2 -G NMUL_PER_LANE=1
+hierarchy -check -top gdn_head_tile_v2
+proc
+flatten
+opt_expr
+opt_clean
+check -assert
+opt -nodffe -nosdff
+wreduce
+peepopt
+opt_clean
+tee -o $W/synth/gdn8_coarse_stat.txt stat -width
+synth -top gdn_head_tile_v2 -flatten -booth
+tee -o $W/synth/gdn8_generic_stat.txt stat
+dfflibmap -dont_use sky130_fd_sc_hd__lpflow_* -dont_use sky130_fd_sc_hd__probe* -liberty $PDK/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -D 40000 -liberty $PDK/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use sky130_fd_sc_hd__lpflow_* -dont_use sky130_fd_sc_hd__probe*
+opt_clean
+setundef -zero
+splitnets
+opt_clean
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+opt_clean
+rename gdn_head_tile_v2 gdn_head_tile_v2_m8
+tee -o $W/synth/gdn8_mapped_stat.txt stat -liberty $PDK/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr -noexpr $W/synth/gdn8_netlist.v

@@ -1,0 +1,93 @@
+{
+  "candidate": "route-replay",
+  "cases": [
+    {
+      "cache": {
+        "max_kept_experts_per_layer": 0,
+        "mean_kept_experts_per_layer": 0.0,
+        "total_kept_experts": 0
+      },
+      "candidate": "route-replay",
+      "final_hidden_rel_l2": 0.0,
+      "pass": true,
+      "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "rank_regression": 0,
+      "route_metrics": {
+        "exact_match_rate": 1.0,
+        "layer_count": 40,
+        "mean_overlap": 1.0,
+        "min_overlap": 1.0,
+        "top1_match_rate": 1.0,
+        "worst_layer": {
+          "layer": 0,
+          "overlap": 1.0,
+          "source": [
+            200,
+            81,
+            208,
+            140,
+            158,
+            182,
+            115,
+            206
+          ],
+          "sparse": [
+            200,
+            81,
+            208,
+            140,
+            158,
+            182,
+            115,
+            206
+          ]
+        }
+      },
+      "score_drop": 0.0,
+      "source": {
+        "final_hidden_norm": 162.11805725097656,
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 115551,
+        "target_score": -1.243373155593872,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 17.53300666809082,
+        "top_text": ".",
+        "top_token_id": 13
+      },
+      "sparse": {
+        "final_hidden_norm": 162.11805725097656,
+        "last_layer_retained_mass": 0.9999999978064903,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 115551,
+        "target_score": -1.243373155593872,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 17.53300666809082,
+        "top_text": ".",
+        "top_token_id": 13
+      },
+      "target": " Paris",
+      "top20_overlap": 1.0,
+      "top256_js": 0.0,
+      "top_match": true
+    }
+  ],
+  "kind": "qwen_sparse_fidelity_check",
+  "layers": 40,
+  "load_missing_experts": false,
+  "max_hidden_rel_l2": 0.001,
+  "max_rank_regression": 1000,
+  "max_score_drop": 1.0,
+  "max_top256_js": 0.05,
+  "min_route_overlap": 0.95,
+  "min_route_top1_match_rate": 0.95,
+  "min_top20_overlap": 0.9,
+  "pack": "generated_packs/qwen3.6-chat-exact-routed",
+  "pass": true,
+  "prompt_cache_k": null,
+  "prompt_cache_layers": "",
+  "route_replay": "docs/plans/qwen3.6-chat-exact-route-replay-plan.json",
+  "router_topk": 8
+}

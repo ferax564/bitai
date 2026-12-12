@@ -1,0 +1,286 @@
+{
+  "compression_allowed": false,
+  "final_goal_complete": false,
+  "items": [
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "start_from_unsloth_mlx_4bit",
+      "note": "Current status verifies local MLX q4 snapshot pass=True local_dir=/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-prompt-behavior-current.json",
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "run_exact_sparse_under_8gb",
+      "note": "Seven-prompt exact sparse readout peak RSS is 3.0836334228515625 GiB, and exact top-8 invariant smoke executes all selected experts.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "preserve_exact_sparse_source",
+      "note": "Sparse fidelity has exact top-k invariant against the local source.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "native_q4_exact_runtime",
+      "note": "Native q4 expert/matrix probes are wired as exact runtime evidence only.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "native_moe_layer_default_guard",
+      "note": "Native MoE-layer fused path is exact but remains experimental/off by default until it beats per-expert native q4 on broader traces.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "standard_runtime_benchmark_under_8gb",
+      "note": "Seven-prompt runtime benchmark is exact, under 8 GiB, and not a compression claim.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "standard_runtime_policy_matrix_complete",
+      "note": "Standard exact cache-policy matrix coverage is 35/35 cells and remains non-compression evidence.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "standard_runtime_auto_cache_selector",
+      "note": "Matrix-backed auto-cache selector passes 8 parser checks and defaults unknown prompts to exact_lru_512_32tok.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "matrix_auto_cache_runtime_smoke",
+      "note": "Matrix-backed auto-cache runtime smoke covers 2 exact runs, max RSS 3408822272, and executes 3200 selected experts.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "matrix_extension_policy_consistency",
+      "note": "Auto-extension matrix wrapper cases fall back through the q4-only selector for 2 cases while compression stays closed.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "combined_auto_cache_extension_runtime_smoke",
+      "note": "Combined auto-cache plus auto-extension exact smoke covers 3 branches, max RSS 3051307008, and executes 4800 selected experts.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "lowbit_linear_cache_exact_runtime",
+      "note": "Lowbit qlinear cache preserves token and route IDs across 4 exact local-source cases, max RSS 5423906816.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "exact_hot_missing_extension_cache",
+      "note": "Profile-gated extension pack reduces exact source fallback for measured prompts without pruning or approximation.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json",
+        "docs/plans/qwen3.6-thinking-map-current.md"
+      ],
+      "name": "ds4_style_sparse_runner_shape",
+      "note": "Current path has the DS4-style narrow exact runner/cache/fixture shape, but not accepted compression.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json",
+        "docs/plans/qwen3.6-prompt-behavior-current.json",
+        "docs/plans/qwen3.6-thinking-map-current.md"
+      ],
+      "name": "matrix_interpretability_readout",
+      "note": "Parsed prompt-behavior and thinking-map evidence record q4 entropy, zero-code fraction, rank energy, and block hints.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json",
+        "docs/plans/qwen3.6-thinking-map-current.md"
+      ],
+      "name": "teacher_gated_compression_queue_prepared",
+      "note": "Candidate action gate and block-sparse probe queue are prepared, with zero accepted compression actions.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-stale-ablation-metadata-audit.json"
+      ],
+      "name": "legacy_ablation_metadata_quarantined",
+      "note": "Legacy ablation audit marks 33 old ablation artifacts as interpretability-only evidence.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-prompt-behavior-current.json",
+        "docs/plans/qwen3.6-thinking-map-current.md",
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "study_prompt_routing_and_circuits",
+      "note": "Prompt behavior readout and thinking map record route overlap, matrix ranges, and circuit names.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-golden-teacher-readiness.json",
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "trusted_teacher",
+      "note": "Teacher gate is WAITING_FOR_GOLDEN_TEACHER; readiness is READY_FOR_EXTERNAL_OFFICIAL_DUMP; returned archive present is False.",
+      "status": "missing"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "accepted_compression_or_pruning",
+      "note": "Compression remains closed until the trusted teacher and fidelity gates pass.",
+      "status": "blocked"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json",
+        "docs/plans/qwen3.6-prompt-behavior-current.json",
+        "docs/plans/qwen3.6-golden-teacher-readiness.json"
+      ],
+      "name": "final_goal_complete",
+      "note": "Local exact sparse mechanics work, but trusted teacher and accepted compression are still missing.",
+      "status": "not_complete"
+    }
+  ],
+  "kind": "qwen_goal_gap_audit",
+  "local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "local_dir_present": true,
+  "next_step": "import_official_or_native_golden_teacher",
+  "objective_requirements": [
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "start_from_unsloth_quantized_mlx",
+      "proof": "Local status verifies an Unsloth Qwen3.6 35B A3B UD MLX 4-bit snapshot with config, tokenizer, safetensors index, q4 quantization, and MoE shape.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-prompt-behavior-current.json",
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "run_within_8gb_ram",
+      "proof": "Exact sparse runtime evidence stays below the 8 GiB guard, including the standardized cache-policy matrix, selector, extension-wrapper consistency, combined selector smoke, and runtime-smoke coverage.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-prompt-behavior-current.json",
+        "docs/plans/qwen3.6-thinking-map-current.md"
+      ],
+      "name": "study_prompt_expert_firing",
+      "proof": "Prompt behavior readout and thinking map summarize routed expert firing across seven prompt families.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-prompt-behavior-current.json",
+        "docs/plans/qwen3.6-thinking-map-current.md",
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "understand_matrix_meaning",
+      "proof": "Parsed matrix readout interprets q4 code occupancy, entropy, low-rank energy, and block hints.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-thinking-map-current.md",
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "apply_ds4_sparse_runtime_concepts",
+      "proof": "Current path has exact sparse runner/cache/fallback/fixture shape, without claiming compression.",
+      "status": "achieved_local"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json",
+        "docs/plans/qwen3.6-thinking-map-current.md"
+      ],
+      "name": "experiment_with_pruning_or_compression",
+      "proof": "Candidate queue exists, but accepted pruning/compression is blocked until trusted teacher parity.",
+      "status": "prepared_but_blocked"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-golden-teacher-readiness.json",
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "trusted_teacher_fidelity",
+      "proof": "No official/native teacher return is present locally.",
+      "status": "missing"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-plain-status.json"
+      ],
+      "name": "accepted_compressed_runtime",
+      "proof": "Compression gate is still closed, so no compressed runtime is accepted.",
+      "status": "not_achieved"
+    }
+  ],
+  "official_golden_present_locally": false,
+  "returned_archive_candidate_count": 0,
+  "returned_archive_candidates": [
+    {
+      "path": "/Users/<user>/code/BitAi/qwen3.6-official-golden-return.tar.gz",
+      "present": false
+    },
+    {
+      "path": "/Users/<user>/Downloads/qwen3.6-official-golden-return.tar.gz",
+      "present": false
+    },
+    {
+      "path": "/Users/<user>/Desktop/qwen3.6-official-golden-return.tar.gz",
+      "present": false
+    }
+  ],
+  "returned_archive_present": false,
+  "stale_ablation_artifacts": 33,
+  "stale_ablation_audit": "docs/plans/qwen3.6-stale-ablation-metadata-audit.json",
+  "stale_ablation_audit_present": true,
+  "status": "in_progress",
+  "thinking_map": "docs/plans/qwen3.6-thinking-map-current.md",
+  "thinking_map_present": true,
+  "trusted_teacher": false,
+  "uses_unsloth_mlx_4bit": true
+}

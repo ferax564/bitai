@@ -1,0 +1,19 @@
+### M11A_SHORTLIST=/home/user/m11a/models/shortlist_cal_r128.gguf M11A_M=2048 M11A_DUMP=/home/user/m11a/test_h.bin taskset -c 0-7 /home/user/BitNet/build/bin/llama-perplexity -m /home/user/m11a/models/head_q8_0.gguf -f /home/user/data/wikitext-2-raw/wiki.test.raw -c 512 -b 512 --chunks 16 -t 8 --no-warmup
+m11a: shortlist lm_head r=128 M=2048 fill=approx sidecar=18.10 MB
+0.00.670.042 W load: missing pre-tokenizer type, using: 'default'
+0.00.670.056 W load:                                             
+0.00.670.056 W load: ************************************        
+0.00.670.057 W load: GENERATION QUALITY WILL BE DEGRADED!        
+0.00.670.057 W load: CONSIDER REGENERATING THE MODEL             
+0.00.670.057 W load: ************************************        
+0.00.670.057 W load:                                             
+0.00.834.692 I 
+0.00.834.913 I system_info: n_threads = 8 (n_threads_batch = 8) / 8 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.834.967 I perplexity: tokenizing the input ..
+0.01.570.407 I perplexity: tokenization took 735.422 ms
+0.01.570.542 I perplexity: calculating perplexity over 16 chunks, n_ctx=512, batch_size=512, n_seq=1
+0.03.153.175 I perplexity: 1.58 seconds per pass - ETA 0.42 minutes
+[1]61.9076,[2]109.9777,[3]110.9276,[4]131.6824,[5]128.0404,[6]128.9082,[7]134.4572,[8]139.2337,[9]137.8479,[10]146.5385,[11]149.6775,[12]148.5877,[13]152.0560,[14]154.1392,[15]158.7411,[16]156.1377,
+0.32.884.193 I Final estimate: PPL = 156.1377 +/- 9.96295
+
+### rc=0 wall_s=33.0

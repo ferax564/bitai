@@ -1,0 +1,92 @@
+{
+  "kind": "qwen_action_gate_cache_coverage",
+  "date": "2026-07-02",
+  "scope": "Exact cache/schedule coverage for current action-gate slots from existing under-8GB traces.",
+  "compression_candidate": false,
+  "inputs": {
+    "action_gate": "docs/plans/qwen3.6-current-candidate-action-gate.json",
+    "route_floor": "docs/plans/qwen3.6-route-timeline-cache-floor-cross-prompt-v3-summary.json",
+    "raw_france_trace": "docs/plans/qwen3.6-nativeq4-route-timeline-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+    "tool_json_trace": "docs/plans/qwen3.6-nativeq4-route-timeline-tool-json-no-thinking-12tok-q4cache512-rssguard.json",
+    "raw_fox_trace": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-fox-8tok-rssguard.json",
+    "raw_code_trace": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-code-add-8tok-rssguard.json"
+  },
+  "summary": {
+    "action_gate_slots": 10,
+    "slots_seen_in_route_floor": 10,
+    "slots_with_source_fallback_schedule": [
+      "22:181",
+      "31:8",
+      "20:183",
+      "14:104",
+      "5:102",
+      "7:125",
+      "21:171",
+      "30:223"
+    ],
+    "slots_with_packed_schedule": [
+      "39:110",
+      "26:61"
+    ],
+    "raw_france_prefetch_pinned_action_slots": [
+      "14:104",
+      "20:183",
+      "22:181",
+      "31:8"
+    ],
+    "decision": "Current action-gate slots are exact cache/schedule leads. Source-fallback slots should be loaded exactly when selected; packed slots should stay exact resident/packed schedule entries. This is not pruning or low-rank approval."
+  },
+  "traces": [
+    {
+      "name": "raw_france_8tok",
+      "source_fallback_schedule": [
+        {"slot": "22:181", "load_before_index": 2, "evict_after_index": 13, "uses": 11, "summed_weight": 1.8245400488376617},
+        {"slot": "31:8", "load_before_index": 2, "evict_after_index": 13, "uses": 10, "summed_weight": 1.3487126901745796},
+        {"slot": "20:183", "load_before_index": 3, "evict_after_index": 13, "uses": 11, "summed_weight": 1.7422675490379333},
+        {"slot": "14:104", "load_before_index": 4, "evict_after_index": 13, "uses": 9, "summed_weight": 3.311369627714157},
+        {"slot": "5:102", "load_before_index": 7, "evict_after_index": 10, "uses": 2, "summed_weight": 0.1295473389327526}
+      ],
+      "packed_schedule": [],
+      "final_q4_cache_pinned_action_slots": [
+        {"slot": "14:104", "hits": 9, "misses": 1, "evictions": 0},
+        {"slot": "20:183", "hits": 11, "misses": 1, "evictions": 0},
+        {"slot": "22:181", "hits": 11, "misses": 1, "evictions": 0},
+        {"slot": "31:8", "hits": 10, "misses": 1, "evictions": 0}
+      ]
+    },
+    {
+      "name": "tool_json_no_thinking_12tok",
+      "source_fallback_schedule": [
+        {"slot": "7:125", "load_before_index": 3, "evict_after_index": 49, "uses": 28, "summed_weight": 6.885064333677292},
+        {"slot": "21:171", "load_before_index": 3, "evict_after_index": 49, "uses": 18, "summed_weight": 5.912333428859711},
+        {"slot": "20:183", "load_before_index": 19, "evict_after_index": 49, "uses": 19, "summed_weight": 4.9231896959245205},
+        {"slot": "5:102", "load_before_index": 21, "evict_after_index": 49, "uses": 16, "summed_weight": 5.410078555345535},
+        {"slot": "30:223", "load_before_index": 22, "evict_after_index": 49, "uses": 18, "summed_weight": 2.821827709674835},
+        {"slot": "14:104", "load_before_index": 23, "evict_after_index": 48, "uses": 5, "summed_weight": 0.7311477959156036},
+        {"slot": "31:8", "load_before_index": 46, "evict_after_index": 46, "uses": 1, "summed_weight": 0.09335526078939438}
+      ],
+      "packed_schedule": [
+        {"slot": "39:110", "load_before_index": 3, "evict_after_index": 49, "uses": 7, "summed_weight": 1.062160037457943},
+        {"slot": "26:61", "load_before_index": 6, "evict_after_index": 38, "uses": 9, "summed_weight": 0.5866735056042671}
+      ]
+    },
+    {
+      "name": "raw_fox_8tok",
+      "source_fallback_schedule": [
+        {"slot": "7:125", "load_before_index": 9, "evict_after_index": 11, "uses": 2, "summed_weight": 0.1985079124569893}
+      ],
+      "packed_schedule": [
+        {"slot": "39:110", "load_before_index": 11, "evict_after_index": 11, "uses": 1, "summed_weight": 0.1852746307849884}
+      ]
+    },
+    {
+      "name": "raw_code_add_8tok",
+      "source_fallback_schedule": [
+        {"slot": "21:171", "load_before_index": 2, "evict_after_index": 9, "uses": 3, "summed_weight": 0.2178821563720703}
+      ],
+      "packed_schedule": [
+        {"slot": "39:110", "load_before_index": 13, "evict_after_index": 13, "uses": 1, "summed_weight": 0.1040794625878334}
+      ]
+    }
+  ]
+}

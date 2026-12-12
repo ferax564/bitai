@@ -1,0 +1,122 @@
+OpenSTA 3.2.0 c332bedee6 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Found 111 unannotated drivers.
+Found 0 partially unannotated drivers.
+TIMING f=10 MHz period=100.000 ns setup_wns=0.0000 hold_wns=0.3173
+TIMING f=20 MHz period=50.000 ns setup_wns=0.0000 hold_wns=0.3173
+TIMING f=25 MHz period=40.000 ns setup_wns=0.0000 hold_wns=0.3173
+Startpoint: _2411_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: g_w[52].g_b[1].lat (positive level-sensitive latch clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                            0.000    0.000   clock clk (rise edge)
+                            1.487    1.487   clock network delay (propagated)
+                   0.054    0.000    1.487 ^ _2411_/CLK (sky130_fd_sc_hd__dfxtp_1)
+    15    0.092    0.852    0.868    2.355 ^ _2411_/Q (sky130_fd_sc_hd__dfxtp_1)
+    50    0.183    0.876    0.823    3.178 ^ fanout142/X (sky130_fd_sc_hd__buf_2)
+                   0.876    0.020    3.198 ^ g_w[52].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)
+                                     3.198   data arrival time
+
+                            0.000    0.000   clock clk (rise edge)
+                            1.466    1.466   clock network delay (propagated)
+                           -0.250    1.216   clock uncertainty
+                            0.000    1.216   clock reconvergence pessimism
+                                     1.216 ^ g_w[52].g_b[1].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+                            1.982    3.198   time borrowed from endpoint
+                                     3.198   data required time
+---------------------------------------------------------------------------------
+                                     3.198   data required time
+                                    -3.198   data arrival time
+---------------------------------------------------------------------------------
+                                     0.000   slack (MET)
+
+Time Borrowing Information
+---------------------------------------------
+clk nominal pulse width                20.000
+clock latency difference               -0.141
+library setup time                     -0.289
+---------------------------------------------
+max time borrow                        19.570
+---------------------------------------------
+actual time borrow                      1.982
+open edge uncertainty                  -0.250
+---------------------------------------------
+time given to startpoint                1.732
+---------------------------------------------
+
+
+Startpoint: g_w[2].g_b[27].lat (positive level-sensitive latch clocked by clk)
+Endpoint: _2405_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   1.517    1.517   clock network delay (propagated)
+   0.000    1.517 ^ g_w[2].g_b[27].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+   0.331    1.848 ^ g_w[2].g_b[27].lat/Q (sky130_fd_sc_hd__dlxtp_1)
+   0.094    1.942 v _1883_/Y (sky130_fd_sc_hd__a222oi_1)
+   0.083    2.025 ^ _1897_/Y (sky130_fd_sc_hd__nand4_1)
+   0.000    2.025 ^ _2405_/D (sky130_fd_sc_hd__dfxtp_1)
+            2.025   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   1.478    1.478   clock network delay (propagated)
+   0.250    1.728   clock uncertainty
+   0.000    1.728   clock reconvergence pessimism
+            1.728 ^ _2405_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.020    1.708   library hold time
+            1.708   data required time
+-----------------------------------------------------------
+            1.708   data required time
+           -2.025   data arrival time
+-----------------------------------------------------------
+            0.317   slack (MET)
+
+
+=== TOP5_SETUP_ENDPOINTS ===
+max_delay/setup group clk
+
+                                     Required  Actual
+Endpoint                               Delay   Delay   Slack
+------------------------------------------------------------
+g_w[52].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    3.20    3.20    0.00 (MET)
+g_w[34].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    3.21    3.21    0.00 (MET)
+g_w[21].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    3.20    3.20    0.00 (MET)
+g_w[31].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    3.20    3.20    0.00 (MET)
+g_w[21].g_b[4].lat/D (sky130_fd_sc_hd__dlxtp_1)    3.17    3.17    0.00 (MET)
+
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+_2411_/Q (sky130_fd_sc_hd__dlxtp_1)  g_w[52].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    0.00
+_2411_/Q (sky130_fd_sc_hd__dlxtp_1)  g_w[34].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    0.00
+_2411_/Q (sky130_fd_sc_hd__dlxtp_1)  g_w[21].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    0.00
+_2411_/Q (sky130_fd_sc_hd__dlxtp_1)  g_w[31].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)    0.00
+_2414_/Q (sky130_fd_sc_hd__dlxtp_1)  g_w[21].g_b[4].lat/D (sky130_fd_sc_hd__dlxtp_1)    0.00
+
+=== TOP5_HOLD_ENDPOINTS ===
+Startpoint                           Endpoint                               Slack
+--------------------------------------------------------------------------------
+g_w[2].g_b[27].lat/Q (sky130_fd_sc_hd__dfxtp_1) _2405_/D (sky130_fd_sc_hd__dfxtp_1)     0.32
+g_w[55].g_b[9].lat/Q (sky130_fd_sc_hd__dfxtp_1) _2387_/D (sky130_fd_sc_hd__dfxtp_1)     0.36
+g_w[31].g_b[26].lat/Q (sky130_fd_sc_hd__dfxtp_1) _2404_/D (sky130_fd_sc_hd__dfxtp_1)     0.37
+g_w[21].g_b[1].lat/Q (sky130_fd_sc_hd__dfxtp_1) _2379_/D (sky130_fd_sc_hd__dfxtp_1)     0.38
+g_w[47].g_b[24].lat/Q (sky130_fd_sc_hd__dfxtp_1) _2402_/D (sky130_fd_sc_hd__dfxtp_1)     0.38
+
+Clock clk
+   1.52 source latency _2430_/CLK ^
+  -1.28 target latency g_w[61].g_b[20].lat/GATE v
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.49 setup skew
+
+FMAX period=5.1163 ns f_max=195.452 MHz setup_wns=0.0000 hold_wns=-0.6954

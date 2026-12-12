@@ -1,0 +1,24 @@
+== ELF arch attribute
+  Tag_RISCV_arch: "rv32i2p1_m2p0_c2p0_zmmul1p0"
+== undefined symbols (must be none: no libgcc / soft-mul / soft-float helpers linked or referenced)
+  count: 0
+== <i8gru_step.constprop.0>: 180 instructions; mul = 5; mul/div/rem/float = 5; helper calls = 0; calls -> <i8_lin> 
+== <i8_lin>: 73 instructions; mul = 8; mul/div/rem/float = 8; helper calls = 0; calls -> 
+== whole binary: 581 instructions, mul = 13, mul/div/rem/float = 13, helper-call sites = 0
+== mnemonic histogram of the engine functions
+addi:44 lw:32 add:30 sw:19 lui:18 srai:13 mul:12 mv:11 lh:11 slli:10 li:5 lb:5 bne:5 sub:4 j:4 not:3 jal:3 and:3 zext.b:2 sh:2 ret:2 lhu:2 blt:2 bge:2 beqz:2 andi:2 srli:1 sltu:1 or:1 mulhu:1 beq:1 
+== footprint build (build/demo_G_d76_fp.elf): sections
+.text                 1254   2147483648
+.rodata             130722   2147484904
+.data                    4   2147615628
+.bss                  2960   2147615632
+.stack               65536   2147618592
+  text+rodata+data+bss = 134940
+== footprint: largest symbols
+80016240 000043b0 r gru_l0_wh_w
+8001ad10 000043b0 r gru_l0_wi_w
+8000cca0 000043b0 r gru_l1_wh_w
+80011770 000043b0 r gru_l1_wi_w
+80003700 000043b0 r gru_l2_wh_w
+800081d0 000043b0 r gru_l2_wi_w
+  model rodata bytes (all model arrays) = 129540 ; of which weight matrices (packed ternary or int8) = 113696

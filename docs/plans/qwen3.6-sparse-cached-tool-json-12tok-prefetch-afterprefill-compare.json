@@ -1,0 +1,79 @@
+{
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "interpretation": "Moving top-10 shared-hotspot prefetch after prompt prefill preserves the trajectory but still ruins this tight LRU cache. LRU-only remains better on this trace; delayed prefetch should not be default without a protected/reserved residency tier.",
+  "kind": "qwen3.6-tool-json-afterprefill-prefetch-compare",
+  "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+      "label": "256-none",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1718337536,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "misses": 1057,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "texts_match": true,
+      "tokens_match": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-shared10.json",
+      "label": "256-eager-shared10",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1697857536,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15539,
+        "hits": 0,
+        "misses": 15690,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 10,
+        "inserted_slots": 10,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 10,
+        "resident_bytes": 17694720
+      },
+      "texts_match": true,
+      "tokens_match": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-afterprefill-shared10.json",
+      "label": "256-afterprefill-shared10",
+      "max_abs_score_delta": 0.0,
+      "max_rss_bytes": 1701462016,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15538,
+        "hits": 1,
+        "misses": 15689,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 151,
+        "inserted_slots": 10,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 10,
+        "resident_bytes": 267190272,
+        "timing": "after_prefill"
+      },
+      "texts_match": true,
+      "tokens_match": true
+    }
+  ]
+}

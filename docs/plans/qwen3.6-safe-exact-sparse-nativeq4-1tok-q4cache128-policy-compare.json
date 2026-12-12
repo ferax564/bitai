@@ -1,0 +1,134 @@
+{
+  "interpretation": "Exact cache mechanics only. All selected top-8 experts remain exact; no pruning or compression is accepted.",
+  "kind": "qwen_exact_sparse_q4cache128_first_token_policy_compare",
+  "pass": true,
+  "policy": "plain 128 MiB exact LRU is enough for this one-token local path; pinned profile prefetch is not accepted as a default because it did not reduce misses, evictions, or generated-feedback loads",
+  "prompt": "The capital of France is",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-safe-exact-sparse-nativeq4-1tok-smoke.json",
+      "compression_candidate": false,
+      "generated_feedback_delta": {
+        "entries": 0,
+        "evictions": 0,
+        "hits": 0,
+        "loaded_bytes": 0,
+        "loaded_entries": 0,
+        "misses": 0,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "max_rss_bytes": 1430503424,
+      "max_rss_within_limit": true,
+      "name": "no_cache",
+      "q4_cache_enabled": false,
+      "q4_cache_entries": null,
+      "q4_cache_evictions": null,
+      "q4_cache_hits": null,
+      "q4_cache_misses": null,
+      "q4_cache_pinned_bytes": null,
+      "q4_cache_pinned_entries": null,
+      "q4_cache_resident_bytes": null,
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "text": "The capital of France is Paris",
+      "token_ids": [
+        11751
+      ],
+      "tokens": [
+        " Paris"
+      ],
+      "wall_s": 26.446776082972065
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-safe-exact-sparse-nativeq4-1tok-q4cache128-lru-rssguard.json",
+      "compression_candidate": false,
+      "generated_feedback_delta": {
+        "entries": 0,
+        "evictions": 28,
+        "hits": 33,
+        "loaded_bytes": 49545216,
+        "loaded_entries": 28,
+        "misses": 28,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "max_rss_bytes": 1890467840,
+      "max_rss_within_limit": true,
+      "name": "q4cache128_lru",
+      "q4_cache_enabled": true,
+      "q4_cache_entries": 75,
+      "q4_cache_evictions": 141,
+      "q4_cache_hits": 119,
+      "q4_cache_misses": 216,
+      "q4_cache_pinned_bytes": 0,
+      "q4_cache_pinned_entries": 0,
+      "q4_cache_resident_bytes": 132710400,
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "text": "The capital of France is Paris",
+      "token_ids": [
+        11751
+      ],
+      "tokens": [
+        " Paris"
+      ],
+      "wall_s": 19.213962333044037
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-safe-exact-sparse-nativeq4-1tok-q4cache128-prefetch-rssguard.json",
+      "compression_candidate": false,
+      "generated_feedback_delta": {
+        "entries": 0,
+        "evictions": 28,
+        "hits": 33,
+        "loaded_bytes": 49545216,
+        "loaded_entries": 28,
+        "misses": 28,
+        "pinned_bytes": 0,
+        "pinned_entries": 0,
+        "resident_bytes": 0,
+        "skipped_insertions": 0
+      },
+      "max_rss_bytes": 1555103744,
+      "max_rss_within_limit": true,
+      "name": "q4cache128_pinned_prefetch",
+      "q4_cache_enabled": true,
+      "q4_cache_entries": 75,
+      "q4_cache_evictions": 141,
+      "q4_cache_hits": 186,
+      "q4_cache_misses": 216,
+      "q4_cache_pinned_bytes": 118554624,
+      "q4_cache_pinned_entries": 67,
+      "q4_cache_resident_bytes": 132710400,
+      "q4_prefetch": {
+        "budget_mib": 128,
+        "enabled": true,
+        "entries": 75,
+        "inserted_slots": 0,
+        "pinned": true,
+        "pinned_entries": 67,
+        "profile": "docs/plans/qwen3.6-safe-exact-sparse-nativeq4-1tok-route-hotspots.json",
+        "requested_slots": 67,
+        "resident_bytes": 132710400,
+        "timing": "after_prefill"
+      },
+      "text": "The capital of France is Paris",
+      "token_ids": [
+        11751
+      ],
+      "tokens": [
+        " Paris"
+      ],
+      "wall_s": 22.741681500105187
+    }
+  ],
+  "texts_match": true,
+  "token_ids_match": true
+}

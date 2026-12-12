@@ -1,0 +1,155 @@
+{
+ "task": "T1-A2-WEARABLE",
+ "verdict": "CLEAN_KILL",
+ "kill_reasons": [
+  "K=32: DN4 fails accuracy/quantization",
+  "K=64: DN4 fails accuracy/quantization"
+ ],
+ "criteria": {
+  "1_real_anchor": true,
+  "2_capacity_wall": {
+   "by_K": {
+    "K32": {
+     "dn4_test_acc": 0.7902449693788276,
+     "dn4_test_acc_live": 0.7324231010671689,
+     "dn4_ge_85": false,
+     "int_vs_twin_max_pp": 0.08748906386701893,
+     "twin_ok": true,
+     "dn4_minus_gru_pp": {
+      "GRU_ED32": 48.7095363079615,
+      "GRU_ED64": 48.7095363079615
+     },
+     "gru_trail_ge_15pp": true
+    },
+    "K64": {
+     "dn4_test_acc": 0.665466790524849,
+     "dn4_test_acc_live": 0.5045762037405491,
+     "dn4_ge_85": false,
+     "int_vs_twin_max_pp": 0.23223409196470035,
+     "twin_ok": true,
+     "dn4_minus_gru_pp": {
+      "GRU_ED32": 25.034835113794703,
+      "GRU_ED64": 25.0
+     },
+     "gru_trail_ge_15pp": true
+    }
+   },
+   "pass": false
+  },
+  "3_energy": {
+   "by_K_duty": {
+    "K32|meeting": {
+     "energy_pass": false,
+     "qualified_grus": [],
+     "GDN40_always": 40.1404,
+     "GDN40_always|W_RET": 19.9489,
+     "GDN40_event": 1.9347,
+     "GDN40_event|W_RET": 1.5654
+    },
+    "K32|all_day_MODELED": {
+     "energy_pass": false,
+     "qualified_grus": [],
+     "GDN40_always": 43.1801,
+     "GDN40_always|W_RET": 20.8339,
+     "GDN40_event": 1.0509,
+     "GDN40_event|W_RET": 1.1579
+    },
+    "K64|meeting": {
+     "energy_pass": false,
+     "qualified_grus": [],
+     "GDN40_always": 34.7714,
+     "GDN40_always|W_RET": 17.2779,
+     "GDN40_event": 1.6765,
+     "GDN40_event|W_RET": 1.3563
+    },
+    "K64|all_day_MODELED": {
+     "energy_pass": false,
+     "qualified_grus": [],
+     "GDN40_always": 36.9948,
+     "GDN40_always|W_RET": 17.8495,
+     "GDN40_event": 0.9004,
+     "GDN40_event|W_RET": 0.992
+    }
+   },
+   "pass": false,
+   "J_per_correct_live_uJ": {
+    "K32|meeting|DN4_skip_on": 139.831,
+    "K32|meeting|GDN40_always": 5223.898,
+    "K32|meeting|GDN40_event": 251.787,
+    "K32|meeting|GRU_ED32_base": null,
+    "K32|meeting|GRU_ED256_base": 129772.421,
+    "K32|all_day_MODELED|DN4_skip_on": 987.315,
+    "K32|all_day_MODELED|GDN40_always": 39374.725,
+    "K32|all_day_MODELED|GDN40_event": 958.281,
+    "K32|all_day_MODELED|GRU_ED32_base": null,
+    "K32|all_day_MODELED|GRU_ED256_base": null,
+    "K64|meeting|DN4_skip_on": 257.244,
+    "K64|meeting|GDN40_always": 6900.807,
+    "K64|meeting|GDN40_event": 332.721,
+    "K64|meeting|GRU_ED32_base": 10393.551,
+    "K64|meeting|GRU_ED256_base": null,
+    "K64|all_day_MODELED|DN4_skip_on": 1679.447,
+    "K64|all_day_MODELED|GDN40_always": 47779.174,
+    "K64|all_day_MODELED|GDN40_event": 1162.822,
+    "K64|all_day_MODELED|GRU_ED32_base": null,
+    "K64|all_day_MODELED|GRU_ED256_base": null
+   }
+  },
+  "4_oracle": true
+ },
+ "capacity_curve_test_acc": {
+  "K32": {
+   "DN4": 0.7902449693788276,
+   "GDN": 0.9726596675415573,
+   "GRU_ED32": 0.3031496062992126,
+   "GRU_ED64": 0.3031496062992126,
+   "GRU_ED128": 0.30304024496937887,
+   "GRU_ED256": 0.30304024496937887,
+   "GRU_ED512": 0.3031496062992126
+  },
+  "K64": {
+   "DN4": 0.665466790524849,
+   "GDN": 0.9454249883882955,
+   "GRU_ED32": 0.415118439386902,
+   "GRU_ED64": 0.41546679052484903,
+   "GRU_ED128": 0.4163957268927079,
+   "GRU_ED256": 0.4163957268927079,
+   "GRU_ED512": 0.4163957268927079
+  }
+ },
+ "train_minutes_total": 30.595000000000002,
+ "stage0": {
+  "n_meetings": 171,
+  "split_counts": {
+   "train": 125,
+   "val": 18,
+   "test": 28
+  },
+  "room_vad_silent_frac": {
+   "p10": 0.073298185041758,
+   "p50": 0.12786729576545297,
+   "p90": 0.24679056402650967,
+   "p99": 0.3203370496283261,
+   "mean": 0.14232753949180557,
+   "n": 171
+  },
+  "own_voice_silent_frac": {
+   "p10": 0.5652510775949285,
+   "p50": 0.7477770548687921,
+   "p90": 0.8810863940514674,
+   "p99": 0.9670629221615139,
+   "mean": 0.7326954084726768,
+   "n": 687
+  },
+  "memory_head_silent_frac": {
+   "p10": 0.9635499207606973,
+   "p50": 0.9739459971577451,
+   "p90": 0.9814170116672939,
+   "p99": 0.9858856118255366,
+   "mean": 0.9733761400688258,
+   "n": 171
+  },
+  "meeting_skip_ceiling_x_memory_head": 3.000829417357965
+ },
+ "tool_sha256": "220839abc4647a4c72a743afbec414c0dd97ad90c857e366d5eecd335c141630"
+}

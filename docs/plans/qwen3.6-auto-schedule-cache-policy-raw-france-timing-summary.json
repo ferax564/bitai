@@ -1,0 +1,153 @@
+{
+  "decode_logits_s": 2.745274290908128,
+  "interpretation": "Nested timing profile. schedule.before includes exact q4 slot loads from safetensors; step_token_total includes mixers and sparse MoE expert execution.",
+  "kind": "qwen_auto_schedule_timing_summary",
+  "max_rss_bytes": 2400288768,
+  "max_rss_within_limit": true,
+  "prompt_family": "raw_france",
+  "route_timeline_match_baseline": true,
+  "scheduled_cache_total_s": 14.757183960056864,
+  "step_token_breakdown_pct_of_step": {
+    "mixer_full_attention": 0.13341806475310616,
+    "mixer_linear_attention": 0.5023960663460214,
+    "sparse_moe": 0.3620505263216773
+  },
+  "step_token_total_s": 27.768564084079117,
+  "timed_section_counts": {
+    "decode_logits_s": 0,
+    "mixer_full_attention_s": 0,
+    "mixer_linear_attention_s": 0,
+    "packed_schedule_after_s": 0,
+    "packed_schedule_before_s": 0,
+    "source_schedule_after_s": 0,
+    "source_schedule_before_s": 0,
+    "sparse_moe_s": 0
+  },
+  "timed_sections_s": {
+    "decode_logits_s": 2.745274290908128,
+    "mixer_full_attention_s": 3.7048280810704455,
+    "mixer_linear_attention_s": 13.950817363918759,
+    "packed_schedule_after_s": 0.020560208009555936,
+    "packed_schedule_before_s": 10.887366915936582,
+    "source_schedule_after_s": 0.0011669608065858483,
+    "source_schedule_before_s": 3.84808987530414,
+    "sparse_moe_s": 10.053623241838068
+  },
+  "tokens_match_baseline": true,
+  "top_mixer_layers_s": [
+    {
+      "count": 13,
+      "layer": 8,
+      "seconds": 0.5176184987649322,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 0,
+      "seconds": 0.491303249145858,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 5,
+      "seconds": 0.4836404600646347,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 14,
+      "seconds": 0.4821685820352286,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 13,
+      "seconds": 0.4798914159182459,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 16,
+      "seconds": 0.47367829305585474,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 1,
+      "seconds": 0.47080687363632023,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 12,
+      "seconds": 0.4681501241866499,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 17,
+      "seconds": 0.46743108180817217,
+      "section": "mixer.linear_attention"
+    },
+    {
+      "count": 13,
+      "layer": 6,
+      "seconds": 0.46682370617054403,
+      "section": "mixer.linear_attention"
+    }
+  ],
+  "top_sparse_moe_layers_s": [
+    {
+      "count": 13,
+      "layer": 18,
+      "seconds": 0.2758734986418858
+    },
+    {
+      "count": 13,
+      "layer": 29,
+      "seconds": 0.2726957928389311
+    },
+    {
+      "count": 13,
+      "layer": 14,
+      "seconds": 0.2670551249757409
+    },
+    {
+      "count": 13,
+      "layer": 15,
+      "seconds": 0.2611472498392686
+    },
+    {
+      "count": 13,
+      "layer": 12,
+      "seconds": 0.26078695710748434
+    },
+    {
+      "count": 13,
+      "layer": 13,
+      "seconds": 0.25876849913038313
+    },
+    {
+      "count": 13,
+      "layer": 16,
+      "seconds": 0.25852528936229646
+    },
+    {
+      "count": 13,
+      "layer": 17,
+      "seconds": 0.2563162917504087
+    },
+    {
+      "count": 13,
+      "layer": 8,
+      "seconds": 0.25449145899619907
+    },
+    {
+      "count": 13,
+      "layer": 22,
+      "seconds": 0.2539196669822559
+    }
+  ],
+  "trace": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-timed.json",
+  "wall_s": 45.56629025004804
+}

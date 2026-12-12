@@ -1,0 +1,166 @@
+{
+  "baseline_artifact": "docs/plans/qwen3.6-suite-known4-schedule-only-generate8.json",
+  "baseline_text": "The capital of France is Paris, a city renowned for its iconic",
+  "baseline_token_ids": [
+    11751,
+    11,
+    264,
+    3177,
+    34756,
+    364,
+    1141,
+    25438
+  ],
+  "dropped_layer_experts": [
+    [
+      6,
+      100
+    ],
+    [
+      12,
+      3
+    ],
+    [
+      22,
+      181
+    ],
+    [
+      21,
+      0
+    ]
+  ],
+  "feedback_ablation_artifact": "docs/plans/qwen3.6-ablate-raw-france-exclusive-top4-generate8.json",
+  "feedback_ablation_text": "The capital of France is Paris, a city renowned for its rich",
+  "feedback_ablation_token_ids": [
+    11751,
+    11,
+    264,
+    3177,
+    34756,
+    364,
+    1141,
+    8807
+  ],
+  "feedback_first_diff_step": 8,
+  "feedback_max_rss_bytes": 3765600256,
+  "feedback_max_rss_within_limit": true,
+  "kind": "qwen_prefill_vs_feedback_ablation_compare",
+  "prefill_ablation_artifact": "docs/plans/qwen3.6-ablate-prefill-raw-france-exclusive-top4-generate8.json",
+  "prefill_ablation_text": "The capital of France is Paris, a city renowned for its iconic",
+  "prefill_ablation_token_ids": [
+    11751,
+    11,
+    264,
+    3177,
+    34756,
+    364,
+    1141,
+    25438
+  ],
+  "prefill_first_diff_step": null,
+  "prefill_max_rss_bytes": 3880534016,
+  "prefill_max_rss_within_limit": true,
+  "prefill_skipped_count": 14,
+  "prefill_skipped_mass": 2.3167320117354393,
+  "prefill_skips": [
+    {
+      "expert": 100,
+      "layer": 6,
+      "mass": 0.08716585487127304,
+      "step": 2,
+      "token_text": " capital"
+    },
+    {
+      "expert": 3,
+      "layer": 12,
+      "mass": 0.08031640201807022,
+      "step": 2,
+      "token_text": " capital"
+    },
+    {
+      "expert": 181,
+      "layer": 22,
+      "mass": 0.10451893508434296,
+      "step": 2,
+      "token_text": " capital"
+    },
+    {
+      "expert": 100,
+      "layer": 6,
+      "mass": 0.24353770911693573,
+      "step": 3,
+      "token_text": " of"
+    },
+    {
+      "expert": 3,
+      "layer": 12,
+      "mass": 0.2824594974517822,
+      "step": 3,
+      "token_text": " of"
+    },
+    {
+      "expert": 181,
+      "layer": 22,
+      "mass": 0.15896084904670715,
+      "step": 3,
+      "token_text": " of"
+    },
+    {
+      "expert": 100,
+      "layer": 6,
+      "mass": 0.3383181095123291,
+      "step": 4,
+      "token_text": " France"
+    },
+    {
+      "expert": 3,
+      "layer": 12,
+      "mass": 0.07465457916259766,
+      "step": 4,
+      "token_text": " France"
+    },
+    {
+      "expert": 0,
+      "layer": 21,
+      "mass": 0.10001564025878906,
+      "step": 4,
+      "token_text": " France"
+    },
+    {
+      "expert": 181,
+      "layer": 22,
+      "mass": 0.10502345114946365,
+      "step": 4,
+      "token_text": " France"
+    },
+    {
+      "expert": 100,
+      "layer": 6,
+      "mass": 0.29356005787849426,
+      "step": 5,
+      "token_text": " is"
+    },
+    {
+      "expert": 3,
+      "layer": 12,
+      "mass": 0.2571290135383606,
+      "step": 5,
+      "token_text": " is"
+    },
+    {
+      "expert": 0,
+      "layer": 21,
+      "mass": 0.07540377229452133,
+      "step": 5,
+      "token_text": " is"
+    },
+    {
+      "expert": 181,
+      "layer": 22,
+      "mass": 0.11566814035177231,
+      "step": 5,
+      "token_text": " is"
+    }
+  ],
+  "warning": "Exact local-source ablation comparison. This is interpretability evidence only, not pruning approval or official-teacher evidence."
+}

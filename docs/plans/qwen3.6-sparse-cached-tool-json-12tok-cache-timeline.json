@@ -1,0 +1,354 @@
+{
+  "interpretation": "For the no-thinking tool JSON prompt, most cache pressure is already present after prompt prefill. During the 12 generated-token feedback steps, 256 MiB gets 539 hits / 360 misses, while 512 MiB gets 675 hits / 224 misses.",
+  "kind": "qwen_sparse_cached_tool_json_q4cache_timeline",
+  "prompt_artifact": "docs/plans/qwen3.6-tool-json-no-thinking-prompt.json",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+      "decode_token_totals_after_prefill": {
+        "evictions": 360,
+        "hits": 539,
+        "misses": 360
+      },
+      "final_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "misses": 1057,
+        "resident_bytes": 267190272
+      },
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "max_rss_bytes": 1718337536,
+      "max_rss_gib": 1.6,
+      "prefill": {
+        "emitted_text_available": "{",
+        "entries": 151,
+        "evictions": 546,
+        "hits": 529,
+        "misses": 697,
+        "phase": "prompt_prefill_before_first_generated_token",
+        "resident_bytes": 267190272
+      },
+      "q4_cache_mb": 256,
+      "timeline": [
+        {
+          "emitted_text_available": "{",
+          "entries": 151,
+          "evictions": 546,
+          "hits": 529,
+          "misses": 697,
+          "phase": "prompt_prefill_before_first_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 22,
+          "generated_step_processed": 1,
+          "generated_text_processed": "{",
+          "hits": 39,
+          "misses": 22,
+          "next_snapshot": 2,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 14,
+          "generated_step_processed": 2,
+          "generated_text_processed": "\n",
+          "hits": 43,
+          "misses": 14,
+          "next_snapshot": 3,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 40,
+          "generated_step_processed": 3,
+          "generated_text_processed": " ",
+          "hits": 48,
+          "misses": 40,
+          "next_snapshot": 4,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 10,
+          "generated_step_processed": 4,
+          "generated_text_processed": " \"",
+          "hits": 63,
+          "misses": 10,
+          "next_snapshot": 5,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 40,
+          "generated_step_processed": 5,
+          "generated_text_processed": "location",
+          "hits": 33,
+          "misses": 40,
+          "next_snapshot": 6,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 18,
+          "generated_step_processed": 6,
+          "generated_text_processed": "\":",
+          "hits": 53,
+          "misses": 18,
+          "next_snapshot": 7,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 23,
+          "generated_step_processed": 7,
+          "generated_text_processed": " \"",
+          "hits": 45,
+          "misses": 23,
+          "next_snapshot": 8,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 39,
+          "generated_step_processed": 8,
+          "generated_text_processed": "Paris",
+          "hits": 34,
+          "misses": 39,
+          "next_snapshot": 9,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 36,
+          "generated_step_processed": 9,
+          "generated_text_processed": "\",",
+          "hits": 47,
+          "misses": 36,
+          "next_snapshot": 10,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 46,
+          "generated_step_processed": 10,
+          "generated_text_processed": "\n",
+          "hits": 35,
+          "misses": 46,
+          "next_snapshot": 11,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 42,
+          "generated_step_processed": 11,
+          "generated_text_processed": " ",
+          "hits": 44,
+          "misses": 42,
+          "next_snapshot": 12,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        },
+        {
+          "entries": 151,
+          "evictions": 30,
+          "generated_step_processed": 12,
+          "generated_text_processed": " \"",
+          "hits": 55,
+          "misses": 30,
+          "next_snapshot": "final",
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 267190272
+        }
+      ]
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512.json",
+      "decode_token_totals_after_prefill": {
+        "evictions": 224,
+        "hits": 675,
+        "misses": 224
+      },
+      "final_cache": {
+        "budget_bytes": 536870912,
+        "enabled": true,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "misses": 735,
+        "resident_bytes": 536150016
+      },
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "max_rss_bytes": 1983741952,
+      "max_rss_gib": 1.848,
+      "prefill": {
+        "emitted_text_available": "{",
+        "entries": 303,
+        "evictions": 208,
+        "hits": 715,
+        "misses": 511,
+        "phase": "prompt_prefill_before_first_generated_token",
+        "resident_bytes": 536150016
+      },
+      "q4_cache_mb": 512,
+      "timeline": [
+        {
+          "emitted_text_available": "{",
+          "entries": 303,
+          "evictions": 208,
+          "hits": 715,
+          "misses": 511,
+          "phase": "prompt_prefill_before_first_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 17,
+          "generated_step_processed": 1,
+          "generated_text_processed": "{",
+          "hits": 44,
+          "misses": 17,
+          "next_snapshot": 2,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 13,
+          "generated_step_processed": 2,
+          "generated_text_processed": "\n",
+          "hits": 44,
+          "misses": 13,
+          "next_snapshot": 3,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 19,
+          "generated_step_processed": 3,
+          "generated_text_processed": " ",
+          "hits": 69,
+          "misses": 19,
+          "next_snapshot": 4,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 5,
+          "generated_step_processed": 4,
+          "generated_text_processed": " \"",
+          "hits": 68,
+          "misses": 5,
+          "next_snapshot": 5,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 27,
+          "generated_step_processed": 5,
+          "generated_text_processed": "location",
+          "hits": 46,
+          "misses": 27,
+          "next_snapshot": 6,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 15,
+          "generated_step_processed": 6,
+          "generated_text_processed": "\":",
+          "hits": 56,
+          "misses": 15,
+          "next_snapshot": 7,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 13,
+          "generated_step_processed": 7,
+          "generated_text_processed": " \"",
+          "hits": 55,
+          "misses": 13,
+          "next_snapshot": 8,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 35,
+          "generated_step_processed": 8,
+          "generated_text_processed": "Paris",
+          "hits": 38,
+          "misses": 35,
+          "next_snapshot": 9,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 23,
+          "generated_step_processed": 9,
+          "generated_text_processed": "\",",
+          "hits": 60,
+          "misses": 23,
+          "next_snapshot": 10,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 17,
+          "generated_step_processed": 10,
+          "generated_text_processed": "\n",
+          "hits": 64,
+          "misses": 17,
+          "next_snapshot": 11,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 21,
+          "generated_step_processed": 11,
+          "generated_text_processed": " ",
+          "hits": 65,
+          "misses": 21,
+          "next_snapshot": 12,
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        },
+        {
+          "entries": 303,
+          "evictions": 19,
+          "generated_step_processed": 12,
+          "generated_text_processed": " \"",
+          "hits": 66,
+          "misses": 19,
+          "next_snapshot": "final",
+          "phase": "after_processing_generated_token",
+          "resident_bytes": 536150016
+        }
+      ]
+    }
+  ],
+  "scope": "Q4 source fallback cache snapshots recorded by qwen_sparse_cached_generate; packed resident experts are not cached unless q4_cache_packed_experts is enabled."
+}

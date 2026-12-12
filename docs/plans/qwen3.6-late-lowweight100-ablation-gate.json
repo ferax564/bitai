@@ -1,0 +1,72 @@
+{
+  "case_count": 4,
+  "general_policy": false,
+  "kind": "qwen_ablation_gate",
+  "label": "late_lowweight100_cross_prompt",
+  "max_score_delta": 1.0,
+  "pass": false,
+  "pass_count": 3,
+  "policy": "rejected as a general policy; use per-prompt gates only",
+  "rows": [
+    {
+      "ablation_text": "{\n  \"location\": \"Paris\",\n  \"",
+      "artifact": "docs/plans/qwen3.6-tool-json-late-lowweight100-decode-ablation-compare.json",
+      "baseline_text": "{\n  \"location\": \"Paris\",\n  \"",
+      "first_diff_step": null,
+      "kind": "qwen_tool_json_late_lowweight100_decode_ablation_compare",
+      "max_abs_selected_token_score_delta": 0.2996940612792969,
+      "pass": true,
+      "requested_count": 100,
+      "rss_within_limit": true,
+      "skipped_count": 85,
+      "skipped_weight_sum": 9.301051881164312,
+      "token_ids_match": true,
+      "unique_skipped_count": 80
+    },
+    {
+      "ablation_text": " Paris, a city renowned for its iconic",
+      "artifact": "docs/plans/qwen3.6-raw-france-late-lowweight100-decode-ablation-compare.json",
+      "baseline_text": " Paris, a city renowned for its iconic",
+      "first_diff_step": null,
+      "kind": "qwen_raw_france_late_lowweight100_decode_ablation_compare",
+      "max_abs_selected_token_score_delta": 0.09986495971679688,
+      "pass": true,
+      "requested_count": 100,
+      "rss_within_limit": true,
+      "skipped_count": 99,
+      "skipped_weight_sum": 13.281913209706545,
+      "token_ids_match": true,
+      "unique_skipped_count": 79
+    },
+    {
+      "ablation_text": " jumps over the lazy dog.\nThe",
+      "artifact": "docs/plans/qwen3.6-raw-fox-late-lowweight100-decode-ablation-compare.json",
+      "baseline_text": " jumps over the lazy dog.\nThe",
+      "first_diff_step": null,
+      "kind": "qwen_raw_fox_late_lowweight100_decode_ablation_compare",
+      "max_abs_selected_token_score_delta": 0.23279953002929688,
+      "pass": true,
+      "requested_count": 100,
+      "rss_within_limit": true,
+      "skipped_count": 85,
+      "skipped_weight_sum": 12.959396220743656,
+      "token_ids_match": true,
+      "unique_skipped_count": 80
+    },
+    {
+      "ablation_text": "5\n\n<think>\nHere's a thinking",
+      "artifact": "docs/plans/qwen3.6-raw-arithmetic-late-lowweight100-decode-ablation-compare.json",
+      "baseline_text": "5 is a famous example of a mathematical",
+      "first_diff_step": 2,
+      "kind": "qwen_raw_arithmetic_late_lowweight100_decode_ablation_compare",
+      "max_abs_selected_token_score_delta": 19.725439071655273,
+      "pass": false,
+      "requested_count": 100,
+      "rss_within_limit": true,
+      "skipped_count": 46,
+      "skipped_weight_sum": 6.532956989482045,
+      "token_ids_match": false,
+      "unique_skipped_count": 31
+    }
+  ]
+}

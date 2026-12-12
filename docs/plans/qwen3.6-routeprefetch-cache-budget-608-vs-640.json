@@ -1,0 +1,61 @@
+{
+  "best_observed_budget_mb": 608,
+  "conclusion": "608 MiB is enough for the current plain chat prompt route prefetch plus the first three generated tokens with zero q4 cache evictions.",
+  "kind": "qwen_routeprefetch_cache_budget_compare",
+  "resident_slack_bytes_at_608mb": 524288,
+  "runs": {
+    "608": {
+      "artifact": "docs/plans/qwen3.6-greedy-chat-3tok-plain-routeprefetch608.json",
+      "fallback_unique_layer_experts_per_step": [
+        336,
+        346,
+        360
+      ],
+      "generated_tokens": [
+        "The",
+        " capital",
+        " of"
+      ],
+      "missing_expert_count_per_step": [
+        0,
+        0,
+        0
+      ],
+      "prefetch_q4_bytes": 594542592,
+      "prefetch_slots": 336,
+      "q4_cache_budget_bytes": 637534208,
+      "q4_cache_entries": 360,
+      "q4_cache_evictions": 0,
+      "q4_cache_hits": 1018,
+      "q4_cache_misses": 360,
+      "q4_cache_resident_bytes": 637009920
+    },
+    "640": {
+      "artifact": "docs/plans/qwen3.6-greedy-chat-3tok-plain-routeprefetch640.json",
+      "fallback_unique_layer_experts_per_step": [
+        336,
+        346,
+        360
+      ],
+      "generated_tokens": [
+        "The",
+        " capital",
+        " of"
+      ],
+      "missing_expert_count_per_step": [
+        0,
+        0,
+        0
+      ],
+      "prefetch_q4_bytes": 594542592,
+      "prefetch_slots": 336,
+      "q4_cache_budget_bytes": 671088640,
+      "q4_cache_entries": 360,
+      "q4_cache_evictions": 0,
+      "q4_cache_hits": 1018,
+      "q4_cache_misses": 360,
+      "q4_cache_resident_bytes": 637009920
+    }
+  },
+  "saved_budget_bytes_vs_640mb": 33554432
+}

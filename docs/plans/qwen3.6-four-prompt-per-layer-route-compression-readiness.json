@@ -1,0 +1,5665 @@
+{
+  "compression_candidate": false,
+  "interpretation": "Across full prompt+decode timelines, shared per-layer routes are a small minority. Use prompt-local exact schedules and on-demand exact fallback; treat shared slots as cache hints only.",
+  "kind": "qwen_four_prompt_per_layer_route_compression_readiness",
+  "layers": [
+    {
+      "avg_unique_slots_per_trace": 92.5,
+      "generated_feedback_union_slots": 150,
+      "layer": 0,
+      "max_unique_slots_per_trace": 154,
+      "min_unique_slots_per_trace": 65,
+      "missing_union_q4_mib": 79.3125,
+      "missing_union_slots": 47,
+      "multi_trace_slots": 105,
+      "prefill_union_slots": 164,
+      "resident_fraction_of_union": 0.7740384615384616,
+      "resident_union_slots": 161,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 13,
+      "shared_fraction_of_union": 0.0625,
+      "single_trace_fraction_of_union": 0.4951923076923077,
+      "single_trace_slots": 103,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 173,
+          "summed_weight": 0.9052511230111122,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 208,
+          "summed_weight": 0.759252518415451,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 235,
+          "summed_weight": 0.7389305457472801,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 38,
+          "summed_weight": 0.7063214331865311,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 252,
+          "summed_weight": 0.6499180719256401,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 156,
+          "summed_weight": 0.6096487864851952,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 168,
+          "summed_weight": 0.569864921271801,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 143,
+          "summed_weight": 0.4785117730498314,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        81,
+        112,
+        238,
+        181,
+        187,
+        43,
+        41,
+        134
+      ],
+      "union_slots": 208
+    },
+    {
+      "avg_unique_slots_per_trace": 90.25,
+      "generated_feedback_union_slots": 147,
+      "layer": 1,
+      "max_unique_slots_per_trace": 158,
+      "min_unique_slots_per_trace": 60,
+      "missing_union_q4_mib": 79.3125,
+      "missing_union_slots": 47,
+      "multi_trace_slots": 104,
+      "prefill_union_slots": 149,
+      "resident_fraction_of_union": 0.7696078431372549,
+      "resident_union_slots": 157,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 13,
+      "shared_fraction_of_union": 0.06372549019607843,
+      "single_trace_fraction_of_union": 0.49019607843137253,
+      "single_trace_slots": 100,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 221,
+          "summed_weight": 0.9587038345634937,
+          "trace_count": 3,
+          "uses": 9
+        },
+        {
+          "expert": 82,
+          "summed_weight": 0.9537632986903191,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 172,
+          "summed_weight": 0.860015757381916,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 129,
+          "summed_weight": 0.7108058892190456,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 108,
+          "summed_weight": 0.6216351538896561,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 126,
+          "summed_weight": 0.5841676220297813,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.5459516420960426,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 161,
+          "summed_weight": 0.5072106868028641,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        112,
+        205,
+        214,
+        250,
+        206,
+        19,
+        86,
+        66
+      ],
+      "union_slots": 204
+    },
+    {
+      "avg_unique_slots_per_trace": 84.5,
+      "generated_feedback_union_slots": 136,
+      "layer": 2,
+      "max_unique_slots_per_trace": 137,
+      "min_unique_slots_per_trace": 62,
+      "missing_union_q4_mib": 67.5,
+      "missing_union_slots": 40,
+      "multi_trace_slots": 101,
+      "prefill_union_slots": 147,
+      "resident_fraction_of_union": 0.7905759162303665,
+      "resident_union_slots": 151,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.05759162303664921,
+      "single_trace_fraction_of_union": 0.4712041884816754,
+      "single_trace_slots": 90,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 121,
+          "summed_weight": 1.3911362774670124,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 41,
+          "summed_weight": 1.2325002402067184,
+          "trace_count": 1,
+          "uses": 11
+        },
+        {
+          "expert": 129,
+          "summed_weight": 0.9097928777337074,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 160,
+          "summed_weight": 0.7167122736573219,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 29,
+          "summed_weight": 0.7102094031870365,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 96,
+          "summed_weight": 0.697440855205059,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 236,
+          "summed_weight": 0.5477358102798462,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.5236293151974678,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        158,
+        217,
+        11,
+        60,
+        233,
+        235,
+        164,
+        139
+      ],
+      "union_slots": 191
+    },
+    {
+      "avg_unique_slots_per_trace": 77.25,
+      "generated_feedback_union_slots": 124,
+      "layer": 3,
+      "max_unique_slots_per_trace": 123,
+      "min_unique_slots_per_trace": 58,
+      "missing_union_q4_mib": 64.125,
+      "missing_union_slots": 38,
+      "multi_trace_slots": 81,
+      "prefill_union_slots": 138,
+      "resident_fraction_of_union": 0.7853107344632768,
+      "resident_union_slots": 139,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.06779661016949153,
+      "single_trace_fraction_of_union": 0.5423728813559322,
+      "single_trace_slots": 96,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 41,
+          "summed_weight": 0.9908726997673512,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 12,
+          "summed_weight": 0.7400519624352455,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 213,
+          "summed_weight": 0.7388689145445824,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 20,
+          "summed_weight": 0.6866860836744308,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 237,
+          "summed_weight": 0.5931641459465027,
+          "trace_count": 1,
+          "uses": 1
+        },
+        {
+          "expert": 128,
+          "summed_weight": 0.5640813410282135,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 77,
+          "summed_weight": 0.5574666112661362,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 91,
+          "summed_weight": 0.5380031988024712,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        225,
+        113,
+        39,
+        202,
+        167,
+        163,
+        36,
+        171
+      ],
+      "union_slots": 177
+    },
+    {
+      "avg_unique_slots_per_trace": 69.75,
+      "generated_feedback_union_slots": 106,
+      "layer": 4,
+      "max_unique_slots_per_trace": 112,
+      "min_unique_slots_per_trace": 50,
+      "missing_union_q4_mib": 59.0625,
+      "missing_union_slots": 35,
+      "multi_trace_slots": 71,
+      "prefill_union_slots": 126,
+      "resident_fraction_of_union": 0.7891566265060241,
+      "resident_union_slots": 131,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.06626506024096386,
+      "single_trace_fraction_of_union": 0.572289156626506,
+      "single_trace_slots": 95,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 235,
+          "summed_weight": 1.0510652512311935,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 222,
+          "summed_weight": 0.8545597493648529,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 228,
+          "summed_weight": 0.8464965634047985,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 13,
+          "summed_weight": 0.7653085589408875,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 205,
+          "summed_weight": 0.7581691667437553,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 169,
+          "summed_weight": 0.581466555595398,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 12,
+          "summed_weight": 0.564422681927681,
+          "trace_count": 2,
+          "uses": 3
+        },
+        {
+          "expert": 139,
+          "summed_weight": 0.5500913187861443,
+          "trace_count": 1,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        154,
+        88,
+        195,
+        233,
+        206,
+        160,
+        149,
+        80
+      ],
+      "union_slots": 166
+    },
+    {
+      "avg_unique_slots_per_trace": 64.25,
+      "generated_feedback_union_slots": 106,
+      "layer": 5,
+      "max_unique_slots_per_trace": 105,
+      "min_unique_slots_per_trace": 47,
+      "missing_union_q4_mib": 59.0625,
+      "missing_union_slots": 35,
+      "multi_trace_slots": 71,
+      "prefill_union_slots": 110,
+      "resident_fraction_of_union": 0.7635135135135135,
+      "resident_union_slots": 113,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.07432432432432433,
+      "single_trace_fraction_of_union": 0.5202702702702703,
+      "single_trace_slots": 77,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 102,
+          "summed_weight": 5.539625961333513,
+          "trace_count": 2,
+          "uses": 18
+        },
+        {
+          "expert": 88,
+          "summed_weight": 1.1713118180632591,
+          "trace_count": 3,
+          "uses": 9
+        },
+        {
+          "expert": 249,
+          "summed_weight": 0.9144300892949104,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 135,
+          "summed_weight": 0.8945844173431396,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 105,
+          "summed_weight": 0.8556174486875534,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 95,
+          "summed_weight": 0.8201346881687641,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 5,
+          "summed_weight": 0.656363233923912,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 217,
+          "summed_weight": 0.4763540029525757,
+          "trace_count": 2,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        251,
+        110,
+        174,
+        15,
+        60,
+        213,
+        159,
+        166
+      ],
+      "union_slots": 148
+    },
+    {
+      "avg_unique_slots_per_trace": 56.5,
+      "generated_feedback_union_slots": 92,
+      "layer": 6,
+      "max_unique_slots_per_trace": 94,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 47.25,
+      "missing_union_slots": 28,
+      "multi_trace_slots": 52,
+      "prefill_union_slots": 108,
+      "resident_fraction_of_union": 0.8068965517241379,
+      "resident_union_slots": 117,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 10,
+      "shared_fraction_of_union": 0.06896551724137931,
+      "single_trace_fraction_of_union": 0.6413793103448275,
+      "single_trace_slots": 93,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 187,
+          "summed_weight": 3.050469048321247,
+          "trace_count": 2,
+          "uses": 19
+        },
+        {
+          "expert": 85,
+          "summed_weight": 1.9533089995384216,
+          "trace_count": 2,
+          "uses": 14
+        },
+        {
+          "expert": 202,
+          "summed_weight": 0.7837227806448936,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 242,
+          "summed_weight": 0.5796942561864853,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 60,
+          "summed_weight": 0.5686485059559345,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 203,
+          "summed_weight": 0.557583250105381,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 216,
+          "summed_weight": 0.5549836717545986,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 37,
+          "summed_weight": 0.5285884737968445,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        138,
+        196,
+        195,
+        110,
+        40,
+        46,
+        254,
+        91
+      ],
+      "union_slots": 145
+    },
+    {
+      "avg_unique_slots_per_trace": 50.25,
+      "generated_feedback_union_slots": 85,
+      "layer": 7,
+      "max_unique_slots_per_trace": 79,
+      "min_unique_slots_per_trace": 37,
+      "missing_union_q4_mib": 28.6875,
+      "missing_union_slots": 17,
+      "multi_trace_slots": 45,
+      "prefill_union_slots": 87,
+      "resident_fraction_of_union": 0.8629032258064516,
+      "resident_union_slots": 107,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 13,
+      "shared_fraction_of_union": 0.10483870967741936,
+      "single_trace_fraction_of_union": 0.6370967741935484,
+      "single_trace_slots": 79,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 125,
+          "summed_weight": 7.083571556955576,
+          "trace_count": 2,
+          "uses": 30
+        },
+        {
+          "expert": 94,
+          "summed_weight": 2.180472455918789,
+          "trace_count": 2,
+          "uses": 18
+        },
+        {
+          "expert": 198,
+          "summed_weight": 0.5605783388018608,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 207,
+          "summed_weight": 0.5066110044717789,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 2,
+          "summed_weight": 0.32548588514328003,
+          "trace_count": 1,
+          "uses": 2
+        },
+        {
+          "expert": 1,
+          "summed_weight": 0.20879490673542023,
+          "trace_count": 2,
+          "uses": 3
+        },
+        {
+          "expert": 236,
+          "summed_weight": 0.1738853082060814,
+          "trace_count": 1,
+          "uses": 2
+        },
+        {
+          "expert": 193,
+          "summed_weight": 0.16540035977959633,
+          "trace_count": 2,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        245,
+        116,
+        147,
+        166,
+        221,
+        6,
+        191,
+        241
+      ],
+      "union_slots": 124
+    },
+    {
+      "avg_unique_slots_per_trace": 47.75,
+      "generated_feedback_union_slots": 80,
+      "layer": 8,
+      "max_unique_slots_per_trace": 75,
+      "min_unique_slots_per_trace": 36,
+      "missing_union_q4_mib": 27.0,
+      "missing_union_slots": 16,
+      "multi_trace_slots": 43,
+      "prefill_union_slots": 77,
+      "resident_fraction_of_union": 0.8558558558558559,
+      "resident_union_slots": 95,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.14414414414414414,
+      "single_trace_fraction_of_union": 0.6126126126126126,
+      "single_trace_slots": 68,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 32,
+          "summed_weight": 1.100572757422924,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 46,
+          "summed_weight": 0.9286083802580833,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 82,
+          "summed_weight": 0.6339849978685379,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 239,
+          "summed_weight": 0.4027010649442673,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 95,
+          "summed_weight": 0.2903537228703499,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 146,
+          "summed_weight": 0.22102343291044235,
+          "trace_count": 1,
+          "uses": 2
+        },
+        {
+          "expert": 26,
+          "summed_weight": 0.2055455669760704,
+          "trace_count": 1,
+          "uses": 2
+        },
+        {
+          "expert": 102,
+          "summed_weight": 0.1880485787987709,
+          "trace_count": 1,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        72,
+        123,
+        191,
+        232,
+        52,
+        50,
+        3,
+        63
+      ],
+      "union_slots": 111
+    },
+    {
+      "avg_unique_slots_per_trace": 54.5,
+      "generated_feedback_union_slots": 89,
+      "layer": 9,
+      "max_unique_slots_per_trace": 88,
+      "min_unique_slots_per_trace": 38,
+      "missing_union_q4_mib": 32.0625,
+      "missing_union_slots": 19,
+      "multi_trace_slots": 56,
+      "prefill_union_slots": 100,
+      "resident_fraction_of_union": 0.8527131782945736,
+      "resident_union_slots": 110,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 7,
+      "shared_fraction_of_union": 0.05426356589147287,
+      "single_trace_fraction_of_union": 0.5658914728682171,
+      "single_trace_slots": 73,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 0,
+          "summed_weight": 2.088285818696022,
+          "trace_count": 2,
+          "uses": 16
+        },
+        {
+          "expert": 139,
+          "summed_weight": 2.027336001396179,
+          "trace_count": 2,
+          "uses": 14
+        },
+        {
+          "expert": 100,
+          "summed_weight": 1.8237169086933136,
+          "trace_count": 3,
+          "uses": 16
+        },
+        {
+          "expert": 121,
+          "summed_weight": 1.3752792924642563,
+          "trace_count": 3,
+          "uses": 15
+        },
+        {
+          "expert": 65,
+          "summed_weight": 1.0318427011370659,
+          "trace_count": 4,
+          "uses": 11
+        },
+        {
+          "expert": 86,
+          "summed_weight": 0.7201853170990944,
+          "trace_count": 3,
+          "uses": 7
+        },
+        {
+          "expert": 176,
+          "summed_weight": 0.3367300294339657,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 186,
+          "summed_weight": 0.3053598292171955,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        95,
+        58,
+        72,
+        65,
+        246,
+        210,
+        122
+      ],
+      "union_slots": 129
+    },
+    {
+      "avg_unique_slots_per_trace": 64.75,
+      "generated_feedback_union_slots": 100,
+      "layer": 10,
+      "max_unique_slots_per_trace": 110,
+      "min_unique_slots_per_trace": 48,
+      "missing_union_q4_mib": 52.3125,
+      "missing_union_slots": 31,
+      "multi_trace_slots": 68,
+      "prefill_union_slots": 109,
+      "resident_fraction_of_union": 0.7905405405405406,
+      "resident_union_slots": 117,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.10135135135135136,
+      "single_trace_fraction_of_union": 0.5405405405405406,
+      "single_trace_slots": 80,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 196,
+          "summed_weight": 2.3778281211853027,
+          "trace_count": 2,
+          "uses": 13
+        },
+        {
+          "expert": 181,
+          "summed_weight": 2.25030180811882,
+          "trace_count": 2,
+          "uses": 14
+        },
+        {
+          "expert": 170,
+          "summed_weight": 1.4238417521119118,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 56,
+          "summed_weight": 1.0154795162379742,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 218,
+          "summed_weight": 0.9404875971376896,
+          "trace_count": 3,
+          "uses": 7
+        },
+        {
+          "expert": 239,
+          "summed_weight": 0.8916655406355858,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 27,
+          "summed_weight": 0.8399793356657028,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 228,
+          "summed_weight": 0.7118868008255959,
+          "trace_count": 2,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        124,
+        70,
+        175,
+        120,
+        68,
+        247,
+        163,
+        162
+      ],
+      "union_slots": 148
+    },
+    {
+      "avg_unique_slots_per_trace": 72.5,
+      "generated_feedback_union_slots": 112,
+      "layer": 11,
+      "max_unique_slots_per_trace": 124,
+      "min_unique_slots_per_trace": 51,
+      "missing_union_q4_mib": 48.9375,
+      "missing_union_slots": 29,
+      "multi_trace_slots": 79,
+      "prefill_union_slots": 131,
+      "resident_fraction_of_union": 0.8253012048192772,
+      "resident_union_slots": 137,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 17,
+      "shared_fraction_of_union": 0.10240963855421686,
+      "single_trace_fraction_of_union": 0.5240963855421686,
+      "single_trace_slots": 87,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 64,
+          "summed_weight": 1.2810959070920944,
+          "trace_count": 4,
+          "uses": 7
+        },
+        {
+          "expert": 102,
+          "summed_weight": 0.8867848217487335,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 194,
+          "summed_weight": 0.8769461512565613,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.7539195567369461,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 173,
+          "summed_weight": 0.6654139012098312,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 110,
+          "summed_weight": 0.6522595882415771,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 195,
+          "summed_weight": 0.6274892687797546,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 183,
+          "summed_weight": 0.42714573442935944,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        107,
+        180,
+        191,
+        124,
+        237,
+        143,
+        37,
+        64
+      ],
+      "union_slots": 166
+    },
+    {
+      "avg_unique_slots_per_trace": 59.25,
+      "generated_feedback_union_slots": 95,
+      "layer": 12,
+      "max_unique_slots_per_trace": 95,
+      "min_unique_slots_per_trace": 43,
+      "missing_union_q4_mib": 42.1875,
+      "missing_union_slots": 25,
+      "multi_trace_slots": 60,
+      "prefill_union_slots": 105,
+      "resident_fraction_of_union": 0.8214285714285714,
+      "resident_union_slots": 115,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.10714285714285714,
+      "single_trace_fraction_of_union": 0.5714285714285714,
+      "single_trace_slots": 80,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 230,
+          "summed_weight": 2.723693370819092,
+          "trace_count": 2,
+          "uses": 20
+        },
+        {
+          "expert": 220,
+          "summed_weight": 1.5410756021738052,
+          "trace_count": 1,
+          "uses": 15
+        },
+        {
+          "expert": 87,
+          "summed_weight": 0.8416186645627022,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 186,
+          "summed_weight": 0.7007035464048386,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 74,
+          "summed_weight": 0.6738689318299294,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 53,
+          "summed_weight": 0.5194847658276558,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 38,
+          "summed_weight": 0.34523456543684006,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 84,
+          "summed_weight": 0.3291831314563751,
+          "trace_count": 1,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        221,
+        60,
+        1,
+        4,
+        16,
+        13,
+        124,
+        50
+      ],
+      "union_slots": 140
+    },
+    {
+      "avg_unique_slots_per_trace": 56.25,
+      "generated_feedback_union_slots": 88,
+      "layer": 13,
+      "max_unique_slots_per_trace": 91,
+      "min_unique_slots_per_trace": 40,
+      "missing_union_q4_mib": 43.875,
+      "missing_union_slots": 26,
+      "multi_trace_slots": 52,
+      "prefill_union_slots": 104,
+      "resident_fraction_of_union": 0.8074074074074075,
+      "resident_union_slots": 109,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.08148148148148149,
+      "single_trace_fraction_of_union": 0.6148148148148148,
+      "single_trace_slots": 83,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 249,
+          "summed_weight": 3.375143378973007,
+          "trace_count": 1,
+          "uses": 14
+        },
+        {
+          "expert": 110,
+          "summed_weight": 1.4432887062430382,
+          "trace_count": 3,
+          "uses": 12
+        },
+        {
+          "expert": 239,
+          "summed_weight": 1.3400565311312675,
+          "trace_count": 2,
+          "uses": 13
+        },
+        {
+          "expert": 4,
+          "summed_weight": 0.5467473939061165,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 215,
+          "summed_weight": 0.47276993095874786,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 18,
+          "summed_weight": 0.455282025039196,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 38,
+          "summed_weight": 0.391172431409359,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 147,
+          "summed_weight": 0.26581718027591705,
+          "trace_count": 1,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        202,
+        47,
+        231,
+        194,
+        132,
+        119,
+        200,
+        221
+      ],
+      "union_slots": 135
+    },
+    {
+      "avg_unique_slots_per_trace": 49.5,
+      "generated_feedback_union_slots": 84,
+      "layer": 14,
+      "max_unique_slots_per_trace": 81,
+      "min_unique_slots_per_trace": 34,
+      "missing_union_q4_mib": 37.125,
+      "missing_union_slots": 22,
+      "multi_trace_slots": 41,
+      "prefill_union_slots": 88,
+      "resident_fraction_of_union": 0.8211382113821138,
+      "resident_union_slots": 101,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.0975609756097561,
+      "single_trace_fraction_of_union": 0.6666666666666666,
+      "single_trace_slots": 82,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 104,
+          "summed_weight": 4.042517781257629,
+          "trace_count": 2,
+          "uses": 14
+        },
+        {
+          "expert": 116,
+          "summed_weight": 2.145466137677431,
+          "trace_count": 1,
+          "uses": 20
+        },
+        {
+          "expert": 32,
+          "summed_weight": 0.9153768867254257,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 91,
+          "summed_weight": 0.75368282943964,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 254,
+          "summed_weight": 0.6983033642172813,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 250,
+          "summed_weight": 0.695971243083477,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 172,
+          "summed_weight": 0.6732239723205566,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 114,
+          "summed_weight": 0.527177020907402,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        225,
+        105,
+        217,
+        160,
+        17,
+        191,
+        57,
+        136
+      ],
+      "union_slots": 123
+    },
+    {
+      "avg_unique_slots_per_trace": 53.25,
+      "generated_feedback_union_slots": 86,
+      "layer": 15,
+      "max_unique_slots_per_trace": 90,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 28.6875,
+      "missing_union_slots": 17,
+      "multi_trace_slots": 52,
+      "prefill_union_slots": 100,
+      "resident_fraction_of_union": 0.864,
+      "resident_union_slots": 108,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.096,
+      "single_trace_fraction_of_union": 0.584,
+      "single_trace_slots": 73,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 138,
+          "summed_weight": 3.043363094329834,
+          "trace_count": 3,
+          "uses": 17
+        },
+        {
+          "expert": 237,
+          "summed_weight": 2.271737761795521,
+          "trace_count": 2,
+          "uses": 13
+        },
+        {
+          "expert": 27,
+          "summed_weight": 2.1457572281360626,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 54,
+          "summed_weight": 1.148015584796667,
+          "trace_count": 3,
+          "uses": 12
+        },
+        {
+          "expert": 126,
+          "summed_weight": 1.040390782058239,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 55,
+          "summed_weight": 0.7792881987988949,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 207,
+          "summed_weight": 0.27697308361530304,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 254,
+          "summed_weight": 0.2460600882768631,
+          "trace_count": 2,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        229,
+        225,
+        18,
+        85,
+        218,
+        82,
+        247,
+        155
+      ],
+      "union_slots": 125
+    },
+    {
+      "avg_unique_slots_per_trace": 54.75,
+      "generated_feedback_union_slots": 91,
+      "layer": 16,
+      "max_unique_slots_per_trace": 93,
+      "min_unique_slots_per_trace": 33,
+      "missing_union_q4_mib": 30.375,
+      "missing_union_slots": 18,
+      "multi_trace_slots": 49,
+      "prefill_union_slots": 99,
+      "resident_fraction_of_union": 0.8646616541353384,
+      "resident_union_slots": 115,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 14,
+      "shared_fraction_of_union": 0.10526315789473684,
+      "single_trace_fraction_of_union": 0.631578947368421,
+      "single_trace_slots": 84,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 30,
+          "summed_weight": 1.5489990040659904,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 183,
+          "summed_weight": 0.8386157592758536,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 32,
+          "summed_weight": 0.7319291085004807,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 9,
+          "summed_weight": 0.5060548037290573,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.3482920676469803,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 254,
+          "summed_weight": 0.33871733397245407,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 231,
+          "summed_weight": 0.2825861796736717,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 5,
+          "summed_weight": 0.2553233653306961,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        130,
+        233,
+        89,
+        28,
+        51,
+        234,
+        166,
+        38
+      ],
+      "union_slots": 133
+    },
+    {
+      "avg_unique_slots_per_trace": 53.0,
+      "generated_feedback_union_slots": 89,
+      "layer": 17,
+      "max_unique_slots_per_trace": 86,
+      "min_unique_slots_per_trace": 38,
+      "missing_union_q4_mib": 35.4375,
+      "missing_union_slots": 21,
+      "multi_trace_slots": 46,
+      "prefill_union_slots": 93,
+      "resident_fraction_of_union": 0.8346456692913385,
+      "resident_union_slots": 106,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.12598425196850394,
+      "single_trace_fraction_of_union": 0.6377952755905512,
+      "single_trace_slots": 81,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 180,
+          "summed_weight": 2.338032115250826,
+          "trace_count": 2,
+          "uses": 15
+        },
+        {
+          "expert": 253,
+          "summed_weight": 2.0344445556402206,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 192,
+          "summed_weight": 1.4593135714530945,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 2,
+          "summed_weight": 1.419661045074463,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 178,
+          "summed_weight": 0.7584222853183746,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 17,
+          "summed_weight": 0.5466440059244633,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 215,
+          "summed_weight": 0.43823593109846115,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 84,
+          "summed_weight": 0.40979544818401337,
+          "trace_count": 2,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        248,
+        64,
+        96,
+        144,
+        35,
+        220,
+        106,
+        232
+      ],
+      "union_slots": 127
+    },
+    {
+      "avg_unique_slots_per_trace": 53.5,
+      "generated_feedback_union_slots": 82,
+      "layer": 18,
+      "max_unique_slots_per_trace": 92,
+      "min_unique_slots_per_trace": 33,
+      "missing_union_q4_mib": 40.5,
+      "missing_union_slots": 24,
+      "multi_trace_slots": 52,
+      "prefill_union_slots": 94,
+      "resident_fraction_of_union": 0.8048780487804879,
+      "resident_union_slots": 99,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 17,
+      "shared_fraction_of_union": 0.13821138211382114,
+      "single_trace_fraction_of_union": 0.5772357723577236,
+      "single_trace_slots": 71,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 1,
+          "summed_weight": 5.107967294752598,
+          "trace_count": 2,
+          "uses": 28
+        },
+        {
+          "expert": 182,
+          "summed_weight": 2.6322045996785164,
+          "trace_count": 4,
+          "uses": 24
+        },
+        {
+          "expert": 223,
+          "summed_weight": 2.123844839632511,
+          "trace_count": 1,
+          "uses": 13
+        },
+        {
+          "expert": 235,
+          "summed_weight": 1.884526789188385,
+          "trace_count": 2,
+          "uses": 12
+        },
+        {
+          "expert": 175,
+          "summed_weight": 1.8308856934309006,
+          "trace_count": 1,
+          "uses": 13
+        },
+        {
+          "expert": 133,
+          "summed_weight": 1.2430455163121223,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 17,
+          "summed_weight": 0.9232160858809948,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 68,
+          "summed_weight": 0.7918224111199379,
+          "trace_count": 1,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        30,
+        34,
+        195,
+        100,
+        182,
+        13,
+        199,
+        201
+      ],
+      "union_slots": 123
+    },
+    {
+      "avg_unique_slots_per_trace": 51.75,
+      "generated_feedback_union_slots": 81,
+      "layer": 19,
+      "max_unique_slots_per_trace": 83,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 32.0625,
+      "missing_union_slots": 19,
+      "multi_trace_slots": 46,
+      "prefill_union_slots": 90,
+      "resident_fraction_of_union": 0.8455284552845529,
+      "resident_union_slots": 104,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.12195121951219512,
+      "single_trace_fraction_of_union": 0.6260162601626016,
+      "single_trace_slots": 77,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 192,
+          "summed_weight": 1.3002412617206573,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 101,
+          "summed_weight": 1.0755146816372871,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 8,
+          "summed_weight": 0.9375995844602585,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 109,
+          "summed_weight": 0.6454745754599571,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 42,
+          "summed_weight": 0.369760412722826,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 49,
+          "summed_weight": 0.1462138518691063,
+          "trace_count": 2,
+          "uses": 2
+        },
+        {
+          "expert": 151,
+          "summed_weight": 0.1264682114124298,
+          "trace_count": 1,
+          "uses": 1
+        },
+        {
+          "expert": 53,
+          "summed_weight": 0.1243746280670166,
+          "trace_count": 1,
+          "uses": 1
+        }
+      ],
+      "top_shared_experts": [
+        215,
+        41,
+        36,
+        114,
+        35,
+        239,
+        162,
+        173
+      ],
+      "union_slots": 123
+    },
+    {
+      "avg_unique_slots_per_trace": 48.0,
+      "generated_feedback_union_slots": 73,
+      "layer": 20,
+      "max_unique_slots_per_trace": 65,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 30.375,
+      "missing_union_slots": 18,
+      "multi_trace_slots": 47,
+      "prefill_union_slots": 86,
+      "resident_fraction_of_union": 0.8392857142857143,
+      "resident_union_slots": 94,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.10714285714285714,
+      "single_trace_fraction_of_union": 0.5803571428571429,
+      "single_trace_slots": 65,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 183,
+          "summed_weight": 6.665457524359226,
+          "trace_count": 2,
+          "uses": 30
+        },
+        {
+          "expert": 66,
+          "summed_weight": 1.6785808354616165,
+          "trace_count": 1,
+          "uses": 14
+        },
+        {
+          "expert": 32,
+          "summed_weight": 1.39829483628273,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 46,
+          "summed_weight": 1.3296234235167503,
+          "trace_count": 1,
+          "uses": 12
+        },
+        {
+          "expert": 193,
+          "summed_weight": 0.6342546865344048,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 212,
+          "summed_weight": 0.6263241022825241,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 113,
+          "summed_weight": 0.309767909348011,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 96,
+          "summed_weight": 0.2806936055421829,
+          "trace_count": 1,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        172,
+        17,
+        175,
+        8,
+        186,
+        127,
+        115,
+        112
+      ],
+      "union_slots": 112
+    },
+    {
+      "avg_unique_slots_per_trace": 50.5,
+      "generated_feedback_union_slots": 78,
+      "layer": 21,
+      "max_unique_slots_per_trace": 79,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 28.6875,
+      "missing_union_slots": 17,
+      "multi_trace_slots": 48,
+      "prefill_union_slots": 99,
+      "resident_fraction_of_union": 0.8617886178861789,
+      "resident_union_slots": 106,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.0975609756097561,
+      "single_trace_fraction_of_union": 0.6097560975609756,
+      "single_trace_slots": 75,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 171,
+          "summed_weight": 5.9123329892754555,
+          "trace_count": 1,
+          "uses": 18
+        },
+        {
+          "expert": 254,
+          "summed_weight": 2.4530831314623356,
+          "trace_count": 1,
+          "uses": 18
+        },
+        {
+          "expert": 139,
+          "summed_weight": 2.2970674354583025,
+          "trace_count": 2,
+          "uses": 21
+        },
+        {
+          "expert": 38,
+          "summed_weight": 1.594595294445753,
+          "trace_count": 2,
+          "uses": 13
+        },
+        {
+          "expert": 154,
+          "summed_weight": 1.1731046289205551,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 24,
+          "summed_weight": 0.48183927685022354,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 176,
+          "summed_weight": 0.45233355462551117,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 203,
+          "summed_weight": 0.3793709725141525,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        95,
+        72,
+        58,
+        44,
+        184,
+        45,
+        246,
+        127
+      ],
+      "union_slots": 123
+    },
+    {
+      "avg_unique_slots_per_trace": 65.5,
+      "generated_feedback_union_slots": 98,
+      "layer": 22,
+      "max_unique_slots_per_trace": 110,
+      "min_unique_slots_per_trace": 45,
+      "missing_union_q4_mib": 42.1875,
+      "missing_union_slots": 25,
+      "multi_trace_slots": 69,
+      "prefill_union_slots": 124,
+      "resident_fraction_of_union": 0.8344370860927153,
+      "resident_union_slots": 126,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.07947019867549669,
+      "single_trace_fraction_of_union": 0.543046357615894,
+      "single_trace_slots": 82,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 181,
+          "summed_weight": 1.8245400488376617,
+          "trace_count": 1,
+          "uses": 11
+        },
+        {
+          "expert": 170,
+          "summed_weight": 1.764739729464054,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 172,
+          "summed_weight": 0.9667776972055435,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 218,
+          "summed_weight": 0.8325639292597771,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 158,
+          "summed_weight": 0.5473762825131416,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 230,
+          "summed_weight": 0.430301234126091,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 225,
+          "summed_weight": 0.4148247018456459,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 118,
+          "summed_weight": 0.3763346001505852,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        124,
+        70,
+        120,
+        175,
+        82,
+        192,
+        133,
+        68
+      ],
+      "union_slots": 151
+    },
+    {
+      "avg_unique_slots_per_trace": 71.5,
+      "generated_feedback_union_slots": 104,
+      "layer": 23,
+      "max_unique_slots_per_trace": 125,
+      "min_unique_slots_per_trace": 51,
+      "missing_union_q4_mib": 42.1875,
+      "missing_union_slots": 25,
+      "multi_trace_slots": 75,
+      "prefill_union_slots": 139,
+      "resident_fraction_of_union": 0.8475609756097561,
+      "resident_union_slots": 139,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.09146341463414634,
+      "single_trace_fraction_of_union": 0.5426829268292683,
+      "single_trace_slots": 89,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 81,
+          "summed_weight": 1.4097294881939888,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 248,
+          "summed_weight": 1.1132325902581215,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 46,
+          "summed_weight": 0.9729091450572014,
+          "trace_count": 3,
+          "uses": 10
+        },
+        {
+          "expert": 83,
+          "summed_weight": 0.944663293659687,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 10,
+          "summed_weight": 0.6170977987349033,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 66,
+          "summed_weight": 0.5181310959160328,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 194,
+          "summed_weight": 0.4548950046300888,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.4447731450200081,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        180,
+        128,
+        108,
+        107,
+        174,
+        64,
+        71,
+        124
+      ],
+      "union_slots": 164
+    },
+    {
+      "avg_unique_slots_per_trace": 57.0,
+      "generated_feedback_union_slots": 81,
+      "layer": 24,
+      "max_unique_slots_per_trace": 95,
+      "min_unique_slots_per_trace": 42,
+      "missing_union_q4_mib": 47.25,
+      "missing_union_slots": 28,
+      "multi_trace_slots": 53,
+      "prefill_union_slots": 105,
+      "resident_fraction_of_union": 0.7941176470588235,
+      "resident_union_slots": 108,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.11764705882352941,
+      "single_trace_fraction_of_union": 0.6102941176470589,
+      "single_trace_slots": 83,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 220,
+          "summed_weight": 1.4534457698464394,
+          "trace_count": 1,
+          "uses": 13
+        },
+        {
+          "expert": 135,
+          "summed_weight": 1.1985794305801392,
+          "trace_count": 2,
+          "uses": 12
+        },
+        {
+          "expert": 3,
+          "summed_weight": 1.0203900411725044,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 46,
+          "summed_weight": 0.8215059116482735,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 248,
+          "summed_weight": 0.7425383850932121,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 87,
+          "summed_weight": 0.6801895052194595,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 161,
+          "summed_weight": 0.5279567316174507,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 63,
+          "summed_weight": 0.479787215590477,
+          "trace_count": 2,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        1,
+        221,
+        60,
+        53,
+        107,
+        158,
+        50,
+        216
+      ],
+      "union_slots": 136
+    },
+    {
+      "avg_unique_slots_per_trace": 56.5,
+      "generated_feedback_union_slots": 87,
+      "layer": 25,
+      "max_unique_slots_per_trace": 92,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 35.4375,
+      "missing_union_slots": 21,
+      "multi_trace_slots": 56,
+      "prefill_union_slots": 104,
+      "resident_fraction_of_union": 0.8359375,
+      "resident_union_slots": 107,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.125,
+      "single_trace_fraction_of_union": 0.5625,
+      "single_trace_slots": 72,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 249,
+          "summed_weight": 2.6775016710162163,
+          "trace_count": 1,
+          "uses": 15
+        },
+        {
+          "expert": 250,
+          "summed_weight": 1.2687601447105408,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 248,
+          "summed_weight": 1.2280097678303719,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 139,
+          "summed_weight": 0.5332774762064219,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 119,
+          "summed_weight": 0.4225284047424793,
+          "trace_count": 4,
+          "uses": 6
+        },
+        {
+          "expert": 11,
+          "summed_weight": 0.4224390536546707,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 147,
+          "summed_weight": 0.3647873178124428,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 105,
+          "summed_weight": 0.36074088513851166,
+          "trace_count": 1,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        202,
+        167,
+        182,
+        47,
+        110,
+        52,
+        26,
+        194
+      ],
+      "union_slots": 128
+    },
+    {
+      "avg_unique_slots_per_trace": 54.0,
+      "generated_feedback_union_slots": 85,
+      "layer": 26,
+      "max_unique_slots_per_trace": 97,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 28.6875,
+      "missing_union_slots": 17,
+      "multi_trace_slots": 49,
+      "prefill_union_slots": 104,
+      "resident_fraction_of_union": 0.8712121212121212,
+      "resident_union_slots": 115,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.11363636363636363,
+      "single_trace_fraction_of_union": 0.6287878787878788,
+      "single_trace_slots": 83,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 104,
+          "summed_weight": 1.300981305539608,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 250,
+          "summed_weight": 1.0022565722465515,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 254,
+          "summed_weight": 0.7143235057592392,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 102,
+          "summed_weight": 0.6485090106725693,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 0,
+          "summed_weight": 0.625991940498352,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 32,
+          "summed_weight": 0.6007784083485603,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 135,
+          "summed_weight": 0.3330087661743164,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 211,
+          "summed_weight": 0.2873259652405977,
+          "trace_count": 4,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        105,
+        225,
+        160,
+        217,
+        54,
+        137,
+        17,
+        81
+      ],
+      "union_slots": 132
+    },
+    {
+      "avg_unique_slots_per_trace": 55.75,
+      "generated_feedback_union_slots": 87,
+      "layer": 27,
+      "max_unique_slots_per_trace": 94,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 33.75,
+      "missing_union_slots": 20,
+      "multi_trace_slots": 52,
+      "prefill_union_slots": 112,
+      "resident_fraction_of_union": 0.8540145985401459,
+      "resident_union_slots": 117,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.08759124087591241,
+      "single_trace_fraction_of_union": 0.6204379562043796,
+      "single_trace_slots": 85,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 138,
+          "summed_weight": 3.3547334745526314,
+          "trace_count": 3,
+          "uses": 19
+        },
+        {
+          "expert": 210,
+          "summed_weight": 1.7809438109397888,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 26,
+          "summed_weight": 1.5471115559339523,
+          "trace_count": 2,
+          "uses": 12
+        },
+        {
+          "expert": 172,
+          "summed_weight": 1.418455183506012,
+          "trace_count": 1,
+          "uses": 13
+        },
+        {
+          "expert": 227,
+          "summed_weight": 1.1576815843582153,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 45,
+          "summed_weight": 0.49169810116291046,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 14,
+          "summed_weight": 0.348880834877491,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 81,
+          "summed_weight": 0.29363658279180527,
+          "trace_count": 2,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        85,
+        218,
+        191,
+        6,
+        247,
+        82,
+        225,
+        18
+      ],
+      "union_slots": 137
+    },
+    {
+      "avg_unique_slots_per_trace": 58.75,
+      "generated_feedback_union_slots": 88,
+      "layer": 28,
+      "max_unique_slots_per_trace": 97,
+      "min_unique_slots_per_trace": 35,
+      "missing_union_q4_mib": 45.5625,
+      "missing_union_slots": 27,
+      "multi_trace_slots": 59,
+      "prefill_union_slots": 104,
+      "resident_fraction_of_union": 0.8071428571428572,
+      "resident_union_slots": 113,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.08571428571428572,
+      "single_trace_fraction_of_union": 0.5785714285714286,
+      "single_trace_slots": 81,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 30,
+          "summed_weight": 3.0487080812454224,
+          "trace_count": 2,
+          "uses": 17
+        },
+        {
+          "expert": 34,
+          "summed_weight": 1.40738033503294,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 209,
+          "summed_weight": 1.2183945327997208,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.9642164260149002,
+          "trace_count": 1,
+          "uses": 11
+        },
+        {
+          "expert": 124,
+          "summed_weight": 0.9416949674487114,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 114,
+          "summed_weight": 0.6797600761055946,
+          "trace_count": 4,
+          "uses": 6
+        },
+        {
+          "expert": 118,
+          "summed_weight": 0.6662286296486855,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 132,
+          "summed_weight": 0.6362589672207832,
+          "trace_count": 1,
+          "uses": 7
+        }
+      ],
+      "top_shared_experts": [
+        130,
+        158,
+        113,
+        233,
+        166,
+        107,
+        114,
+        93
+      ],
+      "union_slots": 140
+    },
+    {
+      "avg_unique_slots_per_trace": 59.5,
+      "generated_feedback_union_slots": 87,
+      "layer": 29,
+      "max_unique_slots_per_trace": 105,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 52.3125,
+      "missing_union_slots": 31,
+      "multi_trace_slots": 53,
+      "prefill_union_slots": 114,
+      "resident_fraction_of_union": 0.7862068965517242,
+      "resident_union_slots": 114,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.10344827586206896,
+      "single_trace_fraction_of_union": 0.6344827586206897,
+      "single_trace_slots": 92,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 180,
+          "summed_weight": 3.3987018316984177,
+          "trace_count": 2,
+          "uses": 22
+        },
+        {
+          "expert": 232,
+          "summed_weight": 2.739642322063446,
+          "trace_count": 3,
+          "uses": 19
+        },
+        {
+          "expert": 192,
+          "summed_weight": 1.6197691559791565,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 240,
+          "summed_weight": 1.3627548664808273,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 219,
+          "summed_weight": 0.8354713320732117,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 223,
+          "summed_weight": 0.8044208139181137,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 187,
+          "summed_weight": 0.6319476962089539,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 236,
+          "summed_weight": 0.6190032511949539,
+          "trace_count": 3,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        64,
+        248,
+        220,
+        106,
+        96,
+        60,
+        9,
+        112
+      ],
+      "union_slots": 145
+    },
+    {
+      "avg_unique_slots_per_trace": 58.0,
+      "generated_feedback_union_slots": 78,
+      "layer": 30,
+      "max_unique_slots_per_trace": 97,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 38.8125,
+      "missing_union_slots": 23,
+      "multi_trace_slots": 55,
+      "prefill_union_slots": 109,
+      "resident_fraction_of_union": 0.8283582089552238,
+      "resident_union_slots": 111,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.11194029850746269,
+      "single_trace_fraction_of_union": 0.5895522388059702,
+      "single_trace_slots": 79,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 235,
+          "summed_weight": 3.4108211398124695,
+          "trace_count": 2,
+          "uses": 20
+        },
+        {
+          "expert": 223,
+          "summed_weight": 2.821828179061413,
+          "trace_count": 1,
+          "uses": 18
+        },
+        {
+          "expert": 225,
+          "summed_weight": 0.8988992348313332,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 152,
+          "summed_weight": 0.8475851267576218,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 68,
+          "summed_weight": 0.8149081319570541,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 41,
+          "summed_weight": 0.779346413910389,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 204,
+          "summed_weight": 0.7656947821378708,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 229,
+          "summed_weight": 0.6071601137518883,
+          "trace_count": 2,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        30,
+        31,
+        34,
+        13,
+        99,
+        174,
+        199,
+        234
+      ],
+      "union_slots": 134
+    },
+    {
+      "avg_unique_slots_per_trace": 51.75,
+      "generated_feedback_union_slots": 71,
+      "layer": 31,
+      "max_unique_slots_per_trace": 92,
+      "min_unique_slots_per_trace": 32,
+      "missing_union_q4_mib": 32.0625,
+      "missing_union_slots": 19,
+      "multi_trace_slots": 48,
+      "prefill_union_slots": 105,
+      "resident_fraction_of_union": 0.8503937007874016,
+      "resident_union_slots": 108,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.09448818897637795,
+      "single_trace_fraction_of_union": 0.6220472440944882,
+      "single_trace_slots": 79,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 101,
+          "summed_weight": 1.6893588975071907,
+          "trace_count": 1,
+          "uses": 15
+        },
+        {
+          "expert": 8,
+          "summed_weight": 1.442067950963974,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 216,
+          "summed_weight": 1.1763803139328957,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 180,
+          "summed_weight": 1.071263775229454,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 192,
+          "summed_weight": 0.9761222451925278,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 88,
+          "summed_weight": 0.8416398093104362,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 198,
+          "summed_weight": 0.5848022177815437,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 59,
+          "summed_weight": 0.5717133730649948,
+          "trace_count": 1,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        162,
+        35,
+        215,
+        172,
+        94,
+        20,
+        36,
+        114
+      ],
+      "union_slots": 127
+    },
+    {
+      "avg_unique_slots_per_trace": 60.5,
+      "generated_feedback_union_slots": 83,
+      "layer": 32,
+      "max_unique_slots_per_trace": 101,
+      "min_unique_slots_per_trace": 40,
+      "missing_union_q4_mib": 42.1875,
+      "missing_union_slots": 25,
+      "multi_trace_slots": 67,
+      "prefill_union_slots": 119,
+      "resident_fraction_of_union": 0.8226950354609929,
+      "resident_union_slots": 116,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 7,
+      "shared_fraction_of_union": 0.04964539007092199,
+      "single_trace_fraction_of_union": 0.524822695035461,
+      "single_trace_slots": 74,
+      "static_prune_risk_heuristic": "high",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 171,
+          "summed_weight": 2.829048465937376,
+          "trace_count": 2,
+          "uses": 21
+        },
+        {
+          "expert": 50,
+          "summed_weight": 1.2378588765859604,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 134,
+          "summed_weight": 1.0208692252635956,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 226,
+          "summed_weight": 0.9048510305583477,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 176,
+          "summed_weight": 0.8822178654372692,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 14,
+          "summed_weight": 0.6289476379752159,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 21,
+          "summed_weight": 0.6099978312849998,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 236,
+          "summed_weight": 0.508225329220295,
+          "trace_count": 1,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        112,
+        2,
+        224,
+        252,
+        68,
+        17,
+        205
+      ],
+      "union_slots": 141
+    },
+    {
+      "avg_unique_slots_per_trace": 62.75,
+      "generated_feedback_union_slots": 99,
+      "layer": 33,
+      "max_unique_slots_per_trace": 111,
+      "min_unique_slots_per_trace": 40,
+      "missing_union_q4_mib": 48.9375,
+      "missing_union_slots": 29,
+      "multi_trace_slots": 68,
+      "prefill_union_slots": 125,
+      "resident_fraction_of_union": 0.8040540540540541,
+      "resident_union_slots": 119,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 9,
+      "shared_fraction_of_union": 0.060810810810810814,
+      "single_trace_fraction_of_union": 0.5405405405405406,
+      "single_trace_slots": 80,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 10,
+          "summed_weight": 2.307192489504814,
+          "trace_count": 2,
+          "uses": 22
+        },
+        {
+          "expert": 92,
+          "summed_weight": 2.062054008245468,
+          "trace_count": 2,
+          "uses": 15
+        },
+        {
+          "expert": 50,
+          "summed_weight": 1.161512654274702,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 156,
+          "summed_weight": 0.8925440907478333,
+          "trace_count": 4,
+          "uses": 9
+        },
+        {
+          "expert": 85,
+          "summed_weight": 0.8295296803116798,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 214,
+          "summed_weight": 0.7957866489887238,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 94,
+          "summed_weight": 0.7476287819445133,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 217,
+          "summed_weight": 0.6444805711507797,
+          "trace_count": 1,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        127,
+        103,
+        144,
+        156,
+        23,
+        9,
+        5,
+        29
+      ],
+      "union_slots": 148
+    },
+    {
+      "avg_unique_slots_per_trace": 66.5,
+      "generated_feedback_union_slots": 106,
+      "layer": 34,
+      "max_unique_slots_per_trace": 103,
+      "min_unique_slots_per_trace": 47,
+      "missing_union_q4_mib": 50.625,
+      "missing_union_slots": 30,
+      "multi_trace_slots": 75,
+      "prefill_union_slots": 120,
+      "resident_fraction_of_union": 0.803921568627451,
+      "resident_union_slots": 123,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 7,
+      "shared_fraction_of_union": 0.0457516339869281,
+      "single_trace_fraction_of_union": 0.5098039215686274,
+      "single_trace_slots": 78,
+      "static_prune_risk_heuristic": "high",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 187,
+          "summed_weight": 1.050680972635746,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 10,
+          "summed_weight": 0.8515970520675182,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 188,
+          "summed_weight": 0.8500922694802284,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 246,
+          "summed_weight": 0.8038417249917984,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 123,
+          "summed_weight": 0.8022018931806087,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.7500574737787247,
+          "trace_count": 3,
+          "uses": 7
+        },
+        {
+          "expert": 163,
+          "summed_weight": 0.6810876503586769,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 47,
+          "summed_weight": 0.6509199365973473,
+          "trace_count": 2,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        63,
+        85,
+        51,
+        227,
+        231,
+        48,
+        202
+      ],
+      "union_slots": 153
+    },
+    {
+      "avg_unique_slots_per_trace": 59.0,
+      "generated_feedback_union_slots": 79,
+      "layer": 35,
+      "max_unique_slots_per_trace": 93,
+      "min_unique_slots_per_trace": 44,
+      "missing_union_q4_mib": 47.25,
+      "missing_union_slots": 28,
+      "multi_trace_slots": 58,
+      "prefill_union_slots": 122,
+      "resident_fraction_of_union": 0.8120805369127517,
+      "resident_union_slots": 121,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 9,
+      "shared_fraction_of_union": 0.06040268456375839,
+      "single_trace_fraction_of_union": 0.610738255033557,
+      "single_trace_slots": 91,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 152,
+          "summed_weight": 3.830397691577673,
+          "trace_count": 4,
+          "uses": 19
+        },
+        {
+          "expert": 67,
+          "summed_weight": 2.6343497410416603,
+          "trace_count": 1,
+          "uses": 23
+        },
+        {
+          "expert": 255,
+          "summed_weight": 2.3584575951099396,
+          "trace_count": 2,
+          "uses": 19
+        },
+        {
+          "expert": 184,
+          "summed_weight": 2.3325516171753407,
+          "trace_count": 2,
+          "uses": 24
+        },
+        {
+          "expert": 53,
+          "summed_weight": 1.1237936988472939,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 151,
+          "summed_weight": 1.123232625424862,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 110,
+          "summed_weight": 1.0880703404545784,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 247,
+          "summed_weight": 0.3227701857686043,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        152,
+        203,
+        43,
+        35,
+        97,
+        225,
+        117,
+        102
+      ],
+      "union_slots": 149
+    },
+    {
+      "avg_unique_slots_per_trace": 64.0,
+      "generated_feedback_union_slots": 90,
+      "layer": 36,
+      "max_unique_slots_per_trace": 105,
+      "min_unique_slots_per_trace": 47,
+      "missing_union_q4_mib": 35.4375,
+      "missing_union_slots": 21,
+      "multi_trace_slots": 65,
+      "prefill_union_slots": 127,
+      "resident_fraction_of_union": 0.8590604026845637,
+      "resident_union_slots": 128,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.08053691275167785,
+      "single_trace_fraction_of_union": 0.5637583892617449,
+      "single_trace_slots": 84,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 0,
+          "summed_weight": 0.977838858962059,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 68,
+          "summed_weight": 0.7884687781333923,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 49,
+          "summed_weight": 0.7076585739850998,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 25,
+          "summed_weight": 0.7032650411128998,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 202,
+          "summed_weight": 0.515136681497097,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 32,
+          "summed_weight": 0.494427926838398,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 195,
+          "summed_weight": 0.45482784137129784,
+          "trace_count": 4,
+          "uses": 5
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.3563309758901596,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        73,
+        45,
+        24,
+        203,
+        159,
+        39,
+        253,
+        48
+      ],
+      "union_slots": 149
+    },
+    {
+      "avg_unique_slots_per_trace": 58.5,
+      "generated_feedback_union_slots": 90,
+      "layer": 37,
+      "max_unique_slots_per_trace": 96,
+      "min_unique_slots_per_trace": 43,
+      "missing_union_q4_mib": 40.5,
+      "missing_union_slots": 24,
+      "multi_trace_slots": 58,
+      "prefill_union_slots": 110,
+      "resident_fraction_of_union": 0.8344827586206897,
+      "resident_union_slots": 121,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 8,
+      "shared_fraction_of_union": 0.05517241379310345,
+      "single_trace_fraction_of_union": 0.6,
+      "single_trace_slots": 87,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 52,
+          "summed_weight": 1.2635024040937424,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 241,
+          "summed_weight": 1.2423909232020378,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 238,
+          "summed_weight": 0.9652813374996185,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 57,
+          "summed_weight": 0.7060534730553627,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.45053882896900177,
+          "trace_count": 3,
+          "uses": 4
+        },
+        {
+          "expert": 60,
+          "summed_weight": 0.330521859228611,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 112,
+          "summed_weight": 0.2373969480395317,
+          "trace_count": 1,
+          "uses": 2
+        },
+        {
+          "expert": 13,
+          "summed_weight": 0.22718867287039757,
+          "trace_count": 3,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        55,
+        72,
+        145,
+        219,
+        109,
+        50,
+        162,
+        233
+      ],
+      "union_slots": 145
+    },
+    {
+      "avg_unique_slots_per_trace": 61.0,
+      "generated_feedback_union_slots": 84,
+      "layer": 38,
+      "max_unique_slots_per_trace": 110,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 43.875,
+      "missing_union_slots": 26,
+      "multi_trace_slots": 63,
+      "prefill_union_slots": 116,
+      "resident_fraction_of_union": 0.8206896551724138,
+      "resident_union_slots": 119,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 7,
+      "shared_fraction_of_union": 0.04827586206896552,
+      "single_trace_fraction_of_union": 0.5655172413793104,
+      "single_trace_slots": 82,
+      "static_prune_risk_heuristic": "high",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 157,
+          "summed_weight": 2.6342020630836487,
+          "trace_count": 3,
+          "uses": 26
+        },
+        {
+          "expert": 44,
+          "summed_weight": 1.276452660560608,
+          "trace_count": 3,
+          "uses": 12
+        },
+        {
+          "expert": 5,
+          "summed_weight": 0.9939687103033066,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 14,
+          "summed_weight": 0.9499844461679459,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 80,
+          "summed_weight": 0.738083615899086,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 250,
+          "summed_weight": 0.4684425815939903,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 126,
+          "summed_weight": 0.43568696081638336,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 228,
+          "summed_weight": 0.4355013743042946,
+          "trace_count": 3,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        209,
+        249,
+        146,
+        79,
+        0,
+        61,
+        124
+      ],
+      "union_slots": 145
+    },
+    {
+      "avg_unique_slots_per_trace": 64.25,
+      "generated_feedback_union_slots": 92,
+      "layer": 39,
+      "max_unique_slots_per_trace": 116,
+      "min_unique_slots_per_trace": 44,
+      "missing_union_q4_mib": 50.625,
+      "missing_union_slots": 30,
+      "multi_trace_slots": 66,
+      "prefill_union_slots": 124,
+      "resident_fraction_of_union": 0.7945205479452054,
+      "resident_union_slots": 116,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.07534246575342465,
+      "single_trace_fraction_of_union": 0.547945205479452,
+      "single_trace_slots": 80,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 62,
+          "summed_weight": 1.4542533606290817,
+          "trace_count": 3,
+          "uses": 13
+        },
+        {
+          "expert": 38,
+          "summed_weight": 1.3134229630231857,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 181,
+          "summed_weight": 1.1270863860845566,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 61,
+          "summed_weight": 1.1030360832810402,
+          "trace_count": 3,
+          "uses": 10
+        },
+        {
+          "expert": 158,
+          "summed_weight": 1.001160867512226,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 125,
+          "summed_weight": 0.8267989978194237,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 195,
+          "summed_weight": 0.6732937693595886,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 246,
+          "summed_weight": 0.654273234307766,
+          "trace_count": 3,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        108,
+        239,
+        177,
+        13,
+        146,
+        16,
+        78,
+        85
+      ],
+      "union_slots": 146
+    }
+  ],
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed/routed-pack-manifest.json",
+  "scope": "Full route_timeline rows: prompt prefill plus generated-token feedback for raw France, tool JSON, raw fox, and arithmetic control.",
+  "summary": {
+    "full_timeline_union_slots": 5751,
+    "k192_missing_union_q4_mib": 1751.625,
+    "k192_missing_union_slots": 1038,
+    "layers": 40,
+    "layers_with_high_static_prune_risk": 3,
+    "layers_with_moderate_reuse_signal": 15,
+    "mean_layer_shared_fraction": 0.08832031732021726,
+    "q4_bytes_per_expert": 1769472,
+    "shared_all_traces_slots": 495,
+    "shared_fraction_of_union": 0.08607198748043818,
+    "trace_count": 4
+  },
+  "top_layers_by_missing_q4_mib": [
+    {
+      "avg_unique_slots_per_trace": 92.5,
+      "generated_feedback_union_slots": 150,
+      "layer": 0,
+      "max_unique_slots_per_trace": 154,
+      "min_unique_slots_per_trace": 65,
+      "missing_union_q4_mib": 79.3125,
+      "missing_union_slots": 47,
+      "multi_trace_slots": 105,
+      "prefill_union_slots": 164,
+      "resident_fraction_of_union": 0.7740384615384616,
+      "resident_union_slots": 161,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 13,
+      "shared_fraction_of_union": 0.0625,
+      "single_trace_fraction_of_union": 0.4951923076923077,
+      "single_trace_slots": 103,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 173,
+          "summed_weight": 0.9052511230111122,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 208,
+          "summed_weight": 0.759252518415451,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 235,
+          "summed_weight": 0.7389305457472801,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 38,
+          "summed_weight": 0.7063214331865311,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 252,
+          "summed_weight": 0.6499180719256401,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 156,
+          "summed_weight": 0.6096487864851952,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 168,
+          "summed_weight": 0.569864921271801,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 143,
+          "summed_weight": 0.4785117730498314,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        81,
+        112,
+        238,
+        181,
+        187,
+        43,
+        41,
+        134
+      ],
+      "union_slots": 208
+    },
+    {
+      "avg_unique_slots_per_trace": 90.25,
+      "generated_feedback_union_slots": 147,
+      "layer": 1,
+      "max_unique_slots_per_trace": 158,
+      "min_unique_slots_per_trace": 60,
+      "missing_union_q4_mib": 79.3125,
+      "missing_union_slots": 47,
+      "multi_trace_slots": 104,
+      "prefill_union_slots": 149,
+      "resident_fraction_of_union": 0.7696078431372549,
+      "resident_union_slots": 157,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 13,
+      "shared_fraction_of_union": 0.06372549019607843,
+      "single_trace_fraction_of_union": 0.49019607843137253,
+      "single_trace_slots": 100,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 221,
+          "summed_weight": 0.9587038345634937,
+          "trace_count": 3,
+          "uses": 9
+        },
+        {
+          "expert": 82,
+          "summed_weight": 0.9537632986903191,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 172,
+          "summed_weight": 0.860015757381916,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 129,
+          "summed_weight": 0.7108058892190456,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 108,
+          "summed_weight": 0.6216351538896561,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 126,
+          "summed_weight": 0.5841676220297813,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.5459516420960426,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 161,
+          "summed_weight": 0.5072106868028641,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        112,
+        205,
+        214,
+        250,
+        206,
+        19,
+        86,
+        66
+      ],
+      "union_slots": 204
+    },
+    {
+      "avg_unique_slots_per_trace": 84.5,
+      "generated_feedback_union_slots": 136,
+      "layer": 2,
+      "max_unique_slots_per_trace": 137,
+      "min_unique_slots_per_trace": 62,
+      "missing_union_q4_mib": 67.5,
+      "missing_union_slots": 40,
+      "multi_trace_slots": 101,
+      "prefill_union_slots": 147,
+      "resident_fraction_of_union": 0.7905759162303665,
+      "resident_union_slots": 151,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.05759162303664921,
+      "single_trace_fraction_of_union": 0.4712041884816754,
+      "single_trace_slots": 90,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 121,
+          "summed_weight": 1.3911362774670124,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 41,
+          "summed_weight": 1.2325002402067184,
+          "trace_count": 1,
+          "uses": 11
+        },
+        {
+          "expert": 129,
+          "summed_weight": 0.9097928777337074,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 160,
+          "summed_weight": 0.7167122736573219,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 29,
+          "summed_weight": 0.7102094031870365,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 96,
+          "summed_weight": 0.697440855205059,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 236,
+          "summed_weight": 0.5477358102798462,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.5236293151974678,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        158,
+        217,
+        11,
+        60,
+        233,
+        235,
+        164,
+        139
+      ],
+      "union_slots": 191
+    },
+    {
+      "avg_unique_slots_per_trace": 77.25,
+      "generated_feedback_union_slots": 124,
+      "layer": 3,
+      "max_unique_slots_per_trace": 123,
+      "min_unique_slots_per_trace": 58,
+      "missing_union_q4_mib": 64.125,
+      "missing_union_slots": 38,
+      "multi_trace_slots": 81,
+      "prefill_union_slots": 138,
+      "resident_fraction_of_union": 0.7853107344632768,
+      "resident_union_slots": 139,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.06779661016949153,
+      "single_trace_fraction_of_union": 0.5423728813559322,
+      "single_trace_slots": 96,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 41,
+          "summed_weight": 0.9908726997673512,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 12,
+          "summed_weight": 0.7400519624352455,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 213,
+          "summed_weight": 0.7388689145445824,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 20,
+          "summed_weight": 0.6866860836744308,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 237,
+          "summed_weight": 0.5931641459465027,
+          "trace_count": 1,
+          "uses": 1
+        },
+        {
+          "expert": 128,
+          "summed_weight": 0.5640813410282135,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 77,
+          "summed_weight": 0.5574666112661362,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 91,
+          "summed_weight": 0.5380031988024712,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        225,
+        113,
+        39,
+        202,
+        167,
+        163,
+        36,
+        171
+      ],
+      "union_slots": 177
+    },
+    {
+      "avg_unique_slots_per_trace": 69.75,
+      "generated_feedback_union_slots": 106,
+      "layer": 4,
+      "max_unique_slots_per_trace": 112,
+      "min_unique_slots_per_trace": 50,
+      "missing_union_q4_mib": 59.0625,
+      "missing_union_slots": 35,
+      "multi_trace_slots": 71,
+      "prefill_union_slots": 126,
+      "resident_fraction_of_union": 0.7891566265060241,
+      "resident_union_slots": 131,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.06626506024096386,
+      "single_trace_fraction_of_union": 0.572289156626506,
+      "single_trace_slots": 95,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 235,
+          "summed_weight": 1.0510652512311935,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 222,
+          "summed_weight": 0.8545597493648529,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 228,
+          "summed_weight": 0.8464965634047985,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 13,
+          "summed_weight": 0.7653085589408875,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 205,
+          "summed_weight": 0.7581691667437553,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 169,
+          "summed_weight": 0.581466555595398,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 12,
+          "summed_weight": 0.564422681927681,
+          "trace_count": 2,
+          "uses": 3
+        },
+        {
+          "expert": 139,
+          "summed_weight": 0.5500913187861443,
+          "trace_count": 1,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        154,
+        88,
+        195,
+        233,
+        206,
+        160,
+        149,
+        80
+      ],
+      "union_slots": 166
+    },
+    {
+      "avg_unique_slots_per_trace": 64.25,
+      "generated_feedback_union_slots": 106,
+      "layer": 5,
+      "max_unique_slots_per_trace": 105,
+      "min_unique_slots_per_trace": 47,
+      "missing_union_q4_mib": 59.0625,
+      "missing_union_slots": 35,
+      "multi_trace_slots": 71,
+      "prefill_union_slots": 110,
+      "resident_fraction_of_union": 0.7635135135135135,
+      "resident_union_slots": 113,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.07432432432432433,
+      "single_trace_fraction_of_union": 0.5202702702702703,
+      "single_trace_slots": 77,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 102,
+          "summed_weight": 5.539625961333513,
+          "trace_count": 2,
+          "uses": 18
+        },
+        {
+          "expert": 88,
+          "summed_weight": 1.1713118180632591,
+          "trace_count": 3,
+          "uses": 9
+        },
+        {
+          "expert": 249,
+          "summed_weight": 0.9144300892949104,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 135,
+          "summed_weight": 0.8945844173431396,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 105,
+          "summed_weight": 0.8556174486875534,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 95,
+          "summed_weight": 0.8201346881687641,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 5,
+          "summed_weight": 0.656363233923912,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 217,
+          "summed_weight": 0.4763540029525757,
+          "trace_count": 2,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        251,
+        110,
+        174,
+        15,
+        60,
+        213,
+        159,
+        166
+      ],
+      "union_slots": 148
+    },
+    {
+      "avg_unique_slots_per_trace": 64.75,
+      "generated_feedback_union_slots": 100,
+      "layer": 10,
+      "max_unique_slots_per_trace": 110,
+      "min_unique_slots_per_trace": 48,
+      "missing_union_q4_mib": 52.3125,
+      "missing_union_slots": 31,
+      "multi_trace_slots": 68,
+      "prefill_union_slots": 109,
+      "resident_fraction_of_union": 0.7905405405405406,
+      "resident_union_slots": 117,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.10135135135135136,
+      "single_trace_fraction_of_union": 0.5405405405405406,
+      "single_trace_slots": 80,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 196,
+          "summed_weight": 2.3778281211853027,
+          "trace_count": 2,
+          "uses": 13
+        },
+        {
+          "expert": 181,
+          "summed_weight": 2.25030180811882,
+          "trace_count": 2,
+          "uses": 14
+        },
+        {
+          "expert": 170,
+          "summed_weight": 1.4238417521119118,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 56,
+          "summed_weight": 1.0154795162379742,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 218,
+          "summed_weight": 0.9404875971376896,
+          "trace_count": 3,
+          "uses": 7
+        },
+        {
+          "expert": 239,
+          "summed_weight": 0.8916655406355858,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 27,
+          "summed_weight": 0.8399793356657028,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 228,
+          "summed_weight": 0.7118868008255959,
+          "trace_count": 2,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        124,
+        70,
+        175,
+        120,
+        68,
+        247,
+        163,
+        162
+      ],
+      "union_slots": 148
+    },
+    {
+      "avg_unique_slots_per_trace": 59.5,
+      "generated_feedback_union_slots": 87,
+      "layer": 29,
+      "max_unique_slots_per_trace": 105,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 52.3125,
+      "missing_union_slots": 31,
+      "multi_trace_slots": 53,
+      "prefill_union_slots": 114,
+      "resident_fraction_of_union": 0.7862068965517242,
+      "resident_union_slots": 114,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.10344827586206896,
+      "single_trace_fraction_of_union": 0.6344827586206897,
+      "single_trace_slots": 92,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 180,
+          "summed_weight": 3.3987018316984177,
+          "trace_count": 2,
+          "uses": 22
+        },
+        {
+          "expert": 232,
+          "summed_weight": 2.739642322063446,
+          "trace_count": 3,
+          "uses": 19
+        },
+        {
+          "expert": 192,
+          "summed_weight": 1.6197691559791565,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 240,
+          "summed_weight": 1.3627548664808273,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 219,
+          "summed_weight": 0.8354713320732117,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 223,
+          "summed_weight": 0.8044208139181137,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 187,
+          "summed_weight": 0.6319476962089539,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 236,
+          "summed_weight": 0.6190032511949539,
+          "trace_count": 3,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        64,
+        248,
+        220,
+        106,
+        96,
+        60,
+        9,
+        112
+      ],
+      "union_slots": 145
+    },
+    {
+      "avg_unique_slots_per_trace": 66.5,
+      "generated_feedback_union_slots": 106,
+      "layer": 34,
+      "max_unique_slots_per_trace": 103,
+      "min_unique_slots_per_trace": 47,
+      "missing_union_q4_mib": 50.625,
+      "missing_union_slots": 30,
+      "multi_trace_slots": 75,
+      "prefill_union_slots": 120,
+      "resident_fraction_of_union": 0.803921568627451,
+      "resident_union_slots": 123,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 7,
+      "shared_fraction_of_union": 0.0457516339869281,
+      "single_trace_fraction_of_union": 0.5098039215686274,
+      "single_trace_slots": 78,
+      "static_prune_risk_heuristic": "high",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 187,
+          "summed_weight": 1.050680972635746,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 10,
+          "summed_weight": 0.8515970520675182,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 188,
+          "summed_weight": 0.8500922694802284,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 246,
+          "summed_weight": 0.8038417249917984,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 123,
+          "summed_weight": 0.8022018931806087,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.7500574737787247,
+          "trace_count": 3,
+          "uses": 7
+        },
+        {
+          "expert": 163,
+          "summed_weight": 0.6810876503586769,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 47,
+          "summed_weight": 0.6509199365973473,
+          "trace_count": 2,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        63,
+        85,
+        51,
+        227,
+        231,
+        48,
+        202
+      ],
+      "union_slots": 153
+    },
+    {
+      "avg_unique_slots_per_trace": 64.25,
+      "generated_feedback_union_slots": 92,
+      "layer": 39,
+      "max_unique_slots_per_trace": 116,
+      "min_unique_slots_per_trace": 44,
+      "missing_union_q4_mib": 50.625,
+      "missing_union_slots": 30,
+      "multi_trace_slots": 66,
+      "prefill_union_slots": 124,
+      "resident_fraction_of_union": 0.7945205479452054,
+      "resident_union_slots": 116,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.07534246575342465,
+      "single_trace_fraction_of_union": 0.547945205479452,
+      "single_trace_slots": 80,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 62,
+          "summed_weight": 1.4542533606290817,
+          "trace_count": 3,
+          "uses": 13
+        },
+        {
+          "expert": 38,
+          "summed_weight": 1.3134229630231857,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 181,
+          "summed_weight": 1.1270863860845566,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 61,
+          "summed_weight": 1.1030360832810402,
+          "trace_count": 3,
+          "uses": 10
+        },
+        {
+          "expert": 158,
+          "summed_weight": 1.001160867512226,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 125,
+          "summed_weight": 0.8267989978194237,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 195,
+          "summed_weight": 0.6732937693595886,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 246,
+          "summed_weight": 0.654273234307766,
+          "trace_count": 3,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        108,
+        239,
+        177,
+        13,
+        146,
+        16,
+        78,
+        85
+      ],
+      "union_slots": 146
+    }
+  ],
+  "top_layers_by_shared_fraction": [
+    {
+      "avg_unique_slots_per_trace": 47.75,
+      "generated_feedback_union_slots": 80,
+      "layer": 8,
+      "max_unique_slots_per_trace": 75,
+      "min_unique_slots_per_trace": 36,
+      "missing_union_q4_mib": 27.0,
+      "missing_union_slots": 16,
+      "multi_trace_slots": 43,
+      "prefill_union_slots": 77,
+      "resident_fraction_of_union": 0.8558558558558559,
+      "resident_union_slots": 95,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.14414414414414414,
+      "single_trace_fraction_of_union": 0.6126126126126126,
+      "single_trace_slots": 68,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 32,
+          "summed_weight": 1.100572757422924,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 46,
+          "summed_weight": 0.9286083802580833,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 82,
+          "summed_weight": 0.6339849978685379,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 239,
+          "summed_weight": 0.4027010649442673,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 95,
+          "summed_weight": 0.2903537228703499,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 146,
+          "summed_weight": 0.22102343291044235,
+          "trace_count": 1,
+          "uses": 2
+        },
+        {
+          "expert": 26,
+          "summed_weight": 0.2055455669760704,
+          "trace_count": 1,
+          "uses": 2
+        },
+        {
+          "expert": 102,
+          "summed_weight": 0.1880485787987709,
+          "trace_count": 1,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        72,
+        123,
+        191,
+        232,
+        52,
+        50,
+        3,
+        63
+      ],
+      "union_slots": 111
+    },
+    {
+      "avg_unique_slots_per_trace": 53.5,
+      "generated_feedback_union_slots": 82,
+      "layer": 18,
+      "max_unique_slots_per_trace": 92,
+      "min_unique_slots_per_trace": 33,
+      "missing_union_q4_mib": 40.5,
+      "missing_union_slots": 24,
+      "multi_trace_slots": 52,
+      "prefill_union_slots": 94,
+      "resident_fraction_of_union": 0.8048780487804879,
+      "resident_union_slots": 99,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 17,
+      "shared_fraction_of_union": 0.13821138211382114,
+      "single_trace_fraction_of_union": 0.5772357723577236,
+      "single_trace_slots": 71,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 1,
+          "summed_weight": 5.107967294752598,
+          "trace_count": 2,
+          "uses": 28
+        },
+        {
+          "expert": 182,
+          "summed_weight": 2.6322045996785164,
+          "trace_count": 4,
+          "uses": 24
+        },
+        {
+          "expert": 223,
+          "summed_weight": 2.123844839632511,
+          "trace_count": 1,
+          "uses": 13
+        },
+        {
+          "expert": 235,
+          "summed_weight": 1.884526789188385,
+          "trace_count": 2,
+          "uses": 12
+        },
+        {
+          "expert": 175,
+          "summed_weight": 1.8308856934309006,
+          "trace_count": 1,
+          "uses": 13
+        },
+        {
+          "expert": 133,
+          "summed_weight": 1.2430455163121223,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 17,
+          "summed_weight": 0.9232160858809948,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 68,
+          "summed_weight": 0.7918224111199379,
+          "trace_count": 1,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        30,
+        34,
+        195,
+        100,
+        182,
+        13,
+        199,
+        201
+      ],
+      "union_slots": 123
+    },
+    {
+      "avg_unique_slots_per_trace": 53.0,
+      "generated_feedback_union_slots": 89,
+      "layer": 17,
+      "max_unique_slots_per_trace": 86,
+      "min_unique_slots_per_trace": 38,
+      "missing_union_q4_mib": 35.4375,
+      "missing_union_slots": 21,
+      "multi_trace_slots": 46,
+      "prefill_union_slots": 93,
+      "resident_fraction_of_union": 0.8346456692913385,
+      "resident_union_slots": 106,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.12598425196850394,
+      "single_trace_fraction_of_union": 0.6377952755905512,
+      "single_trace_slots": 81,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 180,
+          "summed_weight": 2.338032115250826,
+          "trace_count": 2,
+          "uses": 15
+        },
+        {
+          "expert": 253,
+          "summed_weight": 2.0344445556402206,
+          "trace_count": 2,
+          "uses": 11
+        },
+        {
+          "expert": 192,
+          "summed_weight": 1.4593135714530945,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 2,
+          "summed_weight": 1.419661045074463,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 178,
+          "summed_weight": 0.7584222853183746,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 17,
+          "summed_weight": 0.5466440059244633,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 215,
+          "summed_weight": 0.43823593109846115,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 84,
+          "summed_weight": 0.40979544818401337,
+          "trace_count": 2,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        248,
+        64,
+        96,
+        144,
+        35,
+        220,
+        106,
+        232
+      ],
+      "union_slots": 127
+    },
+    {
+      "avg_unique_slots_per_trace": 56.5,
+      "generated_feedback_union_slots": 87,
+      "layer": 25,
+      "max_unique_slots_per_trace": 92,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 35.4375,
+      "missing_union_slots": 21,
+      "multi_trace_slots": 56,
+      "prefill_union_slots": 104,
+      "resident_fraction_of_union": 0.8359375,
+      "resident_union_slots": 107,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.125,
+      "single_trace_fraction_of_union": 0.5625,
+      "single_trace_slots": 72,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 249,
+          "summed_weight": 2.6775016710162163,
+          "trace_count": 1,
+          "uses": 15
+        },
+        {
+          "expert": 250,
+          "summed_weight": 1.2687601447105408,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 248,
+          "summed_weight": 1.2280097678303719,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 139,
+          "summed_weight": 0.5332774762064219,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 119,
+          "summed_weight": 0.4225284047424793,
+          "trace_count": 4,
+          "uses": 6
+        },
+        {
+          "expert": 11,
+          "summed_weight": 0.4224390536546707,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 147,
+          "summed_weight": 0.3647873178124428,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 105,
+          "summed_weight": 0.36074088513851166,
+          "trace_count": 1,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        202,
+        167,
+        182,
+        47,
+        110,
+        52,
+        26,
+        194
+      ],
+      "union_slots": 128
+    },
+    {
+      "avg_unique_slots_per_trace": 51.75,
+      "generated_feedback_union_slots": 81,
+      "layer": 19,
+      "max_unique_slots_per_trace": 83,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 32.0625,
+      "missing_union_slots": 19,
+      "multi_trace_slots": 46,
+      "prefill_union_slots": 90,
+      "resident_fraction_of_union": 0.8455284552845529,
+      "resident_union_slots": 104,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.12195121951219512,
+      "single_trace_fraction_of_union": 0.6260162601626016,
+      "single_trace_slots": 77,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 192,
+          "summed_weight": 1.3002412617206573,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 101,
+          "summed_weight": 1.0755146816372871,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 8,
+          "summed_weight": 0.9375995844602585,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 109,
+          "summed_weight": 0.6454745754599571,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 42,
+          "summed_weight": 0.369760412722826,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 49,
+          "summed_weight": 0.1462138518691063,
+          "trace_count": 2,
+          "uses": 2
+        },
+        {
+          "expert": 151,
+          "summed_weight": 0.1264682114124298,
+          "trace_count": 1,
+          "uses": 1
+        },
+        {
+          "expert": 53,
+          "summed_weight": 0.1243746280670166,
+          "trace_count": 1,
+          "uses": 1
+        }
+      ],
+      "top_shared_experts": [
+        215,
+        41,
+        36,
+        114,
+        35,
+        239,
+        162,
+        173
+      ],
+      "union_slots": 123
+    },
+    {
+      "avg_unique_slots_per_trace": 57.0,
+      "generated_feedback_union_slots": 81,
+      "layer": 24,
+      "max_unique_slots_per_trace": 95,
+      "min_unique_slots_per_trace": 42,
+      "missing_union_q4_mib": 47.25,
+      "missing_union_slots": 28,
+      "multi_trace_slots": 53,
+      "prefill_union_slots": 105,
+      "resident_fraction_of_union": 0.7941176470588235,
+      "resident_union_slots": 108,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 16,
+      "shared_fraction_of_union": 0.11764705882352941,
+      "single_trace_fraction_of_union": 0.6102941176470589,
+      "single_trace_slots": 83,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 220,
+          "summed_weight": 1.4534457698464394,
+          "trace_count": 1,
+          "uses": 13
+        },
+        {
+          "expert": 135,
+          "summed_weight": 1.1985794305801392,
+          "trace_count": 2,
+          "uses": 12
+        },
+        {
+          "expert": 3,
+          "summed_weight": 1.0203900411725044,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 46,
+          "summed_weight": 0.8215059116482735,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 248,
+          "summed_weight": 0.7425383850932121,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 87,
+          "summed_weight": 0.6801895052194595,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 161,
+          "summed_weight": 0.5279567316174507,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 63,
+          "summed_weight": 0.479787215590477,
+          "trace_count": 2,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        1,
+        221,
+        60,
+        53,
+        107,
+        158,
+        50,
+        216
+      ],
+      "union_slots": 136
+    },
+    {
+      "avg_unique_slots_per_trace": 54.0,
+      "generated_feedback_union_slots": 85,
+      "layer": 26,
+      "max_unique_slots_per_trace": 97,
+      "min_unique_slots_per_trace": 39,
+      "missing_union_q4_mib": 28.6875,
+      "missing_union_slots": 17,
+      "multi_trace_slots": 49,
+      "prefill_union_slots": 104,
+      "resident_fraction_of_union": 0.8712121212121212,
+      "resident_union_slots": 115,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.11363636363636363,
+      "single_trace_fraction_of_union": 0.6287878787878788,
+      "single_trace_slots": 83,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 104,
+          "summed_weight": 1.300981305539608,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 250,
+          "summed_weight": 1.0022565722465515,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 254,
+          "summed_weight": 0.7143235057592392,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 102,
+          "summed_weight": 0.6485090106725693,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 0,
+          "summed_weight": 0.625991940498352,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 32,
+          "summed_weight": 0.6007784083485603,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 135,
+          "summed_weight": 0.3330087661743164,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 211,
+          "summed_weight": 0.2873259652405977,
+          "trace_count": 4,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        105,
+        225,
+        160,
+        217,
+        54,
+        137,
+        17,
+        81
+      ],
+      "union_slots": 132
+    },
+    {
+      "avg_unique_slots_per_trace": 58.0,
+      "generated_feedback_union_slots": 78,
+      "layer": 30,
+      "max_unique_slots_per_trace": 97,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 38.8125,
+      "missing_union_slots": 23,
+      "multi_trace_slots": 55,
+      "prefill_union_slots": 109,
+      "resident_fraction_of_union": 0.8283582089552238,
+      "resident_union_slots": 111,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.11194029850746269,
+      "single_trace_fraction_of_union": 0.5895522388059702,
+      "single_trace_slots": 79,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 235,
+          "summed_weight": 3.4108211398124695,
+          "trace_count": 2,
+          "uses": 20
+        },
+        {
+          "expert": 223,
+          "summed_weight": 2.821828179061413,
+          "trace_count": 1,
+          "uses": 18
+        },
+        {
+          "expert": 225,
+          "summed_weight": 0.8988992348313332,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 152,
+          "summed_weight": 0.8475851267576218,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 68,
+          "summed_weight": 0.8149081319570541,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 41,
+          "summed_weight": 0.779346413910389,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 204,
+          "summed_weight": 0.7656947821378708,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 229,
+          "summed_weight": 0.6071601137518883,
+          "trace_count": 2,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        30,
+        31,
+        34,
+        13,
+        99,
+        174,
+        199,
+        234
+      ],
+      "union_slots": 134
+    },
+    {
+      "avg_unique_slots_per_trace": 59.25,
+      "generated_feedback_union_slots": 95,
+      "layer": 12,
+      "max_unique_slots_per_trace": 95,
+      "min_unique_slots_per_trace": 43,
+      "missing_union_q4_mib": 42.1875,
+      "missing_union_slots": 25,
+      "multi_trace_slots": 60,
+      "prefill_union_slots": 105,
+      "resident_fraction_of_union": 0.8214285714285714,
+      "resident_union_slots": 115,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.10714285714285714,
+      "single_trace_fraction_of_union": 0.5714285714285714,
+      "single_trace_slots": 80,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 230,
+          "summed_weight": 2.723693370819092,
+          "trace_count": 2,
+          "uses": 20
+        },
+        {
+          "expert": 220,
+          "summed_weight": 1.5410756021738052,
+          "trace_count": 1,
+          "uses": 15
+        },
+        {
+          "expert": 87,
+          "summed_weight": 0.8416186645627022,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 186,
+          "summed_weight": 0.7007035464048386,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 74,
+          "summed_weight": 0.6738689318299294,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 53,
+          "summed_weight": 0.5194847658276558,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 38,
+          "summed_weight": 0.34523456543684006,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 84,
+          "summed_weight": 0.3291831314563751,
+          "trace_count": 1,
+          "uses": 2
+        }
+      ],
+      "top_shared_experts": [
+        221,
+        60,
+        1,
+        4,
+        16,
+        13,
+        124,
+        50
+      ],
+      "union_slots": 140
+    },
+    {
+      "avg_unique_slots_per_trace": 48.0,
+      "generated_feedback_union_slots": 73,
+      "layer": 20,
+      "max_unique_slots_per_trace": 65,
+      "min_unique_slots_per_trace": 41,
+      "missing_union_q4_mib": 30.375,
+      "missing_union_slots": 18,
+      "multi_trace_slots": 47,
+      "prefill_union_slots": 86,
+      "resident_fraction_of_union": 0.8392857142857143,
+      "resident_union_slots": 94,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.10714285714285714,
+      "single_trace_fraction_of_union": 0.5803571428571429,
+      "single_trace_slots": 65,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 183,
+          "summed_weight": 6.665457524359226,
+          "trace_count": 2,
+          "uses": 30
+        },
+        {
+          "expert": 66,
+          "summed_weight": 1.6785808354616165,
+          "trace_count": 1,
+          "uses": 14
+        },
+        {
+          "expert": 32,
+          "summed_weight": 1.39829483628273,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 46,
+          "summed_weight": 1.3296234235167503,
+          "trace_count": 1,
+          "uses": 12
+        },
+        {
+          "expert": 193,
+          "summed_weight": 0.6342546865344048,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 212,
+          "summed_weight": 0.6263241022825241,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 113,
+          "summed_weight": 0.309767909348011,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 96,
+          "summed_weight": 0.2806936055421829,
+          "trace_count": 1,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        172,
+        17,
+        175,
+        8,
+        186,
+        127,
+        115,
+        112
+      ],
+      "union_slots": 112
+    }
+  ],
+  "top_layers_by_union_slots": [
+    {
+      "avg_unique_slots_per_trace": 92.5,
+      "generated_feedback_union_slots": 150,
+      "layer": 0,
+      "max_unique_slots_per_trace": 154,
+      "min_unique_slots_per_trace": 65,
+      "missing_union_q4_mib": 79.3125,
+      "missing_union_slots": 47,
+      "multi_trace_slots": 105,
+      "prefill_union_slots": 164,
+      "resident_fraction_of_union": 0.7740384615384616,
+      "resident_union_slots": 161,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 13,
+      "shared_fraction_of_union": 0.0625,
+      "single_trace_fraction_of_union": 0.4951923076923077,
+      "single_trace_slots": 103,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 173,
+          "summed_weight": 0.9052511230111122,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 208,
+          "summed_weight": 0.759252518415451,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 235,
+          "summed_weight": 0.7389305457472801,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 38,
+          "summed_weight": 0.7063214331865311,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 252,
+          "summed_weight": 0.6499180719256401,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 156,
+          "summed_weight": 0.6096487864851952,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 168,
+          "summed_weight": 0.569864921271801,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 143,
+          "summed_weight": 0.4785117730498314,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        81,
+        112,
+        238,
+        181,
+        187,
+        43,
+        41,
+        134
+      ],
+      "union_slots": 208
+    },
+    {
+      "avg_unique_slots_per_trace": 90.25,
+      "generated_feedback_union_slots": 147,
+      "layer": 1,
+      "max_unique_slots_per_trace": 158,
+      "min_unique_slots_per_trace": 60,
+      "missing_union_q4_mib": 79.3125,
+      "missing_union_slots": 47,
+      "multi_trace_slots": 104,
+      "prefill_union_slots": 149,
+      "resident_fraction_of_union": 0.7696078431372549,
+      "resident_union_slots": 157,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 13,
+      "shared_fraction_of_union": 0.06372549019607843,
+      "single_trace_fraction_of_union": 0.49019607843137253,
+      "single_trace_slots": 100,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 221,
+          "summed_weight": 0.9587038345634937,
+          "trace_count": 3,
+          "uses": 9
+        },
+        {
+          "expert": 82,
+          "summed_weight": 0.9537632986903191,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 172,
+          "summed_weight": 0.860015757381916,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 129,
+          "summed_weight": 0.7108058892190456,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 108,
+          "summed_weight": 0.6216351538896561,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 126,
+          "summed_weight": 0.5841676220297813,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.5459516420960426,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 161,
+          "summed_weight": 0.5072106868028641,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        112,
+        205,
+        214,
+        250,
+        206,
+        19,
+        86,
+        66
+      ],
+      "union_slots": 204
+    },
+    {
+      "avg_unique_slots_per_trace": 84.5,
+      "generated_feedback_union_slots": 136,
+      "layer": 2,
+      "max_unique_slots_per_trace": 137,
+      "min_unique_slots_per_trace": 62,
+      "missing_union_q4_mib": 67.5,
+      "missing_union_slots": 40,
+      "multi_trace_slots": 101,
+      "prefill_union_slots": 147,
+      "resident_fraction_of_union": 0.7905759162303665,
+      "resident_union_slots": 151,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.05759162303664921,
+      "single_trace_fraction_of_union": 0.4712041884816754,
+      "single_trace_slots": 90,
+      "static_prune_risk_heuristic": "lower",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 121,
+          "summed_weight": 1.3911362774670124,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 41,
+          "summed_weight": 1.2325002402067184,
+          "trace_count": 1,
+          "uses": 11
+        },
+        {
+          "expert": 129,
+          "summed_weight": 0.9097928777337074,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 160,
+          "summed_weight": 0.7167122736573219,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 29,
+          "summed_weight": 0.7102094031870365,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 96,
+          "summed_weight": 0.697440855205059,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 236,
+          "summed_weight": 0.5477358102798462,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.5236293151974678,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        158,
+        217,
+        11,
+        60,
+        233,
+        235,
+        164,
+        139
+      ],
+      "union_slots": 191
+    },
+    {
+      "avg_unique_slots_per_trace": 77.25,
+      "generated_feedback_union_slots": 124,
+      "layer": 3,
+      "max_unique_slots_per_trace": 123,
+      "min_unique_slots_per_trace": 58,
+      "missing_union_q4_mib": 64.125,
+      "missing_union_slots": 38,
+      "multi_trace_slots": 81,
+      "prefill_union_slots": 138,
+      "resident_fraction_of_union": 0.7853107344632768,
+      "resident_union_slots": 139,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.06779661016949153,
+      "single_trace_fraction_of_union": 0.5423728813559322,
+      "single_trace_slots": 96,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 41,
+          "summed_weight": 0.9908726997673512,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 12,
+          "summed_weight": 0.7400519624352455,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 213,
+          "summed_weight": 0.7388689145445824,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 20,
+          "summed_weight": 0.6866860836744308,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 237,
+          "summed_weight": 0.5931641459465027,
+          "trace_count": 1,
+          "uses": 1
+        },
+        {
+          "expert": 128,
+          "summed_weight": 0.5640813410282135,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 77,
+          "summed_weight": 0.5574666112661362,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 91,
+          "summed_weight": 0.5380031988024712,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        225,
+        113,
+        39,
+        202,
+        167,
+        163,
+        36,
+        171
+      ],
+      "union_slots": 177
+    },
+    {
+      "avg_unique_slots_per_trace": 69.75,
+      "generated_feedback_union_slots": 106,
+      "layer": 4,
+      "max_unique_slots_per_trace": 112,
+      "min_unique_slots_per_trace": 50,
+      "missing_union_q4_mib": 59.0625,
+      "missing_union_slots": 35,
+      "multi_trace_slots": 71,
+      "prefill_union_slots": 126,
+      "resident_fraction_of_union": 0.7891566265060241,
+      "resident_union_slots": 131,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 11,
+      "shared_fraction_of_union": 0.06626506024096386,
+      "single_trace_fraction_of_union": 0.572289156626506,
+      "single_trace_slots": 95,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 235,
+          "summed_weight": 1.0510652512311935,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 222,
+          "summed_weight": 0.8545597493648529,
+          "trace_count": 2,
+          "uses": 8
+        },
+        {
+          "expert": 228,
+          "summed_weight": 0.8464965634047985,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 13,
+          "summed_weight": 0.7653085589408875,
+          "trace_count": 3,
+          "uses": 5
+        },
+        {
+          "expert": 205,
+          "summed_weight": 0.7581691667437553,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 169,
+          "summed_weight": 0.581466555595398,
+          "trace_count": 1,
+          "uses": 4
+        },
+        {
+          "expert": 12,
+          "summed_weight": 0.564422681927681,
+          "trace_count": 2,
+          "uses": 3
+        },
+        {
+          "expert": 139,
+          "summed_weight": 0.5500913187861443,
+          "trace_count": 1,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        154,
+        88,
+        195,
+        233,
+        206,
+        160,
+        149,
+        80
+      ],
+      "union_slots": 166
+    },
+    {
+      "avg_unique_slots_per_trace": 72.5,
+      "generated_feedback_union_slots": 112,
+      "layer": 11,
+      "max_unique_slots_per_trace": 124,
+      "min_unique_slots_per_trace": 51,
+      "missing_union_q4_mib": 48.9375,
+      "missing_union_slots": 29,
+      "multi_trace_slots": 79,
+      "prefill_union_slots": 131,
+      "resident_fraction_of_union": 0.8253012048192772,
+      "resident_union_slots": 137,
+      "reuse_signal_heuristic": "moderate",
+      "shared_all_traces_slots": 17,
+      "shared_fraction_of_union": 0.10240963855421686,
+      "single_trace_fraction_of_union": 0.5240963855421686,
+      "single_trace_slots": 87,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 64,
+          "summed_weight": 1.2810959070920944,
+          "trace_count": 4,
+          "uses": 7
+        },
+        {
+          "expert": 102,
+          "summed_weight": 0.8867848217487335,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 194,
+          "summed_weight": 0.8769461512565613,
+          "trace_count": 2,
+          "uses": 7
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.7539195567369461,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 173,
+          "summed_weight": 0.6654139012098312,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 110,
+          "summed_weight": 0.6522595882415771,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 195,
+          "summed_weight": 0.6274892687797546,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 183,
+          "summed_weight": 0.42714573442935944,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        107,
+        180,
+        191,
+        124,
+        237,
+        143,
+        37,
+        64
+      ],
+      "union_slots": 166
+    },
+    {
+      "avg_unique_slots_per_trace": 71.5,
+      "generated_feedback_union_slots": 104,
+      "layer": 23,
+      "max_unique_slots_per_trace": 125,
+      "min_unique_slots_per_trace": 51,
+      "missing_union_q4_mib": 42.1875,
+      "missing_union_slots": 25,
+      "multi_trace_slots": 75,
+      "prefill_union_slots": 139,
+      "resident_fraction_of_union": 0.8475609756097561,
+      "resident_union_slots": 139,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 15,
+      "shared_fraction_of_union": 0.09146341463414634,
+      "single_trace_fraction_of_union": 0.5426829268292683,
+      "single_trace_slots": 89,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 81,
+          "summed_weight": 1.4097294881939888,
+          "trace_count": 1,
+          "uses": 10
+        },
+        {
+          "expert": 248,
+          "summed_weight": 1.1132325902581215,
+          "trace_count": 2,
+          "uses": 9
+        },
+        {
+          "expert": 46,
+          "summed_weight": 0.9729091450572014,
+          "trace_count": 3,
+          "uses": 10
+        },
+        {
+          "expert": 83,
+          "summed_weight": 0.944663293659687,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 10,
+          "summed_weight": 0.6170977987349033,
+          "trace_count": 1,
+          "uses": 6
+        },
+        {
+          "expert": 66,
+          "summed_weight": 0.5181310959160328,
+          "trace_count": 2,
+          "uses": 5
+        },
+        {
+          "expert": 194,
+          "summed_weight": 0.4548950046300888,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 117,
+          "summed_weight": 0.4447731450200081,
+          "trace_count": 1,
+          "uses": 5
+        }
+      ],
+      "top_shared_experts": [
+        180,
+        128,
+        108,
+        107,
+        174,
+        64,
+        71,
+        124
+      ],
+      "union_slots": 164
+    },
+    {
+      "avg_unique_slots_per_trace": 66.5,
+      "generated_feedback_union_slots": 106,
+      "layer": 34,
+      "max_unique_slots_per_trace": 103,
+      "min_unique_slots_per_trace": 47,
+      "missing_union_q4_mib": 50.625,
+      "missing_union_slots": 30,
+      "multi_trace_slots": 75,
+      "prefill_union_slots": 120,
+      "resident_fraction_of_union": 0.803921568627451,
+      "resident_union_slots": 123,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 7,
+      "shared_fraction_of_union": 0.0457516339869281,
+      "single_trace_fraction_of_union": 0.5098039215686274,
+      "single_trace_slots": 78,
+      "static_prune_risk_heuristic": "high",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 187,
+          "summed_weight": 1.050680972635746,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 10,
+          "summed_weight": 0.8515970520675182,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 188,
+          "summed_weight": 0.8500922694802284,
+          "trace_count": 3,
+          "uses": 8
+        },
+        {
+          "expert": 246,
+          "summed_weight": 0.8038417249917984,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 123,
+          "summed_weight": 0.8022018931806087,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 67,
+          "summed_weight": 0.7500574737787247,
+          "trace_count": 3,
+          "uses": 7
+        },
+        {
+          "expert": 163,
+          "summed_weight": 0.6810876503586769,
+          "trace_count": 3,
+          "uses": 6
+        },
+        {
+          "expert": 47,
+          "summed_weight": 0.6509199365973473,
+          "trace_count": 2,
+          "uses": 6
+        }
+      ],
+      "top_shared_experts": [
+        63,
+        85,
+        51,
+        227,
+        231,
+        48,
+        202
+      ],
+      "union_slots": 153
+    },
+    {
+      "avg_unique_slots_per_trace": 65.5,
+      "generated_feedback_union_slots": 98,
+      "layer": 22,
+      "max_unique_slots_per_trace": 110,
+      "min_unique_slots_per_trace": 45,
+      "missing_union_q4_mib": 42.1875,
+      "missing_union_slots": 25,
+      "multi_trace_slots": 69,
+      "prefill_union_slots": 124,
+      "resident_fraction_of_union": 0.8344370860927153,
+      "resident_union_slots": 126,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 12,
+      "shared_fraction_of_union": 0.07947019867549669,
+      "single_trace_fraction_of_union": 0.543046357615894,
+      "single_trace_slots": 82,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 181,
+          "summed_weight": 1.8245400488376617,
+          "trace_count": 1,
+          "uses": 11
+        },
+        {
+          "expert": 170,
+          "summed_weight": 1.764739729464054,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 172,
+          "summed_weight": 0.9667776972055435,
+          "trace_count": 1,
+          "uses": 7
+        },
+        {
+          "expert": 218,
+          "summed_weight": 0.8325639292597771,
+          "trace_count": 2,
+          "uses": 6
+        },
+        {
+          "expert": 158,
+          "summed_weight": 0.5473762825131416,
+          "trace_count": 1,
+          "uses": 5
+        },
+        {
+          "expert": 230,
+          "summed_weight": 0.430301234126091,
+          "trace_count": 1,
+          "uses": 3
+        },
+        {
+          "expert": 225,
+          "summed_weight": 0.4148247018456459,
+          "trace_count": 2,
+          "uses": 4
+        },
+        {
+          "expert": 118,
+          "summed_weight": 0.3763346001505852,
+          "trace_count": 2,
+          "uses": 3
+        }
+      ],
+      "top_shared_experts": [
+        124,
+        70,
+        120,
+        175,
+        82,
+        192,
+        133,
+        68
+      ],
+      "union_slots": 151
+    },
+    {
+      "avg_unique_slots_per_trace": 59.0,
+      "generated_feedback_union_slots": 79,
+      "layer": 35,
+      "max_unique_slots_per_trace": 93,
+      "min_unique_slots_per_trace": 44,
+      "missing_union_q4_mib": 47.25,
+      "missing_union_slots": 28,
+      "multi_trace_slots": 58,
+      "prefill_union_slots": 122,
+      "resident_fraction_of_union": 0.8120805369127517,
+      "resident_union_slots": 121,
+      "reuse_signal_heuristic": "weak",
+      "shared_all_traces_slots": 9,
+      "shared_fraction_of_union": 0.06040268456375839,
+      "single_trace_fraction_of_union": 0.610738255033557,
+      "single_trace_slots": 91,
+      "static_prune_risk_heuristic": "medium",
+      "top_missing_experts_by_mass": [
+        {
+          "expert": 152,
+          "summed_weight": 3.830397691577673,
+          "trace_count": 4,
+          "uses": 19
+        },
+        {
+          "expert": 67,
+          "summed_weight": 2.6343497410416603,
+          "trace_count": 1,
+          "uses": 23
+        },
+        {
+          "expert": 255,
+          "summed_weight": 2.3584575951099396,
+          "trace_count": 2,
+          "uses": 19
+        },
+        {
+          "expert": 184,
+          "summed_weight": 2.3325516171753407,
+          "trace_count": 2,
+          "uses": 24
+        },
+        {
+          "expert": 53,
+          "summed_weight": 1.1237936988472939,
+          "trace_count": 1,
+          "uses": 9
+        },
+        {
+          "expert": 151,
+          "summed_weight": 1.123232625424862,
+          "trace_count": 1,
+          "uses": 8
+        },
+        {
+          "expert": 110,
+          "summed_weight": 1.0880703404545784,
+          "trace_count": 2,
+          "uses": 10
+        },
+        {
+          "expert": 247,
+          "summed_weight": 0.3227701857686043,
+          "trace_count": 1,
+          "uses": 4
+        }
+      ],
+      "top_shared_experts": [
+        152,
+        203,
+        43,
+        35,
+        97,
+        225,
+        117,
+        102
+      ],
+      "union_slots": 149
+    }
+  ],
+  "traces": [
+    {
+      "max_layer_unique_slots": 73,
+      "name": "raw_france_8tok",
+      "path": "docs/plans/qwen3.6-nativeq4-route-timeline-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+      "prompt": "The capital of France is",
+      "role": "quality_probe",
+      "route_timeline_rows": 13,
+      "text": "The capital of France is Paris, a city renowned for its iconic",
+      "unique_selected_slots": 1911
+    },
+    {
+      "max_layer_unique_slots": 158,
+      "name": "tool_json_no_thinking_12tok",
+      "path": "docs/plans/qwen3.6-nativeq4-route-timeline-tool-json-no-thinking-12tok-q4cache512-rssguard.json",
+      "prompt": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "role": "quality_probe",
+      "route_timeline_rows": 49,
+      "text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris\",\n  \"",
+      "unique_selected_slots": 4053
+    },
+    {
+      "max_layer_unique_slots": 72,
+      "name": "raw_fox_8tok",
+      "path": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-fox-8tok-rssguard.json",
+      "prompt": "The quick brown fox",
+      "role": "quality_probe",
+      "route_timeline_rows": 12,
+      "text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "unique_selected_slots": 1796
+    },
+    {
+      "max_layer_unique_slots": 78,
+      "name": "raw_arithmetic_8tok_control",
+      "path": "docs/plans/qwen3.6-native-lowbit-cache1536-route-timeline-raw-arithmetic-8tok-rssguard.json",
+      "prompt": "2 + 2 = ",
+      "role": "source_quality_control",
+      "route_timeline_rows": 14,
+      "text": "2 + 2 = 5 is a famous example of a mathematical",
+      "unique_selected_slots": 1997
+    }
+  ],
+  "warning": "Heuristic route/cache study only. This is not pruning, not low-rank acceptance, and not teacher-verified compression."
+}

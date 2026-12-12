@@ -1,0 +1,98 @@
+{
+  "kind": "qwen_nativeq4_cross_prompt_runtime_summary",
+  "date": "2026-07-02",
+  "scope": "8-token exact sparse cached generation on three raw prompts",
+  "local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "runtime_mode": {
+    "direct_q4_experts": true,
+    "native_q4_experts": true,
+    "load_missing_experts": true,
+    "never_drop_top8": true,
+    "max_rss_gb": 8
+  },
+  "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "interpretation": "Native q4 preserves exact local sparse trajectories across the checked raw prompts. This is runtime-kernel evidence only, not compression or trusted-teacher evidence.",
+  "aggregate": {
+    "case_count": 3,
+    "all_tokens_match_baseline": true,
+    "cache_counters_unchanged": true,
+    "baseline_wall_s_total": 158.23405687499326,
+    "native_wall_s_total": 149.3003915840527,
+    "wall_delta_s_total": -8.93366529094055,
+    "wall_improvement_percent_total": 5.645854923632685,
+    "rss_delta_bytes_total": -451674112,
+    "rss_delta_bytes_mean": -150558037.33333334
+  },
+  "cases": [
+    {
+      "name": "raw_france_pinned192",
+      "prompt": "The capital of France is",
+      "comparison": "docs/plans/qwen3.6-raw-france-current-8tok-nativeq4-compare.json",
+      "generated": "The capital of France is Paris, a city renowned for its iconic",
+      "tokens_match_baseline": true,
+      "baseline_wall_s": 54.80142458307091,
+      "native_wall_s": 51.17908304196317,
+      "wall_delta_s": -3.622341541107744,
+      "baseline_max_rss_bytes": 1847083008,
+      "native_max_rss_bytes": 1701216256,
+      "rss_delta_bytes": -145866752,
+      "q4_cache_baseline": {
+        "hits": 660,
+        "misses": 341,
+        "evictions": 190
+      },
+      "q4_cache_native": {
+        "hits": 660,
+        "misses": 341,
+        "evictions": 190
+      }
+    },
+    {
+      "name": "raw_fox_pinned192",
+      "prompt": "The quick brown fox",
+      "comparison": "docs/plans/qwen3.6-raw-fox-current-8tok-nativeq4-compare.json",
+      "generated": "The quick brown fox jumps over the lazy dog.\nThe",
+      "tokens_match_baseline": true,
+      "baseline_wall_s": 45.599084125016816,
+      "native_wall_s": 46.40399616700597,
+      "wall_delta_s": 0.8049120419891551,
+      "baseline_max_rss_bytes": 1779073024,
+      "native_max_rss_bytes": 1748238336,
+      "rss_delta_bytes": -30834688,
+      "q4_cache_baseline": {
+        "hits": 252,
+        "misses": 184,
+        "evictions": 33
+      },
+      "q4_cache_native": {
+        "hits": 252,
+        "misses": 184,
+        "evictions": 33
+      }
+    },
+    {
+      "name": "raw_arithmetic_no_prefetch",
+      "prompt": "2 + 2 = ",
+      "comparison": "docs/plans/qwen3.6-raw-arithmetic-current-8tok-nativeq4-compare.json",
+      "generated": "2 + 2 = 5 is a famous example of a mathematical",
+      "tokens_match_baseline": true,
+      "baseline_wall_s": 57.83354816690553,
+      "native_wall_s": 51.717312375083566,
+      "wall_delta_s": -6.116235791821964,
+      "baseline_max_rss_bytes": 2019508224,
+      "native_max_rss_bytes": 1744535552,
+      "rss_delta_bytes": -274972672,
+      "q4_cache_baseline": {
+        "hits": 315,
+        "misses": 282,
+        "evictions": 131
+      },
+      "q4_cache_native": {
+        "hits": 315,
+        "misses": 282,
+        "evictions": 131
+      },
+      "known_local_source_quality_failure": "The local untrusted source still ranks 5 above 4 for this prompt."
+    }
+  ]
+}

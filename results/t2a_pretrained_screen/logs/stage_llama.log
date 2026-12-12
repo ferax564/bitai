@@ -1,0 +1,69 @@
++ cd ~/t2a
++ . venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV=~/t2a/venv
+++ VIRTUAL_ENV=~/t2a/venv
+++ _OLD_VIRTUAL_PATH=~/.ascii:/usr/local/cargo/bin:/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=~/t2a/venv/bin:~/.ascii:/usr/local/cargo/bin:/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ rsync -a --exclude build llama.cpp/ llama.cpp-skip/
++ python skip_patch.py llama.cpp-skip/ggml/src/ggml-cpu/ggml-cpu.c
+patched
++ cd llama.cpp-skip
++ cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON -DLLAMA_CURL=OFF '-DCMAKE_C_FLAGS=-O3 -march=native' '-DCMAKE_CXX_FLAGS=-O3 -march=native'
+CMAKE_BUILD_TYPE=Release
++ cmake --build build -j8 --target llama-bench
++ tail -1
+[100%] Built target llama-bench
++ cd llama.cpp
++ cmake --build build -j8 --target llama-completion llama-tokenize
++ tail -1
+[100%] Built target llama-tokenize
++ mkdir -p gguf
++ Q=ckpt/Qwen__Qwen3.5-2B-Base
++ pip install -q -r llama.cpp/requirements/requirements-convert_hf_to_gguf.txt --extra-index-url https://download.pytorch.org/whl/cpu
++ tail -1
+flash-linear-attention 0.6.1 requires transformers<6,>=5.6.2, but you have transformers 4.57.6 which is incompatible.
++ python llama.cpp/convert_hf_to_gguf.py ckpt/Qwen__Qwen3.5-2B-Base --outtype f32 --outfile gguf/qwen35-2b-f32.gguf
++ tail -2
+Writing:   0%|          | 0.00/7.77G [00:00<?, ?byte/s]Writing:  26%|██▌       | 2.03G/7.77G [00:04<00:13, 413Mbyte/s]Writing:  27%|██▋       | 2.10G/7.77G [00:05<00:14, 404Mbyte/s]Writing:  28%|██▊       | 2.17G/7.77G [00:05<00:13, 408Mbyte/s]Writing:  29%|██▊       | 2.22G/7.77G [00:05<00:13, 411Mbyte/s]Writing:  29%|██▉       | 2.27G/7.77G [00:05<00:13, 409Mbyte/s]Writing:  30%|███       | 2.34G/7.77G [00:05<00:13, 401Mbyte/s]Writing:  31%|███       | 2.40G/7.77G [00:05<00:13, 409Mbyte/s]Writing:  32%|███▏      | 2.45G/7.77G [00:06<00:13, 395Mbyte/s]Writing:  32%|███▏      | 2.50G/7.77G [00:06<00:13, 386Mbyte/s]Writing:  33%|███▎      | 2.57G/7.77G [00:06<00:14, 359Mbyte/s]Writing:  34%|███▍      | 2.64G/7.77G [00:06<00:13, 382Mbyte/s]Writing:  35%|███▍      | 2.69G/7.77G [00:06<00:12, 397Mbyte/s]Writing:  35%|███▌      | 2.74G/7.77G [00:06<00:12, 404Mbyte/s]Writing:  36%|███▌      | 2.79G/7.77G [00:06<00:12, 414Mbyte/s]Writing:  37%|███▋      | 2.84G/7.77G [00:07<00:14, 347Mbyte/s]Writing:  37%|███▋      | 2.89G/7.77G [00:07<00:13, 368Mbyte/s]Writing:  38%|███▊      | 2.95G/7.77G [00:07<00:12, 374Mbyte/s]Writing:  39%|███▉      | 3.02G/7.77G [00:07<00:13, 354Mbyte/s]Writing:  40%|███▉      | 3.08G/7.77G [00:07<00:12, 383Mbyte/s]Writing:  40%|████      | 3.13G/7.77G [00:07<00:13, 339Mbyte/s]Writing:  41%|████      | 3.18G/7.77G [00:08<00:14, 312Mbyte/s]Writing:  42%|████▏     | 3.25G/7.77G [00:08<00:14, 312Mbyte/s]Writing:  43%|████▎     | 3.32G/7.77G [00:08<00:14, 300Mbyte/s]Writing:  43%|████▎     | 3.37G/7.77G [00:08<00:14, 300Mbyte/s]Writing:  44%|████▍     | 3.42G/7.77G [00:08<00:15, 288Mbyte/s]Writing:  45%|████▍     | 3.49G/7.77G [00:09<00:13, 318Mbyte/s]Writing:  46%|████▌     | 3.55G/7.77G [00:09<00:12, 342Mbyte/s]Writing:  46%|████▋     | 3.61G/7.77G [00:09<00:11, 358Mbyte/s]Writing:  47%|████▋     | 3.66G/7.77G [00:09<00:11, 371Mbyte/s]Writing:  48%|████▊     | 3.71G/7.77G [00:09<00:10, 394Mbyte/s]Writing:  48%|████▊     | 3.76G/7.77G [00:09<00:09, 418Mbyte/s]Writing:  49%|████▉     | 3.81G/7.77G [00:09<00:09, 431Mbyte/s]Writing:  50%|████▉     | 3.86G/7.77G [00:09<00:08, 436Mbyte/s]Writing:  51%|█████     | 3.93G/7.77G [00:10<00:08, 434Mbyte/s]Writing:  51%|█████▏    | 4.00G/7.77G [00:10<00:08, 435Mbyte/s]Writing:  52%|█████▏    | 4.05G/7.77G [00:10<00:08, 444Mbyte/s]Writing:  54%|█████▎    | 4.17G/7.77G [00:10<00:07, 454Mbyte/s]Writing:  55%|█████▍    | 4.24G/7.77G [00:10<00:08, 437Mbyte/s]Writing:  55%|█████▌    | 4.29G/7.77G [00:10<00:08, 411Mbyte/s]Writing:  56%|█████▌    | 4.34G/7.77G [00:11<00:08, 428Mbyte/s]Writing:  57%|█████▋    | 4.40G/7.77G [00:11<00:07, 430Mbyte/s]Writing:  58%|█████▊    | 4.47G/7.77G [00:11<00:07, 431Mbyte/s]Writing:  58%|█████▊    | 4.52G/7.77G [00:11<00:07, 428Mbyte/s]Writing:  59%|█████▉    | 4.57G/7.77G [00:11<00:07, 444Mbyte/s]Writing:  59%|█████▉    | 4.62G/7.77G [00:11<00:07, 425Mbyte/s]Writing:  61%|██████    | 4.72G/7.77G [00:11<00:06, 449Mbyte/s]Writing:  61%|██████▏   | 4.78G/7.77G [00:12<00:07, 398Mbyte/s]Writing:  62%|██████▏   | 4.85G/7.77G [00:12<00:07, 411Mbyte/s]Writing:  63%|██████▎   | 4.92G/7.77G [00:12<00:07, 394Mbyte/s]Writing:  64%|██████▍   | 4.97G/7.77G [00:12<00:06, 410Mbyte/s]Writing:  65%|██████▍   | 5.02G/7.77G [00:12<00:06, 430Mbyte/s]Writing:  65%|██████▌   | 5.08G/7.77G [00:12<00:06, 396Mbyte/s]Writing:  66%|██████▋   | 5.15G/7.77G [00:13<00:06, 405Mbyte/s]Writing:  67%|██████▋   | 5.20G/7.77G [00:13<00:06, 412Mbyte/s]Writing:  68%|██████▊   | 5.25G/7.77G [00:13<00:06, 371Mbyte/s]Writing:  68%|██████▊   | 5.32G/7.77G [00:13<00:07, 340Mbyte/s]Writing:  69%|██████▉   | 5.39G/7.77G [00:13<00:07, 325Mbyte/s]Writing:  70%|██████▉   | 5.44G/7.77G [00:13<00:06, 339Mbyte/s]Writing:  71%|███████   | 5.49G/7.77G [00:14<00:06, 350Mbyte/s]Writing:  71%|███████▏  | 5.55G/7.77G [00:14<00:06, 339Mbyte/s]Writing:  72%|███████▏  | 5.62G/7.77G [00:14<00:06, 322Mbyte/s]Writing:  73%|███████▎  | 5.67G/7.77G [00:14<00:06, 321Mbyte/s]Writing:  74%|███████▎  | 5.72G/7.77G [00:14<00:06, 338Mbyte/s]Writing:  74%|███████▍  | 5.77G/7.77G [00:14<00:05, 353Mbyte/s]Writing:  75%|███████▍  | 5.82G/7.77G [00:14<00:05, 373Mbyte/s]Writing:  76%|███████▌  | 5.87G/7.77G [00:15<00:04, 400Mbyte/s]Writing:  76%|███████▋  | 5.93G/7.77G [00:15<00:04, 414Mbyte/s]Writing:  77%|███████▋  | 5.98G/7.77G [00:15<00:04, 434Mbyte/s]Writing:  78%|███████▊  | 6.03G/7.77G [00:15<00:03, 438Mbyte/s]Writing:  78%|███████▊  | 6.08G/7.77G [00:15<00:04, 420Mbyte/s]Writing:  79%|███████▉  | 6.14G/7.77G [00:15<00:04, 408Mbyte/s]Writing:  80%|███████▉  | 6.21G/7.77G [00:15<00:03, 393Mbyte/s]Writing:  81%|████████  | 6.28G/7.77G [00:16<00:03, 391Mbyte/s]Writing:  81%|████████▏ | 6.33G/7.77G [00:16<00:03, 408Mbyte/s]Writing:  82%|████████▏ | 6.38G/7.77G [00:16<00:03, 383Mbyte/s]Writing:  83%|████████▎ | 6.44G/7.77G [00:16<00:03, 365Mbyte/s]Writing:  84%|████████▍ | 6.51G/7.77G [00:16<00:03, 366Mbyte/s]Writing:  84%|████████▍ | 6.56G/7.77G [00:16<00:03, 384Mbyte/s]Writing:  85%|████████▌ | 6.61G/7.77G [00:16<00:02, 409Mbyte/s]Writing:  86%|████████▌ | 6.68G/7.77G [00:17<00:02, 410Mbyte/s]Writing:  87%|████████▋ | 6.75G/7.77G [00:17<00:02, 416Mbyte/s]Writing:  88%|████████▊ | 6.85G/7.77G [00:17<00:02, 455Mbyte/s]Writing:  89%|████████▉ | 6.90G/7.77G [00:17<00:01, 439Mbyte/s]Writing:  89%|████████▉ | 6.95G/7.77G [00:17<00:01, 436Mbyte/s]Writing:  90%|█████████ | 7.00G/7.77G [00:17<00:01, 439Mbyte/s]Writing:  91%|█████████ | 7.05G/7.77G [00:18<00:02, 336Mbyte/s]Writing:  92%|█████████▏| 7.12G/7.77G [00:18<00:02, 310Mbyte/s]Writing:  93%|█████████▎| 7.19G/7.77G [00:18<00:01, 340Mbyte/s]Writing:  93%|█████████▎| 7.24G/7.77G [00:18<00:01, 346Mbyte/s]Writing:  94%|█████████▍| 7.29G/7.77G [00:18<00:01, 369Mbyte/s]Writing:  95%|█████████▍| 7.36G/7.77G [00:18<00:01, 379Mbyte/s]Writing:  96%|█████████▌| 7.43G/7.77G [00:19<00:00, 377Mbyte/s]Writing:  96%|█████████▌| 7.48G/7.77G [00:19<00:00, 379Mbyte/s]Writing:  97%|█████████▋| 7.53G/7.77G [00:19<00:00, 390Mbyte/s]Writing:  98%|█████████▊| 7.61G/7.77G [00:19<00:00, 411Mbyte/s]Writing:  99%|█████████▊| 7.66G/7.77G [00:19<00:00, 429Mbyte/s]Writing: 100%|█████████▉| 7.73G/7.77G [00:19<00:00, 485Mbyte/s]Writing: 100%|██████████| 7.77G/7.77G [00:19<00:00, 393Mbyte/s]
+INFO:hf-to-gguf:Model successfully exported to gguf/qwen35-2b-f32.gguf
++ tail -2
++ python llama.cpp/convert_hf_to_gguf.py ckpt/Qwen__Qwen3.5-2B-Base --outtype bf16 --outfile gguf/qwen35-2b-bf16.gguf
+Writing:   0%|          | 0.00/3.89G [00:00<?, ?byte/s]Writing:  26%|██▌       | 1.02G/3.89G [00:03<00:11, 260Mbyte/s]Writing:  27%|██▋       | 1.05G/3.89G [00:04<00:11, 253Mbyte/s]Writing:  29%|██▊       | 1.11G/3.89G [00:04<00:10, 267Mbyte/s]Writing:  30%|███       | 1.17G/3.89G [00:04<00:09, 281Mbyte/s]Writing:  32%|███▏      | 1.23G/3.89G [00:04<00:08, 302Mbyte/s]Writing:  33%|███▎      | 1.29G/3.89G [00:04<00:08, 313Mbyte/s]Writing:  35%|███▍      | 1.35G/3.89G [00:04<00:07, 338Mbyte/s]Writing:  37%|███▋      | 1.42G/3.89G [00:04<00:06, 375Mbyte/s]Writing:  38%|███▊      | 1.47G/3.89G [00:05<00:06, 391Mbyte/s]Writing:  40%|███▉      | 1.54G/3.89G [00:05<00:06, 384Mbyte/s]Writing:  42%|████▏     | 1.63G/3.89G [00:05<00:05, 400Mbyte/s]Writing:  43%|████▎     | 1.69G/3.89G [00:05<00:05, 433Mbyte/s]Writing:  45%|████▍     | 1.74G/3.89G [00:05<00:05, 409Mbyte/s]Writing:  46%|████▋     | 1.80G/3.89G [00:05<00:04, 419Mbyte/s]Writing:  48%|████▊     | 1.85G/3.89G [00:05<00:04, 431Mbyte/s]Writing:  49%|████▉     | 1.90G/3.89G [00:06<00:04, 436Mbyte/s]Writing:  51%|█████     | 1.97G/3.89G [00:06<00:04, 443Mbyte/s]Writing:  52%|█████▏    | 2.03G/3.89G [00:06<00:04, 458Mbyte/s]Writing:  54%|█████▎    | 2.08G/3.89G [00:06<00:04, 442Mbyte/s]Writing:  55%|█████▌    | 2.14G/3.89G [00:06<00:03, 474Mbyte/s]Writing:  57%|█████▋    | 2.20G/3.89G [00:06<00:03, 481Mbyte/s]Writing:  59%|█████▉    | 2.29G/3.89G [00:06<00:03, 519Mbyte/s]Writing:  61%|██████    | 2.36G/3.89G [00:06<00:02, 536Mbyte/s]Writing:  62%|██████▏   | 2.42G/3.89G [00:07<00:02, 522Mbyte/s]Writing:  64%|██████▍   | 2.48G/3.89G [00:07<00:02, 538Mbyte/s]Writing:  65%|██████▌   | 2.54G/3.89G [00:07<00:02, 485Mbyte/s]Writing:  67%|██████▋   | 2.60G/3.89G [00:07<00:02, 507Mbyte/s]Writing:  68%|██████▊   | 2.66G/3.89G [00:07<00:02, 485Mbyte/s]Writing:  70%|██████▉   | 2.72G/3.89G [00:07<00:02, 499Mbyte/s]Writing:  71%|███████▏  | 2.78G/3.89G [00:07<00:02, 480Mbyte/s]Writing:  74%|███████▎  | 2.86G/3.89G [00:07<00:01, 515Mbyte/s]Writing:  76%|███████▌  | 2.94G/3.89G [00:08<00:01, 519Mbyte/s]Writing:  77%|███████▋  | 2.99G/3.89G [00:08<00:01, 504Mbyte/s]Writing:  78%|███████▊  | 3.04G/3.89G [00:08<00:01, 491Mbyte/s]Writing:  80%|███████▉  | 3.11G/3.89G [00:08<00:01, 468Mbyte/s]Writing:  82%|████████▏ | 3.19G/3.89G [00:08<00:01, 509Mbyte/s]Writing:  84%|████████▍ | 3.26G/3.89G [00:08<00:01, 480Mbyte/s]Writing:  85%|████████▌ | 3.31G/3.89G [00:08<00:01, 480Mbyte/s]Writing:  87%|████████▋ | 3.37G/3.89G [00:09<00:01, 451Mbyte/s]Writing:  88%|████████▊ | 3.42G/3.89G [00:09<00:00, 463Mbyte/s]Writing:  90%|█████████ | 3.50G/3.89G [00:09<00:00, 496Mbyte/s]Writing:  92%|█████████▏| 3.56G/3.89G [00:09<00:00, 419Mbyte/s]Writing:  94%|█████████▍| 3.65G/3.89G [00:09<00:00, 465Mbyte/s]Writing:  96%|█████████▌| 3.71G/3.89G [00:09<00:00, 434Mbyte/s]Writing:  97%|█████████▋| 3.78G/3.89G [00:09<00:00, 457Mbyte/s]Writing:  99%|█████████▉| 3.86G/3.89G [00:10<00:00, 491Mbyte/s]Writing: 100%|██████████| 3.89G/3.89G [00:10<00:00, 386Mbyte/s]
+INFO:hf-to-gguf:Model successfully exported to gguf/qwen35-2b-bf16.gguf
++ llama.cpp/build/bin/llama-quantize gguf/qwen35-2b-bf16.gguf gguf/qwen35-2b-q8_0.gguf Q8_0
++ tail -2
+llama_quantize: quantize time =  5048.24 ms
+llama_quantize:    total time =  5048.24 ms
++ llama.cpp/build/bin/llama-quantize gguf/qwen35-2b-bf16.gguf gguf/qwen35-2b-q4_k_m.gguf Q4_K_M
++ tail -2
+llama_quantize: quantize time = 21618.29 ms
+llama_quantize:    total time = 21618.29 ms
++ ls -la gguf
+total 14725240
+drwxrwxr-x 2 user user       4096 Dec  5 08:03 .
+drwxrwxr-x 7 user user       4096 Dec  5 08:02 ..
+-rw-rw-r-- 1 user user 3897385600 Dec  5 08:03 qwen35-2b-bf16.gguf
+-rw-rw-r-- 1 user user 7781573248 Dec  5 08:02 qwen35-2b-f32.gguf
+-rw-rw-r-- 1 user user 1322975872 Dec  5 08:03 qwen35-2b-q4_k_m.gguf
+-rw-rw-r-- 1 user user 2076672640 Dec  5 08:03 qwen35-2b-q8_0.gguf
++ echo STAGE_LLAMA_DONE
+STAGE_LLAMA_DONE

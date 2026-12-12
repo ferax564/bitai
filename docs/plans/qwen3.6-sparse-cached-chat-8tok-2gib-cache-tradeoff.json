@@ -1,0 +1,39 @@
+{
+  "budget_mib_saved": 2659,
+  "cache_observation": "Exact sparse generation does not require a no-eviction q4 cache. A 2 GiB q4 cache preserves this 8-token trace exactly by reloading evicted experts, trading 2,415 evictions for lower RSS.",
+  "generated_text": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **Paris**.",
+  "kind": "qwen_sparse_cached_cache_tradeoff",
+  "max_abs_score_delta": 0.0,
+  "no_eviction_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-chat-8tok-q4cache4707.json",
+  "no_eviction_budget_mib": 4707,
+  "no_eviction_cache": {
+    "budget_bytes": 4935647232,
+    "enabled": true,
+    "entries": 2789,
+    "evictions": 0,
+    "hits": 5851,
+    "misses": 2789,
+    "resident_bytes": 4935057408
+  },
+  "no_eviction_max_rss_bytes": 4479647744,
+  "no_eviction_max_rss_gib": 4.1719970703125,
+  "rss_bytes_saved": 898367488,
+  "small_budget_mib": 2048,
+  "small_cache": {
+    "budget_bytes": 2147483648,
+    "enabled": true,
+    "entries": 1213,
+    "evictions": 2415,
+    "hits": 5012,
+    "misses": 3628,
+    "resident_bytes": 2146369536
+  },
+  "small_cache_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-chat-8tok-q4cache2048.json",
+  "small_cache_evictions": 2415,
+  "small_cache_under_8gib": true,
+  "small_max_rss_bytes": 3581280256,
+  "small_max_rss_gib": 3.3353271484375,
+  "text_match": true,
+  "token_ids_match": true,
+  "warning": "Prompt/window-specific result. Smaller exact cache means more I/O and reload work, not compression of the teacher itself."
+}

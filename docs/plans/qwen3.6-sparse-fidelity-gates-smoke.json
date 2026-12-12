@@ -1,0 +1,55 @@
+{
+  "candidate": "sparse",
+  "cases": [
+    {
+      "cache": {
+        "max_kept_experts_per_layer": 0,
+        "mean_kept_experts_per_layer": 0.0,
+        "total_kept_experts": 0
+      },
+      "candidate": "sparse",
+      "pass": true,
+      "prompt": "The capital of France is",
+      "rank_regression": 0,
+      "score_drop": -2.384185791015625e-07,
+      "source": {
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 14083,
+        "target_score": 3.837716817855835,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 13.470027923583984,
+        "top_text": "ats",
+        "top_token_id": 1798
+      },
+      "sparse": {
+        "last_layer_retained_mass": 0.9999999925494194,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 14083,
+        "target_score": 3.837717056274414,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 13.470027923583984,
+        "top_text": "ats",
+        "top_token_id": 1798
+      },
+      "target": " Paris",
+      "top20_overlap": 1.0,
+      "top256_js": 3.1472223395348996e-13,
+      "top_match": true
+    }
+  ],
+  "kind": "qwen_sparse_fidelity_check",
+  "layers": 3,
+  "load_missing_experts": true,
+  "max_rank_regression": 1000,
+  "max_score_drop": 1.0,
+  "max_top256_js": 0.05,
+  "min_top20_overlap": 0.9,
+  "pack": "generated_packs/qwen3.6-chat-exact-routed",
+  "pass": true,
+  "prompt_cache_k": null,
+  "prompt_cache_layers": "",
+  "router_topk": 8
+}

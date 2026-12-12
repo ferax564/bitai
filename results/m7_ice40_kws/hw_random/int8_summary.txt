@@ -1,0 +1,34 @@
+== int8 control: soft (MULT=0 )
+     2058   SB_LUT4
+      479   SB_CARRY
+     2058   SB_LUT4
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info:                          Sink $nextpnr_ICESTORM_LC_10.I1
+Info:      logic  0.68  25.43 Source $nextpnr_ICESTORM_LC_10.COUT
+Info:    routing  0.00  25.43 Net $nextpnr_ICESTORM_LC_10$O (7,1) -> (7,1)
+Info: Max frequency for clock 'clk': 23.72 MHz (PASS at 12.00 MHz)
+// Timing estimate: 42.55 ns (23.50 MHz)
+== int8 control: mac16 (MULT=0 -dsp)
+      455   SB_CARRY
+     1290   SB_LUT4
+        1   SB_MAC16
+Info: 	         ICESTORM_LC:    1768/   5280    33%
+Info: 	        ICESTORM_RAM:       2/     30     6%
+Info: 	        ICESTORM_DSP:       1/      8    12%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: Max frequency for clock 'clk': 23.09 MHz (PASS at 12.00 MHz)
+// Timing estimate: 44.97 ns (22.24 MHz)
+== int8 control: serial (MULT=1 )
+     1620   SB_LUT4
+      575   SB_CARRY
+     1620   SB_LUT4
+Info: 	         ICESTORM_LC:    2070/   5280    39%
+Info: 	        ICESTORM_RAM:       2/     30     6%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_SPRAM:       4/      4   100%
+Info: Max frequency for clock 'clk': 24.07 MHz (PASS at 12.00 MHz)
+// Timing estimate: 42.12 ns (23.74 MHz)
+MULT=0 (parallel) {"net": "small", "bit_exact": true, "n_out": 12, "cycles": 29350, "macs": 17952, "cycles_per_mac": 1.635, "weight_bytes": 1600}
+MULT=0 (parallel) {"net": "dscnn64", "bit_exact": true, "n_out": 12, "cycles": 3747322, "macs": 2664768, "cycles_per_mac": 1.406, "weight_bytes": 30016}
+MULT=1 (bit-serial) {"net": "small", "bit_exact": true, "n_out": 12, "cycles": 170652, "macs": 17952, "cycles_per_mac": 9.506, "weight_bytes": 1600}
+MULT=1 (bit-serial) {"net": "dscnn64", "bit_exact": true, "n_out": 12, "cycles": 23152998, "macs": 2664768, "cycles_per_mac": 8.689, "weight_bytes": 30016}

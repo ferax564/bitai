@@ -1,0 +1,70 @@
++ cd /home/user/m11a
++ P=/home/user/venv/bin/python
++ B=/home/user/BitNet/build/bin
++ S=/home/user/m11a/bin_stock
++ M0=/home/user/BitNet/models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf
++ gcc -O3 -march=native -fopenmp -std=gnu11 tools/bench_m4_cpu_scale_roofline.c -o roof512 -lm
++ :
++ for t in 1 4 8
++ for rep in 1 2 3
++ OMP_NUM_THREADS=1
++ OMP_PROC_BIND=close
++ taskset -c 0-0 ./roof512 bw
++ for rep in 1 2 3
++ OMP_NUM_THREADS=1
++ OMP_PROC_BIND=close
++ taskset -c 0-0 ./roof512 bw
++ for rep in 1 2 3
++ OMP_NUM_THREADS=1
++ OMP_PROC_BIND=close
++ taskset -c 0-0 ./roof512 bw
++ for t in 1 4 8
++ for rep in 1 2 3
++ OMP_NUM_THREADS=4
++ OMP_PROC_BIND=close
++ taskset -c 0-3 ./roof512 bw
++ for rep in 1 2 3
++ OMP_NUM_THREADS=4
++ OMP_PROC_BIND=close
++ taskset -c 0-3 ./roof512 bw
++ for rep in 1 2 3
++ OMP_NUM_THREADS=4
++ OMP_PROC_BIND=close
++ taskset -c 0-3 ./roof512 bw
++ for t in 1 4 8
++ for rep in 1 2 3
++ OMP_NUM_THREADS=8
++ OMP_PROC_BIND=close
++ taskset -c 0-7 ./roof512 bw
++ for rep in 1 2 3
++ OMP_NUM_THREADS=8
++ OMP_PROC_BIND=close
++ taskset -c 0-7 ./roof512 bw
++ for rep in 1 2 3
++ OMP_NUM_THREADS=8
++ OMP_PROC_BIND=close
++ taskset -c 0-7 ./roof512 bw
++ /home/user/venv/bin/python tools/gguf_repack_head.py sketch /home/user/BitNet/models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf models --ranks 128,256,512
++ M11A_SHORTLIST=models/shortlist_r256.gguf
++ grep -E 'm11a|France'
++ M11A_M=2048
++ taskset -c 0-3 /home/user/BitNet/build/bin/llama-completion -m models/head_q8_0.gguf -p 'The capital of France is' -n 24 -t 4 --temp 0 -no-cnv
++ tail -3
+m11a: shortlist lm_head r=256 M=2048 fill=approx sidecar=36.20 MB
+The capital of France is a small city, and the capital of France is a small city, and the capital of France is a small city,
++ M11A_SHORTLIST=models/shortlist_r256.gguf
++ M11A_M=2048
++ M11A_DUMP=calib_train_h.bin
++ taskset -c 0-7 /home/user/BitNet/build/bin/llama-perplexity -m models/head_q8_0.gguf -f /home/user/data/wikitext-2-raw/wiki.train.raw -c 512 --chunks 32 -t 8
++ ls -la calib_train_h.bin
+-rw-rw-r-- 1 user user 151013376 Dec  2 19:38 calib_train_h.bin
++ /home/user/venv/bin/python tools/gguf_repack_head.py sketch /home/user/BitNet/models/BitNet-b1.58-2B-4T/ggml-model-i2_s.gguf models --ranks 128,256,512 --calib calib_train_h.bin --calib-m 2048
++ cat logs/sketch.log logs/sketch_cal.log
+128 {'file': 'shortlist_r128.gguf', 'bytes': 18098400, 'energy_frac': 0.36936204564746045, 'sigma_r': 351.12578836331613}
+256 {'file': 'shortlist_r256.gguf', 'bytes': 36196576, 'energy_frac': 0.4383725401443121, 'sigma_r': 303.7227757896139}
+512 {'file': 'shortlist_r512.gguf', 'bytes': 72392928, 'energy_frac': 0.5416958874660488, 'sigma_r': 264.21647997778706}
+128 {'file': 'shortlist_cal_r128.gguf', 'bytes': 18098400, 'energy_frac': 0.9886820895359721, 'sigma_r': 14.842791635269126}
+256 {'file': 'shortlist_cal_r256.gguf', 'bytes': 36196576, 'energy_frac': 0.9923314172503993, 'sigma_r': 9.942386252636288}
+512 {'file': 'shortlist_cal_r512.gguf', 'bytes': 72392928, 'energy_frac': 0.9955780364779749, 'sigma_r': 6.551983026450703}
++ echo STAGE2_DONE
+STAGE2_DONE

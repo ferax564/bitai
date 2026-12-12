@@ -1,0 +1,147 @@
+{
+ "config": {
+  "layers": 30,
+  "heads": 16,
+  "d_k": 128,
+  "d_v": 128,
+  "int16_block_exponent_SE": 12,
+  "state_bytes_fp32": 31457280,
+  "state_bytes_int16": 15728640,
+  "steps_per_round": 60,
+  "rounds": 8,
+  "threads": [
+   1,
+   4
+  ],
+  "check_steps": 24,
+  "warm_steps": 64,
+  "omp_max_threads": 4,
+  "cpu_model": "AMD EPYC",
+  "dyadic_steps_with_db_gt_0_frac": 0.075167,
+  "int16_init_saturated": 0
+ },
+ "bit_checks": {
+  "FP32": true,
+  "INT16": true,
+  "INT16_dyadic": true
+ },
+ "output_rel_rms_vs_fp32_after_check_steps": {
+  "FP32": 0.0,
+  "INT16": 0.01326316,
+  "INT16_dyadic": 0.1673285
+ },
+ "timing": {
+  "1T": {
+   "FP32_ms_per_step": [
+    0.87806,
+    1.00956,
+    0.9728,
+    0.86692,
+    0.82263,
+    0.77398,
+    0.7903,
+    0.92315
+   ],
+   "FP32_median_ms": 0.87249,
+   "INT16_ms_per_step": [
+    0.75091,
+    0.76629,
+    0.76282,
+    0.78793,
+    0.79945,
+    0.7736,
+    0.73874,
+    0.71488
+   ],
+   "INT16_median_ms": 0.76455,
+   "INT16_dyadic_ms_per_step": [
+    0.68281,
+    0.76896,
+    0.79485,
+    0.73328,
+    0.67082,
+    0.67958,
+    0.68368,
+    0.6944
+   ],
+   "INT16_dyadic_median_ms": 0.68904,
+   "speedup_INT16_over_FP32_median_paired": 1.13479,
+   "speedup_INT16_dyadic_over_FP32_median_paired": 1.22509,
+   "speedup_INT16_dyadic_over_INT16_median_paired": 1.07753,
+   "fp32_state_GBps_median": 108.164
+  },
+  "4T": {
+   "FP32_ms_per_step": [
+    0.41389,
+    0.47531,
+    0.40587,
+    0.3989,
+    0.39591,
+    0.40084,
+    0.40106,
+    0.41448
+   ],
+   "FP32_median_ms": 0.40347,
+   "INT16_ms_per_step": [
+    0.21475,
+    0.22356,
+    0.21755,
+    0.24939,
+    0.2062,
+    0.2621,
+    0.21759,
+    0.21461
+   ],
+   "INT16_median_ms": 0.21757,
+   "INT16_dyadic_ms_per_step": [
+    0.20106,
+    0.20998,
+    0.19655,
+    0.19241,
+    0.19398,
+    0.2021,
+    0.20357,
+    0.2007
+   ],
+   "INT16_dyadic_median_ms": 0.20088,
+   "speedup_INT16_over_FP32_median_paired": 1.89285,
+   "speedup_INT16_dyadic_over_FP32_median_paired": 2.06173,
+   "speedup_INT16_dyadic_over_INT16_median_paired": 1.06908,
+   "fp32_state_GBps_median": 233.902
+  }
+ },
+ "returncode": 0,
+ "build": {
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "flags": [
+   "-O3",
+   "-march=native",
+   "-fopenmp",
+   "-ffp-contract=off",
+   "-std=gnu11"
+  ],
+  "source": "tools/bench_m12_cpu_microbench.c",
+  "source_sha256": "d0db77fe52932737cf6b8efa40e6aa776b766a5dedd9b9a9097dfa50b778b5d0",
+  "args": {
+   "layers": 30,
+   "steps_per_round": 60,
+   "rounds": 8,
+   "threads": 4
+  },
+  "env": {
+   "OMP_PROC_BIND": "close",
+   "OMP_PLACES": "cores",
+   "OMP_NUM_THREADS": "4"
+  }
+ },
+ "gate": {
+  "threshold": 1.15,
+  "threads": 4,
+  "INT16_over_FP32": 1.89285,
+  "INT16_dyadic_over_FP32": 2.06173,
+  "INT16_dyadic_over_INT16": 1.06908,
+  "bit_checks_all": true,
+  "verdict": "PASS"
+ },
+ "tool_sha256": "9b2ddbeffdb6ee400de9d12477f87163e15ac2a41e626f4faa4e23554f3ec55e"
+}

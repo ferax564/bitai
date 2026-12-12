@@ -1,0 +1,2318 @@
+{
+  "bottom_layers_by_jaccard": [
+    {
+      "jaccard": 0.047619047619047616,
+      "layer": 28,
+      "raw_unique": 30,
+      "shared_unique": 3,
+      "tool_unique": 36,
+      "union_unique": 63
+    },
+    {
+      "jaccard": 0.07246376811594203,
+      "layer": 37,
+      "raw_unique": 31,
+      "shared_unique": 5,
+      "tool_unique": 43,
+      "union_unique": 69
+    },
+    {
+      "jaccard": 0.0821917808219178,
+      "layer": 34,
+      "raw_unique": 44,
+      "shared_unique": 6,
+      "tool_unique": 35,
+      "union_unique": 73
+    },
+    {
+      "jaccard": 0.10294117647058823,
+      "layer": 39,
+      "raw_unique": 30,
+      "shared_unique": 7,
+      "tool_unique": 45,
+      "union_unique": 68
+    },
+    {
+      "jaccard": 0.10526315789473684,
+      "layer": 29,
+      "raw_unique": 30,
+      "shared_unique": 6,
+      "tool_unique": 33,
+      "union_unique": 57
+    },
+    {
+      "jaccard": 0.1076923076923077,
+      "layer": 33,
+      "raw_unique": 38,
+      "shared_unique": 7,
+      "tool_unique": 34,
+      "union_unique": 65
+    },
+    {
+      "jaccard": 0.11290322580645161,
+      "layer": 25,
+      "raw_unique": 32,
+      "shared_unique": 7,
+      "tool_unique": 37,
+      "union_unique": 62
+    },
+    {
+      "jaccard": 0.11864406779661017,
+      "layer": 17,
+      "raw_unique": 27,
+      "shared_unique": 7,
+      "tool_unique": 39,
+      "union_unique": 59
+    },
+    {
+      "jaccard": 0.1206896551724138,
+      "layer": 6,
+      "raw_unique": 26,
+      "shared_unique": 7,
+      "tool_unique": 39,
+      "union_unique": 58
+    },
+    {
+      "jaccard": 0.12280701754385964,
+      "layer": 7,
+      "raw_unique": 32,
+      "shared_unique": 7,
+      "tool_unique": 32,
+      "union_unique": 57
+    }
+  ],
+  "inputs": [
+    {
+      "artifact": "docs/plans/qwen3.6-nativeq4-call-counter-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+      "name": "raw_france_8tok"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-nativeq4-call-counter-tool-json-no-thinking-12tok-q4cache512-rssguard.json",
+      "name": "tool_json_no_thinking_12tok"
+    }
+  ],
+  "interpretation": "Raw completion and structured tool JSON reuse only part of the decode expert working set. Shared slots are exact-cache/prefetch candidates; prompt-exclusive slots dominate enough that static global pruning remains unsupported. This is route-understanding evidence under exact native-q4 execution, not compression acceptance.",
+  "kind": "qwen_nativeq4_raw_vs_tool_route_overlap_summary",
+  "layer_overlap": [
+    {
+      "jaccard": 0.14423076923076922,
+      "layer": 0,
+      "raw_unique": 58,
+      "shared_unique": 15,
+      "tool_unique": 61,
+      "union_unique": 104
+    },
+    {
+      "jaccard": 0.19387755102040816,
+      "layer": 1,
+      "raw_unique": 53,
+      "shared_unique": 19,
+      "tool_unique": 64,
+      "union_unique": 98
+    },
+    {
+      "jaccard": 0.19767441860465115,
+      "layer": 2,
+      "raw_unique": 46,
+      "shared_unique": 17,
+      "tool_unique": 57,
+      "union_unique": 86
+    },
+    {
+      "jaccard": 0.13924050632911392,
+      "layer": 3,
+      "raw_unique": 40,
+      "shared_unique": 11,
+      "tool_unique": 50,
+      "union_unique": 79
+    },
+    {
+      "jaccard": 0.1643835616438356,
+      "layer": 4,
+      "raw_unique": 39,
+      "shared_unique": 12,
+      "tool_unique": 46,
+      "union_unique": 73
+    },
+    {
+      "jaccard": 0.20967741935483872,
+      "layer": 5,
+      "raw_unique": 32,
+      "shared_unique": 13,
+      "tool_unique": 43,
+      "union_unique": 62
+    },
+    {
+      "jaccard": 0.1206896551724138,
+      "layer": 6,
+      "raw_unique": 26,
+      "shared_unique": 7,
+      "tool_unique": 39,
+      "union_unique": 58
+    },
+    {
+      "jaccard": 0.12280701754385964,
+      "layer": 7,
+      "raw_unique": 32,
+      "shared_unique": 7,
+      "tool_unique": 32,
+      "union_unique": 57
+    },
+    {
+      "jaccard": 0.15789473684210525,
+      "layer": 8,
+      "raw_unique": 25,
+      "shared_unique": 9,
+      "tool_unique": 41,
+      "union_unique": 57
+    },
+    {
+      "jaccard": 0.12698412698412698,
+      "layer": 9,
+      "raw_unique": 26,
+      "shared_unique": 8,
+      "tool_unique": 45,
+      "union_unique": 63
+    },
+    {
+      "jaccard": 0.203125,
+      "layer": 10,
+      "raw_unique": 32,
+      "shared_unique": 13,
+      "tool_unique": 45,
+      "union_unique": 64
+    },
+    {
+      "jaccard": 0.18309859154929578,
+      "layer": 11,
+      "raw_unique": 41,
+      "shared_unique": 13,
+      "tool_unique": 43,
+      "union_unique": 71
+    },
+    {
+      "jaccard": 0.18333333333333332,
+      "layer": 12,
+      "raw_unique": 29,
+      "shared_unique": 11,
+      "tool_unique": 42,
+      "union_unique": 60
+    },
+    {
+      "jaccard": 0.12698412698412698,
+      "layer": 13,
+      "raw_unique": 29,
+      "shared_unique": 8,
+      "tool_unique": 42,
+      "union_unique": 63
+    },
+    {
+      "jaccard": 0.1702127659574468,
+      "layer": 14,
+      "raw_unique": 21,
+      "shared_unique": 8,
+      "tool_unique": 34,
+      "union_unique": 47
+    },
+    {
+      "jaccard": 0.2653061224489796,
+      "layer": 15,
+      "raw_unique": 23,
+      "shared_unique": 13,
+      "tool_unique": 39,
+      "union_unique": 49
+    },
+    {
+      "jaccard": 0.14516129032258066,
+      "layer": 16,
+      "raw_unique": 27,
+      "shared_unique": 9,
+      "tool_unique": 44,
+      "union_unique": 62
+    },
+    {
+      "jaccard": 0.11864406779661017,
+      "layer": 17,
+      "raw_unique": 27,
+      "shared_unique": 7,
+      "tool_unique": 39,
+      "union_unique": 59
+    },
+    {
+      "jaccard": 0.21818181818181817,
+      "layer": 18,
+      "raw_unique": 27,
+      "shared_unique": 12,
+      "tool_unique": 40,
+      "union_unique": 55
+    },
+    {
+      "jaccard": 0.3076923076923077,
+      "layer": 19,
+      "raw_unique": 30,
+      "shared_unique": 16,
+      "tool_unique": 38,
+      "union_unique": 52
+    },
+    {
+      "jaccard": 0.1836734693877551,
+      "layer": 20,
+      "raw_unique": 26,
+      "shared_unique": 9,
+      "tool_unique": 32,
+      "union_unique": 49
+    },
+    {
+      "jaccard": 0.16326530612244897,
+      "layer": 21,
+      "raw_unique": 22,
+      "shared_unique": 8,
+      "tool_unique": 35,
+      "union_unique": 49
+    },
+    {
+      "jaccard": 0.1875,
+      "layer": 22,
+      "raw_unique": 37,
+      "shared_unique": 12,
+      "tool_unique": 39,
+      "union_unique": 64
+    },
+    {
+      "jaccard": 0.16176470588235295,
+      "layer": 23,
+      "raw_unique": 35,
+      "shared_unique": 11,
+      "tool_unique": 44,
+      "union_unique": 68
+    },
+    {
+      "jaccard": 0.19642857142857142,
+      "layer": 24,
+      "raw_unique": 30,
+      "shared_unique": 11,
+      "tool_unique": 37,
+      "union_unique": 56
+    },
+    {
+      "jaccard": 0.11290322580645161,
+      "layer": 25,
+      "raw_unique": 32,
+      "shared_unique": 7,
+      "tool_unique": 37,
+      "union_unique": 62
+    },
+    {
+      "jaccard": 0.21153846153846154,
+      "layer": 26,
+      "raw_unique": 27,
+      "shared_unique": 11,
+      "tool_unique": 36,
+      "union_unique": 52
+    },
+    {
+      "jaccard": 0.2391304347826087,
+      "layer": 27,
+      "raw_unique": 24,
+      "shared_unique": 11,
+      "tool_unique": 33,
+      "union_unique": 46
+    },
+    {
+      "jaccard": 0.047619047619047616,
+      "layer": 28,
+      "raw_unique": 30,
+      "shared_unique": 3,
+      "tool_unique": 36,
+      "union_unique": 63
+    },
+    {
+      "jaccard": 0.10526315789473684,
+      "layer": 29,
+      "raw_unique": 30,
+      "shared_unique": 6,
+      "tool_unique": 33,
+      "union_unique": 57
+    },
+    {
+      "jaccard": 0.2127659574468085,
+      "layer": 30,
+      "raw_unique": 25,
+      "shared_unique": 10,
+      "tool_unique": 32,
+      "union_unique": 47
+    },
+    {
+      "jaccard": 0.19047619047619047,
+      "layer": 31,
+      "raw_unique": 20,
+      "shared_unique": 8,
+      "tool_unique": 30,
+      "union_unique": 42
+    },
+    {
+      "jaccard": 0.14814814814814814,
+      "layer": 32,
+      "raw_unique": 34,
+      "shared_unique": 8,
+      "tool_unique": 28,
+      "union_unique": 54
+    },
+    {
+      "jaccard": 0.1076923076923077,
+      "layer": 33,
+      "raw_unique": 38,
+      "shared_unique": 7,
+      "tool_unique": 34,
+      "union_unique": 65
+    },
+    {
+      "jaccard": 0.0821917808219178,
+      "layer": 34,
+      "raw_unique": 44,
+      "shared_unique": 6,
+      "tool_unique": 35,
+      "union_unique": 73
+    },
+    {
+      "jaccard": 0.16326530612244897,
+      "layer": 35,
+      "raw_unique": 25,
+      "shared_unique": 8,
+      "tool_unique": 32,
+      "union_unique": 49
+    },
+    {
+      "jaccard": 0.14285714285714285,
+      "layer": 36,
+      "raw_unique": 32,
+      "shared_unique": 9,
+      "tool_unique": 40,
+      "union_unique": 63
+    },
+    {
+      "jaccard": 0.07246376811594203,
+      "layer": 37,
+      "raw_unique": 31,
+      "shared_unique": 5,
+      "tool_unique": 43,
+      "union_unique": 69
+    },
+    {
+      "jaccard": 0.16393442622950818,
+      "layer": 38,
+      "raw_unique": 29,
+      "shared_unique": 10,
+      "tool_unique": 42,
+      "union_unique": 61
+    },
+    {
+      "jaccard": 0.10294117647058823,
+      "layer": 39,
+      "raw_unique": 30,
+      "shared_unique": 7,
+      "tool_unique": 45,
+      "union_unique": 68
+    }
+  ],
+  "per_prompt": {
+    "raw_france_8tok": {
+      "artifact": "docs/plans/qwen3.6-nativeq4-call-counter-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+      "exclusive_q4_bytes": 1537671168,
+      "exclusive_slots": 869,
+      "generated_token_texts": [
+        " Paris",
+        ",",
+        " a",
+        " city",
+        " renowned",
+        " for",
+        " its",
+        " iconic"
+      ],
+      "max_rss_bytes": 2023047168,
+      "native_q4": {
+        "compiled": true,
+        "enabled": true,
+        "expert_calls": 4160,
+        "fallback_expert_calls": 0,
+        "fused_expert_calls": 4160,
+        "python_expert_calls": 0
+      },
+      "q4_bytes_if_exact_active_set": 2236612608,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 190,
+        "hits": 660,
+        "loaded_bytes": 603389952,
+        "loaded_entries": 341,
+        "misses": 341,
+        "resident_bytes": 267190272
+      },
+      "q4_mib_if_exact_active_set": 2133.0,
+      "route_uses": 2560,
+      "shared_slots": 395,
+      "text": "The capital of France is Paris, a city renowned for its iconic",
+      "top_exclusive_slots_by_weight": [
+        {
+          "avg_weight": 0.2046008642230715,
+          "expert": 3,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 12,
+          "max_weight": 0.2756202816963196,
+          "summed_weight": 1.4322060495615005,
+          "tokens": [
+            " Paris",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 5,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.20079574414661952,
+          "expert": 84,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 9,
+          "max_weight": 0.3409675359725952,
+          "summed_weight": 1.4055702090263367,
+          "tokens": [
+            " Paris",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 3,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.15780444908887148,
+          "expert": 0,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 21,
+          "max_weight": 0.2769916355609894,
+          "summed_weight": 1.2624355927109718,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.1790162952882903,
+          "expert": 100,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 6,
+          "max_weight": 0.2935601770877838,
+          "summed_weight": 1.253114067018032,
+          "tokens": [
+            " Paris",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.17346617153712682,
+          "expert": 181,
+          "first_step": 2,
+          "last_step": 8,
+          "layer": 22,
+          "max_weight": 0.31384211778640747,
+          "summed_weight": 1.2142632007598877,
+          "tokens": [
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.1416313648223877,
+          "expert": 0,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 9,
+          "max_weight": 0.20109343528747559,
+          "summed_weight": 1.1330509185791016,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 1,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.1406481610611081,
+          "expert": 26,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 27,
+          "max_weight": 0.24086277186870575,
+          "summed_weight": 1.125185288488865,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.2167050749063492,
+          "expert": 122,
+          "first_step": 4,
+          "last_step": 8,
+          "layer": 25,
+          "max_weight": 0.3198336362838745,
+          "summed_weight": 1.083525374531746,
+          "tokens": [
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 3,
+          "uses": 5
+        },
+        {
+          "avg_weight": 0.13143022451549768,
+          "expert": 95,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 9,
+          "max_weight": 0.230427086353302,
+          "summed_weight": 1.0514417961239815,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 1,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.16904194901386896,
+          "expert": 137,
+          "first_step": 3,
+          "last_step": 8,
+          "layer": 29,
+          "max_weight": 0.2737138867378235,
+          "summed_weight": 1.0142516940832138,
+          "tokens": [
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 1,
+          "uses": 6
+        },
+        {
+          "avg_weight": 0.16563020832836628,
+          "expert": 26,
+          "first_step": 2,
+          "last_step": 8,
+          "layer": 15,
+          "max_weight": 0.2696624994277954,
+          "summed_weight": 0.9937812499701977,
+          "tokens": [
+            ",",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 1,
+          "uses": 6
+        },
+        {
+          "avg_weight": 0.245719900354743,
+          "expert": 202,
+          "first_step": 4,
+          "last_step": 8,
+          "layer": 3,
+          "max_weight": 0.3573787808418274,
+          "summed_weight": 0.982879601418972,
+          "tokens": [
+            " city",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 4
+        }
+      ],
+      "top_slots_by_uses": [
+        {
+          "avg_weight": 0.2405341174453497,
+          "expert": 30,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 28,
+          "max_weight": 0.4044857919216156,
+          "summed_weight": 1.9242729395627975,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 6,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.22157832980155945,
+          "expert": 235,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 30,
+          "max_weight": 0.2582070529460907,
+          "summed_weight": 1.7726266384124756,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 5,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.2116670273244381,
+          "expert": 197,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 19,
+          "max_weight": 0.31102240085601807,
+          "summed_weight": 1.6933362185955048,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 5,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.1771654635667801,
+          "expert": 171,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 32,
+          "max_weight": 0.23026753962039948,
+          "summed_weight": 1.4173237085342407,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 3,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.17424480337649584,
+          "expert": 1,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 30,
+          "max_weight": 0.22196434438228607,
+          "summed_weight": 1.3939584270119667,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.16979308798909187,
+          "expert": 130,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 16,
+          "max_weight": 0.263600617647171,
+          "summed_weight": 1.358344703912735,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 4,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.16789554804563522,
+          "expert": 197,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 31,
+          "max_weight": 0.2625332474708557,
+          "summed_weight": 1.3431643843650818,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 3,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.1658659065142274,
+          "expert": 220,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 17,
+          "max_weight": 0.23648999631404877,
+          "summed_weight": 1.3269272521138191,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.1651438595727086,
+          "expert": 183,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 20,
+          "max_weight": 0.19583076238632202,
+          "summed_weight": 1.3211508765816689,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 4,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.16440669354051352,
+          "expert": 220,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 29,
+          "max_weight": 0.22069688141345978,
+          "summed_weight": 1.3152535483241081,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 5,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.15780444908887148,
+          "expert": 0,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 21,
+          "max_weight": 0.2769916355609894,
+          "summed_weight": 1.2624355927109718,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.157241715118289,
+          "expert": 255,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 35,
+          "max_weight": 0.18657280504703522,
+          "summed_weight": 1.257933720946312,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 1,
+          "uses": 8
+        }
+      ],
+      "top_slots_by_weight": [
+        {
+          "avg_weight": 0.32369632380349295,
+          "expert": 104,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 14,
+          "max_weight": 0.5938805937767029,
+          "summed_weight": 2.2658742666244507,
+          "tokens": [
+            " Paris",
+            ",",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 4,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.2831780357020242,
+          "expert": 27,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 27,
+          "max_weight": 0.4734923541545868,
+          "summed_weight": 1.9822462499141693,
+          "tokens": [
+            " Paris",
+            ",",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 4,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.2405341174453497,
+          "expert": 30,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 28,
+          "max_weight": 0.4044857919216156,
+          "summed_weight": 1.9242729395627975,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 6,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.22157832980155945,
+          "expert": 235,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 30,
+          "max_weight": 0.2582070529460907,
+          "summed_weight": 1.7726266384124756,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 5,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.2116670273244381,
+          "expert": 197,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 19,
+          "max_weight": 0.31102240085601807,
+          "summed_weight": 1.6933362185955048,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 5,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.20662783618484223,
+          "expert": 152,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 35,
+          "max_weight": 0.3201701045036316,
+          "summed_weight": 1.4463948532938957,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 4,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.2046008642230715,
+          "expert": 3,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 12,
+          "max_weight": 0.2756202816963196,
+          "summed_weight": 1.4322060495615005,
+          "tokens": [
+            " Paris",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 5,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.20323172956705093,
+          "expert": 1,
+          "first_step": 1,
+          "last_step": 7,
+          "layer": 24,
+          "max_weight": 0.2696925103664398,
+          "summed_weight": 1.4226221069693565,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its"
+          ],
+          "top1_uses": 4,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.1771654635667801,
+          "expert": 171,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 32,
+          "max_weight": 0.23026753962039948,
+          "summed_weight": 1.4173237085342407,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 3,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.20079574414661952,
+          "expert": 84,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 9,
+          "max_weight": 0.3409675359725952,
+          "summed_weight": 1.4055702090263367,
+          "tokens": [
+            " Paris",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 3,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.17424480337649584,
+          "expert": 1,
+          "first_step": 1,
+          "last_step": 8,
+          "layer": 30,
+          "max_weight": 0.22196434438228607,
+          "summed_weight": 1.3939584270119667,
+          "tokens": [
+            " Paris",
+            ",",
+            " a",
+            " city",
+            " renowned",
+            " for",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 2,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.2784433901309967,
+          "expert": 27,
+          "first_step": 2,
+          "last_step": 8,
+          "layer": 15,
+          "max_weight": 0.4383690357208252,
+          "summed_weight": 1.3922169506549835,
+          "tokens": [
+            ",",
+            " city",
+            " renowned",
+            " its",
+            " iconic"
+          ],
+          "top1_uses": 3,
+          "uses": 5
+        }
+      ],
+      "unique_slots": 1264
+    },
+    "tool_json_no_thinking_12tok": {
+      "artifact": "docs/plans/qwen3.6-nativeq4-call-counter-tool-json-no-thinking-12tok-q4cache512-rssguard.json",
+      "exclusive_q4_bytes": 2144600064,
+      "exclusive_slots": 1212,
+      "generated_token_texts": [
+        "{",
+        "\n",
+        " ",
+        " \"",
+        "location",
+        "\":",
+        " \"",
+        "Paris",
+        "\",",
+        "\n",
+        " ",
+        " \""
+      ],
+      "max_rss_bytes": 1980088320,
+      "native_q4": {
+        "compiled": true,
+        "enabled": true,
+        "expert_calls": 15680,
+        "fallback_expert_calls": 0,
+        "fused_expert_calls": 15680,
+        "python_expert_calls": 0
+      },
+      "q4_bytes_if_exact_active_set": 2843541504,
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "loaded_bytes": 1300561920,
+        "loaded_entries": 735,
+        "misses": 735,
+        "resident_bytes": 536150016
+      },
+      "q4_mib_if_exact_active_set": 2711.8125,
+      "route_uses": 3840,
+      "shared_slots": 395,
+      "text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris\",\n  \"",
+      "top_exclusive_slots_by_weight": [
+        {
+          "avg_weight": 0.41098588332533836,
+          "expert": 171,
+          "first_step": 2,
+          "last_step": 12,
+          "layer": 21,
+          "max_weight": 0.8429099321365356,
+          "summed_weight": 4.109858833253384,
+          "tokens": [
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n"
+          ],
+          "top1_uses": 9,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.3366714350201867,
+          "expert": 125,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 7,
+          "max_weight": 0.5316964387893677,
+          "summed_weight": 3.7033857852220535,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 9,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.2472233973443508,
+          "expert": 201,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 36,
+          "max_weight": 0.5307020545005798,
+          "summed_weight": 2.472233973443508,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            "\",",
+            "\n"
+          ],
+          "top1_uses": 5,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.19706312431530518,
+          "expert": 40,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 35,
+          "max_weight": 0.3588281273841858,
+          "summed_weight": 2.167694367468357,
+          "tokens": [
+            "{",
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\","
+          ],
+          "top1_uses": 6,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.17797482199966908,
+          "expert": 223,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 30,
+          "max_weight": 0.23154528439044952,
+          "summed_weight": 2.135697863996029,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 4,
+          "uses": 12
+        },
+        {
+          "avg_weight": 0.22838649402062097,
+          "expert": 51,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 33,
+          "max_weight": 0.30857834219932556,
+          "summed_weight": 2.055478446185589,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            "\n",
+            " "
+          ],
+          "top1_uses": 6,
+          "uses": 9
+        },
+        {
+          "avg_weight": 0.19664639011025428,
+          "expert": 150,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 34,
+          "max_weight": 0.24686622619628906,
+          "summed_weight": 1.9664639011025429,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "\n"
+          ],
+          "top1_uses": 5,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.2719137796333858,
+          "expert": 104,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 38,
+          "max_weight": 0.44579824805259705,
+          "summed_weight": 1.9033964574337006,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            " ",
+            " \""
+          ],
+          "top1_uses": 6,
+          "uses": 7
+        },
+        {
+          "avg_weight": 0.16919184069741855,
+          "expert": 20,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 9,
+          "max_weight": 0.23050956428050995,
+          "summed_weight": 1.8611102476716042,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 3,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.20519761575592887,
+          "expert": 74,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 32,
+          "max_weight": 0.3050565719604492,
+          "summed_weight": 1.84677854180336,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            "\n",
+            " "
+          ],
+          "top1_uses": 4,
+          "uses": 9
+        },
+        {
+          "avg_weight": 0.22876999713480473,
+          "expert": 120,
+          "first_step": 4,
+          "last_step": 12,
+          "layer": 6,
+          "max_weight": 0.30338743329048157,
+          "summed_weight": 1.8301599770784378,
+          "tokens": [
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\n",
+            " ",
+            " \""
+          ],
+          "top1_uses": 7,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.4414540082216263,
+          "expert": 178,
+          "first_step": 3,
+          "last_step": 6,
+          "layer": 2,
+          "max_weight": 0.5222113728523254,
+          "summed_weight": 1.7658160328865051,
+          "tokens": [
+            " ",
+            " \"",
+            "location",
+            "\":"
+          ],
+          "top1_uses": 4,
+          "uses": 4
+        }
+      ],
+      "top_slots_by_uses": [
+        {
+          "avg_weight": 0.17797482199966908,
+          "expert": 223,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 30,
+          "max_weight": 0.23154528439044952,
+          "summed_weight": 2.135697863996029,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 4,
+          "uses": 12
+        },
+        {
+          "avg_weight": 0.3366714350201867,
+          "expert": 125,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 7,
+          "max_weight": 0.5316964387893677,
+          "summed_weight": 3.7033857852220535,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 9,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.19706312431530518,
+          "expert": 40,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 35,
+          "max_weight": 0.3588281273841858,
+          "summed_weight": 2.167694367468357,
+          "tokens": [
+            "{",
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\","
+          ],
+          "top1_uses": 6,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.16919184069741855,
+          "expert": 20,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 9,
+          "max_weight": 0.23050956428050995,
+          "summed_weight": 1.8611102476716042,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 3,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.15170093287121167,
+          "expert": 20,
+          "first_step": 2,
+          "last_step": 12,
+          "layer": 21,
+          "max_weight": 0.2569502890110016,
+          "summed_weight": 1.6687102615833282,
+          "tokens": [
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\","
+          ],
+          "top1_uses": 0,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.14949062602086502,
+          "expert": 225,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 14,
+          "max_weight": 0.22778315842151642,
+          "summed_weight": 1.644396886229515,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            " \"",
+            "Paris",
+            "\","
+          ],
+          "top1_uses": 3,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.14477087625048377,
+          "expert": 225,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 26,
+          "max_weight": 0.27335721254348755,
+          "summed_weight": 1.5924796387553215,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            " \"",
+            "Paris",
+            "\","
+          ],
+          "top1_uses": 1,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.139579829167236,
+          "expert": 245,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 7,
+          "max_weight": 0.3576767146587372,
+          "summed_weight": 1.5353781208395958,
+          "tokens": [
+            "{",
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\","
+          ],
+          "top1_uses": 2,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.08706726675683801,
+          "expert": 250,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 34,
+          "max_weight": 0.17525909841060638,
+          "summed_weight": 0.9577399343252182,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 1,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.41098588332533836,
+          "expert": 171,
+          "first_step": 2,
+          "last_step": 12,
+          "layer": 21,
+          "max_weight": 0.8429099321365356,
+          "summed_weight": 4.109858833253384,
+          "tokens": [
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n"
+          ],
+          "top1_uses": 9,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.2472233973443508,
+          "expert": 201,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 36,
+          "max_weight": 0.5307020545005798,
+          "summed_weight": 2.472233973443508,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            "\",",
+            "\n"
+          ],
+          "top1_uses": 5,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.19664639011025428,
+          "expert": 150,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 34,
+          "max_weight": 0.24686622619628906,
+          "summed_weight": 1.9664639011025429,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "\n"
+          ],
+          "top1_uses": 5,
+          "uses": 10
+        }
+      ],
+      "top_slots_by_weight": [
+        {
+          "avg_weight": 0.41098588332533836,
+          "expert": 171,
+          "first_step": 2,
+          "last_step": 12,
+          "layer": 21,
+          "max_weight": 0.8429099321365356,
+          "summed_weight": 4.109858833253384,
+          "tokens": [
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n"
+          ],
+          "top1_uses": 9,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.3366714350201867,
+          "expert": 125,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 7,
+          "max_weight": 0.5316964387893677,
+          "summed_weight": 3.7033857852220535,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 9,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.2472233973443508,
+          "expert": 201,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 36,
+          "max_weight": 0.5307020545005798,
+          "summed_weight": 2.472233973443508,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            "\",",
+            "\n"
+          ],
+          "top1_uses": 5,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.27336472272872925,
+          "expert": 183,
+          "first_step": 4,
+          "last_step": 12,
+          "layer": 20,
+          "max_weight": 0.35113605856895447,
+          "summed_weight": 2.4602825045585632,
+          "tokens": [
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n",
+            " "
+          ],
+          "top1_uses": 8,
+          "uses": 9
+        },
+        {
+          "avg_weight": 0.28654169477522373,
+          "expert": 102,
+          "first_step": 4,
+          "last_step": 12,
+          "layer": 5,
+          "max_weight": 0.6790109276771545,
+          "summed_weight": 2.29233355820179,
+          "tokens": [
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n",
+            " \""
+          ],
+          "top1_uses": 5,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.27502759359776974,
+          "expert": 183,
+          "first_step": 4,
+          "last_step": 12,
+          "layer": 8,
+          "max_weight": 0.33939436078071594,
+          "summed_weight": 2.200220748782158,
+          "tokens": [
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n",
+            " \""
+          ],
+          "top1_uses": 7,
+          "uses": 8
+        },
+        {
+          "avg_weight": 0.19706312431530518,
+          "expert": 40,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 35,
+          "max_weight": 0.3588281273841858,
+          "summed_weight": 2.167694367468357,
+          "tokens": [
+            "{",
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\","
+          ],
+          "top1_uses": 6,
+          "uses": 11
+        },
+        {
+          "avg_weight": 0.17797482199966908,
+          "expert": 223,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 30,
+          "max_weight": 0.23154528439044952,
+          "summed_weight": 2.135697863996029,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris"
+          ],
+          "top1_uses": 4,
+          "uses": 12
+        },
+        {
+          "avg_weight": 0.22838649402062097,
+          "expert": 51,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 33,
+          "max_weight": 0.30857834219932556,
+          "summed_weight": 2.055478446185589,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            "\n",
+            " "
+          ],
+          "top1_uses": 6,
+          "uses": 9
+        },
+        {
+          "avg_weight": 0.19664639011025428,
+          "expert": 150,
+          "first_step": 1,
+          "last_step": 12,
+          "layer": 34,
+          "max_weight": 0.24686622619628906,
+          "summed_weight": 1.9664639011025429,
+          "tokens": [
+            "{",
+            "\n",
+            " ",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "\n"
+          ],
+          "top1_uses": 5,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.1945373885333538,
+          "expert": 1,
+          "first_step": 2,
+          "last_step": 12,
+          "layer": 30,
+          "max_weight": 0.26150816679000854,
+          "summed_weight": 1.945373885333538,
+          "tokens": [
+            "\n",
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n"
+          ],
+          "top1_uses": 4,
+          "uses": 10
+        },
+        {
+          "avg_weight": 0.21318745530313915,
+          "expert": 232,
+          "first_step": 4,
+          "last_step": 12,
+          "layer": 32,
+          "max_weight": 0.4194282293319702,
+          "summed_weight": 1.9186870977282524,
+          "tokens": [
+            " \"",
+            "location",
+            "\":",
+            " \"",
+            "Paris",
+            "\",",
+            "\n",
+            " "
+          ],
+          "top1_uses": 2,
+          "uses": 9
+        }
+      ],
+      "unique_slots": 1607
+    }
+  },
+  "q4_bytes_per_expert_slot": 1769472,
+  "raw_only_unique_slots": 869,
+  "runtime_counter_artifact": "docs/plans/qwen3.6-nativeq4-runtime-call-counter-cross-prompt-summary.json",
+  "shared_fraction_of_union": 0.15953150242326333,
+  "shared_q4_bytes_if_exact_active_set": 698941440,
+  "shared_q4_mib_if_exact_active_set": 666.5625,
+  "shared_unique_slots": 395,
+  "tool_only_unique_slots": 1212,
+  "top_layers_by_jaccard": [
+    {
+      "jaccard": 0.3076923076923077,
+      "layer": 19,
+      "raw_unique": 30,
+      "shared_unique": 16,
+      "tool_unique": 38,
+      "union_unique": 52
+    },
+    {
+      "jaccard": 0.2653061224489796,
+      "layer": 15,
+      "raw_unique": 23,
+      "shared_unique": 13,
+      "tool_unique": 39,
+      "union_unique": 49
+    },
+    {
+      "jaccard": 0.2391304347826087,
+      "layer": 27,
+      "raw_unique": 24,
+      "shared_unique": 11,
+      "tool_unique": 33,
+      "union_unique": 46
+    },
+    {
+      "jaccard": 0.21818181818181817,
+      "layer": 18,
+      "raw_unique": 27,
+      "shared_unique": 12,
+      "tool_unique": 40,
+      "union_unique": 55
+    },
+    {
+      "jaccard": 0.2127659574468085,
+      "layer": 30,
+      "raw_unique": 25,
+      "shared_unique": 10,
+      "tool_unique": 32,
+      "union_unique": 47
+    },
+    {
+      "jaccard": 0.21153846153846154,
+      "layer": 26,
+      "raw_unique": 27,
+      "shared_unique": 11,
+      "tool_unique": 36,
+      "union_unique": 52
+    },
+    {
+      "jaccard": 0.20967741935483872,
+      "layer": 5,
+      "raw_unique": 32,
+      "shared_unique": 13,
+      "tool_unique": 43,
+      "union_unique": 62
+    },
+    {
+      "jaccard": 0.203125,
+      "layer": 10,
+      "raw_unique": 32,
+      "shared_unique": 13,
+      "tool_unique": 45,
+      "union_unique": 64
+    },
+    {
+      "jaccard": 0.19767441860465115,
+      "layer": 2,
+      "raw_unique": 46,
+      "shared_unique": 17,
+      "tool_unique": 57,
+      "union_unique": 86
+    },
+    {
+      "jaccard": 0.19642857142857142,
+      "layer": 24,
+      "raw_unique": 30,
+      "shared_unique": 11,
+      "tool_unique": 37,
+      "union_unique": 56
+    }
+  ],
+  "top_shared_slots_by_weight": [
+    {
+      "expert": 183,
+      "layer": 20,
+      "raw_france_8tok_summed_weight": 1.3211508765816689,
+      "raw_france_8tok_top1_uses": 4,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 2.4602825045585632,
+      "tool_json_no_thinking_12tok_top1_uses": 8,
+      "tool_json_no_thinking_12tok_uses": 9,
+      "total_summed_weight": 3.781433381140232,
+      "total_top1_uses": 12,
+      "total_uses": 17,
+      "trace_count": 2
+    },
+    {
+      "expert": 183,
+      "layer": 8,
+      "raw_france_8tok_summed_weight": 1.222010813653469,
+      "raw_france_8tok_top1_uses": 1,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 2.200220748782158,
+      "tool_json_no_thinking_12tok_top1_uses": 7,
+      "tool_json_no_thinking_12tok_uses": 8,
+      "total_summed_weight": 3.422231562435627,
+      "total_top1_uses": 8,
+      "total_uses": 16,
+      "trace_count": 2
+    },
+    {
+      "expert": 1,
+      "layer": 30,
+      "raw_france_8tok_summed_weight": 1.3939584270119667,
+      "raw_france_8tok_top1_uses": 2,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 1.945373885333538,
+      "tool_json_no_thinking_12tok_top1_uses": 4,
+      "tool_json_no_thinking_12tok_uses": 10,
+      "total_summed_weight": 3.3393323123455048,
+      "total_top1_uses": 6,
+      "total_uses": 18,
+      "trace_count": 2
+    },
+    {
+      "expert": 232,
+      "layer": 32,
+      "raw_france_8tok_summed_weight": 1.2452453672885895,
+      "raw_france_8tok_top1_uses": 4,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 1.9186870977282524,
+      "tool_json_no_thinking_12tok_top1_uses": 2,
+      "tool_json_no_thinking_12tok_uses": 9,
+      "total_summed_weight": 3.163932465016842,
+      "total_top1_uses": 6,
+      "total_uses": 17,
+      "trace_count": 2
+    },
+    {
+      "expert": 104,
+      "layer": 14,
+      "raw_france_8tok_summed_weight": 2.2658742666244507,
+      "raw_france_8tok_top1_uses": 4,
+      "raw_france_8tok_uses": 7,
+      "tool_json_no_thinking_12tok_summed_weight": 0.4851124808192253,
+      "tool_json_no_thinking_12tok_top1_uses": 1,
+      "tool_json_no_thinking_12tok_uses": 3,
+      "total_summed_weight": 2.750986747443676,
+      "total_top1_uses": 5,
+      "total_uses": 10,
+      "trace_count": 2
+    },
+    {
+      "expert": 235,
+      "layer": 30,
+      "raw_france_8tok_summed_weight": 1.7726266384124756,
+      "raw_france_8tok_top1_uses": 5,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 0.8315346166491508,
+      "tool_json_no_thinking_12tok_top1_uses": 0,
+      "tool_json_no_thinking_12tok_uses": 7,
+      "total_summed_weight": 2.6041612550616264,
+      "total_top1_uses": 5,
+      "total_uses": 15,
+      "trace_count": 2
+    },
+    {
+      "expert": 152,
+      "layer": 35,
+      "raw_france_8tok_summed_weight": 1.4463948532938957,
+      "raw_france_8tok_top1_uses": 4,
+      "raw_france_8tok_uses": 7,
+      "tool_json_no_thinking_12tok_summed_weight": 1.1134612709283829,
+      "tool_json_no_thinking_12tok_top1_uses": 3,
+      "tool_json_no_thinking_12tok_uses": 4,
+      "total_summed_weight": 2.5598561242222786,
+      "total_top1_uses": 7,
+      "total_uses": 11,
+      "trace_count": 2
+    },
+    {
+      "expert": 1,
+      "layer": 18,
+      "raw_france_8tok_summed_weight": 0.9014694020152092,
+      "raw_france_8tok_top1_uses": 1,
+      "raw_france_8tok_uses": 6,
+      "tool_json_no_thinking_12tok_summed_weight": 1.6442135274410248,
+      "tool_json_no_thinking_12tok_top1_uses": 6,
+      "tool_json_no_thinking_12tok_uses": 9,
+      "total_summed_weight": 2.545682929456234,
+      "total_top1_uses": 7,
+      "total_uses": 15,
+      "trace_count": 2
+    },
+    {
+      "expert": 142,
+      "layer": 33,
+      "raw_france_8tok_summed_weight": 0.9775505214929581,
+      "raw_france_8tok_top1_uses": 0,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 1.4614659175276756,
+      "tool_json_no_thinking_12tok_top1_uses": 1,
+      "tool_json_no_thinking_12tok_uses": 10,
+      "total_summed_weight": 2.4390164390206337,
+      "total_top1_uses": 1,
+      "total_uses": 18,
+      "trace_count": 2
+    },
+    {
+      "expert": 102,
+      "layer": 5,
+      "raw_france_8tok_summed_weight": 0.1295473389327526,
+      "raw_france_8tok_top1_uses": 0,
+      "raw_france_8tok_uses": 2,
+      "tool_json_no_thinking_12tok_summed_weight": 2.29233355820179,
+      "tool_json_no_thinking_12tok_top1_uses": 5,
+      "tool_json_no_thinking_12tok_uses": 8,
+      "total_summed_weight": 2.4218808971345425,
+      "total_top1_uses": 5,
+      "total_uses": 10,
+      "trace_count": 2
+    },
+    {
+      "expert": 30,
+      "layer": 28,
+      "raw_france_8tok_summed_weight": 1.9242729395627975,
+      "raw_france_8tok_top1_uses": 6,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 0.4184950813651085,
+      "tool_json_no_thinking_12tok_top1_uses": 0,
+      "tool_json_no_thinking_12tok_uses": 4,
+      "total_summed_weight": 2.342768020927906,
+      "total_top1_uses": 6,
+      "total_uses": 12,
+      "trace_count": 2
+    },
+    {
+      "expert": 180,
+      "layer": 29,
+      "raw_france_8tok_summed_weight": 0.8494676128029823,
+      "raw_france_8tok_top1_uses": 1,
+      "raw_france_8tok_uses": 6,
+      "tool_json_no_thinking_12tok_summed_weight": 1.3857192397117615,
+      "tool_json_no_thinking_12tok_top1_uses": 4,
+      "tool_json_no_thinking_12tok_uses": 8,
+      "total_summed_weight": 2.235186852514744,
+      "total_top1_uses": 5,
+      "total_uses": 14,
+      "trace_count": 2
+    },
+    {
+      "expert": 17,
+      "layer": 27,
+      "raw_france_8tok_summed_weight": 0.9307244941592216,
+      "raw_france_8tok_top1_uses": 0,
+      "raw_france_8tok_uses": 8,
+      "tool_json_no_thinking_12tok_summed_weight": 1.1879911571741104,
+      "tool_json_no_thinking_12tok_top1_uses": 1,
+      "tool_json_no_thinking_12tok_uses": 8,
+      "total_summed_weight": 2.118715651333332,
+      "total_top1_uses": 1,
+      "total_uses": 16,
+      "trace_count": 2
+    },
+    {
+      "expert": 27,
+      "layer": 27,
+      "raw_france_8tok_summed_weight": 1.9822462499141693,
+      "raw_france_8tok_top1_uses": 4,
+      "raw_france_8tok_uses": 7,
+      "tool_json_no_thinking_12tok_summed_weight": 0.10158122330904007,
+      "tool_json_no_thinking_12tok_top1_uses": 0,
+      "tool_json_no_thinking_12tok_uses": 1,
+      "total_summed_weight": 2.0838274732232094,
+      "total_top1_uses": 4,
+      "total_uses": 8,
+      "trace_count": 2
+    },
+    {
+      "expert": 196,
+      "layer": 10,
+      "raw_france_8tok_summed_weight": 0.1832129806280136,
+      "raw_france_8tok_top1_uses": 1,
+      "raw_france_8tok_uses": 1,
+      "tool_json_no_thinking_12tok_summed_weight": 1.866140991449356,
+      "tool_json_no_thinking_12tok_top1_uses": 5,
+      "tool_json_no_thinking_12tok_uses": 9,
+      "total_summed_weight": 2.0493539720773697,
+      "total_top1_uses": 6,
+      "total_uses": 10,
+      "trace_count": 2
+    },
+    {
+      "expert": 230,
+      "layer": 24,
+      "raw_france_8tok_summed_weight": 1.1689468771219254,
+      "raw_france_8tok_top1_uses": 0,
+      "raw_france_8tok_uses": 7,
+      "tool_json_no_thinking_12tok_summed_weight": 0.8794081695377827,
+      "tool_json_no_thinking_12tok_top1_uses": 1,
+      "tool_json_no_thinking_12tok_uses": 6,
+      "total_summed_weight": 2.048355046659708,
+      "total_top1_uses": 1,
+      "total_uses": 13,
+      "trace_count": 2
+    }
+  ],
+  "union_q4_bytes_if_exact_active_set": 4381212672,
+  "union_q4_mib_if_exact_active_set": 4178.25,
+  "union_unique_slots": 2476
+}

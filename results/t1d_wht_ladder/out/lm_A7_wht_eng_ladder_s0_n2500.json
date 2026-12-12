@@ -1,0 +1,72 @@
+{
+ "task": "lm",
+ "arm": "A7_wht_eng_ladder",
+ "seed": 0,
+ "steps": 2500,
+ "tokens_seen": 10240000,
+ "lr": 0.003,
+ "params": 6839586,
+ "train_s": 8915.6,
+ "body_ledger": {
+  "per_layer_tern_ops": 131072,
+  "per_layer_wht_adds": 18432,
+  "per_layer_total_ops": 149504,
+  "per_layer_body_weights": 131072,
+  "effective_layers": 3.936,
+  "body_op_ratio_vs_base": 0.2806,
+  "body_weight_ratio_vs_base": 0.25,
+  "est_body_uJ_per_tok_C128": 24.94
+ },
+ "val": {
+  "ppl_L1": 98.245,
+  "ppl_L2": 84.315,
+  "ppl_L3": 80.78,
+  "ppl_L4": 78.545,
+  "ppl": 78.545,
+  "tokens": 49920,
+  "early_exit": {
+   "m2": {
+    "ppl": 79.31,
+    "avg_L": 3.675
+   },
+   "m4": {
+    "ppl": 78.518,
+    "avg_L": 3.934
+   },
+   "m6": {
+    "ppl": 78.548,
+    "avg_L": 3.986
+   },
+   "m8": {
+    "ppl": 78.545,
+    "avg_L": 3.999
+   }
+  }
+ },
+ "test": {
+  "ppl_L1": 104.878,
+  "ppl_L2": 90.041,
+  "ppl_L3": 85.006,
+  "ppl_L4": 82.682,
+  "ppl": 82.682,
+  "tokens": 49920,
+  "early_exit": {
+   "m2": {
+    "ppl": 83.544,
+    "avg_L": 3.666
+   },
+   "m4": {
+    "ppl": 82.726,
+    "avg_L": 3.936
+   },
+   "m6": {
+    "ppl": 82.683,
+    "avg_L": 3.988
+   },
+   "m8": {
+    "ppl": 82.681,
+    "avg_L": 3.999
+   }
+  }
+ }
+}

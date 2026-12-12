@@ -1,0 +1,85 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-q4cache256-current.json",
+  "generated_count": 8,
+  "interpretation": "Exact 256 MiB source-cache comparison for raw-fox 8-token trace. Reuses the pinned192 policy shape with a fox-specific hotspot profile.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "The quick brown fox",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-q4cache256-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": " jumps over the lazy dog.\nThe",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1873412096,
+      "max_rss_gib": 1.745,
+      "miss_delta_vs_baseline": 0,
+      "name": "fox_no_prefetch",
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 35,
+        "hits": 137,
+        "misses": 186,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-q4cache256-prefetch192-pin-current.json",
+      "eviction_delta_vs_baseline": -2,
+      "generated_suffix": " jumps over the lazy dog.\nThe",
+      "hit_delta_vs_baseline": 115,
+      "max_rss_bytes": 1779073024,
+      "max_rss_gib": 1.657,
+      "miss_delta_vs_baseline": -2,
+      "name": "fox_pinned192",
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 33,
+        "hits": 252,
+        "misses": 184,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "budget_mib": 192,
+        "enabled": true,
+        "entries": 150,
+        "inserted_slots": 69,
+        "pinned": true,
+        "pinned_entries": 113,
+        "profile": "docs/plans/qwen3.6-raw-fox-current-8tok-route-hotspots.json",
+        "requested_slots": 113,
+        "resident_bytes": 265420800,
+        "timing": "after_prefill"
+      },
+      "rss_delta_vs_baseline_bytes": -94339072,
+      "token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "tokens_match_baseline": true
+    }
+  ],
+  "warning": "Local source is still untrusted; compression gate remains closed."
+}

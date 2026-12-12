@@ -1,0 +1,40 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+  "baseline_max_rss_bytes": 1718337536,
+  "baseline_q4_cache": {
+    "budget_bytes": 268435456,
+    "enabled": true,
+    "entries": 151,
+    "evictions": 906,
+    "hits": 1068,
+    "misses": 1057,
+    "resident_bytes": 267190272
+  },
+  "candidate": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-shared110.json",
+  "candidate_max_rss_bytes": 1690828800,
+  "candidate_q4_cache": {
+    "budget_bytes": 268435456,
+    "enabled": true,
+    "entries": 151,
+    "evictions": 15637,
+    "hits": 2,
+    "misses": 15788,
+    "resident_bytes": 267190272
+  },
+  "candidate_q4_prefetch": {
+    "enabled": true,
+    "entries": 110,
+    "inserted_slots": 110,
+    "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+    "requested_slots": 110,
+    "resident_bytes": 194641920
+  },
+  "eviction_delta": 14731,
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "hit_delta": -1066,
+  "max_abs_score_delta": 0.0,
+  "miss_delta": 14731,
+  "resident_byte_delta": 0,
+  "texts_match": true,
+  "tokens_match": true
+}

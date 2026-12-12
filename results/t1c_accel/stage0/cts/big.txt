@@ -1,0 +1,82 @@
+ICG_PRE 70
+ELEC PRECTS max_slew violators=967
+ELEC PRECTS max_capacitance violators=16
+ELEC PRECTS max_fanout violators=0
+[INFO CTS-0233] Split 70 clock gates into 1172 copies, one per sink cluster.
+[INFO CTS-0018]     Created 159 clock buffers.
+ICG_POST_CTS 1172
+[INFO RSZ-0038] Inserted 182 buffers in 89 nets.
+wns max 0.00
+worst slack min 0.03
+[INFO RSZ-0032] Inserted 3 hold buffers.
+ICG_FINAL 1172
+wns max 0.00
+tns max 0.00
+worst slack max 7.39
+worst slack min 0.10
+ICG_GATING setup=26.431047 hold=1.245924
+ELEC FINAL max_slew violators=0
+ELEC FINAL max_capacitance violators=0
+ELEC FINAL max_fanout violators=0
+CTS_DONE
+--- from FINAL
+=== FINAL ===
+ICG_FINAL 1172
+Clock clk
+   2.81 source latency _177077_/CLK ^
+  -2.05 target latency _188033_/CLK ^
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   1.01 setup skew
+
+wns max 0.00
+tns max 0.00
+worst slack max 7.39
+worst slack min 0.10
+ICG_GATING setup=26.431047 hold=1.245924
+ELEC FINAL max_slew violators=0
+ELEC FINAL max_capacitance violators=0
+ELEC FINAL max_fanout violators=0
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_127653_/S                              1.50    1.50    0.00 (MET)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+fanout3076/X                            0.32    0.32    0.00 (MET)
+
+Cell type report:                        Count         Area
+  Tap cell                               52848     66123.42
+  Other                                   1464      7327.03
+  Clock buffer                             164      2237.15
+  Timing Repair Buffer                    6289     83650.23
+  Inverter                                1609      6207.20
+  Clock inverter                           105      1600.28
+  Clock gate cell                         1172     23251.05
+  Sequential cell                        16663    470308.56
+  Multi-Input combinational cell         87322    526020.75
+  Total                                 167636   1186725.66
+
+Cell instance report:
+  sky130_fd_sc_hd__a2bb2oi_1                36       315.30
+  sky130_fd_sc_hd__a2bb2oi_2                 4        60.06
+  sky130_fd_sc_hd__a2bb2oi_4                 4       105.10
+  sky130_fd_sc_hd__a21bo_1                  11       110.11
+  sky130_fd_sc_hd__a21boi_0                200      1501.44
+  sky130_fd_sc_hd__a21o_1                  543      4076.41
+  sky130_fd_sc_hd__a21o_2                    6        52.55
+  sky130_fd_sc_hd__a21o_4                    1        15.01
+  sky130_fd_sc_hd__a21oi_1               11858     59346.92
+  sky130_fd_sc_hd__a21oi_2                 347      3039.16
+  sky130_fd_sc_hd__a21oi_4                  78      1268.72
+  sky130_fd_sc_hd__a22o_1                 1669     14617.77
+  sky130_fd_sc_hd__a22o_2                   10       100.10
+  sky130_fd_sc_hd__a22o_4                    2        35.03
+  sky130_fd_sc_hd__a22oi_1                3022     22686.76
+  sky130_fd_sc_hd__a22oi_2                   7        87.58
+  sky130_fd_sc_hd__a31o_1                   87       761.98

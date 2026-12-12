@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "best_current_default": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-timed-batched-source-packed-load.json",
+    "persistent_packed_handles_experiment": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-timed-persistent-packed-handles.json"
+  },
+  "best_current_default": {
+    "max_rss_bytes": 2398142464,
+    "packed_before_s": 9.811120334081352,
+    "source_before_s": 1.0872809172142297,
+    "wall_s": 40.758722458034754
+  },
+  "decision": "Do not keep persistent packed safetensors handles as the default: packed load time improved in this run, but wall time regressed and RSS increased by about 2.47 GiB.",
+  "delta_persistent_minus_default": {
+    "max_rss_bytes": 2469888000,
+    "packed_before_s": -1.277498749899678,
+    "source_before_s": 0.43824129074346274,
+    "wall_s": 0.901010041940026
+  },
+  "fidelity": {
+    "output_text": "The capital of France is Paris, a city renowned for its iconic",
+    "route_timeline_matches": true,
+    "scores_match_exact_float_values": true,
+    "text_matches": true,
+    "token_ids_match": true,
+    "token_texts_match": true
+  },
+  "kind": "qwen3.6_persistent_packed_handles_tradeoff",
+  "notes": [
+    "The runtime code was returned to the lower-RSS source+packed batched schedule path.",
+    "This remains exact local-source runtime evidence only, not compression acceptance."
+  ],
+  "persistent_packed_handles": {
+    "max_rss_bytes": 4868030464,
+    "open_shards": 40,
+    "packed_before_s": 8.533621584181674,
+    "source_before_s": 1.5255222079576924,
+    "wall_s": 41.65973249997478
+  },
+  "status": "not_default"
+}

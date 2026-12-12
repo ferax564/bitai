@@ -1,0 +1,326 @@
+{
+  "aggregate_policy_totals": [
+    {
+      "covered_cases": 7,
+      "policy": "no_source_cache_32tok",
+      "wall_s": 402.6770198739832
+    },
+    {
+      "covered_cases": 7,
+      "policy": "exact_lru_256_32tok",
+      "wall_s": 385.3064079589676
+    },
+    {
+      "covered_cases": 7,
+      "policy": "exact_lru_512_32tok",
+      "wall_s": 364.517232958111
+    },
+    {
+      "covered_cases": 7,
+      "policy": "auto_profile_extension_32tok",
+      "wall_s": 366.33119208423886
+    },
+    {
+      "covered_cases": 7,
+      "policy": "profile_gated_prefetch512_32tok",
+      "wall_s": 374.5150366680464
+    }
+  ],
+  "auto_benchmark": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+  "best_aggregate_policy": {
+    "covered_cases": 7,
+    "policy": "exact_lru_512_32tok",
+    "wall_s": 364.517232958111
+  },
+  "case_count": 7,
+  "compression_approved": false,
+  "covered_cells": 35,
+  "fastest_policy_by_case": [
+    {
+      "artifact": "docs/plans/qwen3.6-raw-france-32tok-q4prefetch512-compare.json",
+      "case": "raw_france",
+      "policy": "profile_gated_prefetch512_32tok",
+      "speedup_vs_no_source": 1.2519466391018452,
+      "wall_s": 47.95637795806397
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+      "case": "raw_fox",
+      "policy": "auto_profile_extension_32tok",
+      "speedup_vs_no_source": 1.0707479728008522,
+      "wall_s": 47.537340292008594
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+      "case": "raw_arithmetic",
+      "policy": "auto_profile_extension_32tok",
+      "speedup_vs_no_source": 1.0755059441747208,
+      "wall_s": 52.7902538330527
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-tool-json-32tok-cache-policy-compare.json",
+      "case": "tool_json_no_thinking",
+      "policy": "exact_lru_512_32tok",
+      "speedup_vs_no_source": 1.0940877768691237,
+      "wall_s": 65.47786187496968
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-chat-france-no-thinking-32tok-cache-policy-compare.json",
+      "case": "chat_france_no_thinking",
+      "policy": "exact_lru_512_32tok",
+      "speedup_vs_no_source": 1.194066132481964,
+      "wall_s": 25.656332000042312
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-coding-completion-32tok-cache-policy-compare.json",
+      "case": "coding_completion",
+      "policy": "exact_lru_512_32tok",
+      "speedup_vs_no_source": 1.1065733055876212,
+      "wall_s": 66.20585749996826
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-unknown-prose-32tok-cache-policy-compare.json",
+      "case": "unknown_prose",
+      "policy": "exact_lru_256_32tok",
+      "speedup_vs_no_source": 1.1603031943219972,
+      "wall_s": 51.21586441702675
+    }
+  ],
+  "kind": "qwen_standard_runtime_matrix_coverage",
+  "missing_cells": [],
+  "next_minimal_gap": [],
+  "policies": [
+    "no_source_cache_32tok",
+    "exact_lru_256_32tok",
+    "exact_lru_512_32tok",
+    "auto_profile_extension_32tok",
+    "profile_gated_prefetch512_32tok"
+  ],
+  "prompt_file": "docs/plans/qwen3.6-runtime-benchmark-prompts.jsonl",
+  "recommendation_scope": "Exact local-source cache policy only; prompt-specific rows are not compression and not unknown-prompt defaults.",
+  "recommended_known_prompt_policy_table": {
+    "chat_france_no_thinking": "exact_lru_512_32tok",
+    "coding_completion": "exact_lru_512_32tok",
+    "raw_arithmetic": "auto_profile_extension_32tok",
+    "raw_fox": "auto_profile_extension_32tok",
+    "raw_france": "profile_gated_prefetch512_32tok",
+    "tool_json_no_thinking": "exact_lru_512_32tok",
+    "unknown_prose": "exact_lru_256_32tok"
+  },
+  "recommended_unknown_prompt_default": "exact_lru_512_32tok",
+  "rows": [
+    {
+      "case": "raw_france",
+      "cells": {
+        "auto_profile_extension_32tok": {
+          "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+          "status": "covered_single_run",
+          "wall_s": 50.706805250025354
+        },
+        "exact_lru_256_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-france-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 56.05595449998509
+        },
+        "exact_lru_512_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-france-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 54.01909125002567
+        },
+        "no_source_cache_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-france-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 60.038826208096
+        },
+        "profile_gated_prefetch512_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-france-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 47.95637795806397
+        }
+      }
+    },
+    {
+      "case": "raw_fox",
+      "cells": {
+        "auto_profile_extension_32tok": {
+          "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+          "status": "covered_single_run",
+          "wall_s": 47.537340292008594
+        },
+        "exact_lru_256_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-fox-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 54.885078708059154
+        },
+        "exact_lru_512_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-fox-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 47.765454665990546
+        },
+        "no_source_cache_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-fox-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 50.90051075001247
+        },
+        "profile_gated_prefetch512_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-fox-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 50.38909812504426
+        }
+      }
+    },
+    {
+      "case": "raw_arithmetic",
+      "cells": {
+        "auto_profile_extension_32tok": {
+          "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+          "status": "covered_single_run",
+          "wall_s": 52.7902538330527
+        },
+        "exact_lru_256_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-arithmetic-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 58.469029041938484
+        },
+        "exact_lru_512_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-arithmetic-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 52.80533516709693
+        },
+        "no_source_cache_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-arithmetic-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 56.77623179194052
+        },
+        "profile_gated_prefetch512_32tok": {
+          "artifact": "docs/plans/qwen3.6-raw-arithmetic-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 54.08993262494914
+        }
+      }
+    },
+    {
+      "case": "tool_json_no_thinking",
+      "cells": {
+        "auto_profile_extension_32tok": {
+          "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+          "status": "covered_single_run",
+          "wall_s": 67.27849387505557
+        },
+        "exact_lru_256_32tok": {
+          "artifact": "docs/plans/qwen3.6-tool-json-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 69.5490639579948
+        },
+        "exact_lru_512_32tok": {
+          "artifact": "docs/plans/qwen3.6-tool-json-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 65.47786187496968
+        },
+        "no_source_cache_32tok": {
+          "artifact": "docs/plans/qwen3.6-tool-json-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 71.63852833292913
+        },
+        "profile_gated_prefetch512_32tok": {
+          "artifact": "docs/plans/qwen3.6-tool-json-32tok-q4prefetch512-compare.json",
+          "status": "covered",
+          "wall_s": 66.18598675006069
+        }
+      }
+    },
+    {
+      "case": "chat_france_no_thinking",
+      "cells": {
+        "auto_profile_extension_32tok": {
+          "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+          "status": "covered_single_run",
+          "wall_s": 26.137912042089738
+        },
+        "exact_lru_256_32tok": {
+          "artifact": "docs/plans/qwen3.6-chat-france-no-thinking-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 26.01526820892468
+        },
+        "exact_lru_512_32tok": {
+          "artifact": "docs/plans/qwen3.6-chat-france-no-thinking-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 25.656332000042312
+        },
+        "no_source_cache_32tok": {
+          "artifact": "docs/plans/qwen3.6-chat-france-no-thinking-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 30.635357124963775
+        },
+        "profile_gated_prefetch512_32tok": {
+          "artifact": "docs/plans/qwen3.6-chat-france-no-thinking-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 30.380998709006235
+        }
+      }
+    },
+    {
+      "case": "coding_completion",
+      "cells": {
+        "auto_profile_extension_32tok": {
+          "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+          "status": "covered_single_run",
+          "wall_s": 70.28332916693762
+        },
+        "exact_lru_256_32tok": {
+          "artifact": "docs/plans/qwen3.6-coding-completion-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 69.11614912503865
+        },
+        "exact_lru_512_32tok": {
+          "artifact": "docs/plans/qwen3.6-coding-completion-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 66.20585749996826
+        },
+        "no_source_cache_32tok": {
+          "artifact": "docs/plans/qwen3.6-coding-completion-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 73.26163458300289
+        },
+        "profile_gated_prefetch512_32tok": {
+          "artifact": "docs/plans/qwen3.6-coding-completion-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 71.89810383401345
+        }
+      }
+    },
+    {
+      "case": "unknown_prose",
+      "cells": {
+        "auto_profile_extension_32tok": {
+          "artifact": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+          "status": "covered_single_run",
+          "wall_s": 51.59705762506928
+        },
+        "exact_lru_256_32tok": {
+          "artifact": "docs/plans/qwen3.6-unknown-prose-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 51.21586441702675
+        },
+        "exact_lru_512_32tok": {
+          "artifact": "docs/plans/qwen3.6-unknown-prose-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 52.58730050001759
+        },
+        "no_source_cache_32tok": {
+          "artifact": "docs/plans/qwen3.6-unknown-prose-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 59.42593108303845
+        },
+        "profile_gated_prefetch512_32tok": {
+          "artifact": "docs/plans/qwen3.6-unknown-prose-32tok-cache-policy-compare.json",
+          "status": "covered",
+          "wall_s": 53.61453866690863
+        }
+      }
+    }
+  ],
+  "scope": "Existing exact local-source sparse runtime artifacts only; no model run was performed.",
+  "teacher_gate_required_for_compression": true,
+  "total_cells": 35
+}

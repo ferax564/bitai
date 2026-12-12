@@ -1,0 +1,127 @@
+{
+  "candidate": "route-replay",
+  "cases": [
+    {
+      "cache": {
+        "fallback_cache_bytes": 106168320,
+        "fallback_expert_uses": 85,
+        "fallback_source_quant_bytes": 106168320,
+        "fallback_unique_layer_experts": 60,
+        "max_kept_experts_per_layer": 0,
+        "max_layer_fallback_cache_bytes": 33619968,
+        "max_layer_packed_q4_cache_bytes": 141557760,
+        "mean_kept_experts_per_layer": 0.0,
+        "missing_expert_count": 0,
+        "packed_q4_cache_bytes": 500760576,
+        "packed_q4_cache_entries": 283,
+        "packed_q4_cache_hits": 240,
+        "packed_q4_cache_misses": 283,
+        "total_kept_experts": 0
+      },
+      "candidate": "route-replay",
+      "final_hidden_rel_l2": 0.5572200156548022,
+      "pass": false,
+      "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "rank_regression": 9,
+      "route_metrics": {
+        "exact_match_rate": 0.0,
+        "layer_count": 4,
+        "mean_overlap": 0.46875,
+        "min_overlap": 0.125,
+        "top1_match_rate": 0.5,
+        "worst_layer": {
+          "layer": 3,
+          "overlap": 0.125,
+          "source": [
+            199,
+            225,
+            233,
+            214,
+            37,
+            230,
+            39,
+            26
+          ],
+          "sparse": [
+            48,
+            236,
+            190,
+            214,
+            189,
+            246,
+            1,
+            105
+          ]
+        }
+      },
+      "score_drop": 0.2123732566833496,
+      "source": {
+        "final_hidden_norm": 81.21269226074219,
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 20,
+        "target_score": 4.938425540924072,
+        "target_text": "The",
+        "target_token_id": 760,
+        "top_score": 7.6959991455078125,
+        "top_text": "a",
+        "top_token_id": 64
+      },
+      "sparse": {
+        "final_hidden_norm": 81.25125885009766,
+        "last_layer_retained_mass": 0.9999999976226766,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 29,
+        "target_score": 4.726052284240723,
+        "target_text": "The",
+        "target_token_id": 760,
+        "top_score": 6.498412132263184,
+        "top_text": "###",
+        "top_token_id": 13962
+      },
+      "target": "The",
+      "top20_overlap": 0.45,
+      "top256_js": 0.26725445903173023,
+      "top_match": false
+    }
+  ],
+  "direct_q4_experts": true,
+  "kind": "qwen_sparse_fidelity_check",
+  "layers": 4,
+  "load_missing_experts": true,
+  "max_hidden_rel_l2": 0.001,
+  "max_rank_regression": 1000,
+  "max_score_drop": 1.0,
+  "max_top256_js": 0.05,
+  "min_route_overlap": 0.95,
+  "min_route_top1_match_rate": 0.95,
+  "min_top20_overlap": 0.9,
+  "missing_min_layer": 0,
+  "missing_min_weight": 0.0,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pass": false,
+  "prompt_cache_k": null,
+  "prompt_cache_layers": "",
+  "q4_cache": {
+    "budget_bytes": 738197504,
+    "enabled": true,
+    "entries": 368,
+    "evictions": 0,
+    "hits": 60,
+    "misses": 368,
+    "resident_bytes": 651165696
+  },
+  "q4_cache_mb": 704,
+  "q4_prefetch": {
+    "enabled": true,
+    "entries": 368,
+    "inserted_slots": 368,
+    "requested_slots": 368,
+    "resident_bytes": 651165696,
+    "route_plan": "docs/plans/qwen3.6-chat-exact-route-replay-plan.json",
+    "total_missing_slots": 368
+  },
+  "rmsnorm_mode": "plain",
+  "route_replay": "docs/plans/qwen3.6-chat-exact-route-replay-plan.json",
+  "router_topk": 8
+}

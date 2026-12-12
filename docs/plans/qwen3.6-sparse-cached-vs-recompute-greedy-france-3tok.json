@@ -1,0 +1,68 @@
+{
+  "cached_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-france-3tok.json",
+  "cached_max_rss_bytes": 2486353920,
+  "cached_q4_cache": {
+    "budget_bytes": 1073741824,
+    "enabled": true,
+    "entries": 606,
+    "evictions": 979,
+    "hits": 975,
+    "misses": 1585,
+    "resident_bytes": 1072300032
+  },
+  "cached_text": "The capital of France is Paris, a",
+  "generated_texts": [
+    " Paris",
+    ",",
+    " a"
+  ],
+  "kind": "qwen_sparse_cached_vs_recompute_greedy_compare",
+  "max_abs_score_delta": 3.814697265625e-06,
+  "recompute_artifact": "docs/plans/qwen3.6-sparse-recompute-greedy-france-3tok-for-cached-compare.json",
+  "recompute_q4_cache": {
+    "budget_bytes": 1073741824,
+    "enabled": true,
+    "entries": 606,
+    "evictions": 3094,
+    "hits": 1623,
+    "misses": 3700,
+    "resident_bytes": 1072300032
+  },
+  "recompute_text": "The capital of France is Paris, a",
+  "rows": [
+    {
+      "cached_score": 17.766307830810547,
+      "cached_text": " Paris",
+      "cached_token_id": 11751,
+      "recompute_score": 17.766305923461914,
+      "recompute_text": " Paris",
+      "recompute_token_id": 11751,
+      "score_delta": 1.9073486328125e-06,
+      "step": 1,
+      "token_match": true
+    },
+    {
+      "cached_score": 19.05972671508789,
+      "cached_text": ",",
+      "cached_token_id": 11,
+      "recompute_score": 19.05972671508789,
+      "recompute_text": ",",
+      "recompute_token_id": 11,
+      "score_delta": 0.0,
+      "step": 2,
+      "token_match": true
+    },
+    {
+      "cached_score": 19.900264739990234,
+      "cached_text": " a",
+      "cached_token_id": 264,
+      "recompute_score": 19.9002685546875,
+      "recompute_text": " a",
+      "recompute_token_id": 264,
+      "score_delta": -3.814697265625e-06,
+      "step": 3,
+      "token_match": true
+    }
+  ],
+  "token_match": true
+}

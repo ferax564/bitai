@@ -1,0 +1,103 @@
+{
+  "candidate": "sparse",
+  "cases": [
+    {
+      "cache": {
+        "fallback_cache_bytes": 17694720,
+        "fallback_expert_uses": 13,
+        "fallback_source_quant_bytes": 17694720,
+        "fallback_unique_layer_experts": 10,
+        "max_kept_experts_per_layer": 0,
+        "max_layer_fallback_cache_bytes": 5308416,
+        "mean_kept_experts_per_layer": 0.0,
+        "missing_expert_count": 0,
+        "total_kept_experts": 0
+      },
+      "candidate": "sparse",
+      "final_hidden_rel_l2": 8.797118790872752e-07,
+      "pass": true,
+      "prompt": "The capital of France is",
+      "rank_regression": -2,
+      "route_metrics": {
+        "exact_match_rate": 1.0,
+        "layer_count": 4,
+        "mean_overlap": 1.0,
+        "min_overlap": 1.0,
+        "top1_match_rate": 1.0,
+        "worst_layer": {
+          "layer": 0,
+          "overlap": 1.0,
+          "source": [
+            127,
+            49,
+            112,
+            11,
+            85,
+            153,
+            146,
+            18
+          ],
+          "sparse": [
+            127,
+            49,
+            112,
+            11,
+            85,
+            153,
+            146,
+            18
+          ]
+        }
+      },
+      "score_drop": -1.8477439880371094e-06,
+      "source": {
+        "final_hidden_norm": 81.46029663085938,
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 57145,
+        "target_score": -0.5633423924446106,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 6.463588714599609,
+        "top_text": " A",
+        "top_token_id": 357
+      },
+      "sparse": {
+        "final_hidden_norm": 81.46028900146484,
+        "last_layer_retained_mass": 0.9999999903142452,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 57143,
+        "target_score": -0.5633405447006226,
+        "target_text": " Paris",
+        "target_token_id": 11751,
+        "top_score": 6.463588714599609,
+        "top_text": " A",
+        "top_token_id": 357
+      },
+      "target": " Paris",
+      "top20_overlap": 1.0,
+      "top256_js": 2.41633940451491e-13,
+      "top_match": true
+    }
+  ],
+  "direct_q4_experts": true,
+  "kind": "qwen_sparse_fidelity_check",
+  "layers": 4,
+  "load_missing_experts": true,
+  "max_hidden_rel_l2": 0.001,
+  "max_rank_regression": 1000,
+  "max_score_drop": 1.0,
+  "max_top256_js": 0.05,
+  "min_route_overlap": 0.95,
+  "min_route_top1_match_rate": 0.95,
+  "min_top20_overlap": 0.9,
+  "missing_min_layer": 0,
+  "missing_min_weight": 0.0,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pass": true,
+  "prompt_cache_k": null,
+  "prompt_cache_layers": "",
+  "rmsnorm_mode": "plain",
+  "route_replay": "",
+  "router_topk": 8
+}

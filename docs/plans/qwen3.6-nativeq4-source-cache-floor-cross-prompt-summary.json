@@ -1,0 +1,49 @@
+{
+  "interpretation": "For exact K192-plus-source-fallback execution, route-aware eviction after last use gives a much smaller source-fallback cache floor than retaining all unique fallbacks. Across these two prompts, a no-reload source-fallback tier of about 385 MiB covers the measured paths; about 152 MiB covers per-token exact staging with reloads. This is exact cache scheduling, not compression.",
+  "kind": "qwen_nativeq4_source_cache_floor_cross_prompt_summary",
+  "max_no_reload_live_cache_floor_mib": 384.75,
+  "max_per_token_source_fallback_mib": 151.875,
+  "max_source_fallback_mib_if_no_eviction": 1083.375,
+  "rows": [
+    {
+      "actual_cache_budget_mib": 256.0,
+      "actual_cache_entries": 151,
+      "actual_cache_evictions": 190,
+      "artifact": "docs/plans/qwen3.6-nativeq4-raw-france-8tok-source-cache-floor.json",
+      "generated_feedback_rows": 8,
+      "max_per_token_source_fallback_mib": 151.875,
+      "max_per_token_source_fallback_slots": 90,
+      "max_rss_bytes": 1713700864,
+      "name": "raw_france_8tok",
+      "no_reload_live_cache_floor_mib": 197.4375,
+      "no_reload_live_cache_floor_slots": 117,
+      "prefill_rows": 5,
+      "reused_source_fallback_slots": 146,
+      "route_timeline_rows": 13,
+      "single_use_source_fallback_slots": 180,
+      "source_fallback_mib_if_no_eviction": 550.125,
+      "unique_selected_slots": 1911,
+      "unique_source_fallback_slots": 326
+    },
+    {
+      "actual_cache_budget_mib": 512.0,
+      "actual_cache_entries": 303,
+      "actual_cache_evictions": 432,
+      "artifact": "docs/plans/qwen3.6-nativeq4-tool-json-12tok-source-cache-floor.json",
+      "generated_feedback_rows": 12,
+      "max_per_token_source_fallback_mib": 148.5,
+      "max_per_token_source_fallback_slots": 88,
+      "max_rss_bytes": 1985773568,
+      "name": "tool_json_no_thinking_12tok",
+      "no_reload_live_cache_floor_mib": 384.75,
+      "no_reload_live_cache_floor_slots": 228,
+      "prefill_rows": 37,
+      "reused_source_fallback_slots": 383,
+      "route_timeline_rows": 49,
+      "single_use_source_fallback_slots": 259,
+      "source_fallback_mib_if_no_eviction": 1083.375,
+      "unique_selected_slots": 4053,
+      "unique_source_fallback_slots": 642
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "artifacts": {
+    "baseline": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-timed-batched-source-packed-load.json",
+    "native_lowbit_linear": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-native-lowbit-linear.json"
+  },
+  "fidelity": {
+    "first_id_mismatch": null,
+    "generated_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "generated_token_texts": [
+      " Paris",
+      ",",
+      " a",
+      " city",
+      " renowned",
+      " for",
+      " its",
+      " iconic"
+    ],
+    "layers_compared": 520,
+    "max_abs_score_delta": 1.9073486328125e-06,
+    "max_weight_abs_delta": 1.0281801223754883e-06,
+    "mean_weight_abs_delta": 4.260576903246916e-08,
+    "route_json_exact_match": false,
+    "rows_compared": 13,
+    "score_deltas": [
+      -1.9073486328125e-06,
+      -1.9073486328125e-06,
+      0.0,
+      -1.9073486328125e-06,
+      0.0,
+      1.9073486328125e-06,
+      0.0,
+      0.0
+    ],
+    "text_matches": true,
+    "token_ids_match": true,
+    "token_texts_match": true,
+    "top_expert_id_mismatch_layers": 0,
+    "top_expert_ids_match": true
+  },
+  "implementation": {
+    "change": "Use native C q4/q8 matvec for batch-1 qlinear projections when --native-lowbit-linear is set.",
+    "default_policy": "opt_in_for_now"
+  },
+  "kind": "qwen3.6_native_lowbit_linear_compare",
+  "native_stats": {
+    "compiled": true,
+    "enabled": true,
+    "expert_calls": 4160,
+    "fallback_expert_calls": 0,
+    "fused_expert_calls": 4160,
+    "linear_calls": 4030,
+    "native_linear_calls": 4030,
+    "python_expert_calls": 0,
+    "python_linear_calls": 0
+  },
+  "notes": [
+    "This is exact local-source runtime optimization. It is not compression acceptance and does not open the trusted-teacher gate.",
+    "Route JSON is not byte-identical because router weights differ at float-noise scale; top-8 expert IDs match across all compared layers."
+  ],
+  "resource_guard": {
+    "baseline_max_rss_bytes": 2398142464,
+    "max_rss_limit_bytes": 8589934592,
+    "native_max_rss_bytes": 2334162944,
+    "native_max_rss_within_limit": true
+  },
+  "status": "accepted_exact_local_runtime_candidate",
+  "timing_s": {
+    "baseline_wall": 40.758722458034754,
+    "native_wall": 24.281667459057644,
+    "sections": {
+      "decode.feedback_step": {
+        "baseline": 21.06208512710873,
+        "delta_s": -8.778895168215968,
+        "native": 12.283189958892763
+      },
+      "decode.logits": {
+        "baseline": 2.862258624751121,
+        "delta_s": 0.01730937510728836,
+        "native": 2.879567999858409
+      },
+      "mixer.full_attention": {
+        "baseline": 3.6001640857430175,
+        "delta_s": -1.9858023768756539,
+        "native": 1.6143617088673636
+      },
+      "mixer.linear_attention": {
+        "baseline": 13.58312104572542,
+        "delta_s": -6.953555376734585,
+        "native": 6.6295656689908355
+      },
+      "packed_cache_schedule.before": {
+        "baseline": 9.811120334081352,
+        "delta_s": -4.048649916425347,
+        "native": 5.762470417656004
+      },
+      "prefill": {
+        "baseline": 16.546305208001286,
+        "delta_s": -7.714324624976143,
+        "native": 8.831980583025143
+      },
+      "source_cache_schedule.before": {
+        "baseline": 1.0872809172142297,
+        "delta_s": 0.08679283200763166,
+        "native": 1.1740737492218614
+      },
+      "sparse_moe": {
+        "baseline": 9.430980500415899,
+        "delta_s": -3.5876754694618285,
+        "native": 5.84330503095407
+      },
+      "step_token_total": {
+        "baseline": 26.68764033296611,
+        "delta_s": -12.532214751001447,
+        "native": 14.155425581964664
+      }
+    },
+    "wall_delta_s": -16.47705499897711,
+    "wall_speedup_pct": 40.425837723304284
+  }
+}

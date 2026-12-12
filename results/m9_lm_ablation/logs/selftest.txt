@@ -1,0 +1,8 @@
+ok  corpus == M8A prep.json (token + byte counts of val/test/long/train, fetch bytes, tokenizer bytes); sha256 {'val': '2a1cfa7b6e66d8b0', 'test': '56e1c1476e1669bc', 'long_test': '1038b77eee00f4d3', 'train': '429cfbfdf1ca4117', 'bpe4096.json': 'cdb95b2130835931'}
+ok  param match within 0.293% (incl. M8A arms): {'A1_fdn4_conv4': 4217120, 'A2_dn4_conv4_fphead': 4217120, 'A3_dn4_conv4_ternhead': 4217120, 'A4_bitnet_gdn': 4207120}
+ok  causality: perturbing tokens >= 41 leaves logits <= 40 unchanged for all 4 arms
+ok  8000-step seed-0 window stream: 128,000 non-overlapping windows, each used once
+ok  int_body(i32)+ternary head == M4 int_forward_v2 bit-exact on M8A DN4 (shift, ReLU^2 LUT MLP)
+ok  A2_dn4_conv4_fphead random init: i16pre(lim=inf)==i32 bit-exact; int-sim BPB +0.00785, i16pre-i32 -0.00232 clips 0, i16post clips 37100, max|S| i32 383448
+ok  A3_dn4_conv4_ternhead random init: i16pre(lim=inf)==i32 bit-exact; int-sim BPB +0.00464, i16pre-i32 -0.00132 clips 0, i16post clips 37100, max|S| i32 383448
+SELF-TEST PASS

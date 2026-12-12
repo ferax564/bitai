@@ -1,0 +1,58 @@
+{
+ "arm": "HYB",
+ "task": "mqar",
+ "seed": 0,
+ "steps": 1500,
+ "lr": 0.002,
+ "params": 1358808,
+ "mq128": false,
+ "pattern": "XDXD",
+ "train_s": 2934.5,
+ "torch": "2.15.0+cpu",
+ "mqar": {
+  "8": {
+   "acc_float": 0.1489
+  },
+  "16": {
+   "acc_float": 0.0991,
+   "acc_int": 0.0989,
+   "int_float_pred_agree": 0.9548,
+   "int_max_abs": 872929,
+   "acc_max_abs": 6950,
+   "L1_maxS": 402656,
+   "L3_maxS": 274579
+  },
+  "32": {
+   "acc_float": 0.0607,
+   "acc_int": 0.0609,
+   "int_float_pred_agree": 0.9493,
+   "int_max_abs": 800617,
+   "acc_max_abs": 7410,
+   "L1_maxS": 464750,
+   "L3_maxS": 232120
+  },
+  "64": {
+   "acc_float": 0.038,
+   "acc_int": 0.0381,
+   "int_float_pred_agree": 0.9434,
+   "int_max_abs": 795604,
+   "acc_max_abs": 7537,
+   "L1_maxS": 494825,
+   "L1_drift_lsb": 27.807,
+   "L3_maxS": 261733,
+   "L3_drift_lsb": 5.152
+  },
+  "128": {
+   "acc_float": 0.0255,
+   "acc_int": 0.0253,
+   "int_float_pred_agree": 0.9432,
+   "int_max_abs": 799659,
+   "acc_max_abs": 7754,
+   "L1_maxS": 583259,
+   "L1_drift_lsb": 9.574,
+   "L3_maxS": 253064,
+   "L3_drift_lsb": 4.575
+  }
+ },
+ "eval_s": 216.6
+}

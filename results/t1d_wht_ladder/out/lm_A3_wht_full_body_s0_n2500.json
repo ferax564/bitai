@@ -1,0 +1,28 @@
+{
+ "task": "lm",
+ "arm": "A3_wht_full_body",
+ "seed": 0,
+ "steps": 2500,
+ "tokens_seen": 10240000,
+ "lr": 0.003,
+ "params": 2644256,
+ "train_s": 7714.0,
+ "body_ledger": {
+  "per_layer_tern_ops": 131072,
+  "per_layer_wht_adds": 18432,
+  "per_layer_total_ops": 149504,
+  "per_layer_body_weights": 131072,
+  "effective_layers": 4,
+  "body_op_ratio_vs_base": 0.2852,
+  "body_weight_ratio_vs_base": 0.25,
+  "est_body_uJ_per_tok_C128": 25.35
+ },
+ "val": {
+  "ppl": 96.262,
+  "tokens": 49920
+ },
+ "test": {
+  "ppl": 100.867,
+  "tokens": 49920
+ }
+}

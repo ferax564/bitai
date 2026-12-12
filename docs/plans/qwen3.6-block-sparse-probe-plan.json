@@ -1,0 +1,123 @@
+{
+  "acceptance_before_any_replacement": [
+    "official golden teacher imported and sane",
+    "local plain RMSNorm source matches golden teacher",
+    "exact sparse runtime matches trusted source",
+    "candidate block-sparse probe preserves top token, top-20 overlap, target rank, hidden drift, route overlap, and generation prefix under fidelity gates"
+  ],
+  "compression_approved": false,
+  "compression_gate": {
+    "compression_allowed": false,
+    "reason": "Block-sparse replacement is approximate and cannot be accepted until official teacher parity and exact sparse fidelity gates pass.",
+    "status": "WAITING_FOR_GOLDEN_TEACHER"
+  },
+  "current_decision": "Do not replace these experts. Keep exact source/extension fallback now; use this only as a future probe queue after the teacher gate opens.",
+  "date": "2026-07-02",
+  "inputs": {
+    "current_status": "docs/plans/qwen3.6-current-plain-status.json",
+    "matrix_card": "docs/plans/qwen3.6-last-token-missing-top5-matrix-card.json",
+    "matrix_summary": "docs/plans/qwen3.6-last-token-missing-top5-matrix-summary.json"
+  },
+  "kind": "qwen_block_sparse_probe_plan",
+  "rows": [
+    {
+      "allowed_now": [
+        "exact_selected_top8_execution",
+        "exact_source_or_extension_cache",
+        "descriptive_matrix_analysis"
+      ],
+      "blocked_now": [
+        "accepted_block_sparse_replacement",
+        "accepted_pruning",
+        "accepted_lowrank_replacement"
+      ],
+      "policy_decision": "blocked_for_pruning",
+      "projection_candidates": [
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.7978515625,
+          "block16x64_rms_p50": 0.00975880678743124,
+          "probe_priority": "high",
+          "projection": "down_proj",
+          "q_code_entropy_bits": 3.722731590270996,
+          "rank128_energy_fraction": 0.45820343494415283,
+          "rank256_energy_fraction": 0.7293608784675598,
+          "zero_code_fraction": 0.018983840942382812
+        },
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.5439453125,
+          "block16x64_rms_p50": 0.009968740865588188,
+          "probe_priority": "medium",
+          "projection": "up_proj",
+          "q_code_entropy_bits": 3.7164113521575928,
+          "rank128_energy_fraction": 0.43581849336624146,
+          "rank256_energy_fraction": 0.7166486382484436,
+          "zero_code_fraction": 0.01884174346923828
+        },
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.087890625,
+          "block16x64_rms_p50": 0.010353123769164085,
+          "probe_priority": "low",
+          "projection": "gate_proj",
+          "q_code_entropy_bits": 3.717705726623535,
+          "rank128_energy_fraction": 0.4404904544353485,
+          "rank256_energy_fraction": 0.7197077870368958,
+          "zero_code_fraction": 0.018917083740234375
+        }
+      ],
+      "pruning_allowed_now": false,
+      "router_row_norm_percentile": 0.69921875,
+      "router_row_norm_rank_desc": 78,
+      "slot": "14:104"
+    },
+    {
+      "allowed_now": [
+        "exact_selected_top8_execution",
+        "exact_source_or_extension_cache",
+        "descriptive_matrix_analysis"
+      ],
+      "blocked_now": [
+        "accepted_block_sparse_replacement",
+        "accepted_pruning",
+        "accepted_lowrank_replacement"
+      ],
+      "policy_decision": "unknown_requires_fidelity_gate",
+      "projection_candidates": [
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.9482421875,
+          "block16x64_rms_p50": 0.009619170799851418,
+          "probe_priority": "high",
+          "projection": "up_proj",
+          "q_code_entropy_bits": 3.7157089710235596,
+          "rank128_energy_fraction": 0.4719269573688507,
+          "rank256_energy_fraction": 0.7404742240905762,
+          "zero_code_fraction": 0.018840789794921875
+        },
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.556640625,
+          "block16x64_rms_p50": 0.009960304945707321,
+          "probe_priority": "medium",
+          "projection": "down_proj",
+          "q_code_entropy_bits": 3.7181825637817383,
+          "rank128_energy_fraction": 0.48805123567581177,
+          "rank256_energy_fraction": 0.7504533529281616,
+          "zero_code_fraction": 0.01886272430419922
+        },
+        {
+          "block16x64_low_rms_lt_1e_2_fraction": 0.400390625,
+          "block16x64_rms_p50": 0.010059751570224762,
+          "probe_priority": "medium",
+          "projection": "gate_proj",
+          "q_code_entropy_bits": 3.718364715576172,
+          "rank128_energy_fraction": 0.49058982729911804,
+          "rank256_energy_fraction": 0.7502936720848083,
+          "zero_code_fraction": 0.018945693969726562
+        }
+      ],
+      "pruning_allowed_now": false,
+      "router_row_norm_percentile": 0.03515625,
+      "router_row_norm_rank_desc": 248,
+      "slot": "6:187"
+    }
+  ],
+  "scope": "Future teacher-gated per-projection block-sparse probes for K192-missing final-token fallback slots. This is not a runtime compression artifact."
+}

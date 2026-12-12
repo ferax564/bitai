@@ -1,0 +1,114 @@
+{
+  "baseline": "docs/plans/qwen3.6-runtime-profile-native-breakdown-raw-france-1tok-native-moe-layer-default-off.json",
+  "generated_count": 1,
+  "interpretation": "Exact native MoE-layer fused q4 path is now opt-in. This 1-token check compares default native q4 against --native-moe-layer with source q4 cache disabled; compression remains closed.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "The capital of France is",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-runtime-profile-native-breakdown-raw-france-1tok-native-moe-layer-default-off.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": " Paris",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 2817966080,
+      "max_rss_gib": 2.624,
+      "miss_delta_vs_baseline": 0,
+      "name": "default_off",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": null,
+        "entries": null,
+        "evictions": null,
+        "hits": null,
+        "loaded_bytes": null,
+        "misses": null,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true,
+          "expert_calls": 1920,
+          "fallback_expert_calls": 0,
+          "fused_expert_calls": 1920,
+          "head_calls": 0,
+          "linear_calls": 1860,
+          "moe_layer_calls": 0,
+          "moe_layer_enabled": false,
+          "moe_layer_expert_slots": 0,
+          "moe_layer_fallback_calls": 240,
+          "native_expert_s": 7.848413687432185,
+          "native_head_calls": 0,
+          "native_kernel_s": 7.841210909420624,
+          "native_linear_calls": 1860,
+          "native_moe_layer_s": 0.0,
+          "python_expert_calls": 0,
+          "python_expert_s": 0.0,
+          "python_head_calls": 0,
+          "python_linear_calls": 0
+        },
+        "resident_bytes": null
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        11751
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 0.0,
+      "wall_s": 16.43242554203607
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-runtime-profile-native-breakdown-raw-france-1tok-native-moe-layer-q4cache0.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": " Paris",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 2838528000,
+      "max_rss_gib": 2.644,
+      "miss_delta_vs_baseline": 0,
+      "name": "fused_native_moe_layer",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": null,
+        "entries": null,
+        "evictions": null,
+        "hits": null,
+        "loaded_bytes": null,
+        "misses": null,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true,
+          "expert_calls": 1920,
+          "fallback_expert_calls": 0,
+          "fused_expert_calls": 1920,
+          "head_calls": 0,
+          "linear_calls": 1860,
+          "moe_layer_calls": 240,
+          "moe_layer_enabled": true,
+          "moe_layer_expert_slots": 1920,
+          "moe_layer_fallback_calls": 0,
+          "native_expert_s": 7.754628001363017,
+          "native_head_calls": 0,
+          "native_kernel_s": 7.742066324572079,
+          "native_linear_calls": 1860,
+          "native_moe_layer_s": 7.754628001363017,
+          "python_expert_calls": 0,
+          "python_expert_s": 0.0,
+          "python_head_calls": 0,
+          "python_linear_calls": 0
+        },
+        "resident_bytes": null
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 20561920,
+      "token_ids": [
+        11751
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": -0.22940183395985514,
+      "wall_s": 16.203023708076216
+    }
+  ],
+  "warning": ""
+}

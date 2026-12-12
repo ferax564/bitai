@@ -1,0 +1,24 @@
+== ELF arch attribute
+  Tag_RISCV_arch: "rv32i2p1_c2p0"
+== undefined symbols (must be none: no libgcc / soft-mul / soft-float helpers linked or referenced)
+  count: 0
+== <xrac_step.constprop.0>: 235 instructions; mul/div/rem/float = 0; helper calls = 0; calls -> <xr_lin> <xr_norm.constprop.0> 
+== <xr_lin>: 116 instructions; mul/div/rem/float = 0; helper calls = 0; calls -> 
+== <xr_norm.constprop.0>: 107 instructions; mul/div/rem/float = 0; helper calls = 0; calls -> 
+== whole binary: 838 instructions, mul/div/rem/float = 0, helper-call sites = 0
+== mnemonic histogram of xrac_step+xr_lin+xr_norm
+addi:81 lw:51 add:41 lui:39 li:37 sw:28 bne:19 sub:17 j:14 sll:13 beqz:11 srli:10 sra:10 mv:10 jal:10 slli:6 lb:6 bltz:6 bge:6 not:5 andi:5 bgeu:4 beq:4 ret:3 neg:3 lbu:3 srl:2 srai:2 lhu:2 blt:2 blez:2 xor:1 snez:1 bnez:1 bltu:1 bgtz:1 bgez:1 
+== footprint build (build/demo_A_fp.elf): sections
+.text                 1874   2147483648
+.rodata             337956   2147485524
+.data                    4   2147823480
+.bss                  9488   2147823488
+.stack               65536   2147832976
+== footprint: largest symbols
+80028b1c 00004800 r text8_b1_w2_w
+8001ab9c 00004800 r text8_b2_w1_w
+8001639c 00004800 r text8_b2_w2_w
+8000841c 00004800 r text8_b3_w1_w
+80003c1c 00004800 r text8_b3_w2_w
+8004de1c 00005100 r text8_emb
+  model rodata bytes (all A arrays) = 337696 ; of which packed 2-bit ternary = 307200

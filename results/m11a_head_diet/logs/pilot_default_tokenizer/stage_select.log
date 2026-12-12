@@ -1,0 +1,38 @@
+### M11A_SHORTLIST=/home/user/m11a/models/shortlist_r256.gguf M11A_M=2048 M11A_DUMP=/home/user/m11a/sel_h.bin taskset -c 0-7 /home/user/BitNet/build/bin/llama-perplexity -m /home/user/m11a/models/head_q8_0.gguf -f /home/user/m11a/sel_text.raw -c 512 -b 512 --chunks 16 -t 8 --no-warmup
+m11a: shortlist lm_head r=256 M=2048 fill=approx sidecar=36.20 MB
+0.00.521.198 W load: missing pre-tokenizer type, using: 'default'
+0.00.521.221 W load:                                             
+0.00.521.222 W load: ************************************        
+0.00.521.222 W load: GENERATION QUALITY WILL BE DEGRADED!        
+0.00.521.222 W load: CONSIDER REGENERATING THE MODEL             
+0.00.521.222 W load: ************************************        
+0.00.521.222 W load:                                             
+0.00.645.853 I 
+0.00.646.109 I system_info: n_threads = 8 (n_threads_batch = 8) / 8 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.646.131 I perplexity: tokenizing the input ..
+0.00.861.106 I perplexity: tokenization took 214.962 ms
+0.00.861.200 I perplexity: calculating perplexity over 16 chunks, n_ctx=512, batch_size=512, n_seq=1
+0.02.151.334 I perplexity: 1.29 seconds per pass - ETA 0.33 minutes
+[1]123.4488,[2]153.2059,[3]159.8212,[4]176.6109,[5]170.5152,[6]155.0443,[7]148.2008,[8]154.5430,[9]165.6110,[10]159.2015,[11]166.1252,[12]177.0116,[13]178.0224,[14]175.7205,[15]175.4770,[16]174.8977,
+0.18.760.318 I Final estimate: PPL = 174.8977 +/- 11.05545
+
+### rc=0 wall_s=18.9
+###  /home/user/venv/bin/python /home/user/m11a/tools/bench_m11a_head_diet.py recall --dump /home/user/m11a/sel_h.bin --dump-m 2048 --out /home/user/m11a/recall_select.json
+recall 256 / 4096
+recall 512 / 4096
+recall 768 / 4096
+recall 1024 / 4096
+recall 1280 / 4096
+recall 1536 / 4096
+recall 1792 / 4096
+recall 2048 / 4096
+recall 2304 / 4096
+recall 2560 / 4096
+recall 2816 / 4096
+recall 3072 / 4096
+recall 3328 / 4096
+recall 3584 / 4096
+recall 3840 / 4096
+recall 4096 / 4096
+### rc=0 wall_s=101.3
+M11A_STAGE_DONE

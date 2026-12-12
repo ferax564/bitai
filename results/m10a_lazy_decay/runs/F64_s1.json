@@ -1,0 +1,46 @@
+{
+ "arm": "F64",
+ "family": "FloatDN4_conv4",
+ "dk": 64,
+ "d": 256,
+ "H": 4,
+ "K": 8,
+ "seed": 1,
+ "steps": 1500,
+ "lr": 0.002,
+ "params": 2513696,
+ "train_s": 1307.5,
+ "torch": "2.15.0+cpu",
+ "threads": 2,
+ "cfg": {
+  "bins": 4,
+  "terms": 2,
+  "headroom": 6,
+  "e0": 4,
+  "max_rel_err_g": 0.06066017177982121,
+  "max_rel_err_ginv": 0.06066017177982121
+ },
+ "state_bytes_layer": {
+  "i32": 65536,
+  "e16_bexp": 32772,
+  "lazy_i16": 32792,
+  "gdn_fp32": 65536,
+  "gdn16_bexp": 32772
+ },
+ "eval_seed": "7777+P",
+ "eval": {
+  "16": {
+   "acc_float": 1.0
+  },
+  "32": {
+   "acc_float": 1.0
+  },
+  "64": {
+   "acc_float": 0.9999
+  },
+  "128": {
+   "acc_float": 0.9537
+  }
+ },
+ "eval_s": 17.9
+}

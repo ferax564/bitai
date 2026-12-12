@@ -1,0 +1,1966 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+140 (git sha1 0aea618d4, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Running command `read_verilog -sv -DSYNTHESIS -I. ../rtl/kws_mem.sv ../rtl/pdm_cic.sv ../rtl/fft_frontend.sv ../rtl/xrac_kws_core.sv ../rtl/spi_loader.sv ../rtl/kws_top_up5k.sv; hierarchy -top kws_top_up5k; proc; flatten; opt; stat' --
+
+1. Executing Verilog-2005 frontend: ../rtl/kws_mem.sv
+Parsing SystemVerilog input from `../rtl/kws_mem.sv' to AST representation.
+Generating RTLIL representation for module `\ebr_ram'.
+Generating RTLIL representation for module `\ebr_rom'.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 17 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 36 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+../rtl/kws_mem.sv:27: Warning: Literal has a width of 8 bit, but value requires 35 bit.
+Generating RTLIL representation for module `\spram64k'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: ../rtl/pdm_cic.sv
+Parsing SystemVerilog input from `../rtl/pdm_cic.sv' to AST representation.
+Generating RTLIL representation for module `\pdm_cic'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: ../rtl/fft_frontend.sv
+Parsing SystemVerilog input from `../rtl/fft_frontend.sv' to AST representation.
+Generating RTLIL representation for module `\fft_frontend'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: ../rtl/xrac_kws_core.sv
+Parsing SystemVerilog input from `../rtl/xrac_kws_core.sv' to AST representation.
+Generating RTLIL representation for module `\xrac_kws_core'.
+Warning: Replacing memory \acc with list of registers. See ../rtl/xrac_kws_core.sv:206
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: ../rtl/spi_loader.sv
+Parsing SystemVerilog input from `../rtl/spi_loader.sv' to AST representation.
+Generating RTLIL representation for module `\spi_loader'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: ../rtl/kws_top_up5k.sv
+Parsing SystemVerilog input from `../rtl/kws_top_up5k.sv' to AST representation.
+Generating RTLIL representation for module `\kws_system'.
+Generating RTLIL representation for module `\kws_top_up5k'.
+Generating RTLIL representation for module `\xrac_core_only_up5k'.
+Successfully finished Verilog frontend.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \kws_top_up5k
+Used module:     \kws_system
+Used module:         \xrac_kws_core
+Used module:             \ebr_ram
+Used module:         \spram64k
+Used module:         \spi_loader
+Used module:         \fft_frontend
+Used module:             \ebr_rom
+Used module:         \pdm_cic
+Parameter \W = 8
+Parameter \D = 32
+
+7.2. Executing AST frontend in derive mode using pre-parsed AST for module `\ebr_ram'.
+Parameter \W = 8
+Parameter \D = 32
+Generating RTLIL representation for module `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram'.
+Parameter \W = 36
+Parameter \D = 256
+Parameter \FILE = 72'011001100110010101011111011101000111011100101110011010000110010101111000
+
+7.3. Executing AST frontend in derive mode using pre-parsed AST for module `\ebr_rom'.
+Parameter \W = 36
+Parameter \D = 256
+Parameter \FILE = 72'011001100110010101011111011101000111011100101110011010000110010101111000
+Generating RTLIL representation for module `$paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom'.
+Parameter \W = 28
+Parameter \D = 512
+
+7.4. Executing AST frontend in derive mode using pre-parsed AST for module `\ebr_ram'.
+Parameter \W = 28
+Parameter \D = 512
+Generating RTLIL representation for module `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram'.
+Parameter \W = 28
+Parameter \D = 512
+Found cached RTLIL representation for module `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram'.
+Parameter \W = 18
+Parameter \D = 1024
+
+7.5. Executing AST frontend in derive mode using pre-parsed AST for module `\ebr_ram'.
+Parameter \W = 18
+Parameter \D = 1024
+Generating RTLIL representation for module `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram'.
+Reprocessing module fft_frontend because instantiated module $paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram has become available.
+Generating RTLIL representation for module `\fft_frontend'.
+Parameter \W = 8
+Parameter \D = 256
+
+7.6. Executing AST frontend in derive mode using pre-parsed AST for module `\ebr_ram'.
+Parameter \W = 8
+Parameter \D = 256
+Generating RTLIL representation for module `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram'.
+Parameter \W = 32
+Parameter \D = 1024
+
+7.7. Executing AST frontend in derive mode using pre-parsed AST for module `\ebr_ram'.
+Parameter \W = 32
+Parameter \D = 1024
+Generating RTLIL representation for module `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram'.
+Parameter \NWORDS = 36248
+
+7.8. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_loader'.
+Parameter \NWORDS = 36248
+Generating RTLIL representation for module `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000'.
+Parameter \W = 8
+Parameter \D = 128
+
+7.9. Executing AST frontend in derive mode using pre-parsed AST for module `\ebr_ram'.
+Parameter \W = 8
+Parameter \D = 128
+Generating RTLIL representation for module `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram'.
+
+7.10. Analyzing design hierarchy..
+Top module:  \kws_top_up5k
+Used module:     \kws_system
+Used module:         \xrac_kws_core
+Used module:             $paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram
+Used module:             $paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram
+Used module:         \spram64k
+Used module:         $paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000
+Used module:         $paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram
+Used module:         \fft_frontend
+Used module:             \ebr_ram
+Used module:             \ebr_rom
+Used module:         \pdm_cic
+Parameter \W = 8
+Parameter \D = 32
+Found cached RTLIL representation for module `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram'.
+Parameter \W = 36
+Parameter \D = 256
+Parameter \FILE = 72'011001100110010101011111011101000111011100101110011010000110010101111000
+Found cached RTLIL representation for module `$paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom'.
+Parameter \W = 28
+Parameter \D = 512
+Found cached RTLIL representation for module `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram'.
+Parameter \W = 28
+Parameter \D = 512
+Found cached RTLIL representation for module `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram'.
+Parameter \W = 18
+Parameter \D = 1024
+Found cached RTLIL representation for module `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram'.
+
+7.11. Analyzing design hierarchy..
+Top module:  \kws_top_up5k
+Used module:     \kws_system
+Used module:         \xrac_kws_core
+Used module:             $paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram
+Used module:             $paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram
+Used module:         \spram64k
+Used module:         $paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000
+Used module:         $paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram
+Used module:         \fft_frontend
+Used module:             $paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram
+Used module:             $paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom
+Used module:             $paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram
+Used module:             $paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram
+Used module:         \pdm_cic
+
+7.12. Analyzing design hierarchy..
+Top module:  \kws_top_up5k
+Used module:     \kws_system
+Used module:         \xrac_kws_core
+Used module:             $paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram
+Used module:             $paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram
+Used module:         \spram64k
+Used module:         $paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000
+Used module:         $paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram
+Used module:         \fft_frontend
+Used module:             $paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram
+Used module:             $paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom
+Used module:             $paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram
+Used module:             $paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram
+Used module:         \pdm_cic
+Removing unused module `\xrac_core_only_up5k'.
+Removing unused module `\spi_loader'.
+Removing unused module `\ebr_rom'.
+Removing unused module `\ebr_ram'.
+Removed 4 unused modules.
+
+8. Executing PROC pass (convert processes to netlists).
+
+8.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `$paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom.$../rtl/kws_mem.sv:28$proc$501'.
+Cleaned up 0 empty switches.
+
+8.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $../rtl/kws_mem.sv:16$proc$708 in module $paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.
+Marked 1 switch rules as full_case in process $../rtl/kws_mem.sv:16$proc$503 in module $paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.
+Marked 1 switch rules as full_case in process $../rtl/kws_mem.sv:16$proc$490 in module $paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.
+Marked 6 switch rules as full_case in process $../rtl/spi_loader.sv:27$proc$694 in module $paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.
+Marked 1 switch rules as full_case in process $../rtl/kws_top_up5k.sv:89$proc$473 in module kws_top_up5k.
+Marked 1 switch rules as full_case in process $../rtl/kws_top_up5k.sv:77$proc$466 in module kws_top_up5k.
+Marked 1 switch rules as full_case in process $../rtl/kws_mem.sv:16$proc$686 in module $paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.
+Removed 1 dead cases from process $../rtl/xrac_kws_core.sv:167$proc$299 in module xrac_kws_core.
+Marked 11 switch rules as full_case in process $../rtl/xrac_kws_core.sv:167$proc$299 in module xrac_kws_core.
+Removed 3 dead cases from process $../rtl/xrac_kws_core.sv:122$proc$256 in module xrac_kws_core.
+Marked 7 switch rules as full_case in process $../rtl/xrac_kws_core.sv:122$proc$256 in module xrac_kws_core.
+Marked 30 switch rules as full_case in process $../rtl/xrac_kws_core.sv:109$proc$247 in module xrac_kws_core.
+Marked 2 switch rules as full_case in process $../rtl/xrac_kws_core.sv:64$proc$227 in module xrac_kws_core.
+Marked 1 switch rules as full_case in process $../rtl/kws_mem.sv:16$proc$512 in module $paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.
+Marked 2 switch rules as full_case in process $../rtl/pdm_cic.sv:28$proc$45 in module pdm_cic.
+Marked 1 switch rules as full_case in process $../rtl/kws_mem.sv:16$proc$677 in module $paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.
+Marked 10 switch rules as full_case in process $../rtl/fft_frontend.sv:145$proc$600 in module fft_frontend.
+Marked 31 switch rules as full_case in process $../rtl/fft_frontend.sv:127$proc$567 in module fft_frontend.
+Marked 1 switch rules as full_case in process $../rtl/fft_frontend.sv:104$proc$547 in module fft_frontend.
+Removed a total of 4 dead cases.
+
+8.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 16 redundant assignments.
+Promoted 103 assignments to connections.
+
+8.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\kws_top_up5k.$../rtl/kws_top_up5k.sv:70$proc$477'.
+  Set init value: \por = 8'00000000
+
+8.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+Found async reset \rst_n in `\kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+Found async reset \rst_n in `\kws_top_up5k.$../rtl/kws_top_up5k.sv:77$proc$466'.
+Found async reset \rst_n in `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+Found async reset \rst_n in `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+Found async reset \rst_n in `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+
+8.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 5 switches.
+<suppressed ~130 debug messages>
+
+8.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$../rtl/kws_mem.sv:16$proc$708'.
+     1/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$707_EN[7:0]$714
+     2/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$707_DATA[7:0]$713
+     3/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$707_ADDR[6:0]$712
+Creating decoders for process `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$../rtl/kws_mem.sv:16$proc$503'.
+     1/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$502_EN[27:0]$509
+     2/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$502_DATA[27:0]$508
+     3/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$502_ADDR[8:0]$507
+Creating decoders for process `$paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom.$../rtl/kws_mem.sv:29$proc$498'.
+Creating decoders for process `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$../rtl/kws_mem.sv:16$proc$490'.
+     1/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$489_EN[7:0]$496
+     2/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$489_DATA[7:0]$495
+     3/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$489_ADDR[4:0]$494
+Creating decoders for process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+     1/14: $0\we[0:0]
+     2/14: $0\gap[7:0]
+     3/14: $0\rbit[3:0]
+     4/14: $0\rx[15:0]
+     5/14: $0\nb[5:0]
+     6/14: $0\sh[31:0]
+     7/14: $0\mosi[0:0]
+     8/14: $0\ss_n[0:0]
+     9/14: $0\sck[0:0]
+    10/14: $0\done[0:0]
+    11/14: $0\st[2:0]
+    12/14: $0\ph[0:0]
+    13/14: $0\wdata[15:0]
+    14/14: $0\waddr[15:0]
+Creating decoders for process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:70$proc$477'.
+Creating decoders for process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+     1/4: $0\kw_valid[0:0]
+     2/4: $0\clr[0:0]
+     3/4: $0\nfr[5:0]
+     4/4: $0\kw_class[3:0]
+Creating decoders for process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:77$proc$466'.
+     1/4: $0\md_q[0:0]
+     2/4: $0\pdm_ce[0:0]
+     3/4: $0\mic_clk[0:0]
+     4/4: $0\div[3:0]
+Creating decoders for process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:72$proc$463'.
+     1/1: $0\por[7:0]
+Creating decoders for process `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$../rtl/kws_mem.sv:16$proc$686'.
+     1/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$685_EN[31:0]$692
+     2/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$685_DATA[31:0]$691
+     3/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$685_ADDR[9:0]$690
+Creating decoders for process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+     1/78: $3\gthr$func$../rtl/xrac_kws_core.sv:302$226.$result[31:0]$428
+     2/78: $3\kthr$func$../rtl/xrac_kws_core.sv:295$225.$result[31:0]$423
+     3/78: $4$fordecl_block$220.l[31:0]$378
+     4/78: $3$fordecl_block$220.l[31:0]$376
+     5/78: $3$fordecl_block$216.l[31:0]$340
+     6/78: $2\gthr$func$../rtl/xrac_kws_core.sv:302$226.t[1:0]$329
+     7/78: $2\gthr$func$../rtl/xrac_kws_core.sv:302$226.$result[31:0]$328
+     8/78: $2\kthr$func$../rtl/xrac_kws_core.sv:295$225.t[3:0]$327
+     9/78: $2\kthr$func$../rtl/xrac_kws_core.sv:295$225.$result[31:0]$326
+    10/78: $2$fordecl_block$220.l[31:0]$325
+    11/78: $2$fordecl_block$218.l[31:0]$324
+    12/78: $2$fordecl_block$216.l[31:0]$323
+    13/78: $2$fordecl_block$214.l[31:0]$322
+    14/78: $1\gthr$func$../rtl/xrac_kws_core.sv:302$226.t[1:0]$316
+    15/78: $1\gthr$func$../rtl/xrac_kws_core.sv:302$226.$result[31:0]$315
+    16/78: $1\kthr$func$../rtl/xrac_kws_core.sv:295$225.t[3:0]$314
+    17/78: $1\kthr$func$../rtl/xrac_kws_core.sv:295$225.$result[31:0]$313
+    18/78: $1$fordecl_block$220.l[31:0]$312
+    19/78: $1$fordecl_block$218.l[31:0]$311
+    20/78: $1$fordecl_block$216.l[31:0]$310
+    21/78: $1$fordecl_block$214.l[31:0]$309
+    22/78: $0\x_we[0:0]
+    23/78: $0\d_we[0:0]
+    24/78: $0\tr_valid[0:0]
+    25/78: $0\done[0:0]
+    26/78: $0\acc[3][17:0]
+    27/78: $0\acc[2][17:0]
+    28/78: $0\acc[1][17:0]
+    29/78: $0\acc[0][17:0]
+    30/78: $0\best_v[31:0]
+    31/78: $0\jj[2:0]
+    32/78: $0\t[3:0]
+    33/78: $0\nbig[0:0]
+    34/78: $0\v2[0:0]
+    35/78: $0\gsc[1:0]
+    36/78: $0\ka2[9:0]
+    37/78: $0\ka1[9:0]
+    38/78: $0\qsh[4:0]
+    39/78: $0\flq[4:0]
+    40/78: $0\ne[9:0]
+    41/78: $0\blo[15:0]
+    42/78: $0\xr[31:0]
+    43/78: $0\v[0:0]
+    44/78: $0\ln[2:0]
+    45/78: $0\wrow[15:0]
+    46/78: $0\wp[15:0]
+    47/78: $0\hp[0:0]
+    48/78: $0\fc[4:0]
+    49/78: $0\pc[5:0]
+    50/78: $0\fb[0:0]
+    51/78: $0\nout[8:0]
+    52/78: $0\n[8:0]
+    53/78: $0\ga[9:0]
+    54/78: $0\ca[9:0]
+    55/78: $0\dst[9:0]
+    56/78: $0\e2[7:0]
+    57/78: $0\e1[7:0]
+    58/78: $0\bbase[15:0]
+    59/78: $0\wg16[15:0]
+    60/78: $0\shfix[0:0]
+    61/78: $0\xsrc[0:0]
+    62/78: $0\sc[1:0]
+    63/78: $0\mode[1:0]
+    64/78: $0\op[2:0]
+    65/78: $0\x_wd[7:0]
+    66/78: $0\x_wa[7:0]
+    67/78: $0\d_wd[31:0]
+    68/78: $0\d_wa[9:0]
+    69/78: $0\best_k[3:0]
+    70/78: $0\missed[0:0]
+    71/78: $0\ar[31:0]
+    72/78: $0\kk[3:0]
+    73/78: $0\st[5:0]
+    74/78: $0\tr_data[31:0]
+    75/78: $0\busy[0:0]
+    76/78: $0\src[9:0]
+    77/78: $0\o[8:0]
+    78/78: $0\i[9:0]
+Creating decoders for process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+     1/18: $2\rk2$func$../rtl/xrac_kws_core.sv:160$224.$result[3:0]$293
+     2/18: $2\rk2$func$../rtl/xrac_kws_core.sv:160$223.$result[3:0]$291
+     3/18: $2\rk1$func$../rtl/xrac_kws_core.sv:159$222.$result[3:0]$289
+     4/18: $2\asg[1:0]
+     5/18: $1\abase[31:0]
+     6/18: $1\ainit[0:0]
+     7/18: $1\asg[1:0]
+     8/18: $1\ak[9:0]
+     9/18: $1\ax[31:0]
+    10/18: $1\rk2$func$../rtl/xrac_kws_core.sv:160$224.k[3:0]$274
+    11/18: $1\rk2$func$../rtl/xrac_kws_core.sv:160$224.$result[3:0]$273
+    12/18: $1\rk2$func$../rtl/xrac_kws_core.sv:160$223.k[3:0]$272
+    13/18: $1\rk2$func$../rtl/xrac_kws_core.sv:160$223.$result[3:0]$271
+    14/18: $1\rk1$func$../rtl/xrac_kws_core.sv:159$222.k[3:0]$270
+    15/18: $1\rk1$func$../rtl/xrac_kws_core.sv:159$222.$result[3:0]$269
+    16/18: $1\sp_addr[15:0]
+    17/18: $1\doff[9:0]
+    18/18: $1\dbase[9:0]
+Creating decoders for process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:118$proc$254'.
+Creating decoders for process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:116$proc$251'.
+Creating decoders for process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:114$proc$249'.
+Creating decoders for process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:109$proc$247'.
+     1/30: $30\fl[4:0]
+     2/30: $29\fl[4:0]
+     3/30: $28\fl[4:0]
+     4/30: $27\fl[4:0]
+     5/30: $26\fl[4:0]
+     6/30: $25\fl[4:0]
+     7/30: $24\fl[4:0]
+     8/30: $23\fl[4:0]
+     9/30: $22\fl[4:0]
+    10/30: $21\fl[4:0]
+    11/30: $20\fl[4:0]
+    12/30: $19\fl[4:0]
+    13/30: $18\fl[4:0]
+    14/30: $17\fl[4:0]
+    15/30: $16\fl[4:0]
+    16/30: $15\fl[4:0]
+    17/30: $14\fl[4:0]
+    18/30: $13\fl[4:0]
+    19/30: $12\fl[4:0]
+    20/30: $11\fl[4:0]
+    21/30: $10\fl[4:0]
+    22/30: $9\fl[4:0]
+    23/30: $8\fl[4:0]
+    24/30: $7\fl[4:0]
+    25/30: $6\fl[4:0]
+    26/30: $5\fl[4:0]
+    27/30: $4\fl[4:0]
+    28/30: $3\fl[4:0]
+    29/30: $2\fl[4:0]
+    30/30: $1\fl[4:0]
+Creating decoders for process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+     1/4: $2\sh_out[31:0]
+     2/4: $2\rb[0:0]
+     3/4: $1\sh_out[31:0]
+     4/4: $1\rb[0:0]
+Creating decoders for process `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$../rtl/kws_mem.sv:16$proc$512'.
+     1/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$511_EN[17:0]$518
+     2/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$511_DATA[17:0]$517
+     3/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$511_ADDR[9:0]$516
+Creating decoders for process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+     1/9: $0\pcm_valid[0:0]
+     2/9: $0\i1[19:0]
+     3/9: $0\ph[5:0]
+     4/9: $0\d2[19:0]
+     5/9: $0\d1[19:0]
+     6/9: $0\d0[19:0]
+     7/9: $0\i3[19:0]
+     8/9: $0\i2[19:0]
+     9/9: $0\pcm[15:0]
+Creating decoders for process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+Creating decoders for process `\spram64k.$../rtl/kws_mem.sv:43$proc$14'.
+     1/1: $0\bq[1:0]
+Creating decoders for process `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$../rtl/kws_mem.sv:16$proc$677'.
+     1/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$676_EN[7:0]$683
+     2/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$676_DATA[7:0]$682
+     3/3: $1$memwr$\mem$../rtl/kws_mem.sv:17$676_ADDR[7:0]$681
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+     1/74: $4\fe_edge$func$../rtl/fft_frontend.sv:204$523.$result[8:0]$655
+     2/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [8]
+     3/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [7]
+     4/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [6]
+     5/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [5]
+     6/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [4]
+     7/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [3]
+     8/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [2]
+     9/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [1]
+    10/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$642 [0]
+    11/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.$fordecl_block$53.b[31:0]$644
+    12/74: $4\bitrev9$func$../rtl/fft_frontend.sv:177$521.i[8:0]$643
+    13/74: $3$lookahead\fpv$599[23:0]$639
+    14/74: $3$bitselwrite$pos$../rtl/fft_frontend.sv:210$524[4:0]$638
+    15/74: $3\fe_edge$func$../rtl/fft_frontend.sv:204$523.i[4:0]$637
+    16/74: $3\fe_edge$func$../rtl/fft_frontend.sv:204$523.$result[8:0]$636
+    17/74: $3\bitrev9$func$../rtl/fft_frontend.sv:177$521.$fordecl_block$53.b[31:0]$635
+    18/74: $3\bitrev9$func$../rtl/fft_frontend.sv:177$521.i[8:0]$634
+    19/74: $3\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$633
+    20/74: $2$lookahead\fpv$599[23:0]$622
+    21/74: $0\w_we[0:0]
+    22/74: $0\tr_valid[0:0]
+    23/74: $0\frame_ready[0:0]
+    24/74: $0\fe_we[0:0]
+    25/74: $2$bitselwrite$pos$../rtl/fft_frontend.sv:210$524[4:0]$621
+    26/74: $2\fe_edge$func$../rtl/fft_frontend.sv:204$523.i[4:0]$620
+    27/74: $2\fe_edge$func$../rtl/fft_frontend.sv:204$523.$result[8:0]$619
+    28/74: $2\bitrev9$func$../rtl/fft_frontend.sv:177$521.$fordecl_block$53.b[31:0]$618
+    29/74: $2\bitrev9$func$../rtl/fft_frontend.sv:177$521.i[8:0]$617
+    30/74: $2\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$616
+    31/74: $1$lookahead\fpv$599[23:0]$615
+    32/74: $1$bitselwrite$pos$../rtl/fft_frontend.sv:210$524[4:0]$614
+    33/74: $1\fe_edge$func$../rtl/fft_frontend.sv:204$523.i[4:0]$613
+    34/74: $1\fe_edge$func$../rtl/fft_frontend.sv:204$523.$result[8:0]$612
+    35/74: $1\bitrev9$func$../rtl/fft_frontend.sv:177$521.$fordecl_block$53.b[31:0]$611
+    36/74: $1\bitrev9$func$../rtl/fft_frontend.sv:177$521.i[8:0]$610
+    37/74: $1\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result[8:0]$609
+    38/74: $0\buf_[0:0]
+    39/74: $0\dcur[7:0]
+    40/74: $0\acc[31:0]
+    41/74: $0\k[8:0]
+    42/74: $0\tw[35:0]
+    43/74: $0\ti_[27:0]
+    44/74: $0\tr_[27:0]
+    45/74: $0\bi[27:0]
+    46/74: $0\br[27:0]
+    47/74: $0\ai[27:0]
+    48/74: $0\ar[27:0]
+    49/74: $0\tt[3:0]
+    50/74: $0\m[7:0]
+    51/74: $0\stg[3:0]
+    52/74: $0\ld_i2[8:0]
+    53/74: $0\ld_i[8:0]
+    54/74: $0\ld_v2[0:0]
+    55/74: $0\ld_v[0:0]
+    56/74: $0\li[9:0]
+    57/74: $0\st[3:0]
+    58/74: $0\tw_ra[7:0]
+    59/74: $0\im_wd[27:0]
+    60/74: $0\re_wd[27:0]
+    61/74: $0\w_ra[8:0]
+    62/74: $0\w_wa[8:0]
+    63/74: $0\ring_ra[9:0]
+    64/74: $0\trig[0:0]
+    65/74: $0\base[9:0]
+    66/74: $0\primed[0:0]
+    67/74: $0\cnt[9:0]
+    68/74: $0\x1[15:0]
+    69/74: $0\tr_data[31:0]
+    70/74: $0\overrun[0:0]
+    71/74: $0\frame_buf[0:0]
+    72/74: $0\fe_wdata[7:0]
+    73/74: $0\fe_waddr[6:0]
+    74/74: $0\b[4:0]
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:143$proc$594'.
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:141$proc$584'.
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:136$proc$573'.
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:127$proc$567'.
+     1/31: $31\fl[4:0]
+     2/31: $30\fl[4:0]
+     3/31: $29\fl[4:0]
+     4/31: $28\fl[4:0]
+     5/31: $27\fl[4:0]
+     6/31: $26\fl[4:0]
+     7/31: $25\fl[4:0]
+     8/31: $24\fl[4:0]
+     9/31: $23\fl[4:0]
+    10/31: $22\fl[4:0]
+    11/31: $21\fl[4:0]
+    12/31: $20\fl[4:0]
+    13/31: $19\fl[4:0]
+    14/31: $18\fl[4:0]
+    15/31: $17\fl[4:0]
+    16/31: $16\fl[4:0]
+    17/31: $15\fl[4:0]
+    18/31: $14\fl[4:0]
+    19/31: $13\fl[4:0]
+    20/31: $12\fl[4:0]
+    21/31: $11\fl[4:0]
+    22/31: $10\fl[4:0]
+    23/31: $9\fl[4:0]
+    24/31: $8\fl[4:0]
+    25/31: $7\fl[4:0]
+    26/31: $6\fl[4:0]
+    27/31: $5\fl[4:0]
+    28/31: $4\fl[4:0]
+    29/31: $3\fl[4:0]
+    30/31: $2\fl[4:0]
+    31/31: $1\fl[4:0]
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+     1/1: $1\tcode[5:0]
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:91$proc$532'.
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:87$proc$529'.
+Creating decoders for process `\fft_frontend.$../rtl/fft_frontend.sv:37$proc$525'.
+
+8.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\xrac_kws_core.\feat_ra' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\sp_addr' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\d_ra' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\x_ra' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\ax' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\abase' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\ak' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\asg' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\ainit' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\dbase' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\doff' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+No latch inferred for signal `\xrac_kws_core.\shm' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:118$proc$254'.
+No latch inferred for signal `\xrac_kws_core.\wsel' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:116$proc$251'.
+No latch inferred for signal `\xrac_kws_core.\mvx' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:114$proc$249'.
+No latch inferred for signal `\xrac_kws_core.\fl' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:109$proc$247'.
+No latch inferred for signal `\xrac_kws_core.\anext' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+No latch inferred for signal `\xrac_kws_core.\sh_out' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+No latch inferred for signal `\xrac_kws_core.\smx' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+No latch inferred for signal `\xrac_kws_core.\rb' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+No latch inferred for signal `\xrac_kws_core.\neg' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+No latch inferred for signal `\xrac_kws_core.\cin' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+No latch inferred for signal `\xrac_kws_core.\sum33' from process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+No latch inferred for signal `\pdm_cic.\n1' from process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+No latch inferred for signal `\pdm_cic.\n2' from process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+No latch inferred for signal `\pdm_cic.\n3' from process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+No latch inferred for signal `\pdm_cic.\c1' from process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+No latch inferred for signal `\pdm_cic.\c2' from process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+No latch inferred for signal `\pdm_cic.\c3' from process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+No latch inferred for signal `\pdm_cic.\q' from process `\pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+No latch inferred for signal `\fft_frontend.\fclip' from process `\fft_frontend.$../rtl/fft_frontend.sv:143$proc$594'.
+No latch inferred for signal `\fft_frontend.\mag' from process `\fft_frontend.$../rtl/fft_frontend.sv:141$proc$584'.
+No latch inferred for signal `\fft_frontend.\bf_re' from process `\fft_frontend.$../rtl/fft_frontend.sv:136$proc$573'.
+No latch inferred for signal `\fft_frontend.\bf_im' from process `\fft_frontend.$../rtl/fft_frontend.sv:136$proc$573'.
+No latch inferred for signal `\fft_frontend.\fl' from process `\fft_frontend.$../rtl/fft_frontend.sv:127$proc$567'.
+No latch inferred for signal `\fft_frontend.\ep' from process `\fft_frontend.$../rtl/fft_frontend.sv:127$proc$567'.
+No latch inferred for signal `\fft_frontend.\mant' from process `\fft_frontend.$../rtl/fft_frontend.sv:127$proc$567'.
+No latch inferred for signal `\fft_frontend.\lq' from process `\fft_frontend.$../rtl/fft_frontend.sv:127$proc$567'.
+No latch inferred for signal `\fft_frontend.\tcode' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\tq' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\sX' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\tX' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\accin' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\accout' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\tneg' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\trb' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\tcin' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\tz' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\tsum' from process `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+No latch inferred for signal `\fft_frontend.\ia' from process `\fft_frontend.$../rtl/fft_frontend.sv:91$proc$532'.
+No latch inferred for signal `\fft_frontend.\ib' from process `\fft_frontend.$../rtl/fft_frontend.sv:91$proc$532'.
+No latch inferred for signal `\fft_frontend.\kk' from process `\fft_frontend.$../rtl/fft_frontend.sv:91$proc$532'.
+No latch inferred for signal `\fft_frontend.\fpv_val' from process `\fft_frontend.$../rtl/fft_frontend.sv:87$proc$529'.
+No latch inferred for signal `\fft_frontend.\pe' from process `\fft_frontend.$../rtl/fft_frontend.sv:37$proc$525'.
+
+8.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.\rdata' using process `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$../rtl/kws_mem.sv:16$proc$708'.
+  created $dff cell `$procdff$4905' with positive edge clock.
+Creating register for signal `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$707_ADDR' using process `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$../rtl/kws_mem.sv:16$proc$708'.
+  created $dff cell `$procdff$4906' with positive edge clock.
+Creating register for signal `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$707_DATA' using process `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$../rtl/kws_mem.sv:16$proc$708'.
+  created $dff cell `$procdff$4907' with positive edge clock.
+Creating register for signal `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$707_EN' using process `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$../rtl/kws_mem.sv:16$proc$708'.
+  created $dff cell `$procdff$4908' with positive edge clock.
+Creating register for signal `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.\rdata' using process `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$../rtl/kws_mem.sv:16$proc$503'.
+  created $dff cell `$procdff$4909' with positive edge clock.
+Creating register for signal `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$502_ADDR' using process `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$../rtl/kws_mem.sv:16$proc$503'.
+  created $dff cell `$procdff$4910' with positive edge clock.
+Creating register for signal `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$502_DATA' using process `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$../rtl/kws_mem.sv:16$proc$503'.
+  created $dff cell `$procdff$4911' with positive edge clock.
+Creating register for signal `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$502_EN' using process `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$../rtl/kws_mem.sv:16$proc$503'.
+  created $dff cell `$procdff$4912' with positive edge clock.
+Creating register for signal `$paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom.\rdata' using process `$paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom.$../rtl/kws_mem.sv:29$proc$498'.
+  created $dff cell `$procdff$4913' with positive edge clock.
+Creating register for signal `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.\rdata' using process `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$../rtl/kws_mem.sv:16$proc$490'.
+  created $dff cell `$procdff$4914' with positive edge clock.
+Creating register for signal `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$489_ADDR' using process `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$../rtl/kws_mem.sv:16$proc$490'.
+  created $dff cell `$procdff$4915' with positive edge clock.
+Creating register for signal `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$489_DATA' using process `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$../rtl/kws_mem.sv:16$proc$490'.
+  created $dff cell `$procdff$4916' with positive edge clock.
+Creating register for signal `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$489_EN' using process `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$../rtl/kws_mem.sv:16$proc$490'.
+  created $dff cell `$procdff$4917' with positive edge clock.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\we' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4922' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\waddr' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4927' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\wdata' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4932' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\ph' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4937' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\st' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4942' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\done' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4947' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\sck' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4952' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\ss_n' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4957' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\mosi' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4962' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\sh' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4967' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\nb' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4972' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\rx' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4977' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\rbit' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4982' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.\gap' using process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+  created $adff cell `$procdff$4987' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\clr' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+  created $adff cell `$procdff$4992' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\kw_class' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+  created $adff cell `$procdff$4997' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\kw_valid' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+  created $adff cell `$procdff$5002' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\nfr' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+  created $adff cell `$procdff$5007' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\pdm_ce' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:77$proc$466'.
+  created $adff cell `$procdff$5012' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\mic_clk' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:77$proc$466'.
+  created $adff cell `$procdff$5017' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\div' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:77$proc$466'.
+  created $adff cell `$procdff$5022' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\md_q' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:77$proc$466'.
+  created $adff cell `$procdff$5027' with positive edge clock and positive level reset.
+Creating register for signal `\kws_top_up5k.\por' using process `\kws_top_up5k.$../rtl/kws_top_up5k.sv:72$proc$463'.
+  created $dff cell `$procdff$5028' with positive edge clock.
+Creating register for signal `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.\rdata' using process `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$../rtl/kws_mem.sv:16$proc$686'.
+  created $dff cell `$procdff$5029' with positive edge clock.
+Creating register for signal `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$685_ADDR' using process `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$../rtl/kws_mem.sv:16$proc$686'.
+  created $dff cell `$procdff$5030' with positive edge clock.
+Creating register for signal `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$685_DATA' using process `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$../rtl/kws_mem.sv:16$proc$686'.
+  created $dff cell `$procdff$5031' with positive edge clock.
+Creating register for signal `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$685_EN' using process `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$../rtl/kws_mem.sv:16$proc$686'.
+  created $dff cell `$procdff$5032' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\i' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5037' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\o' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5044' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\src' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5051' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\busy' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5056' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\tr_valid' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5061' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\tr_data' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5068' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\st' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5073' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\kk' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5080' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\ar' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5085' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\done' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5090' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\missed' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5095' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\best_k' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5100' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\d_we' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5105' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\d_wa' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5112' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\d_wd' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5119' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\x_we' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5124' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\x_wa' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5131' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\x_wd' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5138' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\op' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5145' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\mode' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5152' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\sc' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5159' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\xsrc' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5166' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\shfix' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5173' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\wg16' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5180' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\bbase' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5187' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\e1' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5194' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\e2' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5201' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\dst' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5208' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\ca' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5215' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\ga' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5222' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\n' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5229' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\nout' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5236' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\fb' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5241' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\pc' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5246' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\fc' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5253' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\hp' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5260' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\wp' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5265' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\wrow' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5272' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\ln' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5279' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\v' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5284' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\xr' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5291' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\blo' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5298' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\ne' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5305' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\flq' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5312' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\qsh' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5317' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\ka1' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5324' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\ka2' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5331' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\gsc' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5338' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\v2' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5345' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\nbig' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5352' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\t' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5359' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\jj' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5366' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\best_v' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5371' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.$fordecl_block$214.l' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5378' with positive edge clock.
+Creating register for signal `\xrac_kws_core.$fordecl_block$216.l' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5385' with positive edge clock.
+Creating register for signal `\xrac_kws_core.$fordecl_block$218.l' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5392' with positive edge clock.
+Creating register for signal `\xrac_kws_core.$fordecl_block$220.l' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5399' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\kthr$func$../rtl/xrac_kws_core.sv:295$225.$result' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5404' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\kthr$func$../rtl/xrac_kws_core.sv:295$225.t' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5409' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\gthr$func$../rtl/xrac_kws_core.sv:302$226.$result' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5414' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\gthr$func$../rtl/xrac_kws_core.sv:302$226.t' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $adff cell `$procdff$5419' with positive edge clock and positive level reset.
+Creating register for signal `\xrac_kws_core.\acc[0]' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5426' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\acc[1]' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5433' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\acc[2]' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5440' with positive edge clock.
+Creating register for signal `\xrac_kws_core.\acc[3]' using process `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+  created $dff cell `$procdff$5447' with positive edge clock.
+Creating register for signal `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.\rdata' using process `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$../rtl/kws_mem.sv:16$proc$512'.
+  created $dff cell `$procdff$5448' with positive edge clock.
+Creating register for signal `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$511_ADDR' using process `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$../rtl/kws_mem.sv:16$proc$512'.
+  created $dff cell `$procdff$5449' with positive edge clock.
+Creating register for signal `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$511_DATA' using process `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$../rtl/kws_mem.sv:16$proc$512'.
+  created $dff cell `$procdff$5450' with positive edge clock.
+Creating register for signal `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$511_EN' using process `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$../rtl/kws_mem.sv:16$proc$512'.
+  created $dff cell `$procdff$5451' with positive edge clock.
+Creating register for signal `\pdm_cic.\pcm_valid' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5456' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\pcm' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5461' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\i1' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5466' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\i2' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5471' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\i3' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5476' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\d0' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5481' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\d1' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5486' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\d2' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5491' with positive edge clock and positive level reset.
+Creating register for signal `\pdm_cic.\ph' using process `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+  created $adff cell `$procdff$5496' with positive edge clock and positive level reset.
+Creating register for signal `\spram64k.\bq' using process `\spram64k.$../rtl/kws_mem.sv:43$proc$14'.
+  created $dff cell `$procdff$5497' with positive edge clock.
+Creating register for signal `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.\rdata' using process `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$../rtl/kws_mem.sv:16$proc$677'.
+  created $dff cell `$procdff$5498' with positive edge clock.
+Creating register for signal `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$676_ADDR' using process `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$../rtl/kws_mem.sv:16$proc$677'.
+  created $dff cell `$procdff$5499' with positive edge clock.
+Creating register for signal `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$676_DATA' using process `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$../rtl/kws_mem.sv:16$proc$677'.
+  created $dff cell `$procdff$5500' with positive edge clock.
+Creating register for signal `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$memwr$\mem$../rtl/kws_mem.sv:17$676_EN' using process `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$../rtl/kws_mem.sv:16$proc$677'.
+  created $dff cell `$procdff$5501' with positive edge clock.
+Creating register for signal `\fft_frontend.\b' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5508' with positive edge clock.
+Creating register for signal `\fft_frontend.\fe_we' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5513' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\fe_waddr' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5520' with positive edge clock.
+Creating register for signal `\fft_frontend.\fe_wdata' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5527' with positive edge clock.
+Creating register for signal `\fft_frontend.\frame_ready' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5532' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\frame_buf' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5537' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\overrun' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5542' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\tr_valid' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5547' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\tr_data' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5554' with positive edge clock.
+Creating register for signal `\fft_frontend.\x1' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5559' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\cnt' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5564' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\primed' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5569' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\base' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5574' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\trig' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5579' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\ring_ra' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5586' with positive edge clock.
+Creating register for signal `\fft_frontend.\w_we' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5591' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\w_wa' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5598' with positive edge clock.
+Creating register for signal `\fft_frontend.\w_ra' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5605' with positive edge clock.
+Creating register for signal `\fft_frontend.\re_wd' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5612' with positive edge clock.
+Creating register for signal `\fft_frontend.\im_wd' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5619' with positive edge clock.
+Creating register for signal `\fft_frontend.\tw_ra' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5626' with positive edge clock.
+Creating register for signal `\fft_frontend.\st' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5631' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\li' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5638' with positive edge clock.
+Creating register for signal `\fft_frontend.\ld_v' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5643' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\ld_v2' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5650' with positive edge clock.
+Creating register for signal `\fft_frontend.\ld_i' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5657' with positive edge clock.
+Creating register for signal `\fft_frontend.\ld_i2' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5664' with positive edge clock.
+Creating register for signal `\fft_frontend.\stg' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5671' with positive edge clock.
+Creating register for signal `\fft_frontend.\m' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5678' with positive edge clock.
+Creating register for signal `\fft_frontend.\tt' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5685' with positive edge clock.
+Creating register for signal `\fft_frontend.\ar' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5692' with positive edge clock.
+Creating register for signal `\fft_frontend.\ai' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5699' with positive edge clock.
+Creating register for signal `\fft_frontend.\br' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5706' with positive edge clock.
+Creating register for signal `\fft_frontend.\bi' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5713' with positive edge clock.
+Creating register for signal `\fft_frontend.\tr_' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5720' with positive edge clock.
+Creating register for signal `\fft_frontend.\ti_' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5727' with positive edge clock.
+Creating register for signal `\fft_frontend.\tw' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5734' with positive edge clock.
+Creating register for signal `\fft_frontend.\k' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5741' with positive edge clock.
+Creating register for signal `\fft_frontend.\acc' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5746' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\fpv' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5751' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\dcur' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5758' with positive edge clock.
+Creating register for signal `\fft_frontend.\buf_' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5763' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\bitrev9$func$../rtl/fft_frontend.sv:177$521.$result' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5768' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\bitrev9$func$../rtl/fft_frontend.sv:177$521.i' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5773' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\bitrev9$func$../rtl/fft_frontend.sv:177$521.$fordecl_block$53.b' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $dff cell `$procdff$5780' with positive edge clock.
+Creating register for signal `\fft_frontend.\fe_edge$func$../rtl/fft_frontend.sv:204$523.$result' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5785' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.\fe_edge$func$../rtl/fft_frontend.sv:204$523.i' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5790' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.$bitselwrite$pos$../rtl/fft_frontend.sv:210$524' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5795' with positive edge clock and positive level reset.
+Creating register for signal `\fft_frontend.$lookahead\fpv$599' using process `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+  created $adff cell `$procdff$5800' with positive edge clock and positive level reset.
+
+8.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+8.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$../rtl/kws_mem.sv:16$proc$708'.
+Removing empty process `$paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.$../rtl/kws_mem.sv:16$proc$708'.
+Found and cleaned up 1 empty switch in `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$../rtl/kws_mem.sv:16$proc$503'.
+Removing empty process `$paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.$../rtl/kws_mem.sv:16$proc$503'.
+Removing empty process `$paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom.$../rtl/kws_mem.sv:29$proc$498'.
+Found and cleaned up 1 empty switch in `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$../rtl/kws_mem.sv:16$proc$490'.
+Removing empty process `$paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.$../rtl/kws_mem.sv:16$proc$490'.
+Found and cleaned up 9 empty switches in `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+Removing empty process `$paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.$../rtl/spi_loader.sv:27$proc$694'.
+Removing empty process `kws_top_up5k.$../rtl/kws_top_up5k.sv:70$proc$477'.
+Found and cleaned up 2 empty switches in `\kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+Removing empty process `kws_top_up5k.$../rtl/kws_top_up5k.sv:89$proc$473'.
+Removing empty process `kws_top_up5k.$../rtl/kws_top_up5k.sv:77$proc$466'.
+Found and cleaned up 1 empty switch in `\kws_top_up5k.$../rtl/kws_top_up5k.sv:72$proc$463'.
+Removing empty process `kws_top_up5k.$../rtl/kws_top_up5k.sv:72$proc$463'.
+Found and cleaned up 1 empty switch in `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$../rtl/kws_mem.sv:16$proc$686'.
+Removing empty process `$paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.$../rtl/kws_mem.sv:16$proc$686'.
+Found and cleaned up 26 empty switches in `\xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+Removing empty process `xrac_kws_core.$../rtl/xrac_kws_core.sv:167$proc$299'.
+Found and cleaned up 7 empty switches in `\xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+Removing empty process `xrac_kws_core.$../rtl/xrac_kws_core.sv:122$proc$256'.
+Removing empty process `xrac_kws_core.$../rtl/xrac_kws_core.sv:118$proc$254'.
+Removing empty process `xrac_kws_core.$../rtl/xrac_kws_core.sv:116$proc$251'.
+Removing empty process `xrac_kws_core.$../rtl/xrac_kws_core.sv:114$proc$249'.
+Found and cleaned up 30 empty switches in `\xrac_kws_core.$../rtl/xrac_kws_core.sv:109$proc$247'.
+Removing empty process `xrac_kws_core.$../rtl/xrac_kws_core.sv:109$proc$247'.
+Found and cleaned up 2 empty switches in `\xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+Removing empty process `xrac_kws_core.$../rtl/xrac_kws_core.sv:64$proc$227'.
+Found and cleaned up 1 empty switch in `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$../rtl/kws_mem.sv:16$proc$512'.
+Removing empty process `$paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.$../rtl/kws_mem.sv:16$proc$512'.
+Found and cleaned up 3 empty switches in `\pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+Removing empty process `pdm_cic.$../rtl/pdm_cic.sv:28$proc$45'.
+Removing empty process `pdm_cic.$../rtl/pdm_cic.sv:19$proc$36'.
+Found and cleaned up 1 empty switch in `\spram64k.$../rtl/kws_mem.sv:43$proc$14'.
+Removing empty process `spram64k.$../rtl/kws_mem.sv:43$proc$14'.
+Found and cleaned up 1 empty switch in `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$../rtl/kws_mem.sv:16$proc$677'.
+Removing empty process `$paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.$../rtl/kws_mem.sv:16$proc$677'.
+Found and cleaned up 16 empty switches in `\fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:145$proc$600'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:143$proc$594'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:141$proc$584'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:136$proc$573'.
+Found and cleaned up 31 empty switches in `\fft_frontend.$../rtl/fft_frontend.sv:127$proc$567'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:127$proc$567'.
+Found and cleaned up 1 empty switch in `\fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:104$proc$547'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:91$proc$532'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:87$proc$529'.
+Removing empty process `fft_frontend.$../rtl/fft_frontend.sv:37$proc$525'.
+Cleaned up 135 empty switches.
+
+8.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.
+Optimizing module $paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.
+Optimizing module $paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom.
+Optimizing module $paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.
+Optimizing module $paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.
+<suppressed ~55 debug messages>
+Optimizing module kws_top_up5k.
+<suppressed ~17 debug messages>
+Optimizing module kws_system.
+Optimizing module $paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.
+Optimizing module xrac_kws_core.
+<suppressed ~153 debug messages>
+Optimizing module $paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.
+Optimizing module pdm_cic.
+<suppressed ~19 debug messages>
+Optimizing module spram64k.
+<suppressed ~2 debug messages>
+Optimizing module $paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.
+Optimizing module fft_frontend.
+<suppressed ~114 debug messages>
+
+9. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$4cb960a24b20272d912252145b01a72a9d2dca5e\ebr_ram.
+Deleting now unused module $paramod$1fd5af8c7035d701e7928855d64c301c14c278e8\ebr_ram.
+Deleting now unused module $paramod$1fae82e9e13c635d337f5e5ce95202bf2b8f8139\ebr_rom.
+Deleting now unused module $paramod$96882796b0d7c54eacc57714b6de9d9b2799dc59\ebr_ram.
+Deleting now unused module $paramod\spi_loader\NWORDS=s32'00000000000000001000110110011000.
+Deleting now unused module kws_system.
+Deleting now unused module $paramod$920eb2d69682849474891d15ae2d31cb275f2b67\ebr_ram.
+Deleting now unused module xrac_kws_core.
+Deleting now unused module $paramod$4f0a6bea5f37c8dbf157138fd2283a390277cadc\ebr_ram.
+Deleting now unused module pdm_cic.
+Deleting now unused module spram64k.
+Deleting now unused module $paramod$b99ebf4071f75498e733dc2898be922a15d40997\ebr_ram.
+Deleting now unused module fft_frontend.
+<suppressed ~14 debug messages>
+
+10. Executing OPT pass (performing simple optimizations).
+
+10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kws_top_up5k.
+<suppressed ~7 debug messages>
+
+10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kws_top_up5k'.
+Computing hashes of 1724 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1178 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1159 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1158 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+<suppressed ~1698 debug messages>
+Removed a total of 566 cells.
+
+10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kws_top_up5k..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $flatten\u_sys.\u_ld.$procmux$906: \u_sys.u_ld.ph -> 1'0
+      Replacing known input bits on port B of cell $procmux$938: \por -> { 1'1 \por [6:0] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3757.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3751.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3635.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$3635.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3629.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$3629.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3623.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$3623.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3618.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$3618.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3613.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$3613.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$3608.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$3608.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$3543.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4241.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4241.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4238.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4238.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4232.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4232.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4229.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4229.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4226.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4226.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4181.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4181.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4178.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4178.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4162.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4162.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4159.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4159.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4143.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4124.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4124.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4121.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4121.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4115.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4115.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4112.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4112.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4106.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4106.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4103.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4103.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4098.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4090.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4090.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4087.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4087.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4085.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4085.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4068.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4065.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4046.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4046.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4043.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4043.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4041.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4041.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4024.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4024.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4021.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4021.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4019.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4019.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$4002.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$4002.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3999.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3999.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$1174.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$1174.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$1157.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$1157.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3997.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3997.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$1140.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$1140.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3980.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3980.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$1126.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$1126.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3977.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3977.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$1112.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$1067.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3975.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3975.
+    dead port 2/2 on $mux $flatten\u_sys.\u_core.$procmux$1027.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3958.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3958.
+    dead port 1/2 on $mux $flatten\u_sys.\u_core.$procmux$1025.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3955.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3955.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3953.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3953.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3936.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3936.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3933.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3933.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3931.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3931.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3914.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3914.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3911.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3911.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3909.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3909.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3892.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3892.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3889.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3889.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3887.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3887.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3870.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3870.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3867.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3867.
+    dead port 1/2 on $mux $flatten\u_sys.\u_fe.$procmux$3865.
+    dead port 2/2 on $mux $flatten\u_sys.\u_fe.$procmux$3865.
+Removed 121 multiplexer ports.
+<suppressed ~785 debug messages>
+
+10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kws_top_up5k.
+    Consolidated identical input bits for $mux cell $flatten\u_sys.\u_feat.$procmux$737:
+      Old ports: A=8'00000000, B=8'11111111, Y=$flatten\u_sys.\u_feat.$procmux$737_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_sys.\u_feat.$procmux$737_Y [0]
+      New connections: $flatten\u_sys.\u_feat.$procmux$737_Y [7:1] = { $flatten\u_sys.\u_feat.$procmux$737_Y [0] $flatten\u_sys.\u_feat.$procmux$737_Y [0] $flatten\u_sys.\u_feat.$procmux$737_Y [0] $flatten\u_sys.\u_feat.$procmux$737_Y [0] $flatten\u_sys.\u_feat.$procmux$737_Y [0] $flatten\u_sys.\u_feat.$procmux$737_Y [0] $flatten\u_sys.\u_feat.$procmux$737_Y [0] }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_ld.$procmux$874: { $flatten\u_sys.\u_ld.$procmux$923_CMP $auto$opt_reduce.cc:137:opt_pmux$5822 }
+    Consolidated identical input bits for $mux cell $flatten\u_sys.\u_core.\u_xq.$procmux$3832:
+      Old ports: A=8'00000000, B=8'11111111, Y=$flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0]
+      New connections: $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [7:1] = { $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0] $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0] $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0] $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0] $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0] $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0] $flatten\u_sys.\u_core.\u_xq.$procmux$3832_Y [0] }
+    Consolidated identical input bits for $mux cell $flatten\u_sys.\u_core.\u_d.$procmux$941:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$flatten\u_sys.\u_core.\u_d.$procmux$941_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0]
+      New connections: $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [31:1] = { $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] $flatten\u_sys.\u_core.\u_d.$procmux$941_Y [0] }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3651: { $auto$opt_reduce.cc:137:opt_pmux$5824 $flatten\u_sys.\u_core.$procmux$3654_CMP $flatten\u_sys.\u_core.$procmux$3655_CTRL }
+    Consolidated identical input bits for $mux cell $flatten\u_sys.\u_fe.\u_fprev.$procmux$755:
+      Old ports: A=8'00000000, B=8'11111111, Y=$flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0]
+      New connections: $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [7:1] = { $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0] $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0] $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0] $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0] $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0] $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0] $flatten\u_sys.\u_fe.\u_fprev.$procmux$755_Y [0] }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3593: { $auto$opt_reduce.cc:137:opt_pmux$5830 $auto$opt_reduce.cc:137:opt_pmux$5828 $flatten\u_sys.\u_core.$procmux$3653_CMP [0] $flatten\u_sys.\u_core.$procmux$3599_CMP $flatten\u_sys.\u_core.$procmux$3656_CMP [3] $auto$opt_reduce.cc:137:opt_pmux$5826 }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3581: { $flatten\u_sys.\u_core.$procmux$3595_CMP $flatten\u_sys.\u_core.$procmux$3653_CMP [3:2] $flatten\u_sys.\u_core.$procmux$3585_CMP $flatten\u_sys.\u_core.$procmux$3600_CMP $auto$opt_reduce.cc:137:opt_pmux$5834 $auto$opt_reduce.cc:137:opt_pmux$5832 $flatten\u_sys.\u_core.$procmux$3601_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_fe.$procmux$4640: { $auto$opt_reduce.cc:137:opt_pmux$5836 $flatten\u_sys.\u_fe.$procmux$4695_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3561: { $auto$opt_reduce.cc:137:opt_pmux$5840 $flatten\u_sys.\u_core.$procmux$3595_CMP $flatten\u_sys.\u_core.$procmux$3653_CMP [3] $auto$opt_reduce.cc:137:opt_pmux$5838 $flatten\u_sys.\u_core.$procmux$3600_CMP $flatten\u_sys.\u_core.$procmux$3587_CMP $flatten\u_sys.\u_core.$procmux$3574_CMP $flatten\u_sys.\u_core.$procmux$3575_CMP $flatten\u_sys.\u_core.$procmux$3656_CMP [3:2] }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_fe.$procmux$4623: { $auto$opt_reduce.cc:137:opt_pmux$5842 $flatten\u_sys.\u_fe.$procmux$4695_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3551: $auto$opt_reduce.cc:137:opt_pmux$5844
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3546: { $auto$opt_reduce.cc:137:opt_pmux$5846 $flatten\u_sys.\u_core.$procmux$3656_CMP [1] }
+    Consolidated identical input bits for $mux cell $flatten\u_sys.\u_fe.\u_im.$procmux$746:
+      Old ports: A=28'0000000000000000000000000000, B=28'1111111111111111111111111111, Y=$flatten\u_sys.\u_fe.\u_im.$procmux$746_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0]
+      New connections: $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [27:1] = { $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_im.$procmux$746_Y [0] }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3475: { $auto$opt_reduce.cc:137:opt_pmux$5850 $flatten\u_sys.\u_core.$procmux$3482_CMP $flatten\u_sys.\u_core.$procmux$3574_CMP $auto$opt_reduce.cc:137:opt_pmux$5848 $flatten\u_sys.\u_core.$procmux$3575_CMP $flatten\u_sys.\u_core.$procmux$3497_CMP $flatten\u_sys.\u_core.$procmux$3500_CMP $flatten\u_sys.\u_core.$procmux$3506_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3327: { $auto$opt_reduce.cc:137:opt_pmux$5852 $flatten\u_sys.\u_core.$procmux$3652_CMP [1] }
+    Consolidated identical input bits for $mux cell $flatten\u_sys.\u_fe.\u_re.$procmux$746:
+      Old ports: A=28'0000000000000000000000000000, B=28'1111111111111111111111111111, Y=$flatten\u_sys.\u_fe.\u_re.$procmux$746_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0]
+      New connections: $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [27:1] = { $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] $flatten\u_sys.\u_fe.\u_re.$procmux$746_Y [0] }
+    Consolidated identical input bits for $mux cell $flatten\u_sys.\u_fe.\u_ring.$procmux$3766:
+      Old ports: A=18'000000000000000000, B=18'111111111111111111, Y=$flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0]
+      New connections: $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [17:1] = { $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] $flatten\u_sys.\u_fe.\u_ring.$procmux$3766_Y [0] }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3126: { $auto$opt_reduce.cc:137:opt_pmux$5854 $flatten\u_sys.\u_core.$procmux$3477_CMP $flatten\u_sys.\u_core.$procmux$3497_CMP $flatten\u_sys.\u_core.$procmux$3502_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3118: { $auto$opt_reduce.cc:137:opt_pmux$5856 $flatten\u_sys.\u_core.$procmux$3497_CMP $flatten\u_sys.\u_core.$procmux$3502_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_fe.$procmux$4219: $auto$opt_reduce.cc:137:opt_pmux$5858
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$1936: { $auto$opt_reduce.cc:137:opt_pmux$5860 $flatten\u_sys.\u_core.$procmux$3653_CMP [2] $flatten\u_sys.\u_core.$procmux$3574_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_fe.$procmux$4205: $auto$opt_reduce.cc:137:opt_pmux$5862
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_fe.$procmux$4193: { $auto$opt_reduce.cc:137:opt_pmux$5864 $flatten\u_sys.\u_fe.$procmux$4695_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$1699: { $auto$opt_reduce.cc:137:opt_pmux$5866 $flatten\u_sys.\u_core.$procmux$3574_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$1638: { $auto$opt_reduce.cc:137:opt_pmux$5870 $auto$opt_reduce.cc:137:opt_pmux$5868 }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$1452: { $auto$opt_reduce.cc:137:opt_pmux$5872 $flatten\u_sys.\u_core.$procmux$3500_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$1366: $auto$opt_reduce.cc:137:opt_pmux$5874
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$1358: $auto$opt_reduce.cc:137:opt_pmux$5876
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$5821: { $flatten\u_sys.\u_ld.$procmux$910_CMP $flatten\u_sys.\u_ld.$procmux$887_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$5823: { $flatten\u_sys.\u_core.$procmux$3656_CMP $flatten\u_sys.\u_core.$procmux$3653_CMP $flatten\u_sys.\u_core.$procmux$3652_CMP }
+  Optimizing cells in module \kws_top_up5k.
+Performed a total of 31 changes.
+
+10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kws_top_up5k'.
+Computing hashes of 1120 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1106 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1102 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1100 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1099 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+<suppressed ~63 debug messages>
+Removed a total of 21 cells.
+
+10.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5631 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4596_Y, Q = \u_sys.u_fe.st).
+Adding SRST signal on $procdff$5028 ($dff) from module kws_top_up5k (D = $../rtl/kws_top_up5k.sv:72$add$465_Y [7], Q = \por [7], rval = 1'1).
+Adding EN signal on $procdff$5028 ($dff) from module kws_top_up5k (D = $../rtl/kws_top_up5k.sv:72$add$465_Y [6:0], Q = \por [6:0]).
+Adding EN signal on $procdff$4997 ($adff) from module kws_top_up5k (D = \bk, Q = \kw_class).
+Adding EN signal on $procdff$5007 ($adff) from module kws_top_up5k (D = $../rtl/kws_top_up5k.sv:94$add$475_Y, Q = \nfr).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5447 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1452_Y, Q = \u_sys.u_core.acc[3]).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5638 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4552_Y, Q = \u_sys.u_fe.li).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5734 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.tw_rd, Q = \u_sys.u_fe.tw).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5751 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4184_Y, Q = \u_sys.u_fe.fpv).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5643 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4536_Y, Q = \u_sys.u_fe.ld_v).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5359 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1638_Y, Q = \u_sys.u_core.t).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5481 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$procmux$3810_Y, Q = \u_sys.u_cic.d0).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5440 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1500_Y, Q = \u_sys.u_core.acc[2]).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5612 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4640_Y, Q = \u_sys.u_fe.re_wd).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5626 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.kk, Q = \u_sys.u_fe.tw_ra).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5650 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4508_Y, Q = \u_sys.u_fe.ld_v2).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5476 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$procmux$3815_Y, Q = \u_sys.u_cic.i3).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5657 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.li [8:0], Q = \u_sys.u_fe.ld_i).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5746 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4270_Y, Q = \u_sys.u_fe.acc).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5664 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.ld_i, Q = \u_sys.u_fe.ld_i2).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5758 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$../rtl/fft_frontend.sv:209$sshr$660_Y [7:0], Q = \u_sys.u_fe.dcur).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5461 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$../rtl/pdm_cic.sv:40$ternary$52_Y, Q = \u_sys.u_cic.pcm).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5619 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4623_Y, Q = \u_sys.u_fe.im_wd).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5671 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4448_Y, Q = \u_sys.u_fe.stg).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5486 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$procmux$3803_Y, Q = \u_sys.u_cic.d1).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5491 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$procmux$3796_Y, Q = \u_sys.u_cic.d2).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5678 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4427_Y, Q = \u_sys.u_fe.m).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5466 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$procmux$3784_Y, Q = \u_sys.u_cic.i1).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5741 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4276_Y, Q = \u_sys.u_fe.k).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5685 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4411_Y, Q = \u_sys.u_fe.tt).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5692 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.re_rd, Q = \u_sys.u_fe.ar).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5727 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4316_Y, Q = \u_sys.u_fe.ti_).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5699 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.im_rd, Q = \u_sys.u_fe.ai).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5471 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$procmux$3820_Y, Q = \u_sys.u_cic.i2).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5706 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.re_rd, Q = \u_sys.u_fe.br).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5037 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3475_Y, Q = \u_sys.u_core.i).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5044 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3471_Y, Q = \u_sys.u_core.o).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5051 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [9:0], Q = \u_sys.u_core.src).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5433 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1548_Y, Q = \u_sys.u_core.acc[1]).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5056 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3380_Y, Q = \u_sys.u_core.busy).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5331 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1763_Y, Q = \u_sys.u_core.ka2).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5068 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3327_Y, Q = \u_sys.u_core.tr_data).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5073 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3245_Y, Q = \u_sys.u_core.st).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5426 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1596_Y, Q = \u_sys.u_core.acc[0]).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5080 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3241_Y, Q = \u_sys.u_core.kk).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5085 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3218_Y [31], Q = \u_sys.u_core.ar [31]).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5100 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3136_Y, Q = \u_sys.u_core.best_k).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5112 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3126_Y, Q = \u_sys.u_core.d_wa).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5119 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$3118_Y, Q = \u_sys.u_core.d_wd).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5131 ($dff) from module kws_top_up5k (D = \u_sys.u_core.i [7:0], Q = \u_sys.u_core.x_wa).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5138 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$../rtl/xrac_kws_core.sv:287$ternary$418_Y, Q = \u_sys.u_core.x_wd).
+Adding SRST signal on $auto$ff.cc:337:slice$6193 ($dffe) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$../rtl/xrac_kws_core.sv:287$ternary$417_Y [7:1], Q = \u_sys.u_core.x_wd [7:1], rval = 7'0111111).
+Adding SRST signal on $auto$ff.cc:337:slice$6193 ($dffe) from module kws_top_up5k (D = \u_sys.u_core.ar [0], Q = \u_sys.u_core.x_wd [0], rval = 1'1).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5338 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [9:8], Q = \u_sys.u_core.gsc).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5145 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [15:13], Q = \u_sys.u_core.op).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5152 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [12:11], Q = \u_sys.u_core.mode).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5159 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [10:9], Q = \u_sys.u_core.sc).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5166 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [8], Q = \u_sys.u_core.xsrc).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5173 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [7], Q = \u_sys.u_core.shfix).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5399 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$3$fordecl_block$220.l[31:0]$376, Q = $flatten\u_sys.\u_core.$fordecl_block$220.l).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5180 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd, Q = \u_sys.u_core.wg16).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5187 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd, Q = \u_sys.u_core.bbase).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5352 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$../rtl/xrac_kws_core.sv:254$ge$393_Y, Q = \u_sys.u_core.nbig).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5194 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [15:8], Q = \u_sys.u_core.e1).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5201 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [7:0], Q = \u_sys.u_core.e2).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5392 ($dff) from module kws_top_up5k (D = 3, Q = $flatten\u_sys.\u_core.$fordecl_block$218.l).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5208 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [9:0], Q = \u_sys.u_core.dst).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5215 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [9:0], Q = \u_sys.u_core.ca).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5222 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [9:0], Q = \u_sys.u_core.ga).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5229 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [8:0], Q = \u_sys.u_core.n).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5385 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$3$fordecl_block$216.l[31:0]$340, Q = $flatten\u_sys.\u_core.$fordecl_block$216.l).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5236 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd [8:0], Q = \u_sys.u_core.nout).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5241 ($adff) from module kws_top_up5k (D = \u_sys.u_core.fbuf, Q = \u_sys.u_core.fb).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5345 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1699_Y, Q = \u_sys.u_core.v2).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5246 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$2261_Y, Q = \u_sys.u_core.pc).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5253 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$2210_Y, Q = \u_sys.u_core.fc).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5378 ($dff) from module kws_top_up5k (D = 4, Q = $flatten\u_sys.\u_core.$fordecl_block$214.l).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5260 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$2165_Y, Q = \u_sys.u_core.hp).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5265 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$2115_Y, Q = \u_sys.u_core.wp).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5272 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$2068_Y, Q = \u_sys.u_core.wrow).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5279 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$2019_Y, Q = \u_sys.u_core.ln).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5371 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1606_Y, Q = \u_sys.u_core.best_v).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5284 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1968_Y, Q = \u_sys.u_core.v).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5291 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1936_Y, Q = \u_sys.u_core.xr).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5298 ($dff) from module kws_top_up5k (D = \u_sys.u_core.sp_rd, Q = \u_sys.u_core.blo).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5508 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4793_Y, Q = \u_sys.u_fe.b).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5366 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1623_Y, Q = \u_sys.u_core.jj).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5305 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$../rtl/xrac_kws_core.sv:253$sub$390_Y, Q = \u_sys.u_core.ne).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5312 ($dff) from module kws_top_up5k (D = \u_sys.u_core.fl, Q = \u_sys.u_core.flq).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5317 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1822_Y, Q = \u_sys.u_core.qsh).
+Adding EN signal on $flatten\u_sys.\u_core.$procdff$5324 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$procmux$1795_Y, Q = \u_sys.u_core.ka1).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5520 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4782_Y, Q = \u_sys.u_fe.fe_waddr).
+Adding EN signal on $flatten\u_sys.\u_cic.$procdff$5496 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_cic.$procmux$3789_Y, Q = \u_sys.u_cic.ph).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5527 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4774_Y, Q = \u_sys.u_fe.fe_wdata).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5713 ($dff) from module kws_top_up5k (D = \u_sys.u_fe.im_rd, Q = \u_sys.u_fe.bi).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5537 ($adff) from module kws_top_up5k (D = \u_sys.u_fe.buf_, Q = \u_sys.u_fe.frame_buf).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5780 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$3\bitrev9$func$../rtl/fft_frontend.sv:177$521.$fordecl_block$53.b[31:0]$635, Q = \u_sys.u_fe.bitrev9$func$../rtl/fft_frontend.sv:177$521.$fordecl_block$53.b).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5542 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4764_Y, Q = \u_sys.u_fe.overrun).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5554 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4751_Y, Q = \u_sys.u_fe.tr_data).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5559 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4747_Y, Q = \u_sys.u_fe.x1).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5564 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4742_Y, Q = \u_sys.u_fe.cnt).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5569 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4737_Y, Q = \u_sys.u_fe.primed).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5574 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$../rtl/fft_frontend.sv:165$add$632_Y, Q = \u_sys.u_fe.base).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5586 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$../rtl/fft_frontend.sv:173$add$640_Y, Q = \u_sys.u_fe.ring_ra).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4987 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$773_Y, Q = \u_sys.u_ld.gap).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4972 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$811_Y, Q = \u_sys.u_ld.nb).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4927 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$../rtl/spi_loader.sv:65$add$706_Y, Q = \u_sys.u_ld.waddr).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4932 ($adff) from module kws_top_up5k (D = { \u_sys.u_ld.rx [6:0] \u_sys.u_ld.miso \u_sys.u_ld.rx [14:7] }, Q = \u_sys.u_ld.wdata).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4982 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$789_Y, Q = \u_sys.u_ld.rbit).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4937 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$902_Y, Q = \u_sys.u_ld.ph).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5763 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4247_Y, Q = \u_sys.u_fe.buf_).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4967 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$821_Y, Q = \u_sys.u_ld.sh).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4942 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$883_Y, Q = \u_sys.u_ld.st).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5598 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4670_Y, Q = \u_sys.u_fe.w_wa).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4947 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$874_Y, Q = \u_sys.u_ld.done).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4977 ($adff) from module kws_top_up5k (D = { \u_sys.u_ld.rx [14:0] \u_sys.u_ld.miso }, Q = \u_sys.u_ld.rx).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4952 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$860_Y, Q = \u_sys.u_ld.sck).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5720 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4334_Y, Q = \u_sys.u_fe.tr_).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4957 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_ld.$procmux$843_Y, Q = \u_sys.u_ld.ss_n).
+Adding EN signal on $flatten\u_sys.\u_fe.$procdff$5605 ($dff) from module kws_top_up5k (D = $flatten\u_sys.\u_fe.$procmux$4656_Y, Q = \u_sys.u_fe.w_ra).
+Adding EN signal on $flatten\u_sys.\u_ld.$procdff$4962 ($adff) from module kws_top_up5k (D = \u_sys.u_ld.sh [31], Q = \u_sys.u_ld.mosi).
+Setting constant 0-bit at position 0 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 1 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 2 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 3 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 4 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 5 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 6 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 7 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 8 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 9 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 10 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 11 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 12 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 13 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 14 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 15 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 16 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 17 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 18 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 19 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 20 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 21 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 22 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 23 on $flatten\u_sys.\u_fe.$procdff$5800 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 0 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 1 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 2 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 3 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 4 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 5 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 6 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 7 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 8 on $flatten\u_sys.\u_fe.$procdff$5768 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 0 on $flatten\u_sys.\u_fe.$procdff$5790 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 1 on $flatten\u_sys.\u_fe.$procdff$5790 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 2 on $flatten\u_sys.\u_fe.$procdff$5790 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 3 on $flatten\u_sys.\u_fe.$procdff$5790 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 4 on $flatten\u_sys.\u_fe.$procdff$5790 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 1-bit at position 2 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 11 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 12 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 13 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 14 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 15 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$6285 ($dffe) from module kws_top_up5k.
+Setting constant 1-bit at position 0 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 1-bit at position 1 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 11 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 12 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 13 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 14 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 15 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$6236 ($dffe) from module kws_top_up5k.
+Setting constant 0-bit at position 0 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 1 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 2 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 3 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 4 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 5 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 6 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 7 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 8 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 9 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 10 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 11 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 12 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 13 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 14 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 15 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 16 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 17 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 18 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 19 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 20 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 21 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 22 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 23 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 24 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 25 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 26 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 27 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 28 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 29 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 30 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 31 on $flatten\u_sys.\u_core.$procdff$5404 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 0 on $flatten\u_sys.\u_core.$procdff$5409 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 1 on $flatten\u_sys.\u_core.$procdff$5409 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 2 on $flatten\u_sys.\u_core.$procdff$5409 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 3 on $flatten\u_sys.\u_core.$procdff$5409 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 0 on $flatten\u_sys.\u_core.$procdff$5419 ($adff) from module kws_top_up5k.
+Setting constant 0-bit at position 1 on $flatten\u_sys.\u_core.$procdff$5419 ($adff) from module kws_top_up5k.
+
+10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kws_top_up5k..
+Removed 232 unused cells and 1821 unused wires.
+<suppressed ~248 debug messages>
+
+10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kws_top_up5k.
+<suppressed ~71 debug messages>
+
+10.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kws_top_up5k..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~539 debug messages>
+
+10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kws_top_up5k.
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3475: { $flatten\u_sys.\u_core.$procmux$2218_CMP $auto$opt_reduce.cc:137:opt_pmux$6591 $flatten\u_sys.\u_core.$procmux$1028_CMP $auto$opt_reduce.cc:137:opt_pmux$5848 $flatten\u_sys.\u_core.$procmux$1823_CMP $auto$opt_reduce.cc:137:opt_pmux$5850 }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$3218: { $flatten\u_sys.\u_core.$procmux$1823_CMP $auto$opt_reduce.cc:137:opt_pmux$6593 $flatten\u_sys.\u_core.$procmux$3222_CMP $flatten\u_sys.\u_core.$procmux$1336_CMP }
+    New ctrl vector for $pmux cell $flatten\u_sys.\u_core.$procmux$1968: { $auto$opt_reduce.cc:137:opt_pmux$6595 $flatten\u_sys.\u_core.$procmux$1028_CMP $flatten\u_sys.\u_core.$procmux$1336_CMP }
+  Optimizing cells in module \kws_top_up5k.
+Performed a total of 3 changes.
+
+10.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kws_top_up5k'.
+Computing hashes of 1154 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1051 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1033 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+<suppressed ~363 debug messages>
+Removed a total of 121 cells.
+
+10.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$6172 ($adff) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$0\ar[31:0] [30:0], Q = \u_sys.u_core.ar [30:0]).
+Adding EN signal on $auto$ff.cc:337:slice$6091 ($adffe) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$0\i[9:0], Q = \u_sys.u_core.i).
+Adding EN signal on $auto$ff.cc:337:slice$6165 ($adffe) from module kws_top_up5k (D = $flatten\u_sys.\u_core.$0\ar[31:0] [31], Q = \u_sys.u_core.ar [31]).
+
+10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kws_top_up5k..
+Removed 0 unused cells and 121 unused wires.
+<suppressed ~1 debug messages>
+
+10.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kws_top_up5k.
+
+10.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kws_top_up5k..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~535 debug messages>
+
+10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kws_top_up5k.
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$6603: { $auto$simple.cc:213:make_patterns_logic$6600 $auto$simple.cc:213:make_patterns_logic$6100 $auto$simple.cc:213:make_patterns_logic$6098 $auto$simple.cc:213:make_patterns_logic$6096 $auto$simple.cc:213:make_patterns_logic$6094 $auto$simple.cc:213:make_patterns_logic$6092 }
+    New input vector for $reduce_and cell $auto$simple.cc:231:make_patterns_logic$6608: { $auto$simple.cc:213:make_patterns_logic$6605 $auto$simple.cc:213:make_patterns_logic$6166 $auto$simple.cc:213:make_patterns_logic$6098 }
+  Optimizing cells in module \kws_top_up5k.
+Performed a total of 2 changes.
+
+10.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kws_top_up5k'.
+Computing hashes of 1038 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Computing hashes of 1037 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+10.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kws_top_up5k..
+Removed 2 unused cells and 3 unused wires.
+<suppressed ~3 debug messages>
+
+10.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kws_top_up5k.
+
+10.23. Rerunning OPT passes. (Maybe there is more to do..)
+
+10.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kws_top_up5k..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~535 debug messages>
+
+10.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kws_top_up5k.
+Performed a total of 0 changes.
+
+10.26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kws_top_up5k'.
+Computing hashes of 1035 cells of `\kws_top_up5k'.
+Finding duplicate cells in `\kws_top_up5k'.
+Removed a total of 0 cells.
+
+10.27. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kws_top_up5k..
+
+10.29. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kws_top_up5k.
+
+10.30. Finished fast OPT passes. (There is nothing left to do.)
+
+11. Printing statistics.
+
+=== kws_top_up5k ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1131 wires
+     8057 wire bits
+      314 public wires
+     2941 public wire bits
+        9 ports
+       12 port bits
+       14 memories
+    93472 memory bits
+     1035 cells
+       53   $add
+       15   $adff
+       45   $adffe
+        2   $and
+        9   $dff
+       65   $dffe
+      123   $eq
+        5   $ge
+        7   $gt
+        3   $le
+       12   $logic_and
+       12   $logic_not
+        3   $logic_or
+       12   $lt
+        5   $meminit
+        1   $meminit_v2
+       13   $memrd
+        5   $memrd_v2
+        7   $memwr_v2
+      301   $mux
+       47   $ne
+        9   $neg
+        7   $not
+        4   $or
+       64   $pmux
+       75   $reduce_and
+       43   $reduce_bool
+       31   $reduce_or
+       14   $scopeinfo
+        1   $sdff
+        2   $sdffce
+        1   $shift
+        4   $shiftx
+        3   $shl
+        1   $shr
+        2   $sshl
+        2   $sshr
+       14   $sub
+        8   $xor
+        1   SB_HFOSC
+        4   SB_SPRAM256KA
+
+Warnings: 4 unique messages, 257 total
+End of script. Logfile hash: 79edc9cc17, time: 0.41s, user: 0.48s, system: 0.03s, MEM: 33.10 MB peak
+Yosys 0.71+140 (git sha1 0aea618d4, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 22% 7x read_verilog (0 sec), 14% 6x opt_expr (0 sec), ...

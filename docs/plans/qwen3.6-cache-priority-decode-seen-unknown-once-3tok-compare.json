@@ -1,0 +1,102 @@
+{
+  "baseline": "docs/plans/qwen3.6-cache-priority-decode-seen-unknown-once-baseline-3tok-cache256-32.json",
+  "generated_count": 3,
+  "interpretation": "Reduced decode-seen exact priority preserves the unknown prompt output, but any runtime/cache delta is not compression evidence because the slots are raw-France-derived pinning hints.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "Once upon a time",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-cache-priority-decode-seen-unknown-once-baseline-3tok-cache256-32.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": ", there was",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1576288256,
+      "max_rss_gib": 1.468,
+      "miss_delta_vs_baseline": 0,
+      "name": "baseline",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 124,
+        "evictions": 0,
+        "hits": 56,
+        "loaded_bytes": 219414528,
+        "misses": 124,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true,
+          "expert_calls": 2240,
+          "fallback_expert_calls": 0,
+          "fused_expert_calls": 2240,
+          "head_calls": 0,
+          "linear_calls": 0,
+          "native_head_calls": 0,
+          "native_linear_calls": 0,
+          "python_expert_calls": 0,
+          "python_head_calls": 0,
+          "python_linear_calls": 0
+        },
+        "resident_bytes": 219414528
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        11,
+        1017,
+        557
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 0.0,
+      "wall_s": 34.4691833750112
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-cache-priority-decode-seen-unknown-once-priority-3tok-cache256-32.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": ", there was",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1493876736,
+      "max_rss_gib": 1.391,
+      "miss_delta_vs_baseline": 5,
+      "name": "reduced_priority",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 129,
+        "evictions": 0,
+        "hits": 56,
+        "loaded_bytes": 228261888,
+        "misses": 129,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true,
+          "expert_calls": 2240,
+          "fallback_expert_calls": 0,
+          "fused_expert_calls": 2240,
+          "head_calls": 0,
+          "linear_calls": 0,
+          "native_head_calls": 0,
+          "native_linear_calls": 0,
+          "python_expert_calls": 0,
+          "python_head_calls": 0,
+          "python_linear_calls": 0
+        },
+        "resident_bytes": 228261888
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": -82411520,
+      "token_ids": [
+        11,
+        1017,
+        557
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": -2.2607294159242883,
+      "wall_s": 32.20845395908691
+    }
+  ],
+  "warning": "Prompt/profile-gated exact pinning only; compression_allowed remains false."
+}

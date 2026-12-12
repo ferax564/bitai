@@ -1,0 +1,121 @@
+{
+  "kind": "qwen_first_token_shared_slot_route_matrix_card",
+  "matrix_card": "docs/plans/qwen3.6-first-token-shared-slot-matrix-card.json",
+  "route_overlap": "docs/plans/qwen3.6-first-token-route-overlap-lowbitlinear1428.json",
+  "slots": [
+    {
+      "block16x64_low_rms_lt_1e_2_max": 0.2900390625,
+      "compression_approved": false,
+      "expert": 130,
+      "layer": 16,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "prompt_count": 7,
+      "q4_entropy_bits_max": 3.6989760398864746,
+      "q4_entropy_bits_min": 3.6869943141937256,
+      "rank128_energy_max": 0.5821664929389954,
+      "rank128_energy_min": 0.5336695909500122,
+      "rank256_energy_max": 0.805095911026001,
+      "rank256_energy_min": 0.7866287231445312,
+      "router_row_norm_percentile": 0.20703125,
+      "router_row_norm_rank_desc": 204,
+      "slot": "16:130",
+      "top_weight_sum_if_top10": 0.5494937002658844,
+      "zero_code_fraction_mean": 0.018581708272298176
+    },
+    {
+      "block16x64_low_rms_lt_1e_2_max": 0.31640625,
+      "compression_approved": false,
+      "expert": 95,
+      "layer": 21,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "prompt_count": 7,
+      "q4_entropy_bits_max": 3.6981935501098633,
+      "q4_entropy_bits_min": 3.6785807609558105,
+      "rank128_energy_max": 0.5816336870193481,
+      "rank128_energy_min": 0.5152018666267395,
+      "rank256_energy_max": 0.8005489110946655,
+      "rank256_energy_min": 0.7775176763534546,
+      "router_row_norm_percentile": 0.578125,
+      "router_row_norm_rank_desc": 109,
+      "slot": "21:95",
+      "top_weight_sum_if_top10": 0.7391598224639893,
+      "zero_code_fraction_mean": 0.01860841115315755
+    },
+    {
+      "block16x64_low_rms_lt_1e_2_max": 0.0107421875,
+      "compression_approved": false,
+      "expert": 127,
+      "layer": 33,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "prompt_count": 7,
+      "q4_entropy_bits_max": 3.7121338844299316,
+      "q4_entropy_bits_min": 3.710461139678955,
+      "rank128_energy_max": 0.5015271306037903,
+      "rank128_energy_min": 0.46886491775512695,
+      "rank256_energy_max": 0.7566502690315247,
+      "rank256_energy_min": 0.739739716053009,
+      "router_row_norm_percentile": 0.43359375,
+      "router_row_norm_rank_desc": 146,
+      "slot": "33:127",
+      "top_weight_sum_if_top10": 0.7675268948078156,
+      "zero_code_fraction_mean": 0.018778483072916668
+    },
+    {
+      "block16x64_low_rms_lt_1e_2_max": 0.0009765625,
+      "compression_approved": false,
+      "expert": 209,
+      "layer": 38,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "prompt_count": 7,
+      "q4_entropy_bits_max": 3.707249641418457,
+      "q4_entropy_bits_min": 3.7018625736236572,
+      "rank128_energy_max": 0.5660801529884338,
+      "rank128_energy_min": 0.5128644704818726,
+      "rank256_energy_max": 0.7922084927558899,
+      "rank256_energy_min": 0.765243411064148,
+      "router_row_norm_percentile": 0.3984375,
+      "router_row_norm_rank_desc": 155,
+      "slot": "38:209",
+      "top_weight_sum_if_top10": 1.6855857074260712,
+      "zero_code_fraction_mean": 0.018748919169108074
+    },
+    {
+      "block16x64_low_rms_lt_1e_2_max": 0.2626953125,
+      "compression_approved": false,
+      "expert": 95,
+      "layer": 9,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "prompt_count": 7,
+      "q4_entropy_bits_max": 3.7106199264526367,
+      "q4_entropy_bits_min": 3.6990504264831543,
+      "rank128_energy_max": 0.5593522191047668,
+      "rank128_energy_min": 0.5147957801818848,
+      "rank256_energy_max": 0.7904801368713379,
+      "rank256_energy_min": 0.770648717880249,
+      "router_row_norm_percentile": 0.10546875,
+      "router_row_norm_rank_desc": 230,
+      "slot": "9:95",
+      "top_weight_sum_if_top10": 0.35949718952178955,
+      "zero_code_fraction_mean": 0.018733660380045574
+    }
+  ],
+  "summary": {
+    "decision": "Keep exact. These are cross-prompt route anchors/cache hints, not compression approvals.",
+    "max_block16x64_low_rms_lt_1e_2_fraction": 0.31640625,
+    "q4_entropy_bits_range": [
+      3.6785807609558105,
+      3.7121338844299316
+    ],
+    "rank128_energy_range": [
+      0.46886491775512695,
+      0.5821664929389954
+    ],
+    "rank256_energy_range": [
+      0.739739716053009,
+      0.805095911026001
+    ],
+    "shared_all_prompts": true,
+    "slot_count": 5
+  },
+  "warning": "Local exact first-token route/matrix evidence only; trusted-teacher and compression gates remain closed."
+}

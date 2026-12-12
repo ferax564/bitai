@@ -1,0 +1,135 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512.json",
+  "generated_count": 12,
+  "interpretation": "Budget-based after-prefill prefetch preserves the known token trajectory and slightly improves 512 MiB LRU churn versus no prefetch on this trace; it is far better than the old eager shared110 prefetch artifact. This is still cache-policy evidence only, not a speed result or compression acceptance.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "tool_json_no_thinking",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1983741952,
+      "max_rss_gib": 1.848,
+      "miss_delta_vs_baseline": 0,
+      "name": "baseline_512",
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "misses": 735,
+        "resident_bytes": 536150016
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512-prefetch-budget128-rssguard.json",
+      "eviction_delta_vs_baseline": -9,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": 84,
+      "max_rss_bytes": 1981497344,
+      "max_rss_gib": 1.845,
+      "miss_delta_vs_baseline": -9,
+      "name": "budget128_512",
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "entries": 303,
+        "evictions": 423,
+        "hits": 1474,
+        "misses": 726,
+        "resident_bytes": 536150016
+      },
+      "q4_prefetch": {
+        "budget_mib": 128,
+        "enabled": true,
+        "entries": 303,
+        "inserted_slots": 28,
+        "pinned": false,
+        "pinned_entries": 0,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 75,
+        "resident_bytes": 536150016,
+        "timing": "after_prefill"
+      },
+      "rss_delta_vs_baseline_bytes": -2244608,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512-prefetch-shared110.json",
+      "eviction_delta_vs_baseline": 15052,
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "hit_delta_vs_baseline": -1387,
+      "max_rss_bytes": 1970601984,
+      "max_rss_gib": 1.835,
+      "miss_delta_vs_baseline": 15052,
+      "name": "shared110_512_old",
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "entries": 303,
+        "evictions": 15484,
+        "hits": 3,
+        "misses": 15787,
+        "resident_bytes": 536150016
+      },
+      "q4_prefetch": {
+        "enabled": true,
+        "entries": 110,
+        "inserted_slots": 110,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 110,
+        "resident_bytes": 194641920
+      },
+      "rss_delta_vs_baseline_bytes": -13139968,
+      "token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590,
+        487,
+        198,
+        220,
+        328
+      ],
+      "tokens_match_baseline": true
+    }
+  ],
+  "warning": "Local exact sparse path only; compression gate remains waiting for official golden teacher."
+}

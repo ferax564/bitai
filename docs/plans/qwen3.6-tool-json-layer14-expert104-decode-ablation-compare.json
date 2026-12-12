@@ -1,0 +1,225 @@
+{
+  "ablation": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-ablate-layer14-expert104-rssguard.json",
+  "ablation_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "ablation_max_rss_bytes": 1888993280,
+  "ablation_max_rss_within_limit": true,
+  "ablation_policy_check": {
+    "candidate_count": 1,
+    "compression_gate": "closed_until_official_teacher_parity",
+    "enabled": true,
+    "kind": "qwen_policy_check",
+    "ledger": "docs/plans/qwen3.6-current-expert-policy-ledger.json",
+    "ledger_kind": "qwen_current_expert_policy_ledger",
+    "pruning_allowed": false,
+    "rows": [
+      {
+        "compression_action": "do_not_prune_from decode route mass alone",
+        "decision": "blocked_for_pruning",
+        "evidence": [
+          "docs/plans/qwen3.6-current-decode-route-profile.json",
+          "docs/plans/qwen3.6-current-hot-missing-matrix-card.json"
+        ],
+        "policy": "cache_prefetch_signal",
+        "pruning_allowed": false,
+        "reason": "High K192-missing decode mass in a saved trace, but dense q4 matrix stats and weak low-rank energy make this an exact fallback/cache target only.",
+        "slot": "14:104"
+      }
+    ],
+    "warning": "Ablation policy status is not pruning approval; compression still requires the teacher/fidelity gates."
+  },
+  "ablation_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 433,
+    "hits": 1390,
+    "loaded_bytes": 1302331392,
+    "loaded_entries": 736,
+    "lowbit_linear_cache": {
+      "enabled": false
+    },
+    "misses": 736,
+    "native_lowbit_linear": {
+      "enabled": false
+    },
+    "native_q4": {
+      "compiled": true,
+      "enabled": true,
+      "expert_calls": 15677,
+      "fallback_expert_calls": 0,
+      "fused_expert_calls": 15677,
+      "head_calls": 0,
+      "linear_calls": 0,
+      "native_head_calls": 0,
+      "native_linear_calls": 0,
+      "python_expert_calls": 0,
+      "python_head_calls": 0,
+      "python_linear_calls": 0
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "ablation_scope": "feedback token processing, all generated steps; expert skipped only if selected in layer route",
+  "ablation_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "ablation_wall_s": 193.38487241591793,
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "baseline_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "baseline_max_rss_bytes": 1981644800,
+  "baseline_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 432,
+    "hits": 1390,
+    "loaded_bytes": 1300561920,
+    "loaded_entries": 735,
+    "misses": 735,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "baseline_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "baseline_wall_s": 167.05549337505363,
+  "caveat": "Causal local-source interpretability probe only; unchanged greedy prefix does not make the expert prunable or compressed.",
+  "expert": 104,
+  "first_diff_step": null,
+  "kind": "qwen_tool_json_layer14_expert104_decode_ablation_compare",
+  "layer": 14,
+  "max_abs_selected_token_score_delta": 0.06632804870605469,
+  "selected_and_skipped_steps": [
+    {
+      "skipped_weight_mass": 0.11264513432979584,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328,
+      "top_experts": [
+        19,
+        53,
+        70,
+        225,
+        104,
+        0,
+        105,
+        232
+      ],
+      "weights": [
+        0.17213433980941772,
+        0.16227935254573822,
+        0.13009190559387207,
+        0.12745876610279083,
+        0.11264513432979584,
+        0.10229139775037766,
+        0.09957987815141678,
+        0.09351925551891327
+      ]
+    },
+    {
+      "skipped_weight_mass": 0.2557404041290283,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590,
+      "top_experts": [
+        104,
+        225,
+        232,
+        152,
+        70,
+        172,
+        5,
+        105
+      ],
+      "weights": [
+        0.2557404041290283,
+        0.17585735023021698,
+        0.1249309554696083,
+        0.10275458544492722,
+        0.09486963599920273,
+        0.08824280649423599,
+        0.08096086233854294,
+        0.0766434296965599
+      ]
+    },
+    {
+      "skipped_weight_mass": 0.11672694236040115,
+      "step": 11,
+      "text": " ",
+      "token_id": 220,
+      "top_experts": [
+        172,
+        19,
+        225,
+        232,
+        22,
+        104,
+        0,
+        90
+      ],
+      "weights": [
+        0.16990815103054047,
+        0.1523413509130478,
+        0.1272580623626709,
+        0.11852137744426727,
+        0.11677766591310501,
+        0.11672694236040115,
+        0.1011233851313591,
+        0.09734303504228592
+      ]
+    }
+  ],
+  "selected_token_score_deltas": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.03466796875,
+    0.04514503479003906,
+    -0.06632804870605469,
+    -0.02707672119140625,
+    0.022638320922851562
+  ],
+  "skipped_count": 3,
+  "skipped_weight_sum": 0.4851124808192253,
+  "token_ids_match": true
+}

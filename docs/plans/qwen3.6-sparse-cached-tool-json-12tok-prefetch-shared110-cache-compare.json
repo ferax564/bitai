@@ -1,0 +1,84 @@
+{
+  "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+  "interpretation": "Exact q4 prefetch preserves trajectory, but shared110 is too large for 256 MiB and still worse than LRU-only at 512 MiB on this trace; use as a residency/prefetch candidate list, not a default policy yet.",
+  "kind": "qwen3.6-tool-json-shared110-prefetch-cache-compare",
+  "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+  "rows": [
+    {
+      "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+      "baseline_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "misses": 1057,
+        "resident_bytes": 267190272
+      },
+      "cache_mb": 256,
+      "candidate": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-shared110.json",
+      "candidate_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 15637,
+        "hits": 2,
+        "misses": 15788,
+        "resident_bytes": 267190272
+      },
+      "eviction_delta": 14731,
+      "hit_delta": -1066,
+      "max_abs_score_delta": 0.0,
+      "miss_delta": 14731,
+      "prefetch": {
+        "enabled": true,
+        "entries": 110,
+        "inserted_slots": 110,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 110,
+        "resident_bytes": 194641920
+      },
+      "rss_delta_bytes": -27508736,
+      "texts_match": true,
+      "tokens_match": true
+    },
+    {
+      "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512.json",
+      "baseline_cache": {
+        "budget_bytes": 536870912,
+        "enabled": true,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "misses": 735,
+        "resident_bytes": 536150016
+      },
+      "cache_mb": 512,
+      "candidate": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512-prefetch-shared110.json",
+      "candidate_cache": {
+        "budget_bytes": 536870912,
+        "enabled": true,
+        "entries": 303,
+        "evictions": 15484,
+        "hits": 3,
+        "misses": 15787,
+        "resident_bytes": 536150016
+      },
+      "eviction_delta": 15052,
+      "hit_delta": -1387,
+      "max_abs_score_delta": 0.0,
+      "miss_delta": 15052,
+      "prefetch": {
+        "enabled": true,
+        "entries": 110,
+        "inserted_slots": 110,
+        "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+        "requested_slots": 110,
+        "resident_bytes": 194641920
+      },
+      "rss_delta_bytes": -13139968,
+      "texts_match": true,
+      "tokens_match": true
+    }
+  ]
+}

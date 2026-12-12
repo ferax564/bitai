@@ -1,0 +1,123 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+205 (git sha1 ba4429026, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `~/m10b2/synth/equiv_gdn40.ys' --
+
+1. Executing SLANG frontend.
+Top level design units:
+    gdn_head_tile_v2
+
+../../../m10b2/rtl_gdn40_routed.sv:438: Warning: asynchronous load value missing for variable '$257.t'
+        if (!rst_n) begin
+                    ^~~~~
+../../../m10b2/rtl_gdn40_routed.sv:437: NOTE: asynchronous load pattern implied by edge sensitivity on multiple signals
+    always_ff @(posedge clk or negedge rst_n) begin
+               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Build succeeded: 0 errors, 1 warning
+
+1.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\gdn_head_tile_v2.$8629'.
+Removing empty process `gdn_head_tile_v2.$8503'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_v2.$8469'.
+Removing empty process `gdn_head_tile_v2.$1454'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_v2.$1276'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_v2.$939'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_v2.$457'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_v2.$319'.
+Removing empty process `gdn_head_tile_v2.$237'.
+Removing empty process `gdn_head_tile_v2.$185'.
+Removing empty process `gdn_head_tile_v2.$161'.
+Removing empty process `gdn_head_tile_v2.$151'.
+Removing empty process `gdn_head_tile_v2.$141'.
+Removing empty process `gdn_head_tile_v2.$131'.
+Removing empty process `gdn_head_tile_v2.$121'.
+Removing empty process `gdn_head_tile_v2.$111'.
+Removing empty process `gdn_head_tile_v2.$101'.
+Removing empty process `gdn_head_tile_v2.$91'.
+Removing empty process `gdn_head_tile_v2.$81'.
+Removing empty process `gdn_head_tile_v2.$71'.
+Removing empty process `gdn_head_tile_v2.$61'.
+Removing empty process `gdn_head_tile_v2.$51'.
+Found and cleaned up 1 empty switch in `\gdn_head_tile_v2.$13'.
+Cleaned up 8 empty switches.
+
+1.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $7767 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7713 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7659 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7605 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7551 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7497 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7443 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7389 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7335 in module gdn_head_tile_v2.
+Marked 4 switch rules as full_case in process $7281 in module gdn_head_tile_v2.
+...
+[223923 lines total]
+...
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [341]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [342]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [343]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [344]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [345]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [346]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [347]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [348]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [349]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [350]:
+ezsat
+ezsat
+ezsat
+ failed.
+  Trying to prove $equiv for \acck[7] [351]:
+ezsat
+ezsat
+ezsat
+ failed.
+Proved 6916 previously unproven $equiv cells.
+
+18. Executing EQUIV_INDUCT pass.

@@ -1,0 +1,544 @@
+{
+  "kind": "qwen_current_cache_priority_plan",
+  "date": "2026-07-02",
+  "scope": "Local Unsloth MLX q4 exact sparse runtime scheduling under the 8 GiB RAM rule; not official teacher evidence and not a compression result.",
+  "inputs": {
+    "action_gate": "docs/plans/qwen3.6-current-candidate-action-gate.json",
+    "cache_coverage": "docs/plans/qwen3.6-action-gate-cache-coverage.json",
+    "circuit_ledger": "docs/plans/qwen3.6-current-circuit-ledger.json",
+    "current_status": "docs/plans/qwen3.6-current-plain-status.json"
+  },
+  "runtime_status": {
+    "mlx_runtime": true,
+    "source_status": "LOCAL_SOURCE_OK_UNTRUSTED",
+    "sparse_status": "SPARSE_OK_AGAINST_LOCAL_SOURCE",
+    "load_missing_experts": true,
+    "ram_limit_gib": 8
+  },
+  "compression_gate": {
+    "compression_allowed": false,
+    "accepted_compression_action_allowed": false,
+    "approved_row_count": 0,
+    "reason": "The current accepted local path is exact sparse MLX q4 execution. Source remains untrusted against an official teacher, and the action gate has no compression-approved rows."
+  },
+  "budget_estimate": {
+    "exact_q4_bytes_per_expert_slot": 1769472,
+    "exact_q4_mib_per_expert_slot": 1.6875,
+    "all_action_gate_slots": 10,
+    "all_action_gate_exact_mib": 16.875,
+    "source_schedule_slots": 8,
+    "source_schedule_exact_mib": 13.5,
+    "packed_schedule_slots": 2,
+    "packed_schedule_exact_mib": 3.375,
+    "note": "This is only the current 10-slot action-gate priority set, not the full prompt-local working set."
+  },
+  "summary": {
+    "row_count": 10,
+    "protected_exact_slots": [
+      "22:181",
+      "31:8"
+    ],
+    "source_fallback_prefetch_slots": [
+      "14:104",
+      "20:183",
+      "21:171",
+      "22:181",
+      "30:223",
+      "31:8",
+      "5:102",
+      "7:125"
+    ],
+    "packed_schedule_resident_slots": [
+      "26:61",
+      "39:110"
+    ],
+    "slots_seen_in_coverage": 10,
+    "decision": "Use this file to seed exact cache pin/prefetch/on-demand priority only. Every listed expert remains exact when selected; none may be dropped, low-ranked, or pruned in accepted mode."
+  },
+  "rows": [
+    {
+      "slot": "22:181",
+      "layer": 22,
+      "expert": 181,
+      "cache_priority_tier": "tier0_protected_exact_when_selected",
+      "runtime_role": "protected exact route when selected",
+      "ledger_policy": "protect_exact_when_selected",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "post_use_eviction_rule"
+      ],
+      "source_schedule_count": 1,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 11,
+      "total_summed_router_weight_in_coverage": 1.82454005,
+      "min_load_before_index": 2,
+      "max_evict_after_index": 13,
+      "pinned_cache_hits": 11,
+      "pinned_cache_misses": 1,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "load_before_index": 2,
+          "evict_after_index": 13,
+          "uses": 11,
+          "summed_weight": 1.8245400488376617
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "hits": 11,
+          "misses": 1,
+          "evictions": 0
+        }
+      ],
+      "reason": "Causal France trace: dropping this top route flips the local adjective path from iconic to rich through downstream amplification."
+    },
+    {
+      "slot": "31:8",
+      "layer": 31,
+      "expert": 8,
+      "cache_priority_tier": "tier0_protected_exact_when_selected",
+      "runtime_role": "exact when selected; prompt-local causal diagnostic",
+      "ledger_policy": "prompt_local_causal_cache_only",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_global_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 2,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 11,
+      "total_summed_router_weight_in_coverage": 1.44206795,
+      "min_load_before_index": 2,
+      "max_evict_after_index": 46,
+      "pinned_cache_hits": 10,
+      "pinned_cache_misses": 1,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "load_before_index": 2,
+          "evict_after_index": 13,
+          "uses": 10,
+          "summed_weight": 1.3487126901745796
+        },
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 46,
+          "evict_after_index": 46,
+          "uses": 1,
+          "summed_weight": 0.09335526078939438
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "hits": 10,
+          "misses": 1,
+          "evictions": 0
+        }
+      ],
+      "reason": "It rescues one France ablation but also appears across saved traces, including top-1 uses, so it is not globally prunable."
+    },
+    {
+      "slot": "7:125",
+      "layer": 7,
+      "expert": 125,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 2,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 30,
+      "total_summed_router_weight_in_coverage": 7.08357225,
+      "min_load_before_index": 3,
+      "max_evict_after_index": 49,
+      "pinned_cache_hits": 0,
+      "pinned_cache_misses": 0,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 3,
+          "evict_after_index": 49,
+          "uses": 28,
+          "summed_weight": 6.885064333677292
+        },
+        {
+          "trace": "raw_fox_8tok",
+          "load_before_index": 9,
+          "evict_after_index": 11,
+          "uses": 2,
+          "summed_weight": 0.1985079124569893
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [],
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation moved selected-token scores, so low-RMS blocks are only a later fidelity-gated block-sparse lead."
+    },
+    {
+      "slot": "20:183",
+      "layer": 20,
+      "expert": 183,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 2,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 30,
+      "total_summed_router_weight_in_coverage": 6.66545724,
+      "min_load_before_index": 3,
+      "max_evict_after_index": 49,
+      "pinned_cache_hits": 11,
+      "pinned_cache_misses": 1,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "load_before_index": 3,
+          "evict_after_index": 13,
+          "uses": 11,
+          "summed_weight": 1.7422675490379333
+        },
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 19,
+          "evict_after_index": 49,
+          "uses": 19,
+          "summed_weight": 4.9231896959245205
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "hits": 11,
+          "misses": 1,
+          "evictions": 0
+        }
+      ],
+      "reason": "High K192-missing decode mass across saved traces; decode ablation moved selected-token scores, so matrix stats only support exact fallback/cache use."
+    },
+    {
+      "slot": "21:171",
+      "layer": 21,
+      "expert": 171,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 2,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 21,
+      "total_summed_router_weight_in_coverage": 6.13021559,
+      "min_load_before_index": 2,
+      "max_evict_after_index": 49,
+      "pinned_cache_hits": 0,
+      "pinned_cache_misses": 0,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 3,
+          "evict_after_index": 49,
+          "uses": 18,
+          "summed_weight": 5.912333428859711
+        },
+        {
+          "trace": "raw_code_add_8tok",
+          "load_before_index": 2,
+          "evict_after_index": 9,
+          "uses": 3,
+          "summed_weight": 0.2178821563720703
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [],
+      "reason": "Highest current K192-missing decode-mass slot; decode ablation preserved the prefix but moved selected-token scores, so this remains exact cache/prefetch only."
+    },
+    {
+      "slot": "5:102",
+      "layer": 5,
+      "expert": 102,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 2,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 18,
+      "total_summed_router_weight_in_coverage": 5.53962589,
+      "min_load_before_index": 7,
+      "max_evict_after_index": 49,
+      "pinned_cache_hits": 0,
+      "pinned_cache_misses": 0,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "load_before_index": 7,
+          "evict_after_index": 10,
+          "uses": 2,
+          "summed_weight": 0.1295473389327526
+        },
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 21,
+          "evict_after_index": 49,
+          "uses": 16,
+          "summed_weight": 5.410078555345535
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [],
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation moved selected-token scores, so matrix stats only support exact fallback/cache use."
+    },
+    {
+      "slot": "14:104",
+      "layer": 14,
+      "expert": 104,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 2,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 14,
+      "total_summed_router_weight_in_coverage": 4.04251742,
+      "min_load_before_index": 4,
+      "max_evict_after_index": 48,
+      "pinned_cache_hits": 9,
+      "pinned_cache_misses": 1,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "load_before_index": 4,
+          "evict_after_index": 13,
+          "uses": 9,
+          "summed_weight": 3.311369627714157
+        },
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 23,
+          "evict_after_index": 48,
+          "uses": 5,
+          "summed_weight": 0.7311477959156036
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [
+        {
+          "trace": "raw_france_8tok",
+          "hits": 9,
+          "misses": 1,
+          "evictions": 0
+        }
+      ],
+      "reason": "High K192-missing decode mass in saved traces; decode ablation preserved the prefix but matrix stats and the closed teacher gate only support exact fallback/cache use."
+    },
+    {
+      "slot": "30:223",
+      "layer": 30,
+      "expert": 223,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact cache residency lead",
+      "ledger_policy": "cache_prefetch_signal",
+      "policy_decision": "blocked_for_pruning",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "pre_use_drop",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 1,
+      "packed_schedule_count": 0,
+      "total_uses_in_coverage": 18,
+      "total_summed_router_weight_in_coverage": 2.82182771,
+      "min_load_before_index": 22,
+      "max_evict_after_index": 49,
+      "pinned_cache_hits": 0,
+      "pinned_cache_misses": 0,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 22,
+          "evict_after_index": 49,
+          "uses": 18,
+          "summed_weight": 2.821827709674835
+        }
+      ],
+      "packed_schedule_traces": [],
+      "pinned_cache_traces": [],
+      "reason": "Repeated route use ablation preserved the prefix but moved selected-token scores, so this remains exact cache residency evidence only."
+    },
+    {
+      "slot": "39:110",
+      "layer": 39,
+      "expert": 110,
+      "cache_priority_tier": "tier2_exact_packed_schedule_resident",
+      "runtime_role": "first local low-rank experiment target, exact in accepted runtime",
+      "ledger_policy": "low_priority_pruning_candidate_only_after_teacher_gate",
+      "policy_decision": "prompt_or_teacher_gated_only",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "accepted_pruning",
+        "accepted_lowrank_replacement",
+        "global_static_pack_claim",
+        "drop_without_prompt_specific_fidelity_gate"
+      ],
+      "source_schedule_count": 0,
+      "packed_schedule_count": 3,
+      "total_uses_in_coverage": 9,
+      "total_summed_router_weight_in_coverage": 1.35151413,
+      "min_load_before_index": 3,
+      "max_evict_after_index": 49,
+      "pinned_cache_hits": 0,
+      "pinned_cache_misses": 0,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [],
+      "packed_schedule_traces": [
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 3,
+          "evict_after_index": 49,
+          "uses": 7,
+          "summed_weight": 1.062160037457943
+        },
+        {
+          "trace": "raw_fox_8tok",
+          "load_before_index": 11,
+          "evict_after_index": 11,
+          "uses": 1,
+          "summed_weight": 0.1852746307849884
+        },
+        {
+          "trace": "raw_code_add_8tok",
+          "load_before_index": 13,
+          "evict_after_index": 13,
+          "uses": 1,
+          "summed_weight": 0.1040794625878334
+        }
+      ],
+      "pinned_cache_traces": [],
+      "reason": "Local Paris probes keep the top token under drop and rank-16 through rank-256 replacements, but scores still move and this is one untrusted local prompt."
+    },
+    {
+      "slot": "26:61",
+      "layer": 26,
+      "expert": 61,
+      "cache_priority_tier": "tier2_exact_packed_schedule_resident",
+      "runtime_role": "post-use cache eviction hint, exact before selected use",
+      "ledger_policy": "post_use_eviction_hint",
+      "policy_decision": "prompt_or_teacher_gated_only",
+      "compression_approved": false,
+      "accepted_runtime_action": "exact_top8_execution_with_on_demand_or_scheduled_exact_load",
+      "blocked_runtime_actions": [
+        "pre_use_pruning",
+        "accepted_lowrank_replacement",
+        "accepted_global_pruning",
+        "static_pack_exclusion"
+      ],
+      "source_schedule_count": 0,
+      "packed_schedule_count": 1,
+      "total_uses_in_coverage": 9,
+      "total_summed_router_weight_in_coverage": 0.58667351,
+      "min_load_before_index": 6,
+      "max_evict_after_index": 38,
+      "pinned_cache_hits": 0,
+      "pinned_cache_misses": 0,
+      "pinned_cache_evictions": 0,
+      "estimated_exact_q4_bytes": 1769472,
+      "estimated_exact_q4_mib": 1.6875,
+      "source_schedule_traces": [],
+      "packed_schedule_traces": [
+        {
+          "trace": "tool_json_no_thinking_12tok",
+          "load_before_index": 6,
+          "evict_after_index": 38,
+          "uses": 9,
+          "summed_weight": 0.5866735056042671
+        }
+      ],
+      "pinned_cache_traces": [],
+      "reason": "One structured prompt shows tiny score movement after a single low-weight use, but cross-prompt low-weight policy fails and matrix stats do not support low-rank replacement."
+    }
+  ]
+}

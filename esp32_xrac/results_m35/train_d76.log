@@ -1,0 +1,140 @@
+d=76 params 124920
+step 0 loss 4.8145 0s
+step 100 loss 2.6076 12s
+step 200 loss 0.7854 24s
+step 300 loss 0.2241 35s
+step 400 loss 0.1658 48s
+step 500 loss 0.1295 59s
+step 600 loss 0.1166 70s
+step 700 loss 0.1068 82s
+step 800 loss 0.0967 93s
+step 900 loss 0.0837 105s
+step 1000 loss 0.0711 115s
+step 1100 loss 0.0624 126s
+step 1200 loss 0.0602 142s
+step 1300 loss 0.0636 152s
+step 1400 loss 0.0581 172s
+step 1500 loss 0.0499 194s
+step 1600 loss 0.0435 218s
+step 1700 loss 0.0510 240s
+step 1800 loss 0.0438 262s
+step 1900 loss 0.0471 289s
+step 2000 loss 0.0445 314s
+step 2100 loss 0.0424 334s
+step 2200 loss 0.0390 359s
+step 2300 loss 0.0368 381s
+step 2400 loss 0.0355 394s
+step 2500 loss 0.0389 404s
+step 2600 loss 0.0371 415s
+step 2700 loss 0.0389 425s
+step 2800 loss 0.0394 435s
+step 2900 loss 0.0293 446s
+step 2999 loss 0.0419 459s
+{
+ "d": 76,
+ "layers": 3,
+ "params": 124920,
+ "train_s": 470.4,
+ "steps": 3000,
+ "B": 64,
+ "lr": 0.003,
+ "qat_fakequant_all": {
+  "n": 500,
+  "valid_json": 1.0,
+  "exact": 0.538,
+  "acc_room": 1.0,
+  "acc_dev": 0.998,
+  "acc_op": 0.928,
+  "acc_val": 0.758,
+  "acc_at": 0.794
+ },
+ "qat_fakequant_held_pairs": {
+  "n": 125,
+  "valid_json": 1.0,
+  "exact": 0.48,
+  "acc_room": 1.0,
+  "acc_dev": 1.0,
+  "acc_op": 0.928,
+  "acc_val": 0.712,
+  "acc_at": 0.784
+ },
+ "int_all": {
+  "n": 500,
+  "valid_json": 1.0,
+  "exact": 0.532,
+  "acc_room": 1.0,
+  "acc_dev": 0.998,
+  "acc_op": 0.928,
+  "acc_val": 0.756,
+  "acc_at": 0.79
+ },
+ "int_held_pairs": {
+  "n": 125,
+  "valid_json": 1.0,
+  "exact": 0.472,
+  "acc_room": 1.0,
+  "acc_dev": 1.0,
+  "acc_op": 0.928,
+  "acc_val": 0.704,
+  "acc_at": 0.784
+ },
+ "int_seen_pairs": {
+  "n": 375,
+  "valid_json": 1.0,
+  "exact": 0.552,
+  "acc_room": 1.0,
+  "acc_dev": 0.9973,
+  "acc_op": 0.928,
+  "acc_val": 0.7733,
+  "acc_at": 0.792
+ },
+ "int_eval_s": 2.8,
+ "demo": [
+  {
+   "prompt": "please dim the bedroom lights to 30 percent",
+   "int_json": "{\"room\":\"bedroom\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":10}"
+  },
+  {
+   "prompt": "turn off kitchen ac",
+   "int_json": "{\"room\":\"kitchen\",\"dev\":\"ac\",\"op\":\"off\"}"
+  },
+  {
+   "prompt": "hey can you lock the garage door",
+   "int_json": "{\"room\":\"garage\",\"dev\":\"lock\",\"op\":\"lock\"}"
+  },
+  {
+   "prompt": "set the living room ac to 21 degrees",
+   "int_json": "{\"room\":\"living\",\"dev\":\"ac\",\"op\":\"set\",\"val\":16}"
+  },
+  {
+   "prompt": "open the patio blinds",
+   "int_json": "{\"room\":\"patio\",\"dev\":\"blinds\",\"op\":\"open\"}"
+  },
+  {
+   "prompt": "office tv volume 15",
+   "int_json": "{\"room\":\"office\",\"dev\":\"tv\",\"op\":\"set\",\"val\":11}"
+  },
+  {
+   "prompt": "turn on the hallway lamps at 07:30",
+   "int_json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"off\",\"at\":\"09:30\"}"
+  },
+  {
+   "prompt": "kill the bathroom fan",
+   "int_json": "{\"room\":\"bath\",\"dev\":\"fan\",\"op\":\"off\"}"
+  },
+  {
+   "prompt": "unlock the hall door lock now",
+   "int_json": "{\"room\":\"hall\",\"dev\":\"lock\",\"op\":\"unlock\"}"
+  },
+  {
+   "prompt": "set lounge blinds to 65%",
+   "int_json": "{\"room\":\"living\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":95}"
+  }
+ ],
+ "bytes": {
+  "int8_weights": 113696,
+  "emb": 3268,
+  "int32_m_b": 11968,
+  "emb_off": 512
+ }
+}

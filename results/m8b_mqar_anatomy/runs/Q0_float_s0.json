@@ -1,0 +1,45 @@
+{
+ "arm": "Q0_float",
+ "spec": {
+  "part": 1,
+  "task": "fair",
+  "d": 192,
+  "H": 6,
+  "K": 8,
+  "qk": 0,
+  "ab": 0,
+  "act": 0,
+  "w": 0
+ },
+ "seed": 0,
+ "steps": 1500,
+ "lr": 0.002,
+ "params": 1436784,
+ "pattern": "DDDD",
+ "zero_mul": 0,
+ "train_s": 935.0,
+ "torch": "2.15.0+cpu",
+ "threads": 2,
+ "state_bytes": {
+  "i32": 98304,
+  "i16": 49176
+ },
+ "eval": {
+  "8": {
+   "acc_float": 1.0
+  },
+  "16": {
+   "acc_float": 1.0
+  },
+  "32": {
+   "acc_float": 0.9993
+  },
+  "64": {
+   "acc_float": 0.9742
+  },
+  "128": {
+   "acc_float": 0.736
+  }
+ },
+ "eval_s": 14.9
+}

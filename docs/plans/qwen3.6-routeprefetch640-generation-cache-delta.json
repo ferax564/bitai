@@ -1,0 +1,196 @@
+{
+  "conclusion": "Prompt route prefetch covered the full prompt. Three generated tokens added 24 full-prefix q4 fallback slots; the 640 MiB cache held all prompt and decode slots without eviction.",
+  "decode_cache_estimate": "docs/plans/qwen3.6-decode-cache-estimate-chat-3tok-plain-routeprefetch640.json",
+  "final_q4_cache": {
+    "budget_bytes": 671088640,
+    "enabled": true,
+    "entries": 360,
+    "evictions": 0,
+    "hits": 1018,
+    "misses": 360,
+    "resident_bytes": 637009920
+  },
+  "full_prefix_extra_q4_bytes_after_generation": 42467328,
+  "full_prefix_extra_slots_after_generation": 24,
+  "generated_tokens": [
+    "The",
+    " capital",
+    " of"
+  ],
+  "generation_steps": [
+    {
+      "fallback_source_quant_bytes": 594542592,
+      "fallback_unique_layer_experts": 336,
+      "last_token_decode_missing_slots": 49,
+      "last_token_decode_missing_weight_sum": 5.72003417275846,
+      "last_token_decode_new_missing_slots": 49,
+      "new_full_prefix_q4_bytes_since_previous": 0,
+      "new_full_prefix_slots_since_previous": 0,
+      "step": 1,
+      "token_text": "The"
+    },
+    {
+      "fallback_source_quant_bytes": 612237312,
+      "fallback_unique_layer_experts": 346,
+      "last_token_decode_missing_slots": 60,
+      "last_token_decode_missing_weight_sum": 7.457353793084621,
+      "last_token_decode_new_missing_slots": 41,
+      "new_full_prefix_q4_bytes_since_previous": 17694720,
+      "new_full_prefix_slots_since_previous": 10,
+      "step": 2,
+      "token_text": " capital"
+    },
+    {
+      "fallback_source_quant_bytes": 637009920,
+      "fallback_unique_layer_experts": 360,
+      "last_token_decode_missing_slots": 92,
+      "last_token_decode_missing_weight_sum": 11.940074115991592,
+      "last_token_decode_new_missing_slots": 53,
+      "new_full_prefix_q4_bytes_since_previous": 24772608,
+      "new_full_prefix_slots_since_previous": 14,
+      "step": 3,
+      "token_text": " of"
+    }
+  ],
+  "kind": "qwen_routeprefetch_generation_cache_delta",
+  "last_token_decode_totals": {
+    "cumulative_missing_slots": 143,
+    "cumulative_missing_weight_sum": 25.117462081834674,
+    "cumulative_q4_bytes": 253034496,
+    "cumulative_required_missing_slots": 143,
+    "cumulative_required_q4_bytes": 253034496,
+    "cumulative_selected_slots": 738,
+    "cumulative_skipped_missing_slots": 0,
+    "cumulative_skipped_q4_bytes": 0,
+    "generated_tokens": 3
+  },
+  "last_token_top_missing_layers": [
+    {
+      "layer": 10,
+      "missing_q4_bytes": 14155776,
+      "missing_slots": 8,
+      "missing_weight_sum": 1.3602203242480755
+    },
+    {
+      "layer": 18,
+      "missing_q4_bytes": 12386304,
+      "missing_slots": 7,
+      "missing_weight_sum": 1.3061387315392494
+    },
+    {
+      "layer": 22,
+      "missing_q4_bytes": 12386304,
+      "missing_slots": 7,
+      "missing_weight_sum": 0.6968902498483658
+    },
+    {
+      "layer": 8,
+      "missing_q4_bytes": 10616832,
+      "missing_slots": 6,
+      "missing_weight_sum": 1.1379110999405384
+    },
+    {
+      "layer": 33,
+      "missing_q4_bytes": 10616832,
+      "missing_slots": 6,
+      "missing_weight_sum": 0.8598426356911659
+    },
+    {
+      "layer": 0,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 0.506211668252945
+    },
+    {
+      "layer": 9,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 0.8725197687745094
+    },
+    {
+      "layer": 11,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 0.7362020649015903
+    },
+    {
+      "layer": 12,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 0.4485017620027065
+    },
+    {
+      "layer": 15,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 1.1968540661036968
+    }
+  ],
+  "last_token_top_missing_weight_layers": [
+    {
+      "layer": 21,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 1.5187092870473862
+    },
+    {
+      "layer": 10,
+      "missing_q4_bytes": 14155776,
+      "missing_slots": 8,
+      "missing_weight_sum": 1.3602203242480755
+    },
+    {
+      "layer": 18,
+      "missing_q4_bytes": 12386304,
+      "missing_slots": 7,
+      "missing_weight_sum": 1.3061387315392494
+    },
+    {
+      "layer": 27,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 1.2661594823002815
+    },
+    {
+      "layer": 15,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 1.1968540661036968
+    },
+    {
+      "layer": 8,
+      "missing_q4_bytes": 10616832,
+      "missing_slots": 6,
+      "missing_weight_sum": 1.1379110999405384
+    },
+    {
+      "layer": 14,
+      "missing_q4_bytes": 7077888,
+      "missing_slots": 4,
+      "missing_weight_sum": 0.890584371984005
+    },
+    {
+      "layer": 9,
+      "missing_q4_bytes": 8847360,
+      "missing_slots": 5,
+      "missing_weight_sum": 0.8725197687745094
+    },
+    {
+      "layer": 33,
+      "missing_q4_bytes": 10616832,
+      "missing_slots": 6,
+      "missing_weight_sum": 0.8598426356911659
+    },
+    {
+      "layer": 30,
+      "missing_q4_bytes": 3538944,
+      "missing_slots": 2,
+      "missing_weight_sum": 0.8358307406306267
+    }
+  ],
+  "prompt_prefetch_q4_bytes": 594542592,
+  "prompt_prefetch_slots": 336,
+  "q4_cache_budget_bytes": 671088640,
+  "route_plan": "docs/plans/qwen3.6-chat-exact-route-replay-plan-plain.json",
+  "trace": "docs/plans/qwen3.6-greedy-chat-3tok-plain-routeprefetch640.json"
+}

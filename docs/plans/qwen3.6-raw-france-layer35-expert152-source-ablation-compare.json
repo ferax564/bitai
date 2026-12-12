@@ -1,0 +1,47 @@
+{
+  "ablation": {
+    "contrib_norm": 1.795729160308838,
+    "expert": 152,
+    "layer": 35,
+    "weight": 0.3201700747013092
+  },
+  "ablation_artifact": "docs/plans/qwen3.6-raw-france-source-drop-layer35-expert152-paris.json",
+  "ablation_target": {
+    "rank": 1,
+    "score": 17.442424774169922,
+    "text": " Paris",
+    "token": "\u0120Paris",
+    "token_id": 11751
+  },
+  "ablation_top": {
+    "score": 17.442426681518555,
+    "text": " Paris",
+    "token": "\u0120Paris",
+    "token_id": 11751
+  },
+  "baseline_artifact": "docs/plans/qwen3.6-raw-france-source-top8-baseline-paris.json",
+  "baseline_target": {
+    "rank": 1,
+    "score": 17.766307830810547,
+    "text": " Paris",
+    "token": "\u0120Paris",
+    "token_id": 11751
+  },
+  "baseline_top": {
+    "score": 17.766307830810547,
+    "text": " Paris",
+    "token": "\u0120Paris",
+    "token_id": 11751
+  },
+  "interpretation": "Layer 35 expert 152 is supportive for the raw-France Paris logit but not individually decisive: dropping its last-token source contribution lowers Paris by about 0.324 logit while Paris remains rank 1.",
+  "kind": "qwen_source_last_token_expert_ablation_compare",
+  "max_rss_bytes": 1668333568,
+  "max_rss_within_limit": true,
+  "not_compression": "Source ablation only; this does not permit dropping the expert in runtime or compression.",
+  "prompt": "The capital of France is",
+  "source_ablation": true,
+  "target": " Paris",
+  "target_rank_delta": 0,
+  "target_score_delta": -0.323883056640625,
+  "top_token_match": true
+}

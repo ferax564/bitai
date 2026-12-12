@@ -1,0 +1,16 @@
+**1. Freeze `xrac_tile_i8` as the verified XRAC reference. Qualify the M1 gate.** The strongest result is exact integer inference on a trained checkpoint. The RTL matched all 29,163,520 comparisons across 49,920 validation tokens at **2.14323 BPB**, with zero inferred multipliers. The repaired netlist separately matched 6,336 values on one layer of one token. Against M2 XRAC, area and clock were essentially flat. The gain came chiefly from activation traffic, with a throughput cost of **630 → 597 tok/s at 50 MHz**.
+
+Report both M1 comparisons together. These are **system energy estimates** using post-placement activity and modeled SRAM. Clock gating is projected.
+
+| M1 energy/token ÷ XRAC-i8 energy/token | Ungated | Projected gated | ≥1.30× gate |
+|---|---:|---:|---|
+| Implemented M1, 4-byte activations | 1.44× | 1.40× | Clears both for these implementations |
+| M1 with 1-byte activation traffic, holding logic and cycles fixed | 1.36× | 1.24× | Clears ungated only in this sensitivity calculation |
+
+**A width-matched hardware pass remains unverified.** An actual M1-i8 implementation can change logic, quantization cost, and cycle count. Also fix the comparator labels in the headline. **3.66× mapped area and 2.11× estimated clock are M1/XRAC ratios**. The corresponding INT8 ratios are **3.73× and 2.18×**, with **2.35× ungated / 3.06× projected-gated** system energy. [M5A report, §§1.2–1.4](docs/plans/m5a-xrac-i8-rtl-and-bitnet-report.md)
+
+**2. Retire unstructured CPU `ReLU²` column-skipping as a decode headline. Drop the PR.** At **65–67% zero codes**, skipping cut `ffn_down` weight reads from **133 to 45 MB/token**. It delivered **1.30×** kernel speed at one thread and **0.93–0.97×** at four on this Zen 5 VM. The end-to-end changes are Amdahl projections from a standalone kernel: **+1.0–2.8% at 1T, −0.2–0.5% at 4T**. Keep the benchmark as a reproducible negative result. Report **67 vs 46 GB/s** as *effective whole-decode weight bandwidth*. The smaller byte footprint explains the direction of `roof512`’s tok/s lead. Different models, heads, and cache behavior preclude a “100% bytes” causal attribution or an isolated dense-kernel efficiency claim. [M5A report, §§2.2–2.5](docs/plans/m5a-xrac-i8-rtl-and-bitnet-report.md)
+
+**3. Spend the next hardware milestone on one fair, post-route comparison.** Use M5B’s converged quality results and M6’s shift controls to choose the candidate. Advance Shift-DeltaNet if those results support it. Route the candidate and width-matched, pipelined M1/INT8 controls together, using competitive multiplier implementations, the same timing target, traffic, and memory accounting. Publish achieved **tokens/s, area, and energy/token** alongside model quality. Use implemented clock gating if the gated **1.30×** threshold is a paper claim. Keep head-level M6 numbers labeled as head-level.
+
+**Defer the 22–24-bit redesign.** The observed maximum of **1,219,705** fits signed 22 bits on this checkpoint and trace. A general width guarantee still needs bounds on intermediate shifts, sums, and rounding. A fair routed control resolves the uncertainty that already changes the milestone verdict.

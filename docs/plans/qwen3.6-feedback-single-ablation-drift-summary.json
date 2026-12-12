@@ -1,0 +1,104 @@
+{
+  "ablated_artifact": "docs/plans/qwen3.6-drift-feedback-ablate-raw-france-shared-l7-e245-generate8.json",
+  "ablated_max_rss_bytes": 3793371136,
+  "ablated_text": "The capital of France is Paris, a city renowned for its iconic",
+  "all_within_8gb": true,
+  "baseline_artifact": "docs/plans/qwen3.6-drift-baseline-raw-france-generate8.json",
+  "baseline_max_rss_bytes": 3882860544,
+  "baseline_text": "The capital of France is Paris, a city renowned for its iconic",
+  "dropped_layer_expert": [
+    7,
+    245
+  ],
+  "kind": "qwen_feedback_single_ablation_drift_summary",
+  "max_abs_baseline_token_score_delta": 0.10681915283203125,
+  "max_hidden_rel_l2": 0.051461082241694184,
+  "max_top256_js": 0.0006473461696213101,
+  "min_top20_overlap": 0.95,
+  "rows": [
+    {
+      "ablated_text": " Paris",
+      "baseline_text": " Paris",
+      "baseline_token_score_delta": 0.0,
+      "hidden_rel_l2": 0.0,
+      "same_token": true,
+      "step": 1,
+      "top20_overlap": 1.0,
+      "top256_js": 0.0
+    },
+    {
+      "ablated_text": ",",
+      "baseline_text": ",",
+      "baseline_token_score_delta": -0.009487152099609375,
+      "hidden_rel_l2": 0.008361354966522941,
+      "same_token": true,
+      "step": 2,
+      "top20_overlap": 1.0,
+      "top256_js": 1.1063132569403721e-05
+    },
+    {
+      "ablated_text": " a",
+      "baseline_text": " a",
+      "baseline_token_score_delta": -0.024988174438476562,
+      "hidden_rel_l2": 0.014246403619046857,
+      "same_token": true,
+      "step": 3,
+      "top20_overlap": 1.0,
+      "top256_js": 0.00010563071927361772
+    },
+    {
+      "ablated_text": " city",
+      "baseline_text": " city",
+      "baseline_token_score_delta": -0.07490921020507812,
+      "hidden_rel_l2": 0.051461082241694184,
+      "same_token": true,
+      "step": 4,
+      "top20_overlap": 1.0,
+      "top256_js": 0.0005975717259020999
+    },
+    {
+      "ablated_text": " renowned",
+      "baseline_text": " renowned",
+      "baseline_token_score_delta": -0.10681915283203125,
+      "hidden_rel_l2": 0.04924079664288337,
+      "same_token": true,
+      "step": 5,
+      "top20_overlap": 1.0,
+      "top256_js": 0.0006473461696213101
+    },
+    {
+      "ablated_text": " for",
+      "baseline_text": " for",
+      "baseline_token_score_delta": -0.01255035400390625,
+      "hidden_rel_l2": 0.01873814227802325,
+      "same_token": true,
+      "step": 6,
+      "top20_overlap": 0.95,
+      "top256_js": 5.99975568939645e-06
+    },
+    {
+      "ablated_text": " its",
+      "baseline_text": " its",
+      "baseline_token_score_delta": -0.013475418090820312,
+      "hidden_rel_l2": 0.011815350165825425,
+      "same_token": true,
+      "step": 7,
+      "top20_overlap": 1.0,
+      "top256_js": 3.8510542331572675e-06
+    },
+    {
+      "ablated_text": " iconic",
+      "baseline_text": " iconic",
+      "baseline_token_score_delta": -0.028810501098632812,
+      "hidden_rel_l2": 0.012731740699611851,
+      "same_token": true,
+      "step": 8,
+      "top20_overlap": 1.0,
+      "top256_js": 9.080895691209167e-05
+    }
+  ],
+  "same_all_tokens": true,
+  "skipped_feedback_count": 3,
+  "skipped_feedback_mass": 0.27355097234249115,
+  "warning": "Single generated-feedback expert ablation under exact local-source sparse path; candidate evidence only, not pruning approval."
+}

@@ -1,0 +1,153 @@
+{
+  "artifacts": {
+    "baseline_native_lowbit_linear_no_linear_cache": "docs/plans/qwen3.6-auto-schedule-cache-policy-tool-json-12tok-native-lowbit-linear.json",
+    "lowbit_linear_cache1536": "docs/plans/qwen3.6-auto-schedule-cache-policy-tool-json-12tok-lowbit-linear-cache1536.json"
+  },
+  "case": "tool_json",
+  "fidelity": {
+    "first_id_mismatch": null,
+    "generated_token_ids": [
+      90,
+      198,
+      220,
+      328,
+      2447,
+      763,
+      328,
+      57590,
+      487,
+      198,
+      220,
+      328
+    ],
+    "generated_token_texts": [
+      "{",
+      "\n",
+      " ",
+      " \"",
+      "location",
+      "\":",
+      " \"",
+      "Paris",
+      "\",",
+      "\n",
+      " ",
+      " \""
+    ],
+    "layers_compared": 1960,
+    "max_abs_score_delta": 0.0,
+    "max_weight_abs_delta": 0.0,
+    "mean_weight_abs_delta": 0.0,
+    "route_json_exact_match": true,
+    "rows_compared": 49,
+    "score_deltas": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "text_matches": true,
+    "token_ids_match": true,
+    "token_texts_match": true,
+    "top_expert_id_mismatch_layers": 0,
+    "top_expert_ids_match": true
+  },
+  "kind": "qwen3.6_lowbit_linear_cache1536_compare",
+  "lowbit_linear_cache": {
+    "budget_bytes": 1610612736,
+    "enabled": true,
+    "entries": 310,
+    "evictions": 0,
+    "hits": 14880,
+    "loaded_bytes": 1497088000,
+    "loaded_entries": 310,
+    "misses": 310,
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 1497088000,
+    "skipped_insertions": 0
+  },
+  "native_stats": {
+    "compiled": true,
+    "enabled": true,
+    "expert_calls": 15680,
+    "fallback_expert_calls": 0,
+    "fused_expert_calls": 15680,
+    "linear_calls": 15190,
+    "native_linear_calls": 15190,
+    "python_expert_calls": 0,
+    "python_linear_calls": 0
+  },
+  "notes": [
+    "Exact local-source runtime optimization only; compression gate remains closed.",
+    "Cache stores packed q4/q8 qlinear tensors, not dequantized matrices."
+  ],
+  "resource_guard": {
+    "baseline_max_rss_bytes": 3700981760,
+    "cache_max_rss_bytes": 5423906816,
+    "cache_max_rss_within_limit": true,
+    "max_rss_limit_bytes": 8589934592
+  },
+  "status": "accepted_exact_local_runtime_candidate",
+  "timing_s": {
+    "baseline_wall": 84.56088387500495,
+    "cache_wall": 47.999787750071846,
+    "sections": {
+      "decode.feedback_step": {
+        "baseline": 17.890312372823246,
+        "cache": 7.998605163884349,
+        "delta_s": -9.891707208938897
+      },
+      "decode.logits": {
+        "baseline": 3.967518957098946,
+        "cache": 3.9036804570350796,
+        "delta_s": -0.06383850006386638
+      },
+      "mixer.full_attention": {
+        "baseline": 6.642539628315717,
+        "cache": 1.99205274193082,
+        "delta_s": -4.650486886384897
+      },
+      "mixer.linear_attention": {
+        "baseline": 26.67881876300089,
+        "cache": 7.9743451866088435,
+        "delta_s": -18.704473576392047
+      },
+      "packed_cache_schedule.before": {
+        "baseline": 20.445817836094648,
+        "cache": 21.22892433241941,
+        "delta_s": 0.7831064963247627
+      },
+      "prefill": {
+        "baseline": 62.399089208920486,
+        "cache": 35.77695633296389,
+        "delta_s": -26.622132875956595
+      },
+      "source_cache_schedule.before": {
+        "baseline": 3.3641403326764703,
+        "cache": 2.6838185377418995,
+        "delta_s": -0.6803217949345708
+      },
+      "sparse_moe": {
+        "baseline": 22.83956810378004,
+        "cache": 9.749419384868816,
+        "delta_s": -13.090148718911223
+      },
+      "step_token_total": {
+        "baseline": 56.42091579141561,
+        "cache": 19.803720085998066,
+        "delta_s": -36.617195705417544
+      }
+    },
+    "wall_delta_s": -36.5610961249331,
+    "wall_speedup_pct": 43.2364167089082
+  }
+}

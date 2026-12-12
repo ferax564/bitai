@@ -1,0 +1,123 @@
+OpenROAD 26Q4-2853-g93e80ffb10 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+=== RESUMED FROM slice.droute.odb ===
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file ~/pdk/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation latch_bank_slice (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 23564 rc segments
+[INFO RCX-0439] Coupling Cap extraction latch_bank_slice ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 68277 wires extracted
+[INFO RCX-0442] 100% of 68277 wires extracted
+[INFO RCX-0045] Extract 5172 nets, 28736 rsegs, 28736 caps, 87166 ccs
+[INFO RCX-0443] 5172 nets finished
+=== POST-ROUTE (OpenRCX SPEF, propagated clock) ===
+wns max 0.00
+tns max 0.00
+worst slack max 0.00
+worst slack min 0.32
+Startpoint: _2411_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: g_w[52].g_b[1].lat (positive level-sensitive latch clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     1.487    1.487   clock network delay (propagated)
+            0.054    0.000    1.487 ^ _2411_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.092    0.852    0.868    2.355 ^ _2411_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.183    0.876    0.823    3.178 ^ fanout142/X (sky130_fd_sc_hd__buf_2)
+            0.876    0.020    3.198 ^ g_w[52].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)
+                              3.198   data arrival time
+
+                     0.000    0.000   clock clk (rise edge)
+                     1.466    1.466   clock network delay (propagated)
+                    -0.250    1.216   clock uncertainty
+                     0.000    1.216   clock reconvergence pessimism
+                              1.216 ^ g_w[52].g_b[1].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+                     1.982    3.198   time borrowed from endpoint
+                              3.198   data required time
+---------------------------------------------------------------------------
+                              3.198   data required time
+                             -3.198   data arrival time
+---------------------------------------------------------------------------
+                              0.000   slack (MET)
+
+Time Borrowing Information
+---------------------------------------------
+clk nominal pulse width                20.000
+clock latency difference               -0.141
+library setup time                     -0.289
+---------------------------------------------
+max time borrow                        19.570
+---------------------------------------------
+actual time borrow                      1.982
+open edge uncertainty                  -0.250
+---------------------------------------------
+time given to startpoint                1.732
+---------------------------------------------
+
+
+Startpoint: g_w[2].g_b[27].lat (positive level-sensitive latch clocked by clk)
+Endpoint: _2405_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   1.517    1.517   clock network delay (propagated)
+   0.000    1.517 ^ g_w[2].g_b[27].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+   0.331    1.848 ^ g_w[2].g_b[27].lat/Q (sky130_fd_sc_hd__dlxtp_1)
+   0.094    1.942 v _1883_/Y (sky130_fd_sc_hd__a222oi_1)
+   0.083    2.025 ^ _1897_/Y (sky130_fd_sc_hd__nand4_1)
+   0.000    2.025 ^ _2405_/D (sky130_fd_sc_hd__dfxtp_1)
+            2.025   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   1.478    1.478   clock network delay (propagated)
+   0.250    1.728   clock uncertainty
+   0.000    1.728   clock reconvergence pessimism
+            1.728 ^ _2405_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.020    1.708   library hold time
+            1.708   data required time
+-----------------------------------------------------------
+            1.708   data required time
+           -2.025   data arrival time
+-----------------------------------------------------------
+            0.317   slack (MET)
+
+
+Design area 80077 um^2 76% utilization.
+Cell type report:                       Count        Area
+  Fill cell                              4300    25190.41
+  Tap cell                               1391     1740.42
+  Other                                   238     1191.14
+  Clock buffer                            172     3874.97
+  Timing Repair Buffer                    151     2542.44
+  Clock inverter                          106     2129.54
+  Clock gate cell                        1512    26848.25
+  Sequential cell                        2112    32030.72
+  Multi-Input combinational cell         1189     9719.32
+  Total                                 11171   105267.21
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             5.45e-05   1.39e-05   1.68e-08   6.84e-05   7.2%
+Combinational          1.55e-05   7.40e-05   3.65e-09   8.95e-05   9.4%
+Clock                  4.97e-04   2.96e-04   1.98e-08   7.93e-04  83.4%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.67e-04   3.84e-04   4.02e-08   9.50e-04 100.0%
+                          59.6%      40.4%       0.0%
+DIE_AREA_UM2 119477.379025
+CORE_AREA_UM2 105267.2096
+ROUTE_DONE
+post slice rc=0

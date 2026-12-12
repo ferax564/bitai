@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "moe_layer": "docs/plans/qwen3.6-runtime-smoke-native-moe-layer-current-profile.json",
+    "per_expert": "docs/plans/qwen3.6-runtime-smoke-native-q4-perexpert-current-profile.json"
+  },
+  "decision": "keep_native_moe_layer_experimental_off_by_default",
+  "exact_top8_invariant_passed": true,
+  "interpretation": "Current one-token rerun shows exact parity. Use this as kernel/data-path evidence only; compression remains blocked by the golden-teacher gate.",
+  "kernel_speedup_moe_vs_per_expert": 0.9769088653711974,
+  "kind": "qwen_native_q4_perexpert_vs_moe_layer_current_compare",
+  "missing_expert_slots": 0,
+  "moe_layer": {
+    "max_rss_bytes": 2948907008,
+    "native_compute_s": 7.840648202574812,
+    "native_expert_calls": 1920,
+    "native_moe_layer_calls_actual": 240,
+    "native_moe_layer_expert_slots": 1920,
+    "native_moe_layer_non_kernel_s_estimate": 0.011019131517969072,
+    "native_moe_layer_prepare_s": 0.009986624005250633,
+    "native_moe_layer_s": 7.851667334092781,
+    "wall_s": 12.594479124993086
+  },
+  "per_expert": {
+    "max_rss_bytes": 2935980032,
+    "native_compute_s": 7.659598739352077,
+    "native_expert_calls": 1920,
+    "native_expert_total_s": 7.665647674235515,
+    "native_moe_layer_calls_actual": 0,
+    "native_python_dispatch_s_estimate": 0.006048934883438051,
+    "wall_s": 12.382813083007932
+  },
+  "prompt": "The capital of France is",
+  "same_text": true,
+  "selected_expert_slots": 1920,
+  "skipped_expert_slots": 0,
+  "text": "The capital of France is Paris",
+  "wall_speedup_moe_vs_per_expert": 0.9831937438710654
+}

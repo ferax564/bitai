@@ -1,0 +1,181 @@
+{
+ "tool_sha256": "39183a471ff0631adf877bc5740065da2803e4db626353526f0a3c62dee229cd",
+ "milestone": "T1-A2-CAN real CAN-bus multi-ECU associative-memory screen (ORNL ROAD ambient)",
+ "verdict": "MECHANISM_DEMO_HOLD_AS_FLAGSHIP",
+ "criteria": {
+  "real_dataset_ge25_ecus_chrono_split": true,
+  "capacity_wall_dn4_minus_ed32_ed64_pp": {
+   "GRU_ED32": 28.35581312931268,
+   "GRU_ED64": 28.008713961099872
+  },
+  "capacity_wall": true,
+  "quality_qualified_grus_within_2pp": [],
+  "smallest_qualified_gru": null,
+  "energy_x_vs_smallest_qualified_gru": null,
+  "energy_x_vs_smallest_qualified_gru_leak64_dyn2x": null,
+  "energy_x_vs_gdn40_event": 18.943845590131907,
+  "energy_x_vs_gdn40_always": 66.69451175941192,
+  "energy_win_ge2x_both": true,
+  "oracle_zero_mismatch": true,
+  "kill_condition_met": false
+ },
+ "secondary_J_per_memory_attributable_correct_x": {
+  "definition": "comparator J / ((acc - prior_acc) * queries) over the same for DN4 skip-on",
+  "ratios": {
+   "DN4_skip_off": 3.231321119902355,
+   "GDN40_always": 59.01604423545473,
+   "GDN40_event": 16.76286098876911,
+   "GRU_ED32_int8_event": 1.0064581620149065,
+   "GRU_ED32_int8_event_leak16": 1.008138492882586,
+   "GRU_ED32_int8_event_leak64_dyn2x": 1.7164320284756545,
+   "GRU_ED64_int8_event": 2.199073167807851,
+   "GRU_ED64_int8_event_leak16": 2.2006633504269515,
+   "GRU_ED64_int8_event_leak64_dyn2x": 4.002878845042536,
+   "GRU_ED128_int8_event": 5.417307534663616,
+   "GRU_ED128_int8_event_leak16": 5.4187191856242505,
+   "GRU_ED128_int8_event_leak64_dyn2x": 10.280099715196805,
+   "GRU_ED256_int8_event": 16.347177595184252,
+   "GRU_ED256_int8_event_leak16": 16.348507281768754,
+   "GRU_ED256_int8_event_leak64_dyn2x": 31.788439440314264
+  }
+ },
+ "raw_J_per_correct_x_vs_unqualified_grus": {
+  "GRU_ED32": 0.27194563943644734,
+  "GRU_ED64": 0.6238927507236833,
+  "GRU_ED128": 1.7057943090321328,
+  "GRU_ED256": 5.420816528009023
+ },
+ "test_acc_mean": {
+  "DN4": 0.8272217473785153,
+  "GDN": 0.9120265171256436,
+  "GRU_ED32": 0.5436636160853885,
+  "GRU_ED64": 0.5471346077675165,
+  "GRU_ED128": 0.5553169755467072,
+  "GRU_ED256": 0.5598094602764285
+ },
+ "dn4_minus_family_pp": {
+  "GDN": -8.480476974712836,
+  "GRU_ED32": 28.35581312931268,
+  "GRU_ED64": 28.008713961099872,
+  "GRU_ED128": 27.190477183180807,
+  "GRU_ED256": 26.741228710208674
+ },
+ "prior_baseline_test_acc": 0.4824365736204632,
+ "gru_long_training_sensitivity_test_acc": {
+  "GRU_ED256_s0_long5x": 0.5953845191686298,
+  "GRU_ED64_s0_long5x": 0.5725989701682337
+ },
+ "dataset_pooled": {
+  "frames": 24149519,
+  "distinct_arb_id_all": 106,
+  "distinct_arb_id_train": 106,
+  "gap_ms_median_p95_max": [
+   0.001,
+   1.258,
+   19759.822
+  ],
+  "fps_1s_p5_median_p95": [
+   798.0,
+   2391.0,
+   2396.0
+  ],
+  "tick_us": 100,
+  "silent_tick_frac": 0.7748780803025043,
+  "regime_silent_tick_frac": {
+   "idle": 0.7620527606361107,
+   "drive": 0.7757199569166016
+  },
+  "tick_collisions_pushed_frac": 0.637093807127173
+ },
+ "query_stats_test": {
+  "blocks": 64,
+  "frames": 65536,
+  "queries": 47969,
+  "queries_per_block": 749.515625,
+  "lag_frames_p5_med_p95_max": [
+   18.0,
+   42.0,
+   239.0,
+   866
+  ],
+  "recall_age_ms_med_p95_max": [
+   19.8,
+   100.1,
+   6441.1
+  ],
+  "distinct_query_ids": 66,
+  "oov_frames_frac": 0.0,
+  "block_silent_tick_frac_mean": 0.7704190947355022
+ },
+ "notes": [
+  "di=17 idle transition is an extended B16 software tile, not frozen M10b RTL",
+  "energy is a trace-driven modeled ledger; no CAN hardware was synthesized",
+  "GRU energies use pre-route INT8 MAC anchors; leakage-aware rows add 16/64-lane tile leakage"
+ ],
+ "pre_registered_letter_verdict": "STRONG_PASS",
+ "audit_status": "CONDITIONAL PROMOTE for mechanism & operating-point analysis; HOLD as application flagship (Fable + Astra 2026-12-05)",
+ "explicit_table_control": {
+  "bytes": 848,
+  "core_W_avg_uW": 0.17729761400249036,
+  "DN4_W_avg_uW": 4336.554128201003,
+  "DN4_over_table_core_x": 29567.86298884902,
+  "DN4_over_table_with_shared_oh_x": 19722.248553574434
+ },
+ "deadline_physical_wire_frame": {
+  "DN4": {
+   "worst_frame_busy_us": 49.663999999999994,
+   "avg_frame_busy_us": 43.007753906249995,
+   "physical_wire_frame_us": 230.0,
+   "mean_interarrival_us": 418.23504809703053,
+   "fits_230us_wire_frame": true,
+   "fits_mean_interarrival": true
+  },
+  "GDN": {
+   "worst_frame_busy_us": 500.71999999999997,
+   "avg_frame_busy_us": 433.61071472167964,
+   "physical_wire_frame_us": 230.0,
+   "mean_interarrival_us": 418.23504809703053,
+   "fits_230us_wire_frame": false,
+   "fits_mean_interarrival": false
+  },
+  "GRU_ED32": {
+   "worst_frame_busy_us": 5.4,
+   "avg_frame_busy_us": 5.4,
+   "physical_wire_frame_us": 230.0,
+   "mean_interarrival_us": 418.23504809703053,
+   "fits_230us_wire_frame": true,
+   "fits_mean_interarrival": true
+  },
+  "GRU_ED64": {
+   "worst_frame_busy_us": 14.64,
+   "avg_frame_busy_us": 14.64,
+   "physical_wire_frame_us": 230.0,
+   "mean_interarrival_us": 418.23504809703053,
+   "fits_230us_wire_frame": true,
+   "fits_mean_interarrival": true
+  },
+  "GRU_ED128": {
+   "worst_frame_busy_us": 44.64,
+   "avg_frame_busy_us": 44.64,
+   "physical_wire_frame_us": 230.0,
+   "mean_interarrival_us": 418.23504809703053,
+   "fits_230us_wire_frame": true,
+   "fits_mean_interarrival": true
+  },
+  "GRU_ED256": {
+   "worst_frame_busy_us": 150.72,
+   "avg_frame_busy_us": 150.72,
+   "physical_wire_frame_us": 230.0,
+   "mean_interarrival_us": 418.23504809703053,
+   "fits_230us_wire_frame": true,
+   "fits_mean_interarrival": true
+  }
+ },
+ "audit_notes": [
+  "Explicit 106 x 8 B = 848 B per-arb_id register file achieves 100% accuracy at every lag for ~0.177 uW core (~24,500x cheaper than DN4 4,337 uW; ~193x cheaper even charging shared timer/wake/encoder).",
+  "Against a physical ~230 us wire frame, GRU-ED256 (150.7 us) fits; GDN-40 still misses both 230 us burst (500.7 us) and 418.2 us mean inter-arrival (433.6 us avg).",
+  "DN4 recall drops below the 0.482 prior and GRU-ED256 (0.484) at lag 128-255 (0.457; 13% of test queries).",
+  "DN4 seeds spread 0.865 vs 0.789, so true uncertainty on the 18.94x ratio vs GDN-40 is ~+-5% beyond the block-only CI [18.82, 19.07].",
+  "Within-capture chronological split by frame index (one val/test logger timestamp tie at 38.183191 s); counts 106 distinct arb_ids (not mapped to physical ECUs)."
+ ]
+}

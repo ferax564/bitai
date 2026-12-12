@@ -1,0 +1,58 @@
+{
+  "baseline_cache_mb": 0,
+  "generated_count": 12,
+  "interpretation": "For this 12-token no-thinking tool JSON decode, 256 MiB is already a meaningful exact q4 cache: it preserves output/scores, has 1,068 hits, and costs about 0.27 GiB RSS over no-cache. 512 MiB improves hits but costs another ~0.25 GiB RSS.",
+  "kind": "qwen_sparse_cached_tool_json_q4cache_budget_summary",
+  "prompt_artifact": "docs/plans/qwen3.6-tool-json-no-thinking-prompt.json",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache0.json",
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "max_rss_bytes": 1428701184,
+      "max_rss_gib": 1.331,
+      "max_score_delta_vs_baseline": 0.0,
+      "q4_cache": {
+        "enabled": false
+      },
+      "q4_cache_mb": 0,
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256.json",
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "max_rss_bytes": 1718337536,
+      "max_rss_gib": 1.6,
+      "max_score_delta_vs_baseline": 0.0,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "enabled": true,
+        "entries": 151,
+        "evictions": 906,
+        "hits": 1068,
+        "misses": 1057,
+        "resident_bytes": 267190272
+      },
+      "q4_cache_mb": 256,
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache512.json",
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "max_rss_bytes": 1983741952,
+      "max_rss_gib": 1.848,
+      "max_score_delta_vs_baseline": 0.0,
+      "q4_cache": {
+        "budget_bytes": 536870912,
+        "enabled": true,
+        "entries": 303,
+        "evictions": 432,
+        "hits": 1390,
+        "misses": 735,
+        "resident_bytes": 536150016
+      },
+      "q4_cache_mb": 512,
+      "tokens_match_baseline": true
+    }
+  ],
+  "warning": "Exact cache budget comparison only; not lossy compression or official teacher truth."
+}

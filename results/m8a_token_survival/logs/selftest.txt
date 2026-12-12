@@ -1,0 +1,16 @@
+ok  splits: train 86,521,468 tok, val 50,000, test 50,000, long 16x2049
+ok  RoPE (theta 1e4): q.k depends on relative offset only; no learned positional embedding
+ok  param match within 0.057%: {'FPTF': 4204800, 'BITNET': 4207200, 'FPGDN': 4205088, 'DN4': 4204832}
+ok  causality: perturbing tokens >= t+1 leaves logits <= t unchanged for all 4 arms
+ok  train window stream: non-overlapping, each window used once
+FAIL DN4 random-init int vs sim: 3.68674 vs 3.68331 (|d| 0.00343), max|acc| 3134, max|int| 481044
+Traceback (most recent call last):
+  File "/home/user/bitai/tools/bench_m8a_token_survival.py", line 572, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/user/bitai/tools/bench_m8a_token_survival.py", line 560, in main
+    self_test(a.data)
+  File "/home/user/bitai/tools/bench_m8a_token_survival.py", line 477, in self_test
+    assert abs(r["int_vs_sim_bpb"]) <= 0.002 and r["int32_safe"], r
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'int_bpb': np.float64(3.68674), 'sim_bpb': np.float64(3.68331), 'int_vs_sim_bpb': np.float64(0.00343), 'int_argmax_agree': 0.74219, 'int_max_abs': 481044, 'int32_safe': True, 'acc_max_abs': 3134, 'matmul_in_max_abs': 127, 'int_eval_s': 0.5, 'active_frac_int': [0.4161, 0.4149, 0.4138, 0.4198], 'L0_maxS': 224517, 'L1_maxS': 253481, 'L2_maxS': 234047, 'L3_maxS': 250954}

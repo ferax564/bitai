@@ -1,0 +1,77 @@
+{
+ "directed_t1a_engine": {
+  "idle_closed_form_cases": 4000,
+  "idle_closed_form_mismatch": 0,
+  "synthetic": {
+   "reads": 320,
+   "read_mismatch": 0,
+   "digests": 839,
+   "digest_mismatch": 0,
+   "end_mismatch": 0,
+   "stats": {
+    "wakes": 778,
+    "reads": 160,
+    "idle_deaths": 3,
+    "event_deaths": 0,
+    "rescales": 19,
+    "max_idle_gap": 27998
+   }
+  },
+  "evstep_vs_mix_b16": {
+   "steps": 600,
+   "read_mismatch": 0,
+   "rescales": 19
+  },
+  "pass": true
+ },
+ "K32_seed0": {
+  "totals": {
+   "streams": 29,
+   "ticks": 1134847,
+   "reads_compared": 5344,
+   "read_mismatch": 0,
+   "digests_compared": 18618,
+   "digest_mismatch": 0,
+   "end_mismatch": 0,
+   "dense_s": 111.0,
+   "max_silent_gap_ticks": 200016,
+   "pass": true
+  },
+  "skip_on_stats": {
+   "wakes": 13274,
+   "reads": 5344,
+   "idle_deaths": 4,
+   "event_deaths": 0,
+   "rescales": 181,
+   "max_idle_gap": 200016
+  },
+  "lut_sha256": "dce7dc2ee14274444ab22ba0f895e2909a799bc29a35973825e39b71cc0e3989",
+  "streams": "all test meetings + all-day stream 0 (MODELED 16 h day, multi-hour silent gaps)"
+ },
+ "K64_seed0": {
+  "totals": {
+   "streams": 29,
+   "ticks": 1134847,
+   "reads_compared": 4957,
+   "read_mismatch": 0,
+   "digests_compared": 18163,
+   "digest_mismatch": 0,
+   "end_mismatch": 0,
+   "dense_s": 104.2,
+   "max_silent_gap_ticks": 188981,
+   "pass": true
+  },
+  "skip_on_stats": {
+   "wakes": 13206,
+   "reads": 4957,
+   "idle_deaths": 4,
+   "event_deaths": 0,
+   "rescales": 180,
+   "max_idle_gap": 188981
+  },
+  "lut_sha256": "61c5f534847126e45550d6fd74bccb20f38d96ed861e5e87d58483ec8c31986d",
+  "streams": "all test meetings + all-day stream 0 (MODELED 16 h day, multi-hour silent gaps)"
+ },
+ "pass": true,
+ "note": "di=17 (idle entry, log2a=-128/tick) is the EXTENDED SOFTWARE tile from T1-A (patched LOG2A copy), not the frozen M10b RTL ROM (defines 0..16); no RTL replay of the idle entry."
+}

@@ -1,0 +1,251 @@
+{
+  "compression_gate": "closed_until_official_teacher_parity",
+  "current_default_runtime_policy": "prompt-local exact schedules plus on-demand exact fallback; use route evidence for cache/prefetch, not global pruning",
+  "date": "2026-07-02",
+  "global_rules": [
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-working-path.md",
+        "docs/plans/qwen3.6-route-firing-summary.md"
+      ],
+      "policy": "required",
+      "reason": "Route mass and static K retention have repeatedly failed fidelity; exact sparse runtime must load selected top-8 experts on demand.",
+      "rule": "accepted_exact_mode_never_drops_selected_top8"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-answer-paris-layer39-ablation-summary.json"
+      ],
+      "policy": "protected",
+      "reason": "Layer-39 shared expert ablations show large answer-token score effects; shared experts are active circuit paths, not optional bookkeeping.",
+      "rule": "shared_experts_exact"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-current-working-path.md"
+      ],
+      "policy": "rejected_for_compression",
+      "reason": "K192/K-style packs are useful local mechanics scaffolds but are not accepted compression because source fidelity and official teacher parity are not proven.",
+      "rule": "static_global_k_not_accepted"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json"
+      ],
+      "policy": "cache_prefetch_only",
+      "reason": "High route mass and high reuse can preserve short prefixes when ablated but still move scores and are not standalone pruning gates.",
+      "rule": "route_mass_frequency_are_cache_signals_only"
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-late-lowweight100-ablation-gate.json",
+        "docs/plans/qwen3.6-late-lowweight100-cross-prompt-ablation-summary.json"
+      ],
+      "policy": "prompt_gated_candidate_only",
+      "reason": "Batch100 preserves some prompts but fails arithmetic-control; it can only be considered behind per-prompt gates.",
+      "rule": "late_lowweight_batch100_not_general_policy"
+    }
+  ],
+  "kind": "qwen_current_expert_policy_ledger",
+  "layer_policies": [
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-layer26-moe-margin-ledger.json"
+      ],
+      "layer": 26,
+      "policy": "protect_route_and_input_fidelity",
+      "reason": "Layer-26 MoE is the second-largest damaging transform in the France 22:181 circuit; route swap is visible but loss is distributed."
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-layer27-attn-head-summary.json",
+        "docs/plans/qwen3.6-france-e181-margin-propagation-ledger.json"
+      ],
+      "layer": 27,
+      "policy": "not_primary_pruning_target_for_france_e181",
+      "reason": "Layer-27 attention/mixer mostly inherits damaged state; layer-27 MoE is the strongest compensator."
+    },
+    {
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-layer31-moe-margin-ledger.json",
+        "docs/plans/qwen3.6-france-e181-layer31-contrib-vector-drift.json"
+      ],
+      "layer": 31,
+      "policy": "same_route_input_state_sensitive",
+      "reason": "Layer-31 has unchanged route IDs under the upstream drop, but routed recovery is worse and fixed expert outputs rotate under input drift."
+    }
+  ],
+  "scope": "local MLX/Unsloth q4 source evidence; official teacher gate still closed",
+  "slot_policies": [
+    {
+      "compression_action": "do_not_prune_or_approximate_without_prompt_specific_fidelity_gate",
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-circuit-summary.json",
+        "docs/plans/qwen3.6-france-e181-margin-propagation-ledger.json",
+        "docs/plans/qwen3.6-protected-expert-matrix-card.json",
+        "docs/plans/qwen3.6-protected-expert-circuit-card.json"
+      ],
+      "label": "France adjective iconic feature",
+      "policy": "protect_exact_when_selected",
+      "reason": "Rank-1 on the France adjective context; dropping it flips iconic to rich through downstream amplification.",
+      "slot": "22:181"
+    },
+    {
+      "compression_action": "do_not_global_prune; may be prompt-local ablation experiment only",
+      "evidence": [
+        "docs/plans/qwen3.6-france-layer31-e8-rescue-ablation-summary.json",
+        "docs/plans/qwen3.6-layer31-e8-cross-prompt-route-presence.json",
+        "docs/plans/qwen3.6-protected-expert-matrix-card.json",
+        "docs/plans/qwen3.6-protected-expert-circuit-card.json"
+      ],
+      "label": "France rich-leaning counter-feature",
+      "policy": "prompt_local_causal_cache_only",
+      "reason": "Dropping it rescues the France 22:181 ablation, but it appears across saved raw-France, tool, and chat traces, including top-1 uses.",
+      "slot": "31:8"
+    },
+    {
+      "compression_action": "do_not_prune; investigate only with prompt-specific ablation",
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-layer26-moe-margin-ledger.json"
+      ],
+      "label": "France layer-26 baseline routed support lead",
+      "policy": "causal_lead_protect_until_verified",
+      "reason": "Baseline-only route in layer-26 swap; direct projection leans iconic over rich, but layer loss is distributed.",
+      "slot": "26:135"
+    },
+    {
+      "compression_action": "do_not_use_as_pruning_signal; route drift/input drift diagnostic only",
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-layer26-moe-margin-ledger.json"
+      ],
+      "label": "France layer-26 drop-route replacement",
+      "policy": "causal_lead_track_input_state",
+      "reason": "Appears after upstream drop and leans against iconic, but full layer-26 loss is distributed across routed recovery.",
+      "slot": "26:70"
+    },
+    {
+      "compression_action": "do_not_prune; same-route output can change when hidden state drifts",
+      "evidence": [
+        "docs/plans/qwen3.6-france-e181-layer31-moe-margin-ledger.json"
+      ],
+      "label": "Layer-31 iconic support weakened by upstream state",
+      "policy": "protect_input_state_fidelity",
+      "reason": "Route IDs are stable, but expert 216 loses most direct iconic-leaning projection under the upstream 22:181 drop.",
+      "slot": "31:216"
+    },
+    {
+      "compression_action": "do_not_drop_shared_experts",
+      "evidence": [
+        "docs/plans/qwen3.6-answer-paris-layer39-ablation-summary.json"
+      ],
+      "label": "Late shared answer path",
+      "policy": "protected_exact",
+      "reason": "Dropping layer-39 shared expert removes about 10.19 Paris score points on answer-token probe.",
+      "slot": "39:shared"
+    },
+    {
+      "compression_action": "not protected by current Paris top-token probe, but still no pruning before teacher/source fidelity gates",
+      "evidence": [
+        "docs/plans/qwen3.6-answer-paris-layer39-ablation-summary.json",
+        "docs/plans/qwen3.6-gated-candidate-expert-matrix-card.json",
+        "docs/plans/qwen3.6-gated-candidate-compression-rank.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r256.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r128.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r64.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r32.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-r16.json",
+        "docs/plans/qwen3.6-answer-paris-lowrank-layer39-expert110-rank-ladder-summary.json"
+      ],
+      "label": "Layer-39 routed Paris contributor",
+      "policy": "low_priority_pruning_candidate_only_after_teacher_gate",
+      "reason": "Dropping keeps Paris top with score loss; rank-256, rank-128, rank-64, rank-32, and rank-16 low-rank replacements also keep Paris top but still move the score and remain one local untrusted prompt only.",
+      "slot": "39:110"
+    },
+    {
+      "compression_action": "do_not_prune_from route mass alone",
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer21-expert171-decode-ablation-compare.json"
+      ],
+      "label": "Tool JSON high route-mass slot",
+      "policy": "cache_prefetch_signal",
+      "reason": "Highest K192-missing decode-mass slot; decode ablation preserved the greedy prefix but moved selected-token scores, so route mass remains an exact cache/prefetch signal only.",
+      "slot": "21:171"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer20-expert183-decode-ablation-compare.json"
+      ],
+      "label": "Current decode hot missing slot",
+      "policy": "cache_prefetch_signal",
+      "reason": "High K192-missing decode mass across saved traces; decode ablation preserved the greedy prefix but moved selected-token scores, so this remains an exact fallback/cache target only.",
+      "slot": "20:183"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer7-expert125-decode-ablation-compare.json"
+      ],
+      "label": "Current decode hot missing slot",
+      "policy": "cache_prefetch_signal",
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation preserved the greedy prefix but moved selected-token scores, so this remains an exact fallback/cache target only.",
+      "slot": "7:125"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer5-expert102-decode-ablation-compare.json"
+      ],
+      "label": "Current decode hot missing slot",
+      "policy": "cache_prefetch_signal",
+      "reason": "High K192-missing decode mass in a saved trace; decode ablation preserved the greedy prefix but moved selected-token scores, so this remains an exact fallback/cache target only.",
+      "slot": "5:102"
+    },
+    {
+      "compression_action": "do_not_prune_from decode route mass alone",
+      "evidence": [
+        "docs/plans/qwen3.6-current-decode-route-profile.json",
+        "docs/plans/qwen3.6-current-hot-missing-matrix-card.json",
+        "docs/plans/qwen3.6-tool-json-layer14-expert104-decode-ablation-compare.json"
+      ],
+      "label": "Current decode hot missing slot",
+      "policy": "cache_prefetch_signal",
+      "reason": "High K192-missing decode mass in saved traces; decode ablation preserved the greedy prefix with small selected-token score movement on one structured prompt, but matrix stats and the closed teacher gate keep this as an exact fallback/cache target only.",
+      "slot": "14:104"
+    },
+    {
+      "compression_action": "do_not_prune_from reuse alone",
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-tool-json-layer30-expert223-decode-ablation-compare.json"
+      ],
+      "label": "Tool JSON high reuse slot",
+      "policy": "cache_prefetch_signal",
+      "reason": "Repeated route use ablation preserved the greedy prefix but moved selected-token scores, so reuse is useful for exact cache residency, not standalone pruning.",
+      "slot": "30:223"
+    },
+    {
+      "compression_action": "candidate only after per-prompt gate; not pre-use prune globally",
+      "evidence": [
+        "docs/plans/qwen3.6-tool-json-route-signal-ablation-summary.json",
+        "docs/plans/qwen3.6-late-lowweight100-ablation-gate.json",
+        "docs/plans/qwen3.6-gated-candidate-expert-matrix-card.json",
+        "docs/plans/qwen3.6-gated-candidate-compression-rank.json",
+        "docs/plans/qwen3.6-tool-json-layer26-expert61-candidate-card.json"
+      ],
+      "label": "Tool JSON late low-weight single-use example",
+      "policy": "post_use_eviction_hint",
+      "reason": "Low score movement on one structured prompt, but matrix stats do not support low-rank replacement and general low-weight batch policy fails cross-prompt.",
+      "slot": "26:61"
+    }
+  ]
+}

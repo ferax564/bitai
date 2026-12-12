@@ -1,0 +1,52 @@
+{
+ "sample": {
+  "dataset": "Salesforce/wikitext wikitext-2-raw-v1 test",
+  "join": "\\n\\n",
+  "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+  "chars": 1294336,
+  "tokens": 2048,
+  "file_tokens": 4096,
+  "sample_sha256": "55e1e29f7dec43dd3b532989abf2211b288d5a0a51c85377c375b49cb2a4ceb1",
+  "token_ids_sha256": "435403d28163c7cdf4cfe81e64c08a99d2b38d6817a207b87cd7ee2c6be3b320"
+ },
+ "tokenization_match_llamacpp_vs_hf": true,
+ "llamacpp_token_count": 4096,
+ "hf_fp32": {
+  "nll_mean": 2.103408098220825,
+  "ppl": 8.194048501217361,
+  "n": 1023,
+  "seconds": 13.749192714691162
+ },
+ "hf_bf16": {
+  "nll_mean": 2.103560209274292,
+  "ppl": 8.19529500136786,
+  "n": 1023,
+  "seconds": 9.697214603424072
+ },
+ "llamacpp_f32": {
+  "ppl": 8.1944,
+  "rc": 0,
+  "tail": "0.36.507.798 I perplexity: 11.89 seconds per pass - ETA 0.18 minutes\n[1]8.1944,\n0.36.613.089 I Final estimate: PPL = 8.1944 +/- 0.65557\n",
+  "rel_diff_vs_hf_fp32": 4.289683940550404e-05
+ },
+ "llamacpp_bf16": {
+  "ppl": 8.1949,
+  "rc": 0,
+  "tail": "0.17.237.228 I perplexity: 7.16 seconds per pass - ETA 0.12 minutes\n[1]8.1949,\n0.17.343.698 I Final estimate: PPL = 8.1949 +/- 0.65553\n",
+  "rel_diff_vs_hf_fp32": 0.00010391673694787329
+ },
+ "llamacpp_q8_0": {
+  "ppl": 8.1915,
+  "rc": 0,
+  "tail": "0.12.363.210 I perplexity: 7.22 seconds per pass - ETA 0.12 minutes\n[1]8.1915,\n0.12.466.512 I Final estimate: PPL = 8.1915 +/- 0.65389\n",
+  "rel_diff_vs_hf_fp32": -0.000311018566339083
+ },
+ "llamacpp_q4_k_m": {
+  "ppl": 8.5335,
+  "rc": 0,
+  "tail": "0.09.387.154 I perplexity: 5.04 seconds per pass - ETA 0.08 minutes\n[1]8.5335,\n0.09.494.409 I Final estimate: PPL = 8.5335 +/- 0.68442\n",
+  "rel_diff_vs_hf_fp32": 0.04142659135251736
+ },
+ "rel_diff_llamacpp_bf16_vs_hf_bf16": -4.819855390125749e-05,
+ "parity_pass_f32_le_0p1pct": true
+}

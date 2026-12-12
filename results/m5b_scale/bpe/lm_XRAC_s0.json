@@ -1,0 +1,183 @@
+{
+ "arm": "XRAC",
+ "seed": 0,
+ "steps": 1500,
+ "B": 16,
+ "T": 256,
+ "train_tokens": 6144000,
+ "lr": 0.002,
+ "params": 7869312,
+ "pattern": "XXXX",
+ "train_s": 2237.9,
+ "curve": [
+  [
+   0,
+   8.6275
+  ],
+  [
+   100,
+   6.8704
+  ],
+  [
+   200,
+   5.8686
+  ],
+  [
+   300,
+   5.5017
+  ],
+  [
+   400,
+   5.3299
+  ],
+  [
+   500,
+   5.1773
+  ],
+  [
+   600,
+   5.0741
+  ],
+  [
+   700,
+   4.9857
+  ],
+  [
+   800,
+   4.8926
+  ],
+  [
+   900,
+   4.8612
+  ],
+  [
+   1000,
+   4.7847
+  ],
+  [
+   1100,
+   4.7225
+  ],
+  [
+   1200,
+   4.6765
+  ],
+  [
+   1300,
+   4.6257
+  ],
+  [
+   1400,
+   4.5749
+  ],
+  [
+   1499,
+   4.5759
+  ]
+ ],
+ "torch": "2.15.0+cpu",
+ "threads": 2,
+ "val_T256": {
+  "bpb": 1.6421,
+  "ppl": 106.472,
+  "tokens": 48640,
+  "chars": 199476
+ },
+ "test_T256": {
+  "bpb": 1.7512,
+  "ppl": 115.662,
+  "tokens": 50944,
+  "chars": 199386
+ },
+ "test_long": {
+  "T_eval": 2048,
+  "windows": 24,
+  "full": {
+   "bpb": 1.7454,
+   "ppl": 114.176,
+   "tokens": 49152,
+   "chars": 192481
+  },
+  "[0,256)": {
+   "bpb": 1.7008,
+   "ppl": 109.524,
+   "tokens": 6144,
+   "chars": 24475
+  },
+  "[256,512)": {
+   "bpb": 1.7788,
+   "ppl": 120.064,
+   "tokens": 6144,
+   "chars": 23859
+  },
+  "[512,1024)": {
+   "bpb": 1.7735,
+   "ppl": 118.368,
+   "tokens": 12288,
+   "chars": 47719
+  },
+  "[1024,2048)": {
+   "bpb": 1.7346,
+   "ppl": 111.893,
+   "tokens": 24576,
+   "chars": 96428
+  }
+ },
+ "float_eval_s": 23.3,
+ "int_test_T256": {
+  "int_bpb": 1.75075,
+  "sim_bpb": 1.75117,
+  "int_vs_sim_bpb": -0.00042,
+  "int_argmax_agree": 0.97605,
+  "int_max_abs": 3441619,
+  "int32_safe": true,
+  "acc_max_abs": 10202,
+  "matmul_in_max_abs": 127,
+  "int_eval_s": 43.6,
+  "active_frac_int": [
+   0.1869,
+   0.0696,
+   0.0585,
+   0.0649
+  ]
+ },
+ "int_test_T2048_4win": {
+  "int_bpb": 1.77739,
+  "sim_bpb": 1.7766,
+  "int_vs_sim_bpb": 0.00079,
+  "int_argmax_agree": 0.97693,
+  "int_max_abs": 3224091,
+  "int32_safe": true,
+  "acc_max_abs": 9444,
+  "matmul_in_max_abs": 127,
+  "int_eval_s": 7.3,
+  "active_frac_int": [
+   0.1777,
+   0.0663,
+   0.0554,
+   0.0644
+  ]
+ },
+ "samples": [
+  {
+   "prompt": "the history of the",
+   "greedy": "the history of the united states and the united states of america and the united states of america and the united states of america and the united states of america and the united states of america and the united states of america and the",
+   "t0.7": "the history of the fifth year one eight two nine and one eight a one nine three nine ten years iq is now the oldest the first major merits of the one nine two six nine yu ka"
+  },
+  {
+   "prompt": "in one nine eight four the",
+   "greedy": "in one nine eight four the first one nine eight five one nine nine eight one nine nine nine one nine nine nine one nine nine nine one nine nine nine one nine nine nine one nine nine nine one nine nine nine one nine nine",
+   "t0.7": "in one nine eight four the first version of the words one nine nine two three one eight eight zero the science of theologian one nine eight two isbn zero one zero zero three two six two zero four one six eight five"
+  },
+  {
+   "prompt": "the theory of relativity",
+   "greedy": "the theory of relativity and theories of the world s theory is the same as the first of the most important aspects of the book of the book of the book of the book of the book of the book of the",
+   "t0.7": "the theory of relativity which has a poor measure of rational numbers and encouragements the area of the abbot file system are only well supported by ccd tov f kfpvc open"
+  },
+  {
+   "prompt": "he was born in",
+   "greedy": "he was born in one nine nine five the first time was the first time of the first time of the first time the first time of the first time the first time was the first time of the first time the first time",
+   "t0.7": "he was born in one nine eight five and before asylovsky s first major report one nine seven six bachberry kelloin was a member of the u s nationality in one nine six"
+  }
+ ]
+}

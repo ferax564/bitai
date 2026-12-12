@@ -1,0 +1,50 @@
+{
+  "candidate": "prompt-exact",
+  "cases": [
+    {
+      "cache": {
+        "max_kept_experts_per_layer": 101,
+        "mean_kept_experts_per_layer": 82.425,
+        "total_kept_experts": 3297
+      },
+      "candidate": "prompt-exact",
+      "pass": true,
+      "prompt": "<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "rank_regression": 0,
+      "score_drop": 0.0,
+      "source": {
+        "last_layer_retained_mass": null,
+        "last_layer_top1_keep_rate": null,
+        "target_rank": 2,
+        "target_score": 17.533004760742188,
+        "target_text": ".",
+        "target_token_id": 13,
+        "top_score": 17.53300666809082,
+        "top_text": ".",
+        "top_token_id": 13
+      },
+      "sparse": {
+        "last_layer_retained_mass": 0.9999999978064903,
+        "last_layer_top1_keep_rate": 1.0,
+        "target_rank": 2,
+        "target_score": 17.533004760742188,
+        "target_text": ".",
+        "target_token_id": 13,
+        "top_score": 17.53300666809082,
+        "top_text": ".",
+        "top_token_id": 13
+      },
+      "target": ".",
+      "top_match": true
+    }
+  ],
+  "kind": "qwen_sparse_fidelity_check",
+  "layers": 40,
+  "max_rank_regression": 1000,
+  "max_score_drop": 1.0,
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pass": true,
+  "prompt_cache_k": "exact",
+  "prompt_cache_layers": "",
+  "router_topk": 8
+}

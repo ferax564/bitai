@@ -1,0 +1,127 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-8tok-q4cache256-current.json",
+  "generated_count": 8,
+  "interpretation": "Exact 256 MiB source-cache comparison for current raw-France 8-token trace. Pinning a 64 MiB hot tier leaves room for unpinned LRU entries.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "The capital of France is",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-8tok-q4cache256-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": " Paris, a city renowned for its iconic",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1970274304,
+      "max_rss_gib": 1.835,
+      "miss_delta_vs_baseline": 0,
+      "name": "no_prefetch",
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 204,
+        "hits": 533,
+        "misses": 355,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "enabled": false
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-8tok-q4cache256-prefetch64-pin-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": " Paris, a city renowned for its iconic",
+      "hit_delta_vs_baseline": 37,
+      "max_rss_bytes": 1751810048,
+      "max_rss_gib": 1.632,
+      "miss_delta_vs_baseline": 0,
+      "name": "pinned64",
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 204,
+        "hits": 570,
+        "misses": 355,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "budget_mib": 64,
+        "enabled": true,
+        "entries": 151,
+        "inserted_slots": 5,
+        "pinned": true,
+        "pinned_entries": 37,
+        "profile": "docs/plans/qwen3.6-raw-france-current-8tok-route-hotspots.json",
+        "requested_slots": 37,
+        "resident_bytes": 267190272,
+        "timing": "after_prefill"
+      },
+      "rss_delta_vs_baseline_bytes": -218464256,
+      "token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "tokens_match_baseline": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-8tok-q4cache256-prefetch-pin-current.json",
+      "eviction_delta_vs_baseline": -108,
+      "generated_suffix": " Paris, a city renowned for its iconic",
+      "hit_delta_vs_baseline": 156,
+      "max_rss_bytes": 1751367680,
+      "max_rss_gib": 1.631,
+      "miss_delta_vs_baseline": -5,
+      "name": "pinned151",
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 96,
+        "hits": 689,
+        "misses": 350,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "budget_mib": 256,
+        "enabled": true,
+        "entries": 151,
+        "inserted_slots": 76,
+        "pinned": true,
+        "pinned_entries": 151,
+        "profile": "docs/plans/qwen3.6-raw-france-current-8tok-route-hotspots.json",
+        "requested_slots": 151,
+        "resident_bytes": 267190272,
+        "timing": "after_prefill"
+      },
+      "rss_delta_vs_baseline_bytes": -218906624,
+      "token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "tokens_match_baseline": true
+    }
+  ],
+  "warning": "Local source is still untrusted; compression gate remains closed."
+}

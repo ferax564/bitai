@@ -1,0 +1,192 @@
+{
+ "tool_sha256": "b4b86e5374c75541bf08698fc8b94058fc2326154f6cfb5e48532e55db6d6b30",
+ "milestone": "T1-A continuous-stream idle skipping (MIT-BIH primary)",
+ "gates": {
+  "stage0_ecg": "PASS",
+  "stage0_casas": "PASS_INTERNAL_UNVERIFIED",
+  "stage0_casas_detail": {
+   "internal_screen": "PASS",
+   "raw_release_crosscheck": "unverified",
+   "training_authorized": false,
+   "effective_verdict": "PASS_INTERNAL_UNVERIFIED"
+  },
+  "casas_raw_crosscheck": "unverified",
+  "step1_oracle_bit_exact": true,
+  "step1_scope": "extended B16 software tile only (di=17 absent from frozen M10b RTL; no wake controller synthesized)",
+  "oracle_totals": {
+   "0": {
+    "reads_compared": 99394,
+    "read_mismatch": 0,
+    "digests_compared": 507017,
+    "digest_mismatch": 0,
+    "end_mismatch": 0,
+    "ticks": 14300000,
+    "pass": true
+   },
+   "1": {
+    "reads_compared": 99394,
+    "read_mismatch": 0,
+    "digests_compared": 507017,
+    "digest_mismatch": 0,
+    "end_mismatch": 0,
+    "ticks": 14300000,
+    "pass": true
+   },
+   "2": {
+    "reads_compared": 99394,
+    "read_mismatch": 0,
+    "digests_compared": 507017,
+    "digest_mismatch": 0,
+    "end_mismatch": 0,
+    "ticks": 14300000,
+    "pass": true
+   }
+  },
+  "step2_accuracy": {
+   "best_comparator": "GRU_ED64",
+   "dn4_minus_best_veb_f1_pp": -14.310542203759862,
+   "paired_record_block_95ci_pp": [
+    -22.86969548668932,
+    -4.907213859026709
+   ],
+   "within_2pp": false,
+   "dn4_veb_se_mean": 0.407223429576736,
+   "dn4_veb_ppv_mean": 0.29422605812829167,
+   "floor_se_ok": false,
+   "floor_ppv_ok": false,
+   "floor_all_seeds_se": [
+    false,
+    false,
+    false
+   ],
+   "floor_all_seeds_ppv": [
+    false,
+    false,
+    false
+   ],
+   "pass": false
+  },
+  "step3_energy": {
+   "skip_on_vs_skip_off": {
+    "J_per_correct_x": 19.11999460622944,
+    "record_block_95ci_J_per_correct_x": [
+     16.547798500122248,
+     21.88878452878391
+    ],
+    "target_x": 2.5,
+    "pass_point": true,
+    "pass_lower95": true
+   },
+   "skip_on_vs_GDN40_always": {
+    "J_per_correct_x": 507.2232778093057,
+    "record_block_95ci_J_per_correct_x": [
+     418.034710685296,
+     604.4405990682342
+    ],
+    "target_x": 5.0,
+    "pass_point": true,
+    "pass_lower95": true
+   },
+   "vs_competitive_event_driven": {
+    "J_per_correct_x": 0.09895361209854066,
+    "record_block_95ci_J_per_correct_x": [
+     0.09132676183141847,
+     0.10732924949040742
+    ],
+    "target_x": 2.0,
+    "pass_point": false,
+    "pass_lower95": false,
+    "competitor": "GRU_ED32_int8_event",
+    "competitor_quality_qualified": true
+   }
+  },
+  "step3_physical_gate": "UNMEASURED (trace-driven modeled ledger; ECG hardware not synthesized)",
+  "deadline_misses_modeled": {
+   "DN4": 0,
+   "GDN": 0,
+   "GRU_AA": 0,
+   "GRU_ED32": 0,
+   "GRU_ED64": 0,
+   "GRU_ED128": 0
+  },
+  "audit_sensitivities": {
+   "leave_202_out": {
+    "DN4": {
+     "veb_f1_by_seed": [
+      0.35115926832109984,
+      0.3038145302601429,
+      0.3675322832410955
+     ],
+     "veb_f1_mean": 0.34083536060744607
+    },
+    "GDN": {
+     "veb_f1_by_seed": [
+      0.2754269887675027,
+      0.28444571755943854,
+      0.2801226814663356
+     ],
+     "veb_f1_mean": 0.27999846259775896
+    },
+    "GRU_AA": {
+     "veb_f1_by_seed": [
+      0.4447743957766229,
+      0.38099530032833323,
+      0.5330865340120314
+     ],
+     "veb_f1_mean": 0.4529520767056625
+    },
+    "GRU_ED32": {
+     "veb_f1_by_seed": [
+      0.39010265859436694,
+      0.41076147009368247,
+      0.4461115278819705
+     ],
+     "veb_f1_mean": 0.41565855219000664
+    },
+    "GRU_ED64": {
+     "veb_f1_by_seed": [
+      0.5120955989507432,
+      0.4961811238406983,
+      0.4489139179404666
+     ],
+     "veb_f1_mean": 0.4857302135773027
+    },
+    "GRU_ED128": {
+     "veb_f1_by_seed": [
+      0.49228269699431354,
+      0.4245509828878518,
+      0.48577892695539754
+     ],
+     "veb_f1_mean": 0.4675375356125209
+    },
+    "dn4_minus_GRU_ED64_pp": -14.489485296985666
+   },
+   "silent_tick_sensitivity": {
+    "n_ticks_ds2": 14300000,
+    "n_events_ds2": 458035,
+    "n_silent_ticks_ds2": 13841965,
+    "shipped_silent_tick_price_nJ": 1188.1380000000001,
+    "shipped_ratio_x": 19.11999460622944,
+    "breakeven_2p5x_silent_tick_nJ": 98.48191088784782,
+    "wake_priced_silent_tick_ratio_x": 0.9979950490472861,
+    "delta5_ceiling_x": 3.0945056772702375,
+    "delta64_ceiling_x": 20.997022623703028
+   },
+   "gru_ed32_pricing_sensitivity": {
+    "baseline_ratio_x": 0.09895361209854066,
+    "plus_16lane_tile_leak_ratio_x": 0.15496970983671948,
+    "plus_2x_dynamic_ratio_x": 0.19757432784499335,
+    "plus_64lane_leak_and_2x_dynamic_ratio_x": 0.4216387187977086,
+    "extra_energy_to_tie_dn4_J": 0.826803129627776,
+    "extra_energy_per_event_to_tie_dn4_uJ": 1.8051090629051842,
+    "extra_continuous_power_to_tie_dn4_uW": 20.814624242377576
+   },
+   "always_on_corrected_leakage": {
+    "dn4_skip_on_J_per_hour": 133.4883309883803,
+    "dn4_skip_off_J_per_hour": 133.8238743683331,
+    "skip_on_vs_skip_off_x": 1.0025136532719252,
+    "note": "removes DN_TILE_LEAK_W double-count (already inside dn_idle.rpt total); ratio unchanged to 4 decimals"
+   }
+  }
+ }
+}

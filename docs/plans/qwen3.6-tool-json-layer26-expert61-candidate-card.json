@@ -1,0 +1,110 @@
+{
+  "kind": "qwen_candidate_expert_card",
+  "date": "2026-07-02",
+  "scope": "local MLX/Unsloth q4 source evidence; official teacher gate still closed",
+  "slot": "26:61",
+  "layer": 26,
+  "expert": 61,
+  "policy": "prompt_or_teacher_gated_only",
+  "compression_approved": false,
+  "evidence": [
+    "docs/plans/qwen3.6-tool-json-layer26-expert61-lowweight-decode-ablation-compare.json",
+    "docs/plans/qwen3.6-gated-candidate-expert-matrix-card.json",
+    "docs/plans/qwen3.6-gated-candidate-compression-rank.json"
+  ],
+  "decode_ablation": {
+    "prompt_family": "tool_json_no_thinking",
+    "scope": "feedback token processing, all generated steps; expert skipped only if selected in layer route",
+    "token_ids_match": true,
+    "baseline_text": "{\n  \"location\": \"Paris\",\n  \"",
+    "ablation_text": "{\n  \"location\": \"Paris\",\n  \"",
+    "selected_and_skipped_steps": [
+      {
+        "step": 1,
+        "token_id": 90,
+        "text": "{",
+        "rank": 8,
+        "skipped": true,
+        "skipped_weight_mass": 0.047783542424440384
+      }
+    ],
+    "skipped_count": 1,
+    "skipped_weight_sum": 0.047783542424440384,
+    "max_abs_selected_token_score_delta": 0.017526626586914062,
+    "ablation_max_rss_bytes": 1991245824,
+    "ablation_max_rss_within_limit": true,
+    "candidate_reason": "late layer, single-use, low route weight in baseline; rank 8 with route weight about 0.0478"
+  },
+  "matrix": {
+    "q4_payload_bytes": 1769472,
+    "q_code_entropy_bits": {
+      "min": 3.704508066177368,
+      "max": 3.7167229652404785
+    },
+    "rank64_energy": {
+      "down_proj": 0.310236394405365,
+      "gate_proj": 0.3332775831222534,
+      "up_proj": 0.2895251512527466
+    },
+    "rank128_energy": {
+      "down_proj": 0.5014061331748962,
+      "gate_proj": 0.5217406153678894,
+      "up_proj": 0.4832507073879242
+    },
+    "rank256_energy": {
+      "down_proj": 0.7605546116828918,
+      "gate_proj": 0.7708187103271484,
+      "up_proj": 0.7488340139389038
+    },
+    "block16x64_low_rms_lt_1e_2": {
+      "down_proj": 0.0517578125,
+      "gate_proj": 0.0009765625,
+      "up_proj": 0.0068359375
+    }
+  },
+  "router": {
+    "row_norm": 0.6063084602355957,
+    "row_norm_percentile": 0.06640625,
+    "row_norm_rank_desc": 240,
+    "nearest_router_rows_by_cosine": [
+      {
+        "expert": 178,
+        "cosine": 0.8028704524040222
+      },
+      {
+        "expert": 37,
+        "cosine": 0.7499186992645264
+      },
+      {
+        "expert": 75,
+        "cosine": 0.7474263906478882
+      },
+      {
+        "expert": 89,
+        "cosine": 0.7180136442184448
+      },
+      {
+        "expert": 24,
+        "cosine": 0.7104436755180359
+      }
+    ]
+  },
+  "ranking": {
+    "lowrank_priority_score": 0.7708187103271484,
+    "skip_priority_score": 0.982775264913014,
+    "policy_decision": "prompt_or_teacher_gated_only"
+  },
+  "observations": [
+    "The decode ablation is almost inert on this one structured local-source prefix.",
+    "The matrix is dense-looking in q4; q-code entropy stays around 3.70-3.72 bits.",
+    "Low-rank energy is weak compared with 39:110, especially at rank 64 and rank 128.",
+    "This is a post-use eviction/cache candidate, not a pre-use pruning or low-rank replacement approval."
+  ],
+  "current_decision": {
+    "compression_approved": false,
+    "policy": "post_use_eviction_hint",
+    "reason": "One low-weight single-use decode ablation preserved the prefix with tiny score movement, but matrix stats do not support low-rank replacement and the official teacher gate is closed.",
+    "compression_gate_status": "WAITING_FOR_GOLDEN_TEACHER",
+    "compression_gate_allowed": false
+  }
+}

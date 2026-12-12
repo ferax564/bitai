@@ -1,0 +1,51 @@
+{
+  "all_fused": true,
+  "all_within_8gb": true,
+  "interpretation": "Across the raw France and structured tool-JSON exact sparse cached decodes, every q4 expert call used the native fused q4 path and both runs stayed under the 8 GiB guard. This is runtime wiring evidence only; it does not open the trusted-teacher or compression gate.",
+  "kind": "qwen_nativeq4_runtime_call_counter_cross_prompt_summary",
+  "max_rss_bytes": 2023047168,
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-nativeq4-runtime-call-counter-8tok-summary.json",
+      "expert_calls": 4160,
+      "fallback_expert_calls": 0,
+      "fused_call_fraction": 1.0,
+      "fused_expert_calls": 4160,
+      "max_rss_bytes": 2023047168,
+      "max_rss_within_limit": true,
+      "name": "raw_france_8tok",
+      "python_expert_calls": 0,
+      "q4_cache_budget_bytes": 268435456,
+      "q4_cache_final_entries": 151,
+      "q4_cache_final_evictions": 190,
+      "q4_cache_final_hits": 660,
+      "q4_cache_final_misses": 341,
+      "q4_cache_final_resident_bytes": 267190272,
+      "text": "The capital of France is Paris, a city renowned for its iconic",
+      "wall_s": 45.44057345890906
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-nativeq4-runtime-call-counter-tool-json-12tok-summary.json",
+      "expert_calls": 15680,
+      "fallback_expert_calls": 0,
+      "fused_call_fraction": 1.0,
+      "fused_expert_calls": 15680,
+      "max_rss_bytes": 1980088320,
+      "max_rss_within_limit": true,
+      "name": "tool_json_no_thinking_12tok",
+      "python_expert_calls": 0,
+      "q4_cache_budget_bytes": 536870912,
+      "q4_cache_final_entries": 303,
+      "q4_cache_final_evictions": 432,
+      "q4_cache_final_hits": 1390,
+      "q4_cache_final_misses": 735,
+      "q4_cache_final_resident_bytes": 536150016,
+      "text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris\",\n  \"",
+      "wall_s": 173.40062804194167
+    }
+  ],
+  "total_expert_calls": 19840,
+  "total_fallback_expert_calls": 0,
+  "total_fused_expert_calls": 19840,
+  "total_python_expert_calls": 0
+}

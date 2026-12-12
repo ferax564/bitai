@@ -1,0 +1,2364 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+[INFO ODB-0227] LEF file: $PDK/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: $PDK/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 119 rows of 707 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 345.655 345.655 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 335.340 334.560 ) um
+[INFO IFP-0102] Core area:                       105267.210 um^2
+[INFO IFP-0103] Total instances area:             42420.685 um^2
+[INFO IFP-0104] Effective utilization:                0.403
+[INFO IFP-0105] Number of instances:                   3367
+Found 0 macro blocks.
+[INFO PPL-0001] Number of available slots 334
+[INFO PPL-0002] Number of I/O             73
+[INFO PPL-0003] Number of I/O w/sink      73
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 18051.16 um.
+[INFO TAP-0004] Inserted 238 endcaps.
+[INFO TAP-0005] Inserted 1391 tapcells.
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 0.06s
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 335.340 334.560 ) um
+[INFO GPL-0016] Core area:                  105267.210 um^2
+[INFO GPL-0036] Movable instances area:      42420.685 um^2
+[INFO GPL-0037] Total instances area:        45352.246 um^2
+[INFO GPL-0035] Pin density area adjust:       827.181 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:              4996
+[INFO GPL-0007] Movable instances:                3367
+[INFO GPL-0008] Fixed instances:                  1629
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   3408
+[INFO GPL-0011] Number of pins:                  13149
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 345.655 345.655 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 335.340 334.560 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                105267.210 um^2
+[INFO GPL-0017] Fixed instances area:         2931.562 um^2
+[INFO GPL-0018] Movable instances area:      43247.866 um^2
+[INFO GPL-0019] Utilization:                    42.261 %
+[INFO GPL-0020] Standard cells area:         43247.866 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 3367	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000010 HPWL: 38211130
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000011 HPWL: 32232189
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000011 HPWL: 32184769
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000011 HPWL: 32231492
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000011 HPWL: 32201452
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5000
+[INFO GPL-0024] Movable insts average area:     12.845 um^2
+[INFO GPL-0025] Ideal bin area:                 25.689 um^2
+[INFO GPL-0026] Ideal bin count:                  4097
+[INFO GPL-0027] Total bin area:             105267.210 um^2
+[INFO GPL-0028] Bin count (X, Y):          64 ,     64
+[INFO GPL-0029] Bin size (W * H):       5.082 *  5.058 um
+[INFO GPL-0030] Number of bins:                   4096
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9859 |  1.175193e+04 |   +0.00% |  4.14e-16 |      
+       10 |   0.9820 |  1.231720e+04 |   +4.81% |  6.75e-16 |      
+       20 |   0.9814 |  1.259873e+04 |   +2.29% |  1.10e-15 |      
+       30 |   0.9814 |  1.252335e+04 |   -0.60% |  1.79e-15 |      
+       40 |   0.9815 |  1.250643e+04 |   -0.14% |  2.92e-15 |      
+       50 |   0.9815 |  1.251706e+04 |   +0.08% |  4.75e-15 |      
+       60 |   0.9814 |  1.252078e+04 |   +0.03% |  7.73e-15 |      
+       70 |   0.9814 |  1.250750e+04 |   -0.11% |  1.26e-14 |      
+       80 |   0.9813 |  1.250362e+04 |   -0.03% |  2.05e-14 |      
+       90 |   0.9812 |  1.250993e+04 |   +0.05% |  3.34e-14 |      
+      100 |   0.9811 |  1.251311e+04 |   +0.03% |  5.45e-14 |      
+      110 |   0.9810 |  1.253032e+04 |   +0.14% |  8.87e-14 |      
+      120 |   0.9808 |  1.258935e+04 |   +0.47% |  1.44e-13 |      
+      130 |   0.9804 |  1.269855e+04 |   +0.87% |  2.35e-13 |      
+      140 |   0.9799 |  1.291936e+04 |   +1.74% |  3.83e-13 |      
+      150 |   0.9779 |  1.332979e+04 |   +3.18% |  6.24e-13 |      
+      160 |   0.9755 |  1.409249e+04 |   +5.72% |  1.02e-12 |      
+      170 |   0.9724 |  1.532558e+04 |   +8.75% |  1.66e-12 |      
+      180 |   0.9689 |  1.722781e+04 |  +12.41% |  2.70e-12 |      
+      190 |   0.9626 |  1.999216e+04 |  +16.05% |  4.39e-12 |      
+      200 |   0.9557 |  2.309215e+04 |  +15.51% |  7.15e-12 |      
+      210 |   0.9478 |  2.643741e+04 |  +14.49% |  1.16e-11 |      
+      220 |   0.9370 |  3.058528e+04 |  +15.69% |  1.90e-11 |      
+      230 |   0.9240 |  3.517773e+04 |  +15.02% |  3.09e-11 |      
+      240 |   0.9074 |  4.046657e+04 |  +15.03% |  5.03e-11 |      
+      250 |   0.8846 |  4.515803e+04 |  +11.59% |  8.18e-11 |      
+      260 |   0.8586 |  4.968198e+04 |  +10.02% |  1.33e-10 |      
+      270 |   0.8275 |  5.351697e+04 |   +7.72% |  2.17e-10 |      
+      280 |   0.7902 |  5.729874e+04 |   +7.07% |  3.53e-10 |      
+      290 |   0.7483 |  6.085411e+04 |   +6.20% |  5.75e-10 |      
+      300 |   0.6997 |  6.472729e+04 |   +6.36% |  9.36e-10 |      
+      310 |   0.6443 |  6.982509e+04 |   +7.88% |  1.52e-09 |      
+      320 |   0.5909 |  7.692713e+04 |  +10.17% |  2.48e-09 |      
+      330 |   0.5405 |  8.191019e+04 |   +6.48% |  4.04e-09 |      
+      340 |   0.4831 |  8.514652e+04 |   +3.95% |  6.58e-09 |      
+      350 |   0.4329 |  8.880804e+04 |   +4.30% |  1.07e-08 |      
+      360 |   0.3905 |  9.080307e+04 |   +2.25% |  1.74e-08 |      
+      370 |   0.3408 |  9.261807e+04 |   +2.00% |  2.81e-08 |      
+      380 |   0.3086 |  9.353502e+04 |   +0.99% |  4.14e-08 |      
+      390 |   0.2760 |  9.421496e+04 |   +0.73% |  6.10e-08 |      
+      400 |   0.2455 |  9.474754e+04 |   +0.57% |  8.99e-08 |      
+      410 |   0.2225 |  9.531760e+04 |   +0.60% |  1.32e-07 |      
+      420 |   0.1971 |  9.571657e+04 |   +0.42% |  1.95e-07 |      
+      430 |   0.1792 |  9.605250e+04 |   +0.35% |  2.87e-07 |      
+      440 |   0.1608 |  9.648670e+04 |   +0.45% |  4.23e-07 |      
+      450 |   0.1419 |  9.689276e+04 |   +0.42% |  6.23e-07 |      
+      460 |   0.1264 |  9.746575e+04 |   +0.59% |  9.18e-07 |      
+      470 |   0.1092 |  9.797851e+04 |   +0.53% |  1.35e-06 |      
+      477 |   0.0987 |  9.850651e+04 |          |  1.84e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 477
+[INFO GPL-1002] Placed Cell Area            43247.8656
+[INFO GPL-1003] Available Free Area         102335.6480
+[INFO GPL-1004] Minimum Feasible Density        0.4300 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4696
+[INFO GPL-1008]     - For 80% usage of free space: 0.5283
+[INFO GPL-1009]     - For 50% usage of free space: 0.8452
+[INFO GPL-1014] Final placement area: 43247.87 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 98467.69
+=== PRE-REPAIR (placed) ===
+wns max 0.00
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      3408
+    final |     +6.9% |      99 |     157 |            96 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 99 slew violations.
+[INFO RSZ-0035] Found 32 fanout violations.
+[INFO RSZ-0036] Found 64 capacitance violations.
+[INFO RSZ-0039] Resized 99 instances.
+[INFO RSZ-0038] Inserted 157 buffers in 96 nets.
+[INFO RSZ-0504] Runtime: 0.57s
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 45568.70 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 46.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 5153 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       2531 |       249 |      1822
+        1 |       1808 |       156 |      1388
+        2 |       1083 |       105 |       906
+        3 |        902 |        92 |       772
+        4 |        630 |        80 |       538
+        5 |        421 |        61 |       360
+        6 |        376 |        46 |       330
+        7 |        249 |        29 |       220
+        8 |        158 |        18 |       140
+        9 |        146 |        16 |       130
+       10 |        134 |        14 |       120
+       20 |         32 |         4 |        28
+       22 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 22.
+[INFO DPL-0500] Runtime: 0.41s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                4497
+total displacement      11945.8 u
+average displacement        2.3 u
+max displacement           39.3 u
+original HPWL          131736.7 u
+legalized HPWL         138324.3 u
+delta HPWL                    5 %
+
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0233] Split 65 clock gates into 1575 copies, one per sink cluster.
+[INFO CTS-0232] Resized 272 of 1575 clock gate sinks to drive like sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0011]  Clock net "clk" for macros has 1 sinks.
+[INFO CTS-0011]  Clock net "clk_regs" for registers has 7 sinks.
+[INFO CTS-0010]  Clock net "clk_w" has 1600 sinks.
+[INFO CTS-0008] TritonCTS found 3 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 1.
+[INFO CTS-0060]  Macro  sinks will be clustered in groups of up to 4 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(107911, 171568), (107911, 171568)].
+[INFO CTS-0024]  Normalized sink region: [(7.93463, 12.6153), (7.93463, 12.6153)].
+[INFO CTS-0025]     Width:  0.0000.
+[INFO CTS-0026]     Height: 0.0000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.0000 X 0.0000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1790.879 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_regs.
+[INFO CTS-0028]  Total number of sinks: 7.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(14677, 40714), (16517, 266462)].
+[INFO CTS-0024]  Normalized sink region: [(1.07919, 2.99368), (1.21449, 19.5928)].
+[INFO CTS-0025]     Width:  0.1353.
+[INFO CTS-0026]     Height: 16.5991.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 4
+    Sub-region size: 0.1353 X 8.2996
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1790.879 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 7.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_w.
+[INFO CTS-0028]  Total number of sinks: 1600.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 5 and max clustering diameter of 73.
+[INFO CTS-0019]  Total number of sinks after clustering: 1577.
+[INFO CTS-0024]  Normalized sink region: [(0.898897, 0.985), (21.0541, 24.585)].
+[INFO CTS-0025]     Width:  20.1552.
+[INFO CTS-0026]     Height: 23.6000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 789
+    Sub-region size: 20.1552 X 11.8000
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 395
+    Sub-region size: 10.0776 X 11.8000
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 198
+    Sub-region size: 10.0776 X 5.9000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 99
+    Sub-region size: 5.0388 X 5.9000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 50
+    Sub-region size: 5.0388 X 2.9500
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 25
+    Sub-region size: 2.5194 X 2.9500
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 7
+    Direction: Vertical
+    Sinks per sub-region: 13
+    Sub-region size: 2.5194 X 1.4750
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1790.879 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1577.
+[INFO CTS-0018]     Created 2 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 2 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:1, 4:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 154 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 154 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 3:4, 4:2, 5:2, 6:3, 7:5, 8:11, 9:18, 10:18, 11:9, 12:15, 13:9, 14:6, 15:6, 16:7, 17:4, 18:9, 20:2, 22:3, 24:1, 26:2..
+[INFO CTS-0017]     Max level of the clock tree: 7.
+[INFO CTS-0124] Clock net "clk"
+[INFO CTS-0125]  Sinks 1
+[INFO CTS-0098] Clock net "clk_regs"
+[INFO CTS-0099]  Sinks 8
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 100.62 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 1
+[INFO CTS-0098] Clock net "clk_w"
+[INFO CTS-0099]  Sinks 1712
+[INFO CTS-0100]  Leaf buffers 9
+[INFO CTS-0101]  Average sink wire length 241.11 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Dummy loads inserted 112
+[INFO CTS-0033] Balancing latency for clock clk
+[INFO CTS-0036]  inserted 8 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 8
+[INFO CTS-0500] Runtime: 3.53s
+[INFO RSZ-0058] Using max wire length 1791um.
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 78670.45 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 77.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 6944 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      15737 |      1773 |     13811
+        1 |      11950 |      1308 |     10092
+        2 |      10652 |      1102 |      9022
+        3 |       9031 |       939 |      7619
+        4 |       8079 |       831 |      6902
+        5 |       6710 |       730 |      5794
+        6 |       6151 |       669 |      5236
+        7 |       5575 |       645 |      4792
+        8 |       5317 |       595 |      4605
+        9 |       4776 |       554 |      4156
+       10 |       4307 |       539 |      3726
+       20 |       2513 |       339 |      2174
+       30 |       1450 |       208 |      1242
+       40 |       1095 |       155 |       940
+       50 |        714 |       112 |       602
+       60 |        555 |        93 |       462
+       70 |        633 |        83 |       550
+       80 |        383 |        57 |       326
+       90 |        281 |        43 |       238
+      100 |        220 |        34 |       186
+      110 |        211 |        35 |       176
+      120 |        113 |        19 |        94
+      130 |        143 |        25 |       118
+      140 |         78 |        16 |        62
+      150 |         83 |        15 |        68
+      160 |        116 |        16 |       100
+      170 |        153 |        17 |       136
+      180 |         79 |        11 |        68
+      190 |         45 |         5 |        40
+      200 |         32 |         4 |        28
+      210 |         26 |         4 |        22
+      220 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 220.
+[INFO DPL-0500] Runtime: 7.50s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves               32730
+total displacement      30883.6 u
+average displacement        4.4 u
+max displacement           33.7 u
+original HPWL          149651.2 u
+legalized HPWL         176513.1 u
+delta HPWL                   18 %
+
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.53s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.04s
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 78670.45 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 77.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 6944 cells
+[INFO DPL-0500] Runtime: 0.07s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          176513.1 u
+legalized HPWL         176513.1 u
+delta HPWL                    0 %
+
+=== POST-CTS (placement parasitics, propagated clock) ===
+Clock clk
+   1.52 source latency _2427_/CLK ^
+  -1.30 target latency g_w[14].g_b[17].lat/GATE v
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.46 setup skew
+
+wns max 0.00
+tns max 0.00
+worst slack min 0.17
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 21381
+[INFO GRT-0019] Found 1745 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 51
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      36143         28132          22.16%
+met2       Vertical        32191         24792          22.98%
+met3       Horizontal      23788         18657          21.57%
+met4       Vertical        15928         11460          28.05%
+met5       Horizontal       3645          2459          32.54%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/100
+[INFO GRT-0102] Start extra iteration 2/100
+[INFO GRT-0102] Start extra iteration 3/100
+[INFO GRT-0197] Via related to pin nodes: 37483
+[INFO GRT-0198] Via related Steiner nodes: 1435
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 51572
+[INFO GRT-0112] Final usage 3D: 193884
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             28132         15266           54.27%             0 /  0 /  0
+met2             24792         14483           58.42%             0 /  0 /  0
+met3             18657          5677           30.43%             0 /  0 /  0
+met4             11460          3605           31.46%             0 /  0 /  0
+met5              2459           137            5.57%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            85500         39168           45.81%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 392285 um
+[INFO GRT-0014] Routed nets: 5243
+[INFO GRT-0303] Global routing runtime = 00:00:01
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.61s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.07s
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 78670.45 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 77.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 6944 cells
+[INFO DPL-0500] Runtime: 0.05s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          176513.1 u
+legalized HPWL         176513.1 u
+delta HPWL                    0 %
+
+[WARNING EST-0026] Missing route to pin _2378_/D in net _0000_.
+[WARNING EST-0026] Missing route to pin _2324_/Y in net _0000_.
+[WARNING EST-0026] Missing route to pin _2388_/D in net _0001_.
+[WARNING EST-0026] Missing route to pin _1637_/Y in net _0001_.
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[31\].lat/Q in net q\[51\]\[31\].
+[WARNING EST-0026] Missing route to pin _1395_/B2 in net q\[51\]\[31\].
+[WARNING EST-0026] Missing route to pin _2389_/D in net _0002_.
+[WARNING EST-0026] Missing route to pin _1677_/Y in net _0002_.
+[WARNING EST-0026] Missing route to pin _2390_/D in net _0003_.
+[WARNING EST-0026] Missing route to pin _1715_/Y in net _0003_.
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[3\].lat/Q in net q\[51\]\[3\].
+[WARNING EST-0026] Missing route to pin _1552_/A1 in net q\[51\]\[3\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[4\].lat/Q in net q\[51\]\[4\].
+[WARNING EST-0026] Missing route to pin _1309_/B2 in net q\[51\]\[4\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[5\].lat/Q in net q\[51\]\[5\].
+[WARNING EST-0026] Missing route to pin _2213_/B2 in net q\[51\]\[5\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[6\].lat/Q in net q\[51\]\[6\].
+[WARNING EST-0026] Missing route to pin _1348_/A1 in net q\[51\]\[6\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[9\].lat/Q in net q\[51\]\[9\].
+[WARNING EST-0026] Missing route to pin _1452_/A1 in net q\[51\]\[9\].
+[WARNING EST-0026] Missing route to pin _2391_/D in net _0004_.
+[WARNING EST-0026] Missing route to pin _1597_/Y in net _0004_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[10\].lat/Q in net q\[52\]\[10\].
+[WARNING EST-0026] Missing route to pin _1626_/A1 in net q\[52\]\[10\].
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[11\].lat/Q in net q\[52\]\[11\].
+[WARNING EST-0026] Missing route to pin _1664_/A1 in net q\[52\]\[11\].
+[WARNING EST-0026] Missing route to pin _2392_/D in net _0005_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[13\].lat/Q in net q\[52\]\[13\].
+[WARNING EST-0026] Missing route to pin _1567_/A1 in net q\[52\]\[13\].
+[WARNING EST-0026] Missing route to pin _1827_/Y in net _0005_.
+[WARNING EST-0026] Missing route to pin _2393_/D in net _0006_.
+[WARNING EST-0026] Missing route to pin _1862_/Y in net _0006_.
+[WARNING EST-0026] Missing route to pin _2394_/D in net _0007_.
+[WARNING EST-0026] Missing route to pin _1788_/Y in net _0007_.
+[WARNING EST-0026] Missing route to pin _2395_/D in net _0008_.
+[WARNING EST-0026] Missing route to pin _2055_/Y in net _0008_.
+[WARNING EST-0026] Missing route to pin _2396_/D in net _0009_.
+[WARNING EST-0026] Missing route to pin _2093_/Y in net _0009_.
+[WARNING EST-0026] Missing route to pin _2397_/D in net _0010_.
+[WARNING EST-0026] Missing route to pin _2016_/Y in net _0010_.
+[WARNING EST-0026] Missing route to pin _2379_/D in net _0011_.
+[WARNING EST-0026] Missing route to pin _2284_/Y in net _0011_.
+[WARNING EST-0026] Missing route to pin _2398_/D in net _0012_.
+[WARNING EST-0026] Missing route to pin _2209_/Y in net _0012_.
+[WARNING EST-0026] Missing route to pin _2399_/D in net _0013_.
+[WARNING EST-0026] Missing route to pin _2169_/Y in net _0013_.
+[WARNING EST-0026] Missing route to pin _2400_/D in net _0014_.
+[WARNING EST-0026] Missing route to pin _1248_/Y in net _0014_.
+[WARNING EST-0026] Missing route to pin _2401_/D in net _0015_.
+[WARNING EST-0026] Missing route to pin _1288_/Y in net _0015_.
+[WARNING EST-0026] Missing route to pin _2402_/D in net _0016_.
+[WARNING EST-0026] Missing route to pin _1212_/Y in net _0016_.
+[WARNING EST-0026] Missing route to pin _2403_/D in net _0017_.
+[WARNING EST-0026] Missing route to pin _1410_/Y in net _0017_.
+[WARNING EST-0026] Missing route to pin _2404_/D in net _0018_.
+[WARNING EST-0026] Missing route to pin _1975_/Y in net _0018_.
+[WARNING EST-0026] Missing route to pin _2405_/D in net _0019_.
+[WARNING EST-0026] Missing route to pin _1897_/Y in net _0019_.
+[WARNING EST-0026] Missing route to pin _2406_/D in net _0020_.
+[WARNING EST-0026] Missing route to pin _1751_/Y in net _0020_.
+[WARNING EST-0026] Missing route to pin _2407_/D in net _0021_.
+[WARNING EST-0026] Missing route to pin _1932_/Y in net _0021_.
+[WARNING EST-0026] Missing route to pin _2380_/D in net _0022_.
+[WARNING EST-0026] Missing route to pin _1445_/Y in net _0022_.
+[WARNING EST-0026] Missing route to pin _2408_/D in net _0023_.
+[WARNING EST-0026] Missing route to pin _2359_/Y in net _0023_.
+[WARNING EST-0026] Missing route to pin _2409_/D in net _0024_.
+[WARNING EST-0026] Missing route to pin _1400_/Y in net _0024_.
+[WARNING EST-0026] Missing route to pin _2381_/D in net _0025_.
+[WARNING EST-0026] Missing route to pin _1562_/Y in net _0025_.
+[WARNING EST-0026] Missing route to pin _2382_/D in net _0026_.
+[WARNING EST-0026] Missing route to pin _1326_/Y in net _0026_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[16\].lat/Q in net q\[52\]\[16\].
+[WARNING EST-0026] Missing route to pin _2383_/D in net _0027_.
+[WARNING EST-0026] Missing route to pin _2246_/Y in net _0027_.
+[WARNING EST-0026] Missing route to pin _2384_/D in net _0028_.
+[WARNING EST-0026] Missing route to pin _1365_/Y in net _0028_.
+[WARNING EST-0026] Missing route to pin _2385_/D in net _0029_.
+[WARNING EST-0026] Missing route to pin _2129_/Y in net _0029_.
+[WARNING EST-0026] Missing route to pin _2386_/D in net _0030_.
+[WARNING EST-0026] Missing route to pin _1522_/Y in net _0030_.
+[WARNING EST-0026] Missing route to pin _2387_/D in net _0031_.
+[WARNING EST-0026] Missing route to pin _1483_/Y in net _0031_.
+[WARNING EST-0026] Missing route to pin icg_w/GATE in net _0032_.
+[WARNING EST-0026] Missing route to pin _1579_/X in net _0032_.
+[WARNING EST-0026] Missing route to pin _1777_/B2 in net q\[52\]\[16\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1667/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1666/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1665/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1664/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1663/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1662/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1661/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1660/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1659/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1658/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1657/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1656/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1655/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1654/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1653/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1652/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1651/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1650/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1649/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1648/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1647/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1646/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1645/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1644/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[0\].icg_1643/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin load_slew63/A in net _0033_.
+[WARNING EST-0026] Missing route to pin load_slew62/A in net _0033_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[17\].lat/Q in net q\[52\]\[17\].
+[WARNING EST-0026] Missing route to pin _2033_/A1 in net q\[52\]\[17\].
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[18\].lat/Q in net q\[52\]\[18\].
+[WARNING EST-0026] Missing route to pin _2067_/C2 in net q\[52\]\[18\].
+[WARNING EST-0026] Missing route to pin g_w\[0\].icg/GATE in net _0033_.
+[WARNING EST-0026] Missing route to pin _2253_/A2 in net _0033_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[19\].lat/Q in net q\[52\]\[19\].
+[WARNING EST-0026] Missing route to pin _1912_/Y in net _0033_.
+[WARNING EST-0026] Missing route to pin _1884_/A2 in net _0033_.
+[WARNING EST-0026] Missing route to pin _1810_/C2 in net _0033_.
+[WARNING EST-0026] Missing route to pin _1755_/A2 in net _0033_.
+[WARNING EST-0026] Missing route to pin _1458_/B1 in net _0033_.
+[WARNING EST-0026] Missing route to pin _1995_/A1 in net q\[52\]\[19\].
+[WARNING EST-0026] Missing route to pin load_slew14/A in net _0034_.
+[WARNING EST-0026] Missing route to pin _2190_/Y in net _0034_.
+[WARNING EST-0026] Missing route to pin _1950_/C1 in net _0034_.
+[WARNING EST-0026] Missing route to pin _1810_/A2 in net _0034_.
+[WARNING EST-0026] Missing route to pin _1619_/C2 in net _0034_.
+[WARNING EST-0026] Missing route to pin _1485_/B1 in net _0034_.
+[WARNING EST-0026] Missing route to pin _1460_/C2 in net _0034_.
+[WARNING EST-0026] Missing route to pin _1215_/B1 in net _0034_.
+[WARNING EST-0026] Missing route to pin _1208_/B1 in net _0034_.
+[WARNING EST-0026] Missing route to pin load_slew115/A in net _0035_.
+[WARNING EST-0026] Missing route to pin wire114/A in net _0035_.
+[WARNING EST-0026] Missing route to pin _2366_/A2 in net _0035_.
+[WARNING EST-0026] Missing route to pin _2251_/A2 in net _0035_.
+[WARNING EST-0026] Missing route to pin _1958_/A2 in net _0035_.
+[WARNING EST-0026] Missing route to pin _1630_/A2 in net _0035_.
+[WARNING EST-0026] Missing route to pin _1501_/C2 in net _0035_.
+[WARNING EST-0026] Missing route to pin _1413_/Y in net _0035_.
+[WARNING EST-0026] Missing route to pin _1319_/A2 in net _0035_.
+[WARNING EST-0026] Missing route to pin _1244_/A2 in net _0035_.
+[WARNING EST-0026] Missing route to pin load_slew8/A in net _0036_.
+[WARNING EST-0026] Missing route to pin load_slew7/A in net _0036_.
+[WARNING EST-0026] Missing route to pin _2295_/B1 in net _0036_.
+[WARNING EST-0026] Missing route to pin _2234_/Y in net _0036_.
+[WARNING EST-0026] Missing route to pin _1924_/B1 in net _0036_.
+[WARNING EST-0026] Missing route to pin _1865_/B1 in net _0036_.
+[WARNING EST-0026] Missing route to pin _1855_/A2 in net _0036_.
+[WARNING EST-0026] Missing route to pin _1800_/B1 in net _0036_.
+[WARNING EST-0026] Missing route to pin _1775_/C2 in net _0036_.
+[WARNING EST-0026] Missing route to pin _1473_/C2 in net _0036_.
+[WARNING EST-0026] Missing route to pin _1440_/C2 in net _0036_.
+[WARNING EST-0026] Missing route to pin _1374_/B1 in net _0036_.
+[WARNING EST-0026] Missing route to pin load_slew36/A in net _0037_.
+[WARNING EST-0026] Missing route to pin _2317_/B1 in net _0037_.
+[WARNING EST-0026] Missing route to pin _2068_/Y in net _0037_.
+[WARNING EST-0026] Missing route to pin _1914_/C1 in net _0037_.
+[WARNING EST-0026] Missing route to pin _1865_/A2 in net _0037_.
+[WARNING EST-0026] Missing route to pin _1816_/C1 in net _0037_.
+[WARNING EST-0026] Missing route to pin _1784_/C1 in net _0037_.
+[WARNING EST-0026] Missing route to pin _1451_/B1 in net _0037_.
+[WARNING EST-0026] Missing route to pin _1417_/A2 in net _0037_.
+[WARNING EST-0026] Missing route to pin _1396_/C1 in net _0037_.
+[WARNING EST-0026] Missing route to pin load_slew10/A in net _0038_.
+[WARNING EST-0026] Missing route to pin load_slew9/A in net _0038_.
+[WARNING EST-0026] Missing route to pin _2305_/B1 in net _0038_.
+[WARNING EST-0026] Missing route to pin _2212_/Y in net _0038_.
+[WARNING EST-0026] Missing route to pin _1867_/C2 in net _0038_.
+[WARNING EST-0026] Missing route to pin _1804_/C1 in net _0038_.
+[WARNING EST-0026] Missing route to pin _1459_/B1 in net _0038_.
+[WARNING EST-0026] Missing route to pin wire12/A in net _0039_.
+[WARNING EST-0026] Missing route to pin _2201_/Y in net _0039_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[1\].lat/Q in net q\[52\]\[1\].
+[WARNING EST-0026] Missing route to pin wire91/A in net _0040_.
+[WARNING EST-0026] Missing route to pin _2332_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _2315_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _2163_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1903_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1891_/B1 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1858_/B1 in net _0040_.
+[WARNING EST-0026] Missing route to pin _2254_/A1 in net q\[52\]\[1\].
+[WARNING EST-0026] Missing route to pin _1794_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1765_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1713_/Y in net _0040_.
+[WARNING EST-0026] Missing route to pin _1696_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1662_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[22\].lat/Q in net q\[52\]\[22\].
+[WARNING EST-0026] Missing route to pin _1476_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1414_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1392_/B1 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1362_/B1 in net _0040_.
+[WARNING EST-0026] Missing route to pin _1270_/A2 in net _0040_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_210/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_209/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_208/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_207/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_206/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_205/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_204/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_203/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_202/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_201/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_200/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_199/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_198/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_197/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_196/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_195/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_194/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_193/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_192/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_191/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_190/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_189/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_188/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin load_slew28/A in net _0041_.
+[WARNING EST-0026] Missing route to pin load_slew27/A in net _0041_.
+[WARNING EST-0026] Missing route to pin g_w\[8\].icg/GATE in net _0041_.
+[WARNING EST-0026] Missing route to pin _2335_/A2 in net _0041_.
+[WARNING EST-0026] Missing route to pin _2197_/B1 in net _0041_.
+[WARNING EST-0026] Missing route to pin _2112_/Y in net _0041_.
+[WARNING EST-0026] Missing route to pin _2059_/C1 in net _0041_.
+[WARNING EST-0026] Missing route to pin _1985_/B1 in net _0041_.
+[WARNING EST-0026] Missing route to pin _1709_/B1 in net _0041_.
+[WARNING EST-0026] Missing route to pin _1641_/B1 in net _0041_.
+[WARNING EST-0026] Missing route to pin _1329_/B1 in net _0041_.
+[WARNING EST-0026] Missing route to pin _1238_/A1 in net q\[52\]\[22\].
+[WARNING EST-0026] Missing route to pin wire58/A in net _0042_.
+[WARNING EST-0026] Missing route to pin _2289_/A2 in net _0042_.
+[WARNING EST-0026] Missing route to pin _1946_/Y in net _0042_.
+[WARNING EST-0026] Missing route to pin _1910_/B1 in net _0042_.
+[WARNING EST-0026] Missing route to pin _1873_/B1 in net _0042_.
+[WARNING EST-0026] Missing route to pin _1816_/A2 in net _0042_.
+[WARNING EST-0026] Missing route to pin _1775_/B1 in net _0042_.
+[WARNING EST-0026] Missing route to pin _1478_/B1 in net _0042_.
+[WARNING EST-0026] Missing route to pin _1256_/A2 in net _0042_.
+[WARNING EST-0026] Missing route to pin load_slew88/A in net _0043_.
+[WARNING EST-0026] Missing route to pin wire87/A in net _0043_.
+[WARNING EST-0026] Missing route to pin _2299_/A2 in net _0043_.
+[WARNING EST-0026] Missing route to pin _2235_/B1 in net _0043_.
+[WARNING EST-0026] Missing route to pin _1874_/A2 in net _0043_.
+[WARNING EST-0026] Missing route to pin _1803_/B1 in net _0043_.
+[WARNING EST-0026] Missing route to pin _1769_/A2 in net _0043_.
+[WARNING EST-0026] Missing route to pin _1735_/Y in net _0043_.
+[WARNING EST-0026] Missing route to pin _1467_/A2 in net _0043_.
+[WARNING EST-0026] Missing route to pin _1437_/A2 in net _0043_.
+[WARNING EST-0026] Missing route to pin wire61/A in net _0044_.
+[WARNING EST-0026] Missing route to pin _2348_/A2 in net _0044_.
+[WARNING EST-0026] Missing route to pin _2294_/A2 in net _0044_.
+[WARNING EST-0026] Missing route to pin _2255_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _2240_/C1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _2149_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1923_/Y in net _0044_.
+[WARNING EST-0026] Missing route to pin _1914_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1875_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1842_/C2 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1794_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1785_/C1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1462_/A2 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1420_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1394_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1359_/A2 in net _0044_.
+[WARNING EST-0026] Missing route to pin _1284_/B1 in net _0044_.
+[WARNING EST-0026] Missing route to pin load_slew52/A in net _0045_.
+[WARNING EST-0026] Missing route to pin _1979_/Y in net _0045_.
+[WARNING EST-0026] Missing route to pin _1873_/C1 in net _0045_.
+[WARNING EST-0026] Missing route to pin _1816_/B1 in net _0045_.
+[WARNING EST-0026] Missing route to pin _1766_/C1 in net _0045_.
+[WARNING EST-0026] Missing route to pin _1460_/A2 in net _0045_.
+[WARNING EST-0026] Missing route to pin load_slew30/A in net _0046_.
+[WARNING EST-0026] Missing route to pin load_slew29/A in net _0046_.
+[WARNING EST-0026] Missing route to pin _2265_/C1 in net _0046_.
+[WARNING EST-0026] Missing route to pin _2101_/Y in net _0046_.
+[WARNING EST-0026] Missing route to pin _1958_/C1 in net _0046_.
+[WARNING EST-0026] Missing route to pin _1632_/B1 in net _0046_.
+[WARNING EST-0026] Missing route to pin _1506_/C1 in net _0046_.
+[WARNING EST-0026] Missing route to pin _1217_/A2 in net _0046_.
+[WARNING EST-0026] Missing route to pin _1197_/C1 in net _0046_.
+[WARNING EST-0026] Missing route to pin load_slew18/A in net _0047_.
+[WARNING EST-0026] Missing route to pin load_slew17/A in net _0047_.
+[WARNING EST-0026] Missing route to pin _2275_/B1 in net _0047_.
+[WARNING EST-0026] Missing route to pin _2168_/Y in net _0047_.
+[WARNING EST-0026] Missing route to pin _1954_/A2 in net _0047_.
+[WARNING EST-0026] Missing route to pin _1626_/B1 in net _0047_.
+[WARNING EST-0026] Missing route to pin _1519_/B1 in net _0047_.
+[WARNING EST-0026] Missing route to pin _1321_/C1 in net _0047_.
+[WARNING EST-0026] Missing route to pin _1220_/C1 in net _0047_.
+[WARNING EST-0026] Missing route to pin _1195_/C1 in net _0047_.
+[WARNING EST-0026] Missing route to pin wire157/A in net _0048_.
+[WARNING EST-0026] Missing route to pin _1546_/Y in net _0048_.
+[WARNING EST-0026] Missing route to pin load_slew26/A in net _0049_.
+[WARNING EST-0026] Missing route to pin _2374_/C1 in net _0049_.
+[WARNING EST-0026] Missing route to pin _2123_/Y in net _0049_.
+[WARNING EST-0026] Missing route to pin _2111_/B1 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1948_/B1 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1721_/C1 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1614_/B1 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1565_/C1 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1528_/A2 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1498_/A2 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1299_/B1 in net _0049_.
+[WARNING EST-0026] Missing route to pin _1241_/B1 in net _0049_.
+[WARNING EST-0026] Missing route to pin load_slew34/A in net _0050_.
+[WARNING EST-0026] Missing route to pin _2307_/B1 in net _0050_.
+[WARNING EST-0026] Missing route to pin _2079_/Y in net _0050_.
+[WARNING EST-0026] Missing route to pin _1883_/B1 in net _0050_.
+[WARNING EST-0026] Missing route to pin _1807_/C2 in net _0050_.
+[WARNING EST-0026] Missing route to pin _1754_/A2 in net _0050_.
+[WARNING EST-0026] Missing route to pin _1456_/A2 in net _0050_.
+[WARNING EST-0026] Missing route to pin _1411_/B1 in net _0050_.
+[WARNING EST-0026] Missing route to pin load_slew60/A in net _0051_.
+[WARNING EST-0026] Missing route to pin _2303_/B1 in net _0051_.
+[WARNING EST-0026] Missing route to pin _1935_/Y in net _0051_.
+[WARNING EST-0026] Missing route to pin _1915_/B1 in net _0051_.
+[WARNING EST-0026] Missing route to pin _1888_/C1 in net _0051_.
+[WARNING EST-0026] Missing route to pin _1815_/C1 in net _0051_.
+[WARNING EST-0026] Missing route to pin _1778_/B1 in net _0051_.
+[WARNING EST-0026] Missing route to pin _1448_/B1 in net _0051_.
+[WARNING EST-0026] Missing route to pin _1414_/C1 in net _0051_.
+[WARNING EST-0026] Missing route to pin _1381_/A2 in net _0051_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[24\].lat/Q in net q\[52\]\[24\].
+[WARNING EST-0026] Missing route to pin load_slew95/A in net _0052_.
+[WARNING EST-0026] Missing route to pin load_slew94/A in net _0052_.
+[WARNING EST-0026] Missing route to pin _2303_/C2 in net _0052_.
+[WARNING EST-0026] Missing route to pin _2136_/A2 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1863_/B1 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1837_/A2 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1207_/B2 in net q\[52\]\[24\].
+[WARNING EST-0026] Missing route to pin _1803_/A2 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1781_/C2 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1701_/Y in net _0052_.
+[WARNING EST-0026] Missing route to pin _1447_/B1 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1434_/B1 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1370_/A2 in net _0052_.
+[WARNING EST-0026] Missing route to pin _1271_/C1 in net _0052_.
+[WARNING EST-0026] Missing route to pin load_slew65/A in net _0053_.
+[WARNING EST-0026] Missing route to pin load_slew64/A in net _0053_.
+[WARNING EST-0026] Missing route to pin _2308_/B1 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1918_/A2 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1901_/Y in net _0053_.
+[WARNING EST-0026] Missing route to pin _1871_/B1 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1849_/A2 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1806_/B1 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1775_/A2 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1465_/B1 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1433_/B1 in net _0053_.
+[WARNING EST-0026] Missing route to pin _1367_/A2 in net _0053_.
+[WARNING EST-0026] Missing route to pin load_slew46/A in net _0054_.
+[WARNING EST-0026] Missing route to pin _2308_/C1 in net _0054_.
+[WARNING EST-0026] Missing route to pin _2012_/Y in net _0054_.
+[WARNING EST-0026] Missing route to pin _1870_/B1 in net _0054_.
+[WARNING EST-0026] Missing route to pin _1808_/B1 in net _0054_.
+[WARNING EST-0026] Missing route to pin _1784_/B1 in net _0054_.
+[WARNING EST-0026] Missing route to pin _1454_/A2 in net _0054_.
+[WARNING EST-0026] Missing route to pin _1441_/C1 in net _0054_.
+[WARNING EST-0026] Missing route to pin load_slew73/A in net _0055_.
+[WARNING EST-0026] Missing route to pin load_slew72/A in net _0055_.
+[WARNING EST-0026] Missing route to pin _2300_/A2 in net _0055_.
+[WARNING EST-0026] Missing route to pin _1900_/B1 in net _0055_.
+[WARNING EST-0026] Missing route to pin _1877_/B1 in net _0055_.
+[WARNING EST-0026] Missing route to pin _1857_/Y in net _0055_.
+[WARNING EST-0026] Missing route to pin _1843_/C2 in net _0055_.
+[WARNING EST-0026] Missing route to pin _1813_/A2 in net _0055_.
+[WARNING EST-0026] Missing route to pin _1467_/B1 in net _0055_.
+[WARNING EST-0026] Missing route to pin _1371_/A2 in net _0055_.
+[WARNING EST-0026] Missing route to pin _1255_/C1 in net _0055_.
+[WARNING EST-0026] Missing route to pin load_slew54/A in net _0056_.
+[WARNING EST-0026] Missing route to pin _2317_/A2 in net _0056_.
+[WARNING EST-0026] Missing route to pin _2135_/C1 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1968_/Y in net _0056_.
+[WARNING EST-0026] Missing route to pin _1910_/C1 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1871_/C2 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1830_/B1 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1821_/A2 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1763_/B1 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1477_/C1 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1440_/B1 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1396_/B1 in net _0056_.
+[WARNING EST-0026] Missing route to pin _1251_/B in net _0056_.
+[WARNING EST-0026] Missing route to pin load_slew16/A in net _0057_.
+[WARNING EST-0026] Missing route to pin load_slew15/A in net _0057_.
+[WARNING EST-0026] Missing route to pin _2367_/B1 in net _0057_.
+[WARNING EST-0026] Missing route to pin _2179_/Y in net _0057_.
+[WARNING EST-0026] Missing route to pin _2107_/B1 in net _0057_.
+[WARNING EST-0026] Missing route to pin _2025_/B1 in net _0057_.
+[WARNING EST-0026] Missing route to pin _1723_/C1 in net _0057_.
+[WARNING EST-0026] Missing route to pin _1593_/C1 in net _0057_.
+[WARNING EST-0026] Missing route to pin _1527_/B1 in net _0057_.
+[WARNING EST-0026] Missing route to pin _1321_/B1 in net _0057_.
+[WARNING EST-0026] Missing route to pin _1224_/A2 in net _0057_.
+[WARNING EST-0026] Missing route to pin load_slew86/A in net _0058_.
+[WARNING EST-0026] Missing route to pin load_slew85/A in net _0058_.
+[WARNING EST-0026] Missing route to pin _2370_/B1 in net _0058_.
+[WARNING EST-0026] Missing route to pin _2274_/A2 in net _0058_.
+[WARNING EST-0026] Missing route to pin _2120_/C2 in net _0058_.
+[WARNING EST-0026] Missing route to pin _1950_/A2 in net _0058_.
+[WARNING EST-0026] Missing route to pin _1757_/Y in net _0058_.
+[WARNING EST-0026] Missing route to pin _1628_/B1 in net _0058_.
+[WARNING EST-0026] Missing route to pin _1492_/B1 in net _0058_.
+[WARNING EST-0026] Missing route to pin _1299_/A2 in net _0058_.
+[WARNING EST-0026] Missing route to pin _1215_/A2 in net _0058_.
+[WARNING EST-0026] Missing route to pin load_slew101/A in net _0059_.
+[WARNING EST-0026] Missing route to pin _2251_/B1 in net _0059_.
+[WARNING EST-0026] Missing route to pin _2094_/A2 in net _0059_.
+[WARNING EST-0026] Missing route to pin _1949_/A2 in net _0059_.
+[WARNING EST-0026] Missing route to pin _1635_/Y in net _0059_.
+[WARNING EST-0026] Missing route to pin _1605_/A2 in net _0059_.
+[WARNING EST-0026] Missing route to pin _1496_/A2 in net _0059_.
+[WARNING EST-0026] Missing route to pin _1308_/C2 in net _0059_.
+[WARNING EST-0026] Missing route to pin _1239_/C1 in net _0059_.
+[WARNING EST-0026] Missing route to pin _1195_/A2 in net _0059_.
+[WARNING EST-0026] Missing route to pin load_slew84/A in net _0060_.
+[WARNING EST-0026] Missing route to pin _2319_/B1 in net _0060_.
+[WARNING EST-0026] Missing route to pin _1920_/A2 in net _0060_.
+[WARNING EST-0026] Missing route to pin _1880_/B1 in net _0060_.
+[WARNING EST-0026] Missing route to pin _1791_/A2 in net _0060_.
+[WARNING EST-0026] Missing route to pin _1779_/Y in net _0060_.
+[WARNING EST-0026] Missing route to pin _1777_/A2 in net _0060_.
+[WARNING EST-0026] Missing route to pin _1449_/B in net _0060_.
+[WARNING EST-0026] Missing route to pin _1439_/C1 in net _0060_.
+[WARNING EST-0026] Missing route to pin load_slew48/A in net _0061_.
+[WARNING EST-0026] Missing route to pin load_slew47/A in net _0061_.
+[WARNING EST-0026] Missing route to pin _2294_/B1 in net _0061_.
+[WARNING EST-0026] Missing route to pin _2001_/Y in net _0061_.
+[WARNING EST-0026] Missing route to pin _1875_/C2 in net _0061_.
+[WARNING EST-0026] Missing route to pin _1800_/C2 in net _0061_.
+[WARNING EST-0026] Missing route to pin _1785_/B1 in net _0061_.
+[WARNING EST-0026] Missing route to pin _1460_/B1 in net _0061_.
+[WARNING EST-0026] Missing route to pin load_slew40/A in net _0062_.
+[WARNING EST-0026] Missing route to pin _2361_/B1 in net _0062_.
+[WARNING EST-0026] Missing route to pin _2274_/B1 in net _0062_.
+[WARNING EST-0026] Missing route to pin _2096_/B in net _0062_.
+[WARNING EST-0026] Missing route to pin _2052_/B1 in net _0062_.
+[WARNING EST-0026] Missing route to pin _2046_/Y in net _0062_.
+[WARNING EST-0026] Missing route to pin _1969_/B1 in net _0062_.
+[WARNING EST-0026] Missing route to pin _1625_/C2 in net _0062_.
+[WARNING EST-0026] Missing route to pin _1516_/C1 in net _0062_.
+[WARNING EST-0026] Missing route to pin _1293_/B1 in net _0062_.
+[WARNING EST-0026] Missing route to pin _1233_/C2 in net _0062_.
+[WARNING EST-0026] Missing route to pin load_slew44/A in net _0063_.
+[WARNING EST-0026] Missing route to pin _2034_/Y in net _0063_.
+[WARNING EST-0026] Missing route to pin _1822_/B1 in net _0063_.
+[WARNING EST-0026] Missing route to pin _1753_/A2 in net _0063_.
+[WARNING EST-0026] Missing route to pin _1619_/A2 in net _0063_.
+[WARNING EST-0026] Missing route to pin _1459_/A2 in net _0063_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[25\].lat/Q in net q\[52\]\[25\].
+[WARNING EST-0026] Missing route to pin _1407_/B2 in net q\[52\]\[25\].
+[WARNING EST-0026] Missing route to pin load_slew151/A in net _0064_.
+[WARNING EST-0026] Missing route to pin _2251_/C2 in net _0064_.
+[WARNING EST-0026] Missing route to pin _2223_/Y in net _0064_.
+[WARNING EST-0026] Missing route to pin _1865_/C1 in net _0064_.
+[WARNING EST-0026] Missing route to pin _1818_/C1 in net _0064_.
+[WARNING EST-0026] Missing route to pin _1770_/B1 in net _0064_.
+[WARNING EST-0026] Missing route to pin _1612_/C1 in net _0064_.
+[WARNING EST-0026] Missing route to pin _1471_/B1 in net _0064_.
+[WARNING EST-0026] Missing route to pin load_slew6/A in net _0065_.
+[WARNING EST-0026] Missing route to pin _2364_/C2 in net _0065_.
+[WARNING EST-0026] Missing route to pin _2299_/B1 in net _0065_.
+[WARNING EST-0026] Missing route to pin _2258_/C2 in net _0065_.
+[WARNING EST-0026] Missing route to pin _2245_/Y in net _0065_.
+[WARNING EST-0026] Missing route to pin _1945_/C1 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1902_/B1 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1864_/B1 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1808_/C2 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1771_/B1 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1616_/B1 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1498_/C2 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1467_/C1 in net _0065_.
+[WARNING EST-0026] Missing route to pin _1437_/C1 in net _0065_.
+[WARNING EST-0026] Missing route to pin load_slew117/A in net _0066_.
+[WARNING EST-0026] Missing route to pin wire116/A in net _0066_.
+[WARNING EST-0026] Missing route to pin _2308_/A2 in net _0066_.
+[WARNING EST-0026] Missing route to pin _1905_/B1 in net _0066_.
+[WARNING EST-0026] Missing route to pin _1885_/A2 in net _0066_.
+[WARNING EST-0026] Missing route to pin _1806_/A2 in net _0066_.
+[WARNING EST-0026] Missing route to pin _1771_/A2 in net _0066_.
+[WARNING EST-0026] Missing route to pin _1471_/A2 in net _0066_.
+[WARNING EST-0026] Missing route to pin _1191_/Y in net _0066_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1022/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1021/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1020/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1019/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1018/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1017/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1016/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1015/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1014/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1013/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1012/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1011/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1010/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1009/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1008/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1007/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1006/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1005/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1004/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1003/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1002/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1001/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_1000/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[34\].icg_999/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin load_slew78/A in net _0067_.
+[WARNING EST-0026] Missing route to pin g_w\[34\].icg/GATE in net _0067_.
+[WARNING EST-0026] Missing route to pin _2362_/B1 in net _0067_.
+[WARNING EST-0026] Missing route to pin _2099_/B1 in net _0067_.
+[WARNING EST-0026] Missing route to pin _2019_/B in net _0067_.
+[WARNING EST-0026] Missing route to pin _1940_/B in net _0067_.
+[WARNING EST-0026] Missing route to pin _1812_/Y in net _0067_.
+[WARNING EST-0026] Missing route to pin _1796_/B1 in net _0067_.
+[WARNING EST-0026] Missing route to pin _1770_/A2 in net _0067_.
+[WARNING EST-0026] Missing route to pin _1611_/B1 in net _0067_.
+[WARNING EST-0026] Missing route to pin _1572_/A2 in net _0067_.
+[WARNING EST-0026] Missing route to pin _1492_/C1 in net _0067_.
+[WARNING EST-0026] Missing route to pin _1451_/A2 in net _0067_.
+[WARNING EST-0026] Missing route to pin _1319_/C1 in net _0067_.
+[WARNING EST-0026] Missing route to pin _1220_/A2 in net _0067_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[26\].lat/Q in net q\[52\]\[26\].
+[WARNING EST-0026] Missing route to pin load_slew97/A in net _0068_.
+[WARNING EST-0026] Missing route to pin _2320_/A2 in net _0068_.
+[WARNING EST-0026] Missing route to pin _2144_/A2 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1871_/A2 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1834_/C1 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1799_/C1 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1766_/A2 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1690_/Y in net _0068_.
+[WARNING EST-0026] Missing route to pin _1451_/C2 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1441_/A2 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1387_/C1 in net _0068_.
+[WARNING EST-0026] Missing route to pin _1253_/B in net _0068_.
+[WARNING EST-0026] Missing route to pin load_slew113/A in net _0069_.
+[WARNING EST-0026] Missing route to pin load_slew112/A in net _0069_.
+[WARNING EST-0026] Missing route to pin _1875_/A2 in net _0069_.
+[WARNING EST-0026] Missing route to pin _1796_/A2 in net _0069_.
+[WARNING EST-0026] Missing route to pin _1473_/A2 in net _0069_.
+[WARNING EST-0026] Missing route to pin _1446_/Y in net _0069_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_948/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_947/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin _1942_/A in net q\[52\]\[26\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_946/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_945/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_944/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_943/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_942/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_941/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_940/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_939/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_938/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_937/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_936/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_935/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_934/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_933/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_932/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_931/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_930/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_929/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_928/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[37\].icg_927/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin load_slew42/A in net _0070_.
+[WARNING EST-0026] Missing route to pin load_slew41/A in net _0070_.
+[WARNING EST-0026] Missing route to pin g_w\[37\].icg/GATE in net _0070_.
+[WARNING EST-0026] Missing route to pin _2341_/A2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _2272_/C2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _2205_/A2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _2072_/A2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _2045_/Y in net _0070_.
+[WARNING EST-0026] Missing route to pin _1850_/C2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _1700_/A2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _1673_/A2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _1588_/A2 in net _0070_.
+[WARNING EST-0026] Missing route to pin _1341_/A2 in net _0070_.
+[WARNING EST-0026] Missing route to pin load_slew93/A in net _0071_.
+[WARNING EST-0026] Missing route to pin _2269_/A2 in net _0071_.
+[WARNING EST-0026] Missing route to pin _2119_/A2 in net _0071_.
+[WARNING EST-0026] Missing route to pin _1943_/A2 in net _0071_.
+[WARNING EST-0026] Missing route to pin _1712_/Y in net _0071_.
+[WARNING EST-0026] Missing route to pin _1603_/C2 in net _0071_.
+[WARNING EST-0026] Missing route to pin _1512_/A2 in net _0071_.
+[WARNING EST-0026] Missing route to pin _1305_/A2 in net _0071_.
+[WARNING EST-0026] Missing route to pin _1229_/A2 in net _0071_.
+[WARNING EST-0026] Missing route to pin _1196_/A2 in net _0071_.
+[WARNING EST-0026] Missing route to pin load_slew109/A in net _0072_.
+[WARNING EST-0026] Missing route to pin load_slew108/A in net _0072_.
+[WARNING EST-0026] Missing route to pin _2331_/A2 in net _0072_.
+[WARNING EST-0026] Missing route to pin _2228_/A2 in net _0072_.
+[WARNING EST-0026] Missing route to pin _2165_/C1 in net _0072_.
+[WARNING EST-0026] Missing route to pin _1672_/A2 in net _0072_.
+[WARNING EST-0026] Missing route to pin _1502_/Y in net _0072_.
+[WARNING EST-0026] Missing route to pin _1429_/C2 in net _0072_.
+[WARNING EST-0026] Missing route to pin _1343_/A2 in net _0072_.
+[WARNING EST-0026] Missing route to pin _1279_/A2 in net _0072_.
+[WARNING EST-0026] Missing route to pin load_slew111/A in net _0073_.
+[WARNING EST-0026] Missing route to pin _2377_/C2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _2248_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _2097_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _2051_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _1955_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _1625_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _1488_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _1479_/Y in net _0073_.
+[WARNING EST-0026] Missing route to pin _1401_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _1315_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin _1222_/A2 in net _0073_.
+[WARNING EST-0026] Missing route to pin load_slew105/A in net _0074_.
+[WARNING EST-0026] Missing route to pin load_slew104/A in net _0074_.
+[WARNING EST-0026] Missing route to pin _2111_/A2 in net _0074_.
+[WARNING EST-0026] Missing route to pin _1967_/A2 in net _0074_.
+[WARNING EST-0026] Missing route to pin _1614_/C1 in net _0074_.
+[WARNING EST-0026] Missing route to pin _1568_/Y in net _0074_.
+[WARNING EST-0026] Missing route to pin _1521_/A2 in net _0074_.
+[WARNING EST-0026] Missing route to pin _1297_/B1 in net _0074_.
+[WARNING EST-0026] Missing route to pin _1242_/B1 in net _0074_.
+[WARNING EST-0026] Missing route to pin _1209_/A2 in net _0074_.
+[WARNING EST-0026] Missing route to pin load_slew67/A in net _0075_.
+[WARNING EST-0026] Missing route to pin load_slew66/A in net _0075_.
+[WARNING EST-0026] Missing route to pin _2299_/C1 in net _0075_.
+[WARNING EST-0026] Missing route to pin _1890_/Y in net _0075_.
+[WARNING EST-0026] Missing route to pin _1870_/A2 in net _0075_.
+[WARNING EST-0026] Missing route to pin _1819_/A2 in net _0075_.
+[WARNING EST-0026] Missing route to pin _1452_/C1 in net _0075_.
+[WARNING EST-0026] Missing route to pin _1366_/B1 in net _0075_.
+[WARNING EST-0026] Missing route to pin load_slew38/A in net _0076_.
+[WARNING EST-0026] Missing route to pin _2314_/C2 in net _0076_.
+[WARNING EST-0026] Missing route to pin _2218_/C1 in net _0076_.
+[WARNING EST-0026] Missing route to pin _2057_/Y in net _0076_.
+[WARNING EST-0026] Missing route to pin _1929_/B1 in net _0076_.
+[WARNING EST-0026] Missing route to pin _1894_/A2 in net _0076_.
+[WARNING EST-0026] Missing route to pin _1852_/B1 in net _0076_.
+[WARNING EST-0026] Missing route to pin _1806_/C1 in net _0076_.
+[WARNING EST-0026] Missing route to pin _1766_/B1 in net _0076_.
+[WARNING EST-0026] Missing route to pin _1454_/B1 in net _0076_.
+[WARNING EST-0026] Missing route to pin _1373_/B1 in net _0076_.
+[WARNING EST-0026] Missing route to pin load_slew103/A in net _0077_.
+[WARNING EST-0026] Missing route to pin load_slew102/A in net _0077_.
+[WARNING EST-0026] Missing route to pin _2362_/A2 in net _0077_.
+[WARNING EST-0026] Missing route to pin _2281_/A2 in net _0077_.
+[WARNING EST-0026] Missing route to pin _1939_/A2 in net _0077_.
+[WARNING EST-0026] Missing route to pin _1813_/C2 in net _0077_.
+[WARNING EST-0026] Missing route to pin _1630_/C1 in net _0077_.
+[WARNING EST-0026] Missing route to pin _1602_/Y in net _0077_.
+[WARNING EST-0026] Missing route to pin _1494_/A2 in net _0077_.
+[WARNING EST-0026] Missing route to pin _1447_/A2 in net _0077_.
+[WARNING EST-0026] Missing route to pin _1297_/C1 in net _0077_.
+[WARNING EST-0026] Missing route to pin _1228_/C2 in net _0077_.
+[WARNING EST-0026] Missing route to pin load_slew76/A in net _0078_.
+[WARNING EST-0026] Missing route to pin _2291_/A2 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1909_/B1 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1873_/A2 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1841_/B1 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1835_/Y in net _0078_.
+[WARNING EST-0026] Missing route to pin _1798_/C1 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1778_/A2 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1480_/A2 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1433_/A2 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1379_/A2 in net _0078_.
+[WARNING EST-0026] Missing route to pin _1263_/B1 in net _0078_.
+[WARNING EST-0026] Missing route to pin load_slew2/A in net _0079_.
+[WARNING EST-0026] Missing route to pin _2295_/C2 in net _0079_.
+[WARNING EST-0026] Missing route to pin _2268_/Y in net _0079_.
+[WARNING EST-0026] Missing route to pin _2149_/C1 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1922_/B1 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1870_/C2 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1849_/B1 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1821_/C2 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1778_/C2 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1472_/B1 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1417_/B1 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1397_/B1 in net _0079_.
+[WARNING EST-0026] Missing route to pin _1264_/C1 in net _0079_.
+[WARNING EST-0026] Missing route to pin load_slew153/A in net _0080_.
+[WARNING EST-0026] Missing route to pin load_slew152/A in net _0080_.
+[WARNING EST-0026] Missing route to pin _2361_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _2248_/B1 in net _0080_.
+[WARNING EST-0026] Missing route to pin _2115_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _1953_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _1746_/Y in net _0080_.
+[WARNING EST-0026] Missing route to pin _1734_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _1617_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _1534_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _1516_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _1304_/C2 in net _0080_.
+[WARNING EST-0026] Missing route to pin _1243_/A2 in net _0080_.
+[WARNING EST-0026] Missing route to pin load_slew99/A in net _0081_.
+[WARNING EST-0026] Missing route to pin load_slew98/A in net _0081_.
+[WARNING EST-0026] Missing route to pin _2370_/A2 in net _0081_.
+[WARNING EST-0026] Missing route to pin _2117_/A2 in net _0081_.
+[WARNING EST-0026] Missing route to pin _1953_/C2 in net _0081_.
+[WARNING EST-0026] Missing route to pin _1717_/B1 in net _0081_.
+[WARNING EST-0026] Missing route to pin _1668_/Y in net _0081_.
+[WARNING EST-0026] Missing route to pin _1632_/A2 in net _0081_.
+[WARNING EST-0026] Missing route to pin _1551_/A2 in net _0081_.
+[WARNING EST-0026] Missing route to pin _1507_/A2 in net _0081_.
+[WARNING EST-0026] Missing route to pin _1305_/B1 in net _0081_.
+[WARNING EST-0026] Missing route to pin _1230_/C2 in net _0081_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[27\].lat/Q in net q\[52\]\[27\].
+[WARNING EST-0026] Missing route to pin load_slew90/A in net _0082_.
+[WARNING EST-0026] Missing route to pin _1866_/A1 in net q\[52\]\[27\].
+[WARNING EST-0026] Missing route to pin wire89/A in net _0082_.
+[WARNING EST-0026] Missing route to pin _2365_/A2 in net _0082_.
+[WARNING EST-0026] Missing route to pin _1963_/C2 in net _0082_.
+[WARNING EST-0026] Missing route to pin _1724_/Y in net _0082_.
+[WARNING EST-0026] Missing route to pin _1495_/A2 in net _0082_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[29\].lat/Q in net q\[52\]\[29\].
+[WARNING EST-0026] Missing route to pin _1928_/B2 in net q\[52\]\[29\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_610/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_609/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[3\].lat/Q in net q\[52\]\[3\].
+[WARNING EST-0026] Missing route to pin _1556_/B2 in net q\[52\]\[3\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_608/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_607/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_606/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_605/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_604/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_603/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_602/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_601/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_600/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_599/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_598/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_597/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_596/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_595/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_594/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_593/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_592/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_591/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_590/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_589/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_588/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_587/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[50\].icg_586/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin load_slew20/A in net _0083_.
+[WARNING EST-0026] Missing route to pin load_slew19/A in net _0083_.
+[WARNING EST-0026] Missing route to pin g_w\[50\].icg/GATE in net _0083_.
+[WARNING EST-0026] Missing route to pin _2250_/C1 in net _0083_.
+[WARNING EST-0026] Missing route to pin _2157_/Y in net _0083_.
+[WARNING EST-0026] Missing route to pin _1938_/B in net _0083_.
+[WARNING EST-0026] Missing route to pin _1604_/B1 in net _0083_.
+[WARNING EST-0026] Missing route to pin _1498_/B1 in net _0083_.
+[WARNING EST-0026] Missing route to pin _1201_/B1 in net _0083_.
+[WARNING EST-0026] Missing route to pin load_slew82/A in net _0084_.
+[WARNING EST-0026] Missing route to pin wire81/A in net _0084_.
+[WARNING EST-0026] Missing route to pin _2296_/A2 in net _0084_.
+[WARNING EST-0026] Missing route to pin _1877_/A2 in net _0084_.
+[WARNING EST-0026] Missing route to pin _1807_/B1 in net _0084_.
+[WARNING EST-0026] Missing route to pin _1790_/Y in net _0084_.
+[WARNING EST-0026] Missing route to pin _1777_/C1 in net _0084_.
+[WARNING EST-0026] Missing route to pin _1452_/A2 in net _0084_.
+[WARNING EST-0026] Missing route to pin _1442_/C2 in net _0084_.
+[WARNING EST-0026] Missing route to pin load_slew56/A in net _0085_.
+[WARNING EST-0026] Missing route to pin load_slew55/A in net _0085_.
+[WARNING EST-0026] Missing route to pin _2296_/B1 in net _0085_.
+[WARNING EST-0026] Missing route to pin _1957_/Y in net _0085_.
+[WARNING EST-0026] Missing route to pin _1866_/A2 in net _0085_.
+[WARNING EST-0026] Missing route to pin _1818_/A2 in net _0085_.
+[WARNING EST-0026] Missing route to pin _1777_/B1 in net _0085_.
+[WARNING EST-0026] Missing route to pin _1476_/C1 in net _0085_.
+[WARNING EST-0026] Missing route to pin _1434_/C1 in net _0085_.
+[WARNING EST-0026] Missing route to pin load_slew24/A in net _0086_.
+[WARNING EST-0026] Missing route to pin load_slew23/A in net _0086_.
+[WARNING EST-0026] Missing route to pin _2254_/B1 in net _0086_.
+[WARNING EST-0026] Missing route to pin _2134_/Y in net _0086_.
+[WARNING EST-0026] Missing route to pin _2117_/C1 in net _0086_.
+[WARNING EST-0026] Missing route to pin _1933_/B1 in net _0086_.
+[WARNING EST-0026] Missing route to pin _1610_/B1 in net _0086_.
+[WARNING EST-0026] Missing route to pin _1514_/B1 in net _0086_.
+[WARNING EST-0026] Missing route to pin _1313_/A2 in net _0086_.
+[WARNING EST-0026] Missing route to pin _1235_/B1 in net _0086_.
+[WARNING EST-0026] Missing route to pin _1206_/A2 in net _0086_.
+[WARNING EST-0026] Missing route to pin load_slew50/A in net _0087_.
+[WARNING EST-0026] Missing route to pin _2285_/A2 in net _0087_.
+[WARNING EST-0026] Missing route to pin _1990_/Y in net _0087_.
+[WARNING EST-0026] Missing route to pin _1885_/B1 in net _0087_.
+[WARNING EST-0026] Missing route to pin _1789_/A2 in net _0087_.
+[WARNING EST-0026] Missing route to pin _1473_/B1 in net _0087_.
+[WARNING EST-0026] Missing route to pin _1437_/B1 in net _0087_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[4\].lat/Q in net q\[52\]\[4\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_492/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_491/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_490/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_489/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_488/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_487/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_486/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_485/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_484/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_483/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_482/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_481/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_480/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_479/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_478/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_477/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_476/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_475/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin _1316_/A1 in net q\[52\]\[4\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_474/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_473/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[5\].lat/Q in net q\[52\]\[5\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_472/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_471/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_470/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_469/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin load_slew4/A in net _0088_.
+[WARNING EST-0026] Missing route to pin g_w\[55\].icg/GATE in net _0088_.
+[WARNING EST-0026] Missing route to pin _2285_/B1 in net _0088_.
+[WARNING EST-0026] Missing route to pin _2256_/Y in net _0088_.
+[WARNING EST-0026] Missing route to pin _2253_/C2 in net _0088_.
+[WARNING EST-0026] Missing route to pin _1963_/B1 in net _0088_.
+[WARNING EST-0026] Missing route to pin _2210_/A in net q\[52\]\[5\].
+[WARNING EST-0026] Missing route to pin _1906_/B1 in net _0088_.
+[WARNING EST-0026] Missing route to pin _1885_/C1 in net _0088_.
+[WARNING EST-0026] Missing route to pin _1789_/B1 in net _0088_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[6\].lat/Q in net q\[52\]\[6\].
+[WARNING EST-0026] Missing route to pin _1361_/A1 in net q\[52\]\[6\].
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[7\].lat/Q in net q\[52\]\[7\].
+[WARNING EST-0026] Missing route to pin _2095_/B2 in net q\[52\]\[7\].
+[WARNING EST-0026] Missing route to pin _1603_/B1 in net _0088_.
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[8\].lat/Q in net q\[52\]\[8\].
+[WARNING EST-0026] Missing route to pin _1456_/B1 in net _0088_.
+[WARNING EST-0026] Missing route to pin _1439_/B1 in net _0088_.
+[WARNING EST-0026] Missing route to pin _1204_/C2 in net _0088_.
+[WARNING EST-0026] Missing route to pin _1495_/C2 in net q\[52\]\[8\].
+[WARNING EST-0026] Missing route to pin g_w\[52\].g_b\[9\].lat/Q in net q\[52\]\[9\].
+[WARNING EST-0026] Missing route to pin load_slew107/A in net _0089_.
+[WARNING EST-0026] Missing route to pin _2297_/A2 in net _0089_.
+[WARNING EST-0026] Missing route to pin _1867_/A2 in net _0089_.
+[WARNING EST-0026] Missing route to pin _1804_/A2 in net _0089_.
+[WARNING EST-0026] Missing route to pin _1770_/C2 in net _0089_.
+[WARNING EST-0026] Missing route to pin _1524_/Y in net _0089_.
+[WARNING EST-0026] Missing route to pin _1463_/B1 in net _0089_.
+[WARNING EST-0026] Missing route to pin _1476_/C2 in net q\[52\]\[9\].
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[0\].lat/Q in net q\[53\]\[0\].
+[WARNING EST-0026] Missing route to pin _2286_/A in net q\[53\]\[0\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_444/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_443/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_442/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_441/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_440/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_439/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_438/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_437/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_436/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_435/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_434/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_433/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_432/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_431/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_430/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_429/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_428/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_427/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_426/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_425/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_424/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_423/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_422/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_421/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin load_slew32/A in net _0090_.
+[WARNING EST-0026] Missing route to pin load_slew31/A in net _0090_.
+[WARNING EST-0026] Missing route to pin g_w\[57\].icg/GATE in net _0090_.
+[WARNING EST-0026] Missing route to pin _2354_/C1 in net _0090_.
+[WARNING EST-0026] Missing route to pin _2345_/B in net _0090_.
+[WARNING EST-0026] Missing route to pin _2177_/B1 in net _0090_.
+[WARNING EST-0026] Missing route to pin _2090_/Y in net _0090_.
+[WARNING EST-0026] Missing route to pin _2086_/A2 in net _0090_.
+[WARNING EST-0026] Missing route to pin _2035_/A2 in net _0090_.
+[WARNING EST-0026] Missing route to pin _1988_/C1 in net _0090_.
+[WARNING EST-0026] Missing route to pin _1705_/A2 in net _0090_.
+[WARNING EST-0026] Missing route to pin _1644_/C1 in net _0090_.
+[WARNING EST-0026] Missing route to pin _1335_/B1 in net _0090_.
+[WARNING EST-0026] Missing route to pin load_slew71/A in net _0091_.
+[WARNING EST-0026] Missing route to pin load_slew70/A in net _0091_.
+[WARNING EST-0026] Missing route to pin _2269_/C1 in net _0091_.
+[WARNING EST-0026] Missing route to pin _2196_/A2 in net _0091_.
+[WARNING EST-0026] Missing route to pin _2078_/B1 in net _0091_.
+[WARNING EST-0026] Missing route to pin _2024_/C1 in net _0091_.
+[WARNING EST-0026] Missing route to pin _1868_/Y in net _0091_.
+[WARNING EST-0026] Missing route to pin _1707_/C2 in net _0091_.
+[WARNING EST-0026] Missing route to pin _1571_/A2 in net _0091_.
+[WARNING EST-0026] Missing route to pin wire80/A in net _0092_.
+[WARNING EST-0026] Missing route to pin wire79/A in net _0092_.
+[WARNING EST-0026] Missing route to pin _1801_/Y in net _0092_.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[10\].lat/Q in net q\[53\]\[10\].
+[WARNING EST-0026] Missing route to pin _1610_/B2 in net q\[53\]\[10\].
+[WARNING EST-0026] Missing route to pin load_slew69/A in net _0093_.
+[WARNING EST-0026] Missing route to pin load_slew68/A in net _0093_.
+[WARNING EST-0026] Missing route to pin _2368_/B1 in net _0093_.
+[WARNING EST-0026] Missing route to pin _1961_/A2 in net _0093_.
+[WARNING EST-0026] Missing route to pin _1879_/Y in net _0093_.
+[WARNING EST-0026] Missing route to pin _1606_/C1 in net _0093_.
+[WARNING EST-0026] Missing route to pin _1494_/B1 in net _0093_.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[11\].lat/Q in net q\[53\]\[11\].
+[WARNING EST-0026] Missing route to pin _1674_/A1 in net q\[53\]\[11\].
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_326/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_325/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_324/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_323/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_322/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_321/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_320/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_319/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_318/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_317/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_316/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_315/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_314/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_313/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_312/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_311/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_310/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_309/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_308/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_307/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_306/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_305/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_304/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_303/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin max_cap74/A in net _0094_.
+[WARNING EST-0026] Missing route to pin g_w\[61\].icg/GATE in net _0094_.
+[WARNING EST-0026] Missing route to pin _2346_/B1 in net _0094_.
+[WARNING EST-0026] Missing route to pin _2313_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _2233_/B1 in net _0094_.
+[WARNING EST-0026] Missing route to pin _2175_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _2160_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1921_/B1 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1892_/B1 in net _0094_.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[12\].lat/Q in net q\[53\]\[12\].
+[WARNING EST-0026] Missing route to pin _1703_/C1 in net q\[53\]\[12\].
+[WARNING EST-0026] Missing route to pin _1851_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1846_/Y in net _0094_.
+[WARNING EST-0026] Missing route to pin _1799_/B1 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1763_/C2 in net _0094_.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[13\].lat/Q in net q\[53\]\[13\].
+[WARNING EST-0026] Missing route to pin _1563_/B2 in net q\[53\]\[13\].
+[WARNING EST-0026] Missing route to pin _1700_/B1 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1651_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1463_/C1 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1423_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1376_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1357_/A2 in net _0094_.
+[WARNING EST-0026] Missing route to pin _1267_/B1 in net _0094_.
+[WARNING EST-0026] Missing route to pin load_slew22/A in net _0095_.
+[WARNING EST-0026] Missing route to pin load_slew21/A in net _0095_.
+[WARNING EST-0026] Missing route to pin _2258_/B1 in net _0095_.
+[WARNING EST-0026] Missing route to pin _2145_/Y in net _0095_.
+[WARNING EST-0026] Missing route to pin _1972_/A2 in net _0095_.
+[WARNING EST-0026] Missing route to pin _1619_/B1 in net _0095_.
+[WARNING EST-0026] Missing route to pin _1494_/C1 in net _0095_.
+[WARNING EST-0026] Missing route to pin _1200_/B1 in net _0095_.
+[WARNING EST-0026] Missing route to pin load_slew155/A in net _0096_.
+[WARNING EST-0026] Missing route to pin _2367_/A2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _2258_/A2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1954_/C2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1739_/B1 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1646_/Y in net _0096_.
+[WARNING EST-0026] Missing route to pin _1631_/C2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1550_/A2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1503_/A2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1301_/C2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1218_/A2 in net _0096_.
+[WARNING EST-0026] Missing route to pin _1193_/C1 in net _0096_.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_163/GATE in net _0097_.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_162/GATE in net _0097_.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_161/GATE in net _0097_.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_160/GATE in net _0097_.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_159/GATE in net _0097_.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_158/GATE in net _0097_.
+[WARNING EST-0026] Missing route to pin icg_r/GATE in net _0097_.
+[WARNING EST-0026] Missing route to pin _2279_/Y in net _0097_.
+[WARNING EST-0026] Missing route to pin _2023_/C in net _0098_.
+[WARNING EST-0026] Missing route to pin _1613_/A in net _0098_.
+[WARNING EST-0026] Missing route to pin _1490_/A in net _0098_.
+[WARNING EST-0026] Missing route to pin _1402_/A in net _0098_.
+[WARNING EST-0026] Missing route to pin _1189_/Y in net _0098_.
+[WARNING EST-0026] Missing route to pin _1934_/A in net _0099_.
+[WARNING EST-0026] Missing route to pin _1491_/C in net _0099_.
+[WARNING EST-0026] Missing route to pin _1490_/B in net _0099_.
+[WARNING EST-0026] Missing route to pin _1435_/A in net _0099_.
+[WARNING EST-0026] Missing route to pin _1190_/Y in net _0099_.
+[WARNING EST-0026] Missing route to pin _2201_/A in net _0100_.
+[WARNING EST-0026] Missing route to pin _1990_/A in net _0100_.
+[WARNING EST-0026] Missing route to pin _1857_/A in net _0100_.
+[WARNING EST-0026] Missing route to pin _1712_/A in net _0100_.
+[WARNING EST-0026] Missing route to pin _1490_/Y in net _0100_.
+[WARNING EST-0026] Missing route to pin _2268_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _2245_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _2057_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _2045_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _1890_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _1835_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _1812_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _1746_/A in net _0101_.
+[WARNING EST-0026] Missing route to pin _1712_/B in net _0101_.
+[WARNING EST-0026] message limit (1000) reached. This message will no longer print.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[14\].lat/Q in net q\[53\]\[14\].
+[INFO DPL-0001] Placed 4733 filler instances.
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   latch_bank_slice
+Die area:                 ( 0 0 ) ( 345655 345655 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     11677
+Number of terminals:      73
+Number of snets:          2
+Number of nets:           5243
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 83.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 248323.
+[INFO DRT-0033] mcon shape region query size = 179920.
+[INFO DRT-0033] met1 shape region query size = 45782.
+[INFO DRT-0033] via shape region query size = 6900.
+[INFO DRT-0033] met2 shape region query size = 4140.
+[INFO DRT-0033] via2 shape region query size = 5520.
+[INFO DRT-0033] met3 shape region query size = 4213.
+[INFO DRT-0033] via3 shape region query size = 5520.
+[INFO DRT-0033] met4 shape region query size = 1668.
+[INFO DRT-0033] via4 shape region query size = 265.
+[INFO DRT-0033] met5 shape region query size = 288.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 560 pins.
+[INFO DRT-0081]   Complete 83 unique inst patterns.
+[INFO DRT-0084]   Complete 2582 groups.
+#scanned instances     = 11677
+#unique  instances     = 83
+#stdCellGenAp          = 2207
+#stdCellValidPlanarAp  = 98
+#stdCellValidViaAp     = 1488
+#stdCellPinNoAp        = 5
+#stdCellPinCnt         = 18369
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:17, elapsed time = 00:00:38, memory = 323.89 (MB), peak = 323.21 (MB)
+
+[INFO DRT-0157] Number of guides:     54879
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 50 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 50 STEP 6900 ;
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 15382.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 16020.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 9044.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 1975.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 824.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 11.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 332.77 (MB), peak = 332.09 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 25250 vertical wires in 1 frboxes and 18006 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 4271 vertical wires in 1 frboxes and 6683 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:05, elapsed time = 00:00:05, memory = 409.05 (MB), peak = 408.34 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 409.05 (MB), peak = 408.34 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+[INFO DRT-0199]   Number of violations = 13564.
+Viol/Layer         li1   mcon   met1    via   met2   met3   via3   met4   met5
+Cut Spacing          0     43      0      0      0      0      2      0      0
+Metal Spacing        0      0   2631      0    530     77      0      4      0
+Min Hole             0      0      8      0      0      0      0      0      0
+NS Metal             0      0      2      0      0      0      0      0      0
+Recheck              4      0    530      0    207     31      0     20      3
+Short                0      0   7902      5   1487     61      0     14      3
+[INFO DRT-0267] cpu time = 00:08:36, elapsed time = 00:04:38, memory = 434.55 (MB), peak = 768.75 (MB)
+Total wire length = 282262 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 110832 um.
+Total wire length on LAYER met2 = 112371 um.
+Total wire length on LAYER met3 = 38760 um.
+Total wire length on LAYER met4 = 19082 um.
+Total wire length on LAYER met5 = 1215 um.
+Total number of vias = 47903.
+Up-via summary (total 47903):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17028
+           met1    25376
+           met2     4141
+           met3     1338
+           met4       20
+------------------------
+               47903
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+[INFO DRT-0199]   Number of violations = 10576.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing         72      0      1      0      0      0
+Metal Spacing        0   2890      0    425     40      2
+Min Hole             0      1      0      0      0      0
+NS Metal             0      1      0      0      0      0
+Short                0   6284      3    836     19      2
+[INFO DRT-0267] cpu time = 00:08:29, elapsed time = 00:04:27, memory = 478.75 (MB), peak = 768.75 (MB)
+Total wire length = 279967 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 108591 um.
+Total wire length on LAYER met2 = 111319 um.
+Total wire length on LAYER met3 = 40061 um.
+Total wire length on LAYER met4 = 18820 um.
+Total wire length on LAYER met5 = 1174 um.
+Total number of vias = 47634.
+Up-via summary (total 47634):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17030
+           met1    25085
+           met2     4233
+           met3     1268
+           met4       18
+------------------------
+               47634
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+[INFO DRT-0199]   Number of violations = 10664.
+Viol/Layer        mcon   met1    via   met2   met3
+Cut Spacing         78      0      1      0      0
+Metal Spacing        0   2774      0    365     29
+Min Hole             0      1      0      1      0
+NS Metal             0      1      0      0      0
+Short                0   6509      1    897      7
+[INFO DRT-0267] cpu time = 00:08:18, elapsed time = 00:04:30, memory = 427.45 (MB), peak = 768.75 (MB)
+Total wire length = 279156 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 108562 um.
+Total wire length on LAYER met2 = 111206 um.
+Total wire length on LAYER met3 = 39541 um.
+Total wire length on LAYER met4 = 18672 um.
+Total wire length on LAYER met5 = 1174 um.
+Total number of vias = 47003.
+Up-via summary (total 47003):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17026
+           met1    24711
+           met2     4045
+           met3     1203
+           met4       18
+------------------------
+               47003
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+[INFO DRT-0199]   Number of violations = 2494.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing         12      0      2      0      0      0
+Metal Spacing        0    944      0    119     13      1
+Min Hole             0      1      0      0      0      0
+NS Metal             0      1      0      0      0      0
+Short                0   1274      0    121      6      0
+[INFO DRT-0267] cpu time = 00:11:21, elapsed time = 00:06:05, memory = 498.49 (MB), peak = 768.75 (MB)
+Total wire length = 278689 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 93549 um.
+Total wire length on LAYER met2 = 108536 um.
+Total wire length on LAYER met3 = 53711 um.
+Total wire length on LAYER met4 = 21742 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49439.
+Up-via summary (total 49439):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17032
+           met1    24782
+           met2     6064
+           met3     1545
+           met4       16
+------------------------
+               49439
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+[INFO DRT-0199]   Number of violations = 848.
+Viol/Layer        mcon   met1   met2
+Cut Spacing          8      0      0
+Metal Spacing        0    374     59
+Min Hole             0      1      0
+NS Metal             0      1      0
+Short                0    337     68
+[INFO DRT-0267] cpu time = 00:04:35, elapsed time = 00:02:35, memory = 472.55 (MB), peak = 768.75 (MB)
+Total wire length = 278739 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 92490 um.
+Total wire length on LAYER met2 = 107956 um.
+Total wire length on LAYER met3 = 54657 um.
+Total wire length on LAYER met4 = 22485 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49668.
+Up-via summary (total 49668):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17035
+           met1    24800
+           met2     6191
+           met3     1626
+           met4       16
+------------------------
+               49668
+
+
+[INFO DRT-0195] Start 5th optimization iteration.
+[INFO DRT-0199]   Number of violations = 382.
+Viol/Layer        mcon   met1    via   met2
+Cut Spacing          3      0      0      0
+Metal Spacing        0    155      0     25
+Min Hole             0      1      0      0
+NS Metal             0      1      0      0
+Short                0    142      1     54
+[INFO DRT-0267] cpu time = 00:02:17, elapsed time = 00:01:22, memory = 511.41 (MB), peak = 768.75 (MB)
+Total wire length = 278774 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 92321 um.
+Total wire length on LAYER met2 = 107961 um.
+Total wire length on LAYER met3 = 54844 um.
+Total wire length on LAYER met4 = 22497 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49732.
+Up-via summary (total 49732):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17035
+           met1    24819
+           met2     6233
+           met3     1629
+           met4       16
+------------------------
+               49732
+
+
+[INFO DRT-0195] Start 6th optimization iteration.
+[INFO DRT-0199]   Number of violations = 120.
+Viol/Layer        mcon   met1   met2
+Cut Spacing          2      0      0
+Metal Spacing        0     62      2
+Short                0     51      3
+[INFO DRT-0267] cpu time = 00:01:17, elapsed time = 00:00:42, memory = 475.67 (MB), peak = 768.75 (MB)
+Total wire length = 278737 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 92064 um.
+Total wire length on LAYER met2 = 107700 um.
+Total wire length on LAYER met3 = 55041 um.
+Total wire length on LAYER met4 = 22782 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17034
+           met1    24843
+           met2     6244
+           met3     1659
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 7th optimization iteration.
+[INFO DRT-0199]   Number of violations = 54.
+Viol/Layer        mcon   met1
+Cut Spacing          2      0
+Metal Spacing        0     28
+Short                0     24
+[INFO DRT-0267] cpu time = 00:00:42, elapsed time = 00:00:23, memory = 497.11 (MB), peak = 768.75 (MB)
+Total wire length = 278717 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91991 um.
+Total wire length on LAYER met2 = 107682 um.
+Total wire length on LAYER met3 = 55107 um.
+Total wire length on LAYER met4 = 22787 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49790.
+Up-via summary (total 49790):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24834
+           met2     6248
+           met3     1659
+           met4       16
+------------------------
+               49790
+
+
+[INFO DRT-0195] Start 8th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 28.
+Viol/Layer        mcon   met1
+Cut Spacing          1      0
+Metal Spacing        0     15
+Short                0     12
+[INFO DRT-0267] cpu time = 00:00:09, elapsed time = 00:00:06, memory = 446.29 (MB), peak = 768.75 (MB)
+Total wire length = 278721 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91991 um.
+Total wire length on LAYER met2 = 107692 um.
+Total wire length on LAYER met3 = 55115 um.
+Total wire length on LAYER met4 = 22773 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49792.
+Up-via summary (total 49792):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24842
+           met2     6243
+           met3     1658
+           met4       16
+------------------------
+               49792
+
+
+[INFO DRT-0195] Start 9th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 12.
+Viol/Layer        mcon   met1
+Cut Spacing          1      0
+Metal Spacing        0      4
+Short                0      7
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 506.28 (MB), peak = 768.75 (MB)
+Total wire length = 278720 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91983 um.
+Total wire length on LAYER met2 = 107694 um.
+Total wire length on LAYER met3 = 55121 um.
+Total wire length on LAYER met4 = 22773 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49792.
+Up-via summary (total 49792):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24840
+           met2     6245
+           met3     1658
+           met4       16
+------------------------
+               49792
+
+
+[INFO DRT-0195] Start 10th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 11.
+Viol/Layer        met1
+Metal Spacing        4
+Short                7
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 512.22 (MB), peak = 768.75 (MB)
+Total wire length = 278727 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91984 um.
+Total wire length on LAYER met2 = 107693 um.
+Total wire length on LAYER met3 = 55122 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24840
+           met2     6247
+           met3     1660
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 11th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 6.
+Viol/Layer        met1
+Metal Spacing        4
+Short                2
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 514.22 (MB), peak = 768.75 (MB)
+Total wire length = 278727 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91983 um.
+Total wire length on LAYER met2 = 107694 um.
+Total wire length on LAYER met3 = 55122 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24840
+           met2     6247
+           met3     1660
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 12th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 3.
+Viol/Layer        met1
+Metal Spacing        3
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 515.22 (MB), peak = 768.75 (MB)
+Total wire length = 278727 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91983 um.
+Total wire length on LAYER met2 = 107694 um.
+Total wire length on LAYER met3 = 55122 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24840
+           met2     6247
+           met3     1660
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 13th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 3.
+Viol/Layer        met1
+Metal Spacing        3
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 515.23 (MB), peak = 768.75 (MB)
+Total wire length = 278727 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91983 um.
+Total wire length on LAYER met2 = 107694 um.
+Total wire length on LAYER met3 = 55122 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24840
+           met2     6247
+           met3     1660
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 14th stubborn tiles iteration.
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer        met1
+Short                1
+[INFO DRT-0267] cpu time = 00:01:25, elapsed time = 00:00:44, memory = 894.79 (MB), peak = 1317.55 (MB)
+Total wire length = 278727 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91983 um.
+Total wire length on LAYER met2 = 107694 um.
+Total wire length on LAYER met3 = 55122 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24840
+           met2     6247
+           met3     1660
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 15th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer        met1
+Short                1
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 880.79 (MB), peak = 1317.55 (MB)
+Total wire length = 278727 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91984 um.
+Total wire length on LAYER met2 = 107693 um.
+Total wire length on LAYER met3 = 55122 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24840
+           met2     6247
+           met3     1660
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 16th stubborn tiles iteration.
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer        met1
+Short                1
+[INFO DRT-0267] cpu time = 00:00:58, elapsed time = 00:00:30, memory = 1065.60 (MB), peak = 1344.18 (MB)
+Total wire length = 278731 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91982 um.
+Total wire length on LAYER met2 = 107700 um.
+Total wire length on LAYER met3 = 55121 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24844
+           met2     6245
+           met3     1658
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 17th optimization iteration.
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer        met1
+Short                1
+[INFO DRT-0267] cpu time = 00:00:19, elapsed time = 00:00:19, memory = 1032.59 (MB), peak = 1344.18 (MB)
+Total wire length = 278731 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91982 um.
+Total wire length on LAYER met2 = 107700 um.
+Total wire length on LAYER met3 = 55121 um.
+Total wire length on LAYER met4 = 22777 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49796.
+Up-via summary (total 49796):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24844
+           met2     6245
+           met3     1658
+           met4       16
+------------------------
+               49796
+
+
+[INFO DRT-0195] Start 18th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1025.63 (MB), peak = 1344.18 (MB)
+Total wire length = 278737 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91974 um.
+Total wire length on LAYER met2 = 107674 um.
+Total wire length on LAYER met3 = 55134 um.
+Total wire length on LAYER met4 = 22805 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49806.
+Up-via summary (total 49806):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24842
+           met2     6251
+           met3     1664
+           met4       16
+------------------------
+               49806
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 278737 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91974 um.
+Total wire length on LAYER met2 = 107674 um.
+Total wire length on LAYER met3 = 55134 um.
+Total wire length on LAYER met4 = 22805 um.
+Total wire length on LAYER met5 = 1148 um.
+Total number of vias = 49806.
+Up-via summary (total 49806):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    17033
+           met1    24842
+           met2     6251
+           met3     1664
+           met4       16
+------------------------
+               49806
+
+
+[INFO DRT-0267] cpu time = 00:48:35, elapsed time = 00:26:30, memory = 1026.38 (MB), peak = 1344.18 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 1636.80s
+=== DETAILED ROUTE DONE ===
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file $PDK/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation latch_bank_slice (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 23378 rc segments
+[INFO RCX-0439] Coupling Cap extraction latch_bank_slice ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 53% of 63184 wires extracted
+[INFO RCX-0442] 100% of 63184 wires extracted
+[INFO RCX-0045] Extract 5243 nets, 28618 rsegs, 28618 caps, 80499 ccs
+[INFO RCX-0443] 5243 nets finished
+=== POST-ROUTE (OpenRCX SPEF, propagated clock) ===
+Clock clk
+Signal 11 received
+Stack trace:
+[symbolize_elf.inc : 379] RAW: Unable to get high fd: rc=0, limit=1024
+ 0# 0x22394ef in handler()
+ 1# 0x71a16e710cb0 in ??
+ 2# 0x2311667 in _wrap_report_clk_skew()
+ 3# 0x696dcc3 in Tcl_EvalObjv
+ 4# 0x696f2ce in TclEvalEx
+ 5# 0x6a60582 in Tcl_FSEvalFileEx
+ 6# 0x223bda3 in evalTclFile()
+ 7# 0x223b16f in ord::tclInit()
+ 8# 0x2239812 in ord::tclAppInit()
+ 9# 0x6a7b95c in Tcl_MainEx
+10# 0x2239457 in main
+11# 0x71a16e6f5601 in ??
+12# 0x71a16e6f5718 in __libc_start_main
+13# 0x2238c2a in _start
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Completing 40% with 4 violations.
+
+=== POST-ROUTE (finish_from_odb) ===
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file $PDK/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation latch_bank_slice (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 23378 rc segments
+[INFO RCX-0439] Coupling Cap extraction latch_bank_slice ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 53% of 63184 wires extracted
+[INFO RCX-0442] 100% of 63184 wires extracted
+[INFO RCX-0045] Extract 5243 nets, 28618 rsegs, 28618 caps, 80499 ccs
+[INFO RCX-0443] 5243 nets finished
+=== POST-ROUTE (OpenRCX SPEF, propagated clock) ===
+Clock clk
+   1.50 source latency _2427_/CLK ^
+  -1.29 target latency g_w[20].g_b[17].lat/GATE v
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.46 setup skew
+
+wns max 0.00
+tns max 0.00
+worst slack max 0.00
+worst slack min 0.19
+Startpoint: _2418_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: g_w[19].g_b[8].lat (positive level-sensitive latch clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     1.446    1.446   clock network delay (propagated)
+            0.055    0.000    1.446 ^ _2418_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.084    0.778    0.820    2.266 ^ _2418_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.176    0.834    0.798    3.064 ^ fanout141/X (sky130_fd_sc_hd__buf_2)
+            0.835    0.017    3.081 ^ g_w[19].g_b[8].lat/D (sky130_fd_sc_hd__dlxtp_1)
+                              3.081   data arrival time
+
+                     0.000    0.000   clock clk (rise edge)
+                     1.408    1.408   clock network delay (propagated)
+                    -0.250    1.158   clock uncertainty
+                     0.000    1.158   clock reconvergence pessimism
+                              1.158 ^ g_w[19].g_b[8].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+                     1.923    3.081   time borrowed from endpoint
+                              3.081   data required time
+---------------------------------------------------------------------------
+                              3.081   data required time
+                             -3.081   data arrival time
+---------------------------------------------------------------------------
+                              0.000   slack (MET)
+
+Time Borrowing Information
+---------------------------------------------
+clk nominal pulse width                20.000
+clock latency difference               -0.126
+library setup time                     -0.287
+---------------------------------------------
+max time borrow                        19.587
+---------------------------------------------
+actual time borrow                      1.923
+open edge uncertainty                  -0.250
+---------------------------------------------
+time given to startpoint                1.673
+---------------------------------------------
+
+
+Startpoint: g_w[20].g_b[8].lat (positive level-sensitive latch clocked by clk)
+Endpoint: _2386_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   1.421    1.421   clock network delay (propagated)
+   0.000    1.421 ^ g_w[20].g_b[8].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+   0.314    1.735 ^ g_w[20].g_b[8].lat/Q (sky130_fd_sc_hd__dlxtp_1)
+   0.055    1.790 v _1487_/Y (sky130_fd_sc_hd__nand2_1)
+   0.127    1.918 ^ _1522_/Y (sky130_fd_sc_hd__nand4_1)
+   0.001    1.918 ^ _2386_/D (sky130_fd_sc_hd__dfxtp_1)
+            1.918   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   1.524    1.524   clock network delay (propagated)
+   0.250    1.774   clock uncertainty
+   0.000    1.774   clock reconvergence pessimism
+            1.774 ^ _2386_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.043    1.731   library hold time
+            1.731   data required time
+-----------------------------------------------------------
+            1.731   data required time
+           -1.918   data arrival time
+-----------------------------------------------------------
+            0.188   slack (MET)
+
+
+Design area 81602 um^2 78% utilization.
+Cell type report:                       Count        Area
+  Fill cell                              4733    23665.20
+  Tap cell                               1391     1740.42
+  Other                                   238     1191.14
+  Clock buffer                            169     3827.42
+  Timing Repair Buffer                    157     2662.55
+  Clock inverter                          112     2481.13
+  Clock gate cell                        1576    27949.31
+  Sequential cell                        2112    32030.72
+  Multi-Input combinational cell         1189     9719.32
+  Total                                 11677   105267.21
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             5.45e-05   1.29e-05   1.68e-08   6.74e-05   7.0%
+Combinational          1.57e-05   7.16e-05   3.70e-09   8.73e-05   9.0%
+Clock                  5.07e-04   3.03e-04   2.06e-08   8.10e-04  84.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.77e-04   3.87e-04   4.11e-08   9.65e-04 100.0%
+                          59.8%      40.2%       0.0%
+DIE_AREA_UM2 119477.379025
+CORE_AREA_UM2 105267.2096
+ROUTE_DONE

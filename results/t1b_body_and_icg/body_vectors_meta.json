@@ -1,0 +1,225 @@
+{
+ "protocol": "T1-B real MQAR body matmul streams for the post-route body tiles (boat VM only; needs torch + the frozen checkpoints).",
+ "checkpoints": {
+  "C128": {
+   "sha256": "72881f8c04ab4b25adc290a3f4079b93410b0fb08e6cf9b3d2f24a5f34d076ee",
+   "frozen_sha256": "72881f8c04ab4b25adc290a3f4079b93410b0fb08e6cf9b3d2f24a5f34d076ee",
+   "identical": true
+  },
+  "H128": {
+   "sha256": "3a4308dce0c033b465a53f682e05cb0afa09ecfbdeb43b95fd30f47350ce1434",
+   "frozen_sha256": "3a4308dce0c033b465a53f682e05cb0afa09ecfbdeb43b95fd30f47350ce1434",
+   "identical": true
+  }
+ },
+ "shards": {
+  "xrac/C128_P64_t127": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 37,
+   "token_id": 157,
+   "P": 64,
+   "t": 127,
+   "archive_crosscheck_fields_bad": 0,
+   "stim_sha256": "9192987f8aa6406c428240f4ff95cd4b920e4e95ece437c83648d20b9fbcda37",
+   "gold_sha256": "21aa350670dcf664e698c2bc947797ddc9cd974c4f54d3f02379f1ae516706d1"
+  },
+  "xrac/C128_P64_t128": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 37,
+   "token_id": 120,
+   "P": 64,
+   "t": 128,
+   "archive_crosscheck_fields_bad": 0,
+   "stim_sha256": "a7c1355eff418d791919b6c4b8013d034439bdfc65789c977983a104e617268d",
+   "gold_sha256": "161a924eb49d6660a1b41b363a852290078a62f6723f5b1d68c40e94fdc535a6"
+  },
+  "xrac/C128_P128_t255": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 37,
+   "token_id": 224,
+   "P": 128,
+   "t": 255,
+   "archive_crosscheck_fields_bad": 0,
+   "stim_sha256": "a9cb0def886d47e01fe865219c53f21070849667f45444cf842ef9d47194cff6",
+   "gold_sha256": "d8b593dd679b810afc46a8b981f1097625f1da241f33714dcb01c0655d99db5e"
+  },
+  "xrac/C128_P128_t256": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 37,
+   "token_id": 9,
+   "P": 128,
+   "t": 256,
+   "archive_crosscheck_fields_bad": 0,
+   "stim_sha256": "dfd61a8142d8b45bd1bf57472dc05066ceda2c12421553d5dfaf36e7568b46c0",
+   "gold_sha256": "c1cfe1d1b69110188b1565000bde449a673b08ea4520bfd84aa6825e18993a5c"
+  },
+  "int8/H128_P64_t127": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 29,
+   "token_id": 157,
+   "P": 64,
+   "t": 127,
+   "shapes": [
+    [
+     2,
+     256
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     257,
+     256
+    ],
+    [
+     512,
+     256
+    ],
+    [
+     768,
+     256
+    ]
+   ],
+   "stim_sha256": "6cc7ae3a7e7136333ad8fc18a1a37da39b8800495246cff9068a4b0561af05bd",
+   "gold_sha256": "e3560fa3a64534e683f4d019fe7a235a287058503870532e76c6762ee73f02e1"
+  },
+  "int8/H128_P64_t128": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 29,
+   "token_id": 120,
+   "P": 64,
+   "t": 128,
+   "shapes": [
+    [
+     2,
+     256
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     257,
+     256
+    ],
+    [
+     512,
+     256
+    ],
+    [
+     768,
+     256
+    ]
+   ],
+   "stim_sha256": "402df4b10de272ec676caccacc855d8d1fe9d5d52d86ebddfc211c01d9b0ae4d",
+   "gold_sha256": "790e5060a9c6c7559d58313e8c8046749b9f922d0da8066a4bef83576b0eefc4"
+  },
+  "int8/H128_P128_t255": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 29,
+   "token_id": 224,
+   "P": 128,
+   "t": 255,
+   "shapes": [
+    [
+     2,
+     256
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     257,
+     256
+    ],
+    [
+     512,
+     256
+    ],
+    [
+     768,
+     256
+    ]
+   ],
+   "stim_sha256": "fdf6804a508827a85f030d6a60bd2ec2d23ac18a9c7ff28814ac5ebcba9aa94c",
+   "gold_sha256": "d01eb9c2225678b1091bc61801d905641d66945d996a5c19db9d091a5f105fd8"
+  },
+  "int8/H128_P128_t256": {
+   "useful_macs": 2429184,
+   "mac_slots": 2461696,
+   "mv_out": 537,
+   "cycles": 154393,
+   "matvecs": 29,
+   "token_id": 9,
+   "P": 128,
+   "t": 256,
+   "shapes": [
+    [
+     2,
+     256
+    ],
+    [
+     256,
+     256
+    ],
+    [
+     256,
+     512
+    ],
+    [
+     257,
+     256
+    ],
+    [
+     512,
+     256
+    ],
+    [
+     768,
+     256
+    ]
+   ],
+   "stim_sha256": "7715410396889ef847438ea868a8222b75e7711c6e1c9a8626b3918d20b91170",
+   "gold_sha256": "78469d446733e4a01bf4a5d2ac3783a81ad3e46bc5b8a2b763ca41c7ded30991"
+  }
+ },
+ "model_macs_per_token": {
+  "C128": 2429184,
+  "H128": 2429184
+ }
+}

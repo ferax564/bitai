@@ -1,0 +1,427 @@
+{
+  "artifacts": {
+    "baseline": "docs/plans/qwen3.6-france-e181-downstream-lens-baseline.json",
+    "drop": "docs/plans/qwen3.6-france-e181-downstream-lens-drop.json"
+  },
+  "context": "The capital of France is Paris, a city renowned for its",
+  "final_delta_at_layer39_post_layer": -0.15986251831054688,
+  "initial_delta_at_layer22_post_mixer": 0.0,
+  "interpretation": "The local-source 22:181 drop is inserted at layer-22 MoE. The largest damaging transforms are layer-22 MoE, layer-26 MoE, and layer-31 MoE. Layer-27 MoE is the strongest compensator, and later mixers recover part of the gap; the final layer-39 post-layer margin delta is only about -0.160, but that is enough to flip iconic vs rich.",
+  "kind": "qwen_france_e181_margin_propagation_ledger",
+  "largest_compensating_transform_deltas": [
+    {
+      "baseline_effect": -0.8254733085632324,
+      "component": "moe",
+      "drop_effect": -0.6214847564697266,
+      "effect_delta_drop_minus_baseline": 0.20398855209350586,
+      "layer": 27,
+      "post_component_delta_drop_minus_baseline": -0.5974292755126953
+    },
+    {
+      "baseline_effect": 0.14530277252197266,
+      "component": "mixer",
+      "drop_effect": 0.2611417770385742,
+      "effect_delta_drop_minus_baseline": 0.11583900451660156,
+      "layer": 38,
+      "post_component_delta_drop_minus_baseline": -0.26547718048095703
+    },
+    {
+      "baseline_effect": -2.443643569946289,
+      "component": "moe",
+      "drop_effect": -2.331256866455078,
+      "effect_delta_drop_minus_baseline": 0.11238670349121094,
+      "layer": 39,
+      "post_component_delta_drop_minus_baseline": -0.15986251831054688
+    },
+    {
+      "baseline_effect": 1.5806808471679688,
+      "component": "mixer",
+      "drop_effect": 1.6834907531738281,
+      "effect_delta_drop_minus_baseline": 0.10280990600585938,
+      "layer": 34,
+      "post_component_delta_drop_minus_baseline": -0.4181947708129883
+    },
+    {
+      "baseline_effect": 0.48758792877197266,
+      "component": "mixer",
+      "drop_effect": 0.5822000503540039,
+      "effect_delta_drop_minus_baseline": 0.09461212158203125,
+      "layer": 33,
+      "post_component_delta_drop_minus_baseline": -0.599827766418457
+    },
+    {
+      "baseline_effect": -0.09751605987548828,
+      "component": "mixer",
+      "drop_effect": -0.01318502426147461,
+      "effect_delta_drop_minus_baseline": 0.08433103561401367,
+      "layer": 26,
+      "post_component_delta_drop_minus_baseline": -0.4583578109741211
+    },
+    {
+      "baseline_effect": -1.669093132019043,
+      "component": "moe",
+      "drop_effect": -1.5902700424194336,
+      "effect_delta_drop_minus_baseline": 0.07882308959960938,
+      "layer": 33,
+      "post_component_delta_drop_minus_baseline": -0.5210046768188477
+    },
+    {
+      "baseline_effect": -0.5502400398254395,
+      "component": "mixer",
+      "drop_effect": -0.47791385650634766,
+      "effect_delta_drop_minus_baseline": 0.0723261833190918,
+      "layer": 30,
+      "post_component_delta_drop_minus_baseline": -0.47099828720092773
+    }
+  ],
+  "largest_damaging_transform_deltas": [
+    {
+      "baseline_effect": 0.6656346321105957,
+      "component": "moe",
+      "drop_effect": 0.3124833106994629,
+      "effect_delta_drop_minus_baseline": -0.3531513214111328,
+      "layer": 22,
+      "post_component_delta_drop_minus_baseline": -0.3531513214111328
+    },
+    {
+      "baseline_effect": 0.10649728775024414,
+      "component": "moe",
+      "drop_effect": -0.21953105926513672,
+      "effect_delta_drop_minus_baseline": -0.32602834701538086,
+      "layer": 26,
+      "post_component_delta_drop_minus_baseline": -0.784386157989502
+    },
+    {
+      "baseline_effect": -0.7919301986694336,
+      "component": "moe",
+      "drop_effect": -0.9874849319458008,
+      "effect_delta_drop_minus_baseline": -0.1955547332763672,
+      "layer": 31,
+      "post_component_delta_drop_minus_baseline": -0.6841840744018555
+    },
+    {
+      "baseline_effect": 0.4223470687866211,
+      "component": "moe",
+      "drop_effect": 0.32813262939453125,
+      "effect_delta_drop_minus_baseline": -0.09421443939208984,
+      "layer": 35,
+      "post_component_delta_drop_minus_baseline": -0.519862174987793
+    },
+    {
+      "baseline_effect": 1.2298064231872559,
+      "component": "moe",
+      "drop_effect": 1.1400341987609863,
+      "effect_delta_drop_minus_baseline": -0.08977222442626953,
+      "layer": 24,
+      "post_component_delta_drop_minus_baseline": -0.4707183837890625
+    },
+    {
+      "baseline_effect": -0.33530235290527344,
+      "component": "moe",
+      "drop_effect": -0.41357898712158203,
+      "effect_delta_drop_minus_baseline": -0.0782766342163086,
+      "layer": 32,
+      "post_component_delta_drop_minus_baseline": -0.6944398880004883
+    },
+    {
+      "baseline_effect": -0.05107545852661133,
+      "component": "moe",
+      "drop_effect": -0.11582803726196289,
+      "effect_delta_drop_minus_baseline": -0.06475257873535156,
+      "layer": 25,
+      "post_component_delta_drop_minus_baseline": -0.5426888465881348
+    },
+    {
+      "baseline_effect": -1.7214298248291016,
+      "component": "moe",
+      "drop_effect": -1.783024787902832,
+      "effect_delta_drop_minus_baseline": -0.06159496307373047,
+      "layer": 38,
+      "post_component_delta_drop_minus_baseline": -0.3270721435546875
+    }
+  ],
+  "layers": [
+    {
+      "baseline_moe_effect": 0.6656346321105957,
+      "baseline_post_layer_margin": 1.422152042388916,
+      "baseline_post_mixer_margin": 0.7565174102783203,
+      "drop_moe_effect": 0.3124833106994629,
+      "drop_post_layer_margin": 1.0690007209777832,
+      "drop_post_mixer_margin": 0.7565174102783203,
+      "layer": 22,
+      "moe_effect_delta_drop_minus_baseline": -0.3531513214111328,
+      "post_layer_delta_drop_minus_baseline": -0.3531513214111328,
+      "post_mixer_delta_drop_minus_baseline": 0.0
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": -0.11903238296508789,
+      "baseline_moe_effect": -0.2249441146850586,
+      "baseline_post_layer_margin": 1.0781755447387695,
+      "baseline_post_mixer_margin": 1.3031196594238281,
+      "drop_mixer_effect_from_prev_layer": -0.11464405059814453,
+      "drop_moe_effect": -0.2667574882507324,
+      "drop_post_layer_margin": 0.6875991821289062,
+      "drop_post_mixer_margin": 0.9543566703796387,
+      "layer": 23,
+      "mixer_effect_delta_drop_minus_baseline": 0.004388332366943359,
+      "moe_effect_delta_drop_minus_baseline": -0.04181337356567383,
+      "post_layer_delta_drop_minus_baseline": -0.3905763626098633,
+      "post_mixer_delta_drop_minus_baseline": -0.34876298904418945
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.21646785736083984,
+      "baseline_moe_effect": 1.2298064231872559,
+      "baseline_post_layer_margin": 2.5244498252868652,
+      "baseline_post_mixer_margin": 1.2946434020996094,
+      "drop_mixer_effect_from_prev_layer": 0.22609806060791016,
+      "drop_moe_effect": 1.1400341987609863,
+      "drop_post_layer_margin": 2.0537314414978027,
+      "drop_post_mixer_margin": 0.9136972427368164,
+      "layer": 24,
+      "mixer_effect_delta_drop_minus_baseline": 0.009630203247070312,
+      "moe_effect_delta_drop_minus_baseline": -0.08977222442626953,
+      "post_layer_delta_drop_minus_baseline": -0.4707183837890625,
+      "post_mixer_delta_drop_minus_baseline": -0.38094615936279297
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": -0.1411123275756836,
+      "baseline_moe_effect": -0.05107545852661133,
+      "baseline_post_layer_margin": 2.3322620391845703,
+      "baseline_post_mixer_margin": 2.3833374977111816,
+      "drop_mixer_effect_from_prev_layer": -0.1483302116394043,
+      "drop_moe_effect": -0.11582803726196289,
+      "drop_post_layer_margin": 1.7895731925964355,
+      "drop_post_mixer_margin": 1.9054012298583984,
+      "layer": 25,
+      "mixer_effect_delta_drop_minus_baseline": -0.007217884063720703,
+      "moe_effect_delta_drop_minus_baseline": -0.06475257873535156,
+      "post_layer_delta_drop_minus_baseline": -0.5426888465881348,
+      "post_mixer_delta_drop_minus_baseline": -0.4779362678527832
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": -0.09751605987548828,
+      "baseline_moe_effect": 0.10649728775024414,
+      "baseline_post_layer_margin": 2.341243267059326,
+      "baseline_post_mixer_margin": 2.234745979309082,
+      "drop_mixer_effect_from_prev_layer": -0.01318502426147461,
+      "drop_moe_effect": -0.21953105926513672,
+      "drop_post_layer_margin": 1.5568571090698242,
+      "drop_post_mixer_margin": 1.776388168334961,
+      "layer": 26,
+      "mixer_effect_delta_drop_minus_baseline": 0.08433103561401367,
+      "moe_effect_delta_drop_minus_baseline": -0.32602834701538086,
+      "post_layer_delta_drop_minus_baseline": -0.784386157989502,
+      "post_mixer_delta_drop_minus_baseline": -0.4583578109741211
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.6381478309631348,
+      "baseline_moe_effect": -0.8254733085632324,
+      "baseline_post_layer_margin": 2.1539177894592285,
+      "baseline_post_mixer_margin": 2.979391098022461,
+      "drop_mixer_effect_from_prev_layer": 0.6211161613464355,
+      "drop_moe_effect": -0.6214847564697266,
+      "drop_post_layer_margin": 1.5564885139465332,
+      "drop_post_mixer_margin": 2.1779732704162598,
+      "layer": 27,
+      "mixer_effect_delta_drop_minus_baseline": -0.01703166961669922,
+      "moe_effect_delta_drop_minus_baseline": 0.20398855209350586,
+      "post_layer_delta_drop_minus_baseline": -0.5974292755126953,
+      "post_mixer_delta_drop_minus_baseline": -0.8014178276062012
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": -0.2545943260192871,
+      "baseline_moe_effect": -0.18643951416015625,
+      "baseline_post_layer_margin": 1.7128839492797852,
+      "baseline_post_mixer_margin": 1.8993234634399414,
+      "drop_mixer_effect_from_prev_layer": -0.21947002410888672,
+      "drop_moe_effect": -0.19134235382080078,
+      "drop_post_layer_margin": 1.1456761360168457,
+      "drop_post_mixer_margin": 1.3370184898376465,
+      "layer": 28,
+      "mixer_effect_delta_drop_minus_baseline": 0.03512430191040039,
+      "moe_effect_delta_drop_minus_baseline": -0.004902839660644531,
+      "post_layer_delta_drop_minus_baseline": -0.5672078132629395,
+      "post_mixer_delta_drop_minus_baseline": -0.5623049736022949
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.48769283294677734,
+      "baseline_moe_effect": -0.14381074905395508,
+      "baseline_post_layer_margin": 2.0567660331726074,
+      "baseline_post_mixer_margin": 2.2005767822265625,
+      "drop_mixer_effect_from_prev_layer": 0.5036792755126953,
+      "drop_moe_effect": -0.13591384887695312,
+      "drop_post_layer_margin": 1.513441562652588,
+      "drop_post_mixer_margin": 1.649355411529541,
+      "layer": 29,
+      "mixer_effect_delta_drop_minus_baseline": 0.01598644256591797,
+      "moe_effect_delta_drop_minus_baseline": 0.007896900177001953,
+      "post_layer_delta_drop_minus_baseline": -0.5433244705200195,
+      "post_mixer_delta_drop_minus_baseline": -0.5512213706970215
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": -0.5502400398254395,
+      "baseline_moe_effect": 1.496419906616211,
+      "baseline_post_layer_margin": 3.002945899963379,
+      "baseline_post_mixer_margin": 1.506525993347168,
+      "drop_mixer_effect_from_prev_layer": -0.47791385650634766,
+      "drop_moe_effect": 1.4949135780334473,
+      "drop_post_layer_margin": 2.5304412841796875,
+      "drop_post_mixer_margin": 1.0355277061462402,
+      "layer": 30,
+      "mixer_effect_delta_drop_minus_baseline": 0.0723261833190918,
+      "moe_effect_delta_drop_minus_baseline": -0.0015063285827636719,
+      "post_layer_delta_drop_minus_baseline": -0.4725046157836914,
+      "post_mixer_delta_drop_minus_baseline": -0.47099828720092773
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.38097286224365234,
+      "baseline_moe_effect": -0.7919301986694336,
+      "baseline_post_layer_margin": 2.5919885635375977,
+      "baseline_post_mixer_margin": 3.3839187622070312,
+      "drop_mixer_effect_from_prev_layer": 0.36484813690185547,
+      "drop_moe_effect": -0.9874849319458008,
+      "drop_post_layer_margin": 1.9078044891357422,
+      "drop_post_mixer_margin": 2.895289421081543,
+      "layer": 31,
+      "mixer_effect_delta_drop_minus_baseline": -0.016124725341796875,
+      "moe_effect_delta_drop_minus_baseline": -0.1955547332763672,
+      "post_layer_delta_drop_minus_baseline": -0.6841840744018555,
+      "post_mixer_delta_drop_minus_baseline": -0.4886293411254883
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.18815231323242188,
+      "baseline_moe_effect": -0.33530235290527344,
+      "baseline_post_layer_margin": 2.444838523864746,
+      "baseline_post_mixer_margin": 2.7801408767700195,
+      "drop_mixer_effect_from_prev_layer": 0.25617313385009766,
+      "drop_moe_effect": -0.41357898712158203,
+      "drop_post_layer_margin": 1.7503986358642578,
+      "drop_post_mixer_margin": 2.16397762298584,
+      "layer": 32,
+      "mixer_effect_delta_drop_minus_baseline": 0.06802082061767578,
+      "moe_effect_delta_drop_minus_baseline": -0.0782766342163086,
+      "post_layer_delta_drop_minus_baseline": -0.6944398880004883,
+      "post_mixer_delta_drop_minus_baseline": -0.6161632537841797
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.48758792877197266,
+      "baseline_moe_effect": -1.669093132019043,
+      "baseline_post_layer_margin": 1.2633333206176758,
+      "baseline_post_mixer_margin": 2.9324264526367188,
+      "drop_mixer_effect_from_prev_layer": 0.5822000503540039,
+      "drop_moe_effect": -1.5902700424194336,
+      "drop_post_layer_margin": 0.7423286437988281,
+      "drop_post_mixer_margin": 2.3325986862182617,
+      "layer": 33,
+      "mixer_effect_delta_drop_minus_baseline": 0.09461212158203125,
+      "moe_effect_delta_drop_minus_baseline": 0.07882308959960938,
+      "post_layer_delta_drop_minus_baseline": -0.5210046768188477,
+      "post_mixer_delta_drop_minus_baseline": -0.599827766418457
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 1.5806808471679688,
+      "baseline_moe_effect": -1.5594778060913086,
+      "baseline_post_layer_margin": 1.284536361694336,
+      "baseline_post_mixer_margin": 2.8440141677856445,
+      "drop_mixer_effect_from_prev_layer": 1.6834907531738281,
+      "drop_moe_effect": -1.545675277709961,
+      "drop_post_layer_margin": 0.8801441192626953,
+      "drop_post_mixer_margin": 2.4258193969726562,
+      "layer": 34,
+      "mixer_effect_delta_drop_minus_baseline": 0.10280990600585938,
+      "moe_effect_delta_drop_minus_baseline": 0.013802528381347656,
+      "post_layer_delta_drop_minus_baseline": -0.4043922424316406,
+      "post_mixer_delta_drop_minus_baseline": -0.4181947708129883
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.5683631896972656,
+      "baseline_moe_effect": 0.4223470687866211,
+      "baseline_post_layer_margin": 2.2752466201782227,
+      "baseline_post_mixer_margin": 1.8528995513916016,
+      "drop_mixer_effect_from_prev_layer": 0.5471076965332031,
+      "drop_moe_effect": 0.32813262939453125,
+      "drop_post_layer_margin": 1.7553844451904297,
+      "drop_post_mixer_margin": 1.4272518157958984,
+      "layer": 35,
+      "mixer_effect_delta_drop_minus_baseline": -0.0212554931640625,
+      "moe_effect_delta_drop_minus_baseline": -0.09421443939208984,
+      "post_layer_delta_drop_minus_baseline": -0.519862174987793,
+      "post_mixer_delta_drop_minus_baseline": -0.4256477355957031
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": -0.13753128051757812,
+      "baseline_moe_effect": 0.01710033416748047,
+      "baseline_post_layer_margin": 2.154815673828125,
+      "baseline_post_mixer_margin": 2.1377153396606445,
+      "drop_mixer_effect_from_prev_layer": -0.09401512145996094,
+      "drop_moe_effect": -0.00753021240234375,
+      "drop_post_layer_margin": 1.653839111328125,
+      "drop_post_mixer_margin": 1.6613693237304688,
+      "layer": 36,
+      "mixer_effect_delta_drop_minus_baseline": 0.04351615905761719,
+      "moe_effect_delta_drop_minus_baseline": -0.02463054656982422,
+      "post_layer_delta_drop_minus_baseline": -0.5009765625,
+      "post_mixer_delta_drop_minus_baseline": -0.4763460159301758
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.7278261184692383,
+      "baseline_moe_effect": -0.3754568099975586,
+      "baseline_post_layer_margin": 2.5071849822998047,
+      "baseline_post_mixer_margin": 2.8826417922973633,
+      "drop_mixer_effect_from_prev_layer": 0.781794548034668,
+      "drop_moe_effect": -0.3097648620605469,
+      "drop_post_layer_margin": 2.125868797302246,
+      "drop_post_mixer_margin": 2.435633659362793,
+      "layer": 37,
+      "mixer_effect_delta_drop_minus_baseline": 0.05396842956542969,
+      "moe_effect_delta_drop_minus_baseline": 0.06569194793701172,
+      "post_layer_delta_drop_minus_baseline": -0.3813161849975586,
+      "post_mixer_delta_drop_minus_baseline": -0.4470081329345703
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 0.14530277252197266,
+      "baseline_moe_effect": -1.7214298248291016,
+      "baseline_post_layer_margin": 0.9310579299926758,
+      "baseline_post_mixer_margin": 2.6524877548217773,
+      "drop_mixer_effect_from_prev_layer": 0.2611417770385742,
+      "drop_moe_effect": -1.783024787902832,
+      "drop_post_layer_margin": 0.6039857864379883,
+      "drop_post_mixer_margin": 2.3870105743408203,
+      "layer": 38,
+      "mixer_effect_delta_drop_minus_baseline": 0.11583900451660156,
+      "moe_effect_delta_drop_minus_baseline": -0.06159496307373047,
+      "post_layer_delta_drop_minus_baseline": -0.3270721435546875,
+      "post_mixer_delta_drop_minus_baseline": -0.26547718048095703
+    },
+    {
+      "baseline_mixer_effect_from_prev_layer": 1.6697664260864258,
+      "baseline_moe_effect": -2.443643569946289,
+      "baseline_post_layer_margin": 0.1571807861328125,
+      "baseline_post_mixer_margin": 2.6008243560791016,
+      "drop_mixer_effect_from_prev_layer": 1.7245893478393555,
+      "drop_moe_effect": -2.331256866455078,
+      "drop_post_layer_margin": -0.002681732177734375,
+      "drop_post_mixer_margin": 2.3285751342773438,
+      "layer": 39,
+      "mixer_effect_delta_drop_minus_baseline": 0.05482292175292969,
+      "moe_effect_delta_drop_minus_baseline": 0.11238670349121094,
+      "post_layer_delta_drop_minus_baseline": -0.15986251831054688,
+      "post_mixer_delta_drop_minus_baseline": -0.2722492218017578
+    }
+  ],
+  "rmsnorm_mode": {
+    "baseline": "plain",
+    "drop": "plain"
+  },
+  "rss": {
+    "baseline_max_rss_bytes": 1692057600,
+    "baseline_within_8gb": true,
+    "drop_max_rss_bytes": 1639481344,
+    "drop_within_8gb": true
+  },
+  "source_drop": "22:181 on last token only",
+  "tracked_layers": [
+    22,
+    39
+  ]
+}

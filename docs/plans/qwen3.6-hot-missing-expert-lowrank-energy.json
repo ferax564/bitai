@@ -1,0 +1,2430 @@
+{
+  "compression_candidate": false,
+  "input_matrix_stats": "docs/plans/qwen3.6-hot-missing-expert-q4-matrix-stats.json",
+  "interpretation": "Rank-128 captures only part of dense expert matrix energy. Low-rank fallbacks may save bytes for cold experts, but need fidelity gates and likely ranks above 128 or residual/quantized hybrids for important slots.",
+  "kind": "qwen_hot_missing_expert_lowrank_energy",
+  "local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "slots": [
+    {
+      "expert": 95,
+      "layer": 21,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1986956149339676,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8951560854911804
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.32549434900283813,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8212829232215881
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.430383563041687,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7547293901443481
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5207799673080444,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6922572255134583
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6686164736747742,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5756592154502869
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.782069981098175,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.46682974696159363
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.9683732986450195,
+          "stable_rank": 64.74827979536612,
+          "svd_seconds": 0.02367054100614041
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.2836688756942749,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8463634848594666
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.4087519943714142,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.7689265608787537
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.503599226474762,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7045571208000183
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5816336870193481,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6468124389648438
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.7057139873504639,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5424813628196716
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.8005488514900208,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.446599543094635
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.811663627624512,
+          "stable_rank": 25.338987330709966,
+          "svd_seconds": 0.037331749917939305
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.18657605350017548,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9019001722335815
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.315992146730423,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8270477056503296
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.4232526421546936,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7594388723373413
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5152018666267395,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.69627445936203
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6642357110977173,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5794517397880554
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7775176763534546,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.47168031334877014
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.989360809326172,
+          "stable_rank": 100.77252667417252,
+          "svd_seconds": 0.023373874952085316
+        }
+      },
+      "resident": true,
+      "role": "shared_hot",
+      "route_uses": 24,
+      "summed_route_weight": 5.580978237092495,
+      "trace_count": 4
+    },
+    {
+      "expert": 209,
+      "layer": 38,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.2180434912443161,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8842830657958984
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.34461286664009094,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8095598816871643
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.44566383957862854,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7445375919342041
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5318182110786438,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6842381358146667
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6715946793556213,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5730665922164917
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7787714004516602,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.47034943103790283
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.951346397399902,
+          "stable_rank": 62.90210753624103,
+          "svd_seconds": 0.02112620894331485
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.2757929563522339,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8510035276412964
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.3939221501350403,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.7785100340843201
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.48722636699676514,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7160821557044983
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5660800933837891,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6587259769439697
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6935632824897766,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5535672903060913
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7922085523605347,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.4558414816856384
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.8366241455078125,
+          "stable_rank": 27.6111860726032,
+          "svd_seconds": 0.02306462498381734
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.199797585606575,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8945403695106506
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.32435932755470276,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8219736814498901
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.42591243982315063,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.757685661315918
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5128644704818726,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6979509592056274
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6545601487159729,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5877413153648376
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.765243411064148,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.48451685905456543
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.990960121154785,
+          "stable_rank": 80.04898798750425,
+          "svd_seconds": 0.023262000060640275
+        }
+      },
+      "resident": true,
+      "role": "shared_hot",
+      "route_uses": 25,
+      "summed_route_weight": 5.285038471221924,
+      "trace_count": 4
+    },
+    {
+      "expert": 1,
+      "layer": 24,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.24045661091804504,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8715178966522217
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.376559317111969,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.7895826101303101
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.4840508997440338,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7182959914207458
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5732383131980896,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6532700061798096
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.7115948796272278,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5370336174964905
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.8113102316856384,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.4343843460083008
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.880814075469971,
+          "stable_rank": 52.8298017968154,
+          "svd_seconds": 0.021115166950039566
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.27340370416641235,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8524062037467957
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.40947094559669495,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.768458902835846
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.5103076100349426,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.6997802257537842
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5913968086242676,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6392207741737366
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.7171110510826111,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5318730473518372
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.8102324604988098,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.4356231689453125
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.832833290100098,
+          "stable_rank": 40.77685085088194,
+          "svd_seconds": 0.023039624909870327
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.2078092247247696,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.890051007270813
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.3440459072589874,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8099099397659302
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.4534676671028137,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.739278256893158
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5448218584060669,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6746689081192017
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6874514818191528,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5590603947639465
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7928889989852905,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.45509448647499084
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.946432113647461,
+          "stable_rank": 94.89618728506994,
+          "svd_seconds": 0.02330704207997769
+        }
+      },
+      "resident": true,
+      "role": "shared_hot",
+      "route_uses": 27,
+      "summed_route_weight": 4.901831515133381,
+      "trace_count": 4
+    },
+    {
+      "expert": 30,
+      "layer": 18,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.16485893726348877,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9138604998588562
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.28314119577407837,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8466751575469971
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.38459452986717224,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7844778299331665
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.47405433654785156,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7252210974693298
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6240325570106506,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6131618618965149
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7425546646118164,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5073907375335693
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.046708106994629,
+          "stable_rank": 70.69107056948255,
+          "svd_seconds": 0.021287583047524095
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.16540242731571198,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9135631322860718
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2874811291694641,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8441083431243896
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3914142847061157,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7801190614700317
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4816075265407562,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7199947237968445
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6307600736618042,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6076511740684509
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.747917652130127,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5020780563354492
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.041805267333984,
+          "stable_rank": 79.68450243007553,
+          "svd_seconds": 0.023210415965877473
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.14293165504932404,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9257798790931702
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.26156967878341675,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8593196868896484
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.36503398418426514,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7968475222587585
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.45650917291641235,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7372183203697205
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6104252934455872,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6241592168807983
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7328174114227295,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5168970823287964
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.078220367431641,
+          "stable_rank": 177.18897808348035,
+          "svd_seconds": 0.023577084066346288
+        }
+      },
+      "resident": true,
+      "role": "shared_hot",
+      "route_uses": 18,
+      "summed_route_weight": 4.389034353196621,
+      "trace_count": 4
+    },
+    {
+      "expert": 245,
+      "layer": 7,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.17404796183109283,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9088190197944641
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.29519250988960266,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8395281434059143
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3971807062625885,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7764143943786621
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.48571810126304626,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7171344757080078
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6327250599861145,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.606032133102417
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7485930323600769,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5014050006866455
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.03642463684082,
+          "stable_rank": 94.26062642693685,
+          "svd_seconds": 0.021217582980170846
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.15552584826946259,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9189527630805969
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.27184227108955383,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8533216118812561
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.37261465191841125,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7920766472816467
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.46154457330703735,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7337952256202698
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6118906140327454,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6229842305183411
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7320738434791565,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5176158547401428
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.070678234100342,
+          "stable_rank": 124.17009589567022,
+          "svd_seconds": 0.023429582943208516
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.14344142377376556,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9255045056343079
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2600334882736206,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.860213041305542
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3620058000087738,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7987453937530518
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4524070620536804,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7399952411651611
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6053385138511658,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6282209157943726
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7280871868133545,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5214526057243347
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.08383846282959,
+          "stable_rank": 179.8799957256492,
+          "svd_seconds": 0.023512042011134326
+        }
+      },
+      "resident": true,
+      "role": "shared_hot",
+      "route_uses": 27,
+      "summed_route_weight": 4.333218656480312,
+      "trace_count": 4
+    },
+    {
+      "expert": 171,
+      "layer": 21,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1385977417230606,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.928117573261261
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.25516271591186523,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8630395531654358
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3570708930492401,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.8018285632133484
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.447456955909729,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7433323860168457
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6011277437210083,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6315633654594421
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7245402932167053,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5248425602912903
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.090292930603027,
+          "stable_rank": 200.30558832521524,
+          "svd_seconds": 0.021175790927372873
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.13624870777130127,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9293822050094604
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2490764707326889,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8665584325790405
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.34913578629493713,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.8067615628242493
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4391305148601532,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7489121556282043
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.5927515029907227,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.638160228729248
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7177420854568481,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5312795042991638
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.096739292144775,
+          "stable_rank": 99.54376821695294,
+          "svd_seconds": 0.02335375000257045
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.13022936880588531,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9326149225234985
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.24317166209220886,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8699588179588318
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3437453508377075,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.8100954294204712
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4341249465942383,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7522466778755188
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.5890759825706482,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6410335302352905
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7147965431213379,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5340444445610046
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.104977607727051,
+          "stable_rank": 217.931310322326,
+          "svd_seconds": 0.023480165982618928
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 10,
+      "summed_route_weight": 4.109858833253384,
+      "trace_count": 1
+    },
+    {
+      "expert": 125,
+      "layer": 7,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1599515676498413,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.916541576385498
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.27968090772628784,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.848716139793396
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3817938268184662,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7862608432769775
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.47113102674484253,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7272337675094604
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6209945678710938,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6156341433525085
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7399832606315613,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5099183917045593
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.0579023361206055,
+          "stable_rank": 102.67730971636385,
+          "svd_seconds": 0.024214291013777256
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1750420331954956,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9082719683647156
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.29525017738342285,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8394938111305237
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3966086804866791,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7767826318740845
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.484908789396286,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7176985144615173
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6319064497947693,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6067071557044983
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7480133175849915,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5019827485084534
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.03415060043335,
+          "stable_rank": 71.05415533058294,
+          "svd_seconds": 0.023222707910463214
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.15074419975280762,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9215507507324219
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2697465121746063,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8545486927032471
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.37240099906921387,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7922114729881287
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.46275362372398376,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7329708933830261
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6143674850463867,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6209931969642639
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7353689670562744,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5144230127334595
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.0706939697265625,
+          "stable_rank": 156.8853276336915,
+          "svd_seconds": 0.023451915942132473
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 13,
+      "summed_route_weight": 3.901893697679043,
+      "trace_count": 2
+    },
+    {
+      "expert": 183,
+      "layer": 20,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.16937890648841858,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9113841652870178
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.28700658679008484,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8443893790245056
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3877905309200287,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7824381589889526
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.47661319375038147,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7234547734260559
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6258730888366699,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6116591691970825
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.744867205619812,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5051066875457764
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.039455413818359,
+          "stable_rank": 59.402323049368434,
+          "svd_seconds": 0.021497042034752667
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.2136305272579193,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8867747187614441
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.3350476026535034,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.815446138381958
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.4342893660068512,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7521374225616455
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5194181799888611,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6932401061058044
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.659050703048706,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5839086174964905
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7678472995758057,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.48182228207588196
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.95567512512207,
+          "stable_rank": 32.26333621247279,
+          "svd_seconds": 0.023159667034633458
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.15187478065490723,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9209371209144592
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.27212148904800415,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8531579375267029
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.37594476342201233,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7899717092514038
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.46739110350608826,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7298005819320679
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6196936368942261,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6166898608207703
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7400294542312622,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.50987309217453
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.064366817474365,
+          "stable_rank": 167.50821295471275,
+          "svd_seconds": 0.023465959005989134
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 17,
+      "summed_route_weight": 3.781433381140232,
+      "trace_count": 2
+    },
+    {
+      "expert": 152,
+      "layer": 35,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.14573296904563904,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9242656826972961
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.26543399691581726,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8570682406425476
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.369241863489151,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7942028641700745
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4608045518398285,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7342992424964905
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6150268912315369,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6204620003700256
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7373106479644775,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5125322937965393
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.071301460266113,
+          "stable_rank": 168.24466056872322,
+          "svd_seconds": 0.021381790982559323
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.23238055408000946,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8761389255523682
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.3531073033809662,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8042963743209839
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.45072832703590393,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.74112868309021
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5342273116111755,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6824753880500793
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6708315014839172,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5737320780754089
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7767232656478882,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.47252166271209717
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.921787261962891,
+          "stable_rank": 29.855143943662302,
+          "svd_seconds": 0.02343179192394018
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1635749638080597,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9145627617835999
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2857634723186493,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.845125138759613
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3892804980278015,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7814854383468628
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.47952136397361755,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7214420437812805
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6291511058807373,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6089736223220825
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7471638917922974,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5028281211853027
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.045816421508789,
+          "stable_rank": 94.17579946809366,
+          "svd_seconds": 0.023467708961106837
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 13,
+      "summed_route_weight": 2.763123467564583,
+      "trace_count": 4
+    },
+    {
+      "expert": 104,
+      "layer": 14,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1492837816476822,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9223427772521973
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.26792579889297485,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8556133508682251
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.369152694940567,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7942590117454529
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.45820343494415283,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7360683083534241
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6084731221199036,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6257210969924927
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7293608784675598,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5202298760414124
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.078396320343018,
+          "stable_rank": 156.81187761892096,
+          "svd_seconds": 0.02131754206493497
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.13529956340789795,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9298927187919617
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.24929608404636383,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.866431713104248
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.35019582509994507,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.806104302406311
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4404904544353485,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7480036616325378
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.5948655605316162,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6365017294883728
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7197077870368958,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5294262766838074
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.096813201904297,
+          "stable_rank": 144.53817523412386,
+          "svd_seconds": 0.023278499953448772
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1312064677476883,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9320909380912781
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2445070594549179,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8691909313201904
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.34545955061912537,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.8090367317199707
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.43581849336624146,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7511201500892639
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.5908821225166321,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.63962322473526
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7166486382484436,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5323075652122498
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.102687835693359,
+          "stable_rank": 218.88308402481243,
+          "svd_seconds": 0.023524792050011456
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 10,
+      "summed_route_weight": 2.750986747443676,
+      "trace_count": 2
+    },
+    {
+      "expert": 235,
+      "layer": 30,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.20792800188064575,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8899842500686646
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.3365168273448944,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8145447373390198
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.44122859835624695,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7475101351737976
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.530361533164978,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6853017210960388
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6740031242370605,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5709613561630249
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7825326323509216,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.46633395552635193
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.954594135284424,
+          "stable_rank": 50.71139366665051,
+          "svd_seconds": 0.020983958966098726
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.2517775893211365,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8649985194206238
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.38570454716682434,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.7837700247764587
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.4887811243534088,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7149957418441772
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5734450221061707,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.6531117558479309
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.7054595947265625,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5427157878875732
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.8035010695457458,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.44328200817108154
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.867851734161377,
+          "stable_rank": 37.07883799236145,
+          "svd_seconds": 0.022987417061813176
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.18152906000614166,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9046938419342041
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.30762824416160583,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8320887684822083
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.4132145047187805,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7660192251205444
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5034036040306091,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7046959400177002
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6505515575408936,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5911416411399841
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7643013596534729,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.48548805713653564
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.010930061340332,
+          "stable_rank": 98.8684723717383,
+          "svd_seconds": 0.023365291999652982
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 15,
+      "summed_route_weight": 2.6041612550616264,
+      "trace_count": 2
+    },
+    {
+      "expert": 1,
+      "layer": 18,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.17236271500587463,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9097457528114319
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2935048043727875,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.840532660484314
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.3964100182056427,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7769105434417725
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4857935905456543,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7170818448066711
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6339826583862305,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6049936413764954
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7507154941558838,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.4992839992046356
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.033257484436035,
+          "stable_rank": 70.27692073284196,
+          "svd_seconds": 0.021208708989433944
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1973225623369217,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.8959226608276367
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.3194277584552765,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8249680399894714
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.4199056327342987,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7616392374038696
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.5063344240188599,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7026134133338928
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6484494209289551,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.5929170250892639
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7598185539245605,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.49008309841156006
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 5.999428749084473,
+          "stable_rank": 64.97206366564471,
+          "svd_seconds": 0.02322525007184595
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1580912321805954,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9175558686256409
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.28023433685302734,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8483900427818298
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.38406017422676086,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7848183512687683
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4746262729167938,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7248266935348511
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6252784132957458,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6121450662612915
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7439330816268921,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5060305595397949
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.055655479431152,
+          "stable_rank": 161.69083541461234,
+          "svd_seconds": 0.02340199996251613
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 15,
+      "summed_route_weight": 2.545682929456234,
+      "trace_count": 2
+    },
+    {
+      "expert": 102,
+      "layer": 5,
+      "projections": {
+        "down_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.1464819461107254,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9238604307174683
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.2645235061645508,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8575992584228516
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.36659786105155945,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.7958656549453735
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4564274251461029,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7372737526893616
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.6082674860954285,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6258853673934937
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7297815084457397,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5198254585266113
+            }
+          ],
+          "shape": [
+            2048,
+            512
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.0792999267578125,
+          "stable_rank": 131.77140177436587,
+          "svd_seconds": 0.02118758298456669
+        },
+        "gate_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.133760467171669,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9307199120521545
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.24675016105175018,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8678996562957764
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.34700870513916016,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.8080787658691406
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4369749128818512,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7503499984741211
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.5908967852592468,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6396117806434631
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7164022922515869,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5325389504432678
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.101506233215332,
+          "stable_rank": 180.50075512965643,
+          "svd_seconds": 0.023394666030071676
+        },
+        "up_proj": {
+          "fp32_bytes_for_projection": 4194304,
+          "q4_payload_bytes_for_projection": 589824,
+          "rank_param_ratios_are_unquantized": true,
+          "rank_rows": [
+            {
+              "effective_rank_used": 32,
+              "energy_fraction": 0.13055211305618286,
+              "fp32_param_ratio": 0.078125,
+              "rank": 32,
+              "relative_fro_error": 0.9324418902397156
+            },
+            {
+              "effective_rank_used": 64,
+              "energy_fraction": 0.24313576519489288,
+              "fp32_param_ratio": 0.15625,
+              "rank": 64,
+              "relative_fro_error": 0.8699794411659241
+            },
+            {
+              "effective_rank_used": 96,
+              "energy_fraction": 0.34354209899902344,
+              "fp32_param_ratio": 0.234375,
+              "rank": 96,
+              "relative_fro_error": 0.8102208971977234
+            },
+            {
+              "effective_rank_used": 128,
+              "energy_fraction": 0.4335951805114746,
+              "fp32_param_ratio": 0.3125,
+              "rank": 128,
+              "relative_fro_error": 0.7525987029075623
+            },
+            {
+              "effective_rank_used": 192,
+              "energy_fraction": 0.588657557964325,
+              "fp32_param_ratio": 0.46875,
+              "rank": 192,
+              "relative_fro_error": 0.6413598656654358
+            },
+            {
+              "effective_rank_used": 256,
+              "energy_fraction": 0.7147039175033569,
+              "fp32_param_ratio": 0.625,
+              "rank": 256,
+              "relative_fro_error": 0.5341311693191528
+            }
+          ],
+          "shape": [
+            512,
+            2048
+          ],
+          "singular_values": 512,
+          "spectral_entropy": 6.104979038238525,
+          "stable_rank": 213.5676961698072,
+          "svd_seconds": 0.023567583062686026
+        }
+      },
+      "resident": false,
+      "role": "missing_hot",
+      "route_uses": 10,
+      "summed_route_weight": 2.4218808971345425,
+      "trace_count": 2
+    }
+  ],
+  "summary": {
+    "rank_128_fp32_param_ratio": {
+      "down_2048x512": 0.3125,
+      "gate_or_up_512x2048": 0.3125
+    },
+    "rank_128_mean_energy": {
+      "missing_hot": {
+        "down_proj": 0.4733489640057087,
+        "gate_proj": 0.49186620116233826,
+        "up_proj": 0.46140432357788086
+      },
+      "shared_hot": {
+        "down_proj": 0.5171217858791352,
+        "gate_proj": 0.5364525377750397,
+        "up_proj": 0.49636088609695433
+      }
+    },
+    "rank_128_mean_relative_fro_error": {
+      "missing_hot": {
+        "down_proj": 0.7255057245492935,
+        "gate_proj": 0.712050624191761,
+        "up_proj": 0.7337127104401588
+      },
+      "shared_hot": {
+        "down_proj": 0.6944241881370544,
+        "gate_proj": 0.6797098278999328,
+        "up_proj": 0.7092215776443481
+      }
+    },
+    "rank_128_q4_equivalent_ratio_if_quantized_same_bits": {
+      "all_expert_projections": 0.3125
+    },
+    "rank_256_mean_energy": {
+      "missing_hot": {
+        "down_proj": 0.7423864901065826,
+        "gate_proj": 0.7512194588780403,
+        "up_proj": 0.7346182316541672
+      },
+      "shared_hot": {
+        "down_proj": 0.7726598620414734,
+        "gate_proj": 0.7765962719917298,
+        "up_proj": 0.7593109369277954
+      }
+    },
+    "ranks": [
+      32,
+      64,
+      96,
+      128,
+      192,
+      256
+    ],
+    "selected_slots": 13
+  },
+  "warning": "SVD energy study only. No low-rank runtime path or compression acceptance is implied."
+}

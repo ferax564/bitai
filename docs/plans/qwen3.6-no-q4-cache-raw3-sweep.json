@@ -1,0 +1,125 @@
+{
+  "all_under_8gib": true,
+  "cases": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-3tok-q4cache0.json",
+      "case": "raw_france",
+      "generated_tokens": [
+        {
+          "score": 17.766307830810547,
+          "step": 1,
+          "text": " Paris",
+          "token_id": 11751
+        },
+        {
+          "score": 19.05972671508789,
+          "step": 2,
+          "text": ",",
+          "token_id": 11
+        },
+        {
+          "score": 19.900264739990234,
+          "step": 3,
+          "text": " a",
+          "token_id": 264
+        }
+      ],
+      "max_rss_bytes": 1797652480,
+      "max_rss_gib": 1.6741943359375,
+      "prompt": "The capital of France is",
+      "q4_cache": {
+        "enabled": false
+      },
+      "reference_artifact": "docs/plans/qwen3.6-sparse-cached-greedy-france-3tok-q4cache4096.json",
+      "reference_max_abs_score_delta": 0.0,
+      "reference_text_match": true,
+      "reference_token_ids_match": true,
+      "text": "The capital of France is Paris, a",
+      "under_8gib": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-3tok-q4cache0.json",
+      "case": "raw_fox",
+      "generated_tokens": [
+        {
+          "score": 18.484012603759766,
+          "step": 1,
+          "text": " jumps",
+          "token_id": 33075
+        },
+        {
+          "score": 20.64434814453125,
+          "step": 2,
+          "text": " over",
+          "token_id": 888
+        },
+        {
+          "score": 21.054595947265625,
+          "step": 3,
+          "text": " the",
+          "token_id": 279
+        }
+      ],
+      "max_rss_bytes": 1431060480,
+      "max_rss_gib": 1.3327789306640625,
+      "prompt": "The quick brown fox",
+      "q4_cache": {
+        "enabled": false
+      },
+      "text": "The quick brown fox jumps over the",
+      "under_8gib": true
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-3tok-q4cache0.json",
+      "case": "raw_arithmetic",
+      "generated_tokens": [
+        {
+          "score": 17.339569091796875,
+          "step": 1,
+          "text": "5",
+          "token_id": 20
+        },
+        {
+          "score": 14.261737823486328,
+          "step": 2,
+          "text": " is",
+          "token_id": 369
+        },
+        {
+          "score": 18.56222915649414,
+          "step": 3,
+          "text": " a",
+          "token_id": 264
+        }
+      ],
+      "max_rss_bytes": 1434451968,
+      "max_rss_gib": 1.3359375,
+      "prompt": "2 + 2 = ",
+      "q4_cache": {
+        "enabled": false
+      },
+      "text": "2 + 2 = 5 is a",
+      "under_8gib": true
+    }
+  ],
+  "kind": "qwen_no_q4_cache_raw_prompt_sweep",
+  "max_rss_bytes": 1797652480,
+  "max_rss_gib": 1.6741943359375,
+  "model_path": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "quality_notes": [
+    "Raw France and fox produce plausible continuations in greedy decode.",
+    "Raw arithmetic produces \"5 is a\" for \"2 + 2 = \"; this is a quality failure of the current local greedy/source trajectory, not a sparse-cache fidelity failure."
+  ],
+  "settings": {
+    "direct_q4_experts": true,
+    "generate": 3,
+    "layers": 40,
+    "load_missing_experts": true,
+    "q4_cache_mb": 0,
+    "q4_cache_packed_experts": true,
+    "rmsnorm_mode": "plain",
+    "router_topk": 8
+  },
+  "warning": "No-cache exact streaming preserves exact sparse execution mechanics. This sweep does not replace official teacher validation."
+}

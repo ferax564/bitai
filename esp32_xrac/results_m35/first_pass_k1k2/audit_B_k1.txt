@@ -1,0 +1,26 @@
+== ELF arch attribute
+  Tag_RISCV_arch: "rv32i2p1_c2p0"
+== undefined symbols (must be none: no libgcc / soft-mul / soft-float helpers linked or referenced)
+  count: 0
+== <xrac_step.constprop.0>: 249 instructions; mul = 0; mul/div/rem/float = 0; helper calls = 0; calls -> <xr_lin> <xr_norm.constprop.0> 
+== <xr_lin>: 189 instructions; mul = 0; mul/div/rem/float = 0; helper calls = 0; calls -> <xr_build_lut16> 
+== <xr_norm.constprop.0>: 107 instructions; mul = 0; mul/div/rem/float = 0; helper calls = 0; calls -> 
+== <xr_build_lut16>: 45 instructions; mul = 0; mul/div/rem/float = 0; helper calls = 0; calls -> 
+== whole binary: 973 instructions, mul = 0, mul/div/rem/float = 0, helper-call sites = 0
+== mnemonic histogram of the engine functions
+addi:101 lw:68 add:63 sw:58 li:49 lui:40 mv:21 sub:18 slli:17 sll:14 j:14 bne:14 beqz:14 jal:11 sra:10 srli:9 bge:7 not:6 lb:6 bltz:6 lbu:5 bgeu:5 ret:4 neg:4 andi:4 blt:3 beq:3 srl:2 srai:2 lhu:2 blez:2 xori:1 xor:1 snez:1 slti:1 bnez:1 bltu:1 bgtz:1 bgez:1 
+== footprint build (build/demo_B_k1_fp.elf): sections
+.text                 2264   2147483648
+.rodata             129772   2147485912
+.data                    4   2147615684
+.bss                  7696   2147615688
+.stack               65536   2147623392
+  text+rodata+data+bss = 139736
+== footprint: largest symbols
+80012668 00002000 r smarthome_b0_w2_w
+8000c168 00002000 r smarthome_b1_w1_w
+8000a168 00002000 r smarthome_b1_w2_w
+80003c68 00002000 r smarthome_b2_w1_w
+80001c68 00002000 r smarthome_b2_w2_w
+8001ad68 00005600 r smarthome_emb
+  model rodata bytes (all model arrays) = 129512 ; of which weight matrices (packed ternary or int8) = 102400

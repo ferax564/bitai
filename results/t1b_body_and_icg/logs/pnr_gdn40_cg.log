@@ -1,0 +1,2783 @@
+OpenROAD 26Q4-2853-g93e80ffb10 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+[INFO ODB-0227] LEF file: ~/pdk/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: ~/pdk/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO IFP-0107] Defining die area using utilization: 25.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 1041 rows of 6159 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 2853.600 2853.600 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 2843.260 2842.400 ) um
+[INFO IFP-0102] Core area:                      8022092.573 um^2
+[INFO IFP-0103] Total instances area:           2007323.933 um^2
+[INFO IFP-0104] Effective utilization:                0.250
+[INFO IFP-0105] Number of instances:                 210698
+Found 0 macro blocks.
+[INFO PPL-0001] Number of available slots 2776
+[INFO PPL-0002] Number of I/O             1166
+[INFO PPL-0003] Number of I/O w/sink      1166
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 2077624.38 um.
+[INFO TAP-0004] Inserted 2082 endcaps.
+[INFO TAP-0005] Inserted 106907 tapcells.
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 2.68s
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 2843.260 2842.400 ) um
+[INFO GPL-0016] Core area:                  8022092.573 um^2
+[INFO GPL-0036] Movable instances area:     2007323.933 um^2
+[INFO GPL-0037] Total instances area:       2151505.965 um^2
+[INFO GPL-0035] Pin density area adjust:    171398.796 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            319687
+[INFO GPL-0007] Movable instances:              210698
+[INFO GPL-0008] Fixed instances:                108989
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 211004
+[INFO GPL-0011] Number of pins:                 788603
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 2853.600 2853.600 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 2843.260 2842.400 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                8022092.573 um^2
+[INFO GPL-0017] Fixed instances area:       144182.032 um^2
+[INFO GPL-0018] Movable instances area:     2178722.729 um^2
+[INFO GPL-0019] Utilization:                    27.656 %
+[INFO GPL-0020] Standard cells area:        2178722.729 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 210698	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00139350 HPWL: 4895032720
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00043264 HPWL: 3770136245
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00043284 HPWL: 3780790389
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00034132 HPWL: 3790532021
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00031103 HPWL: 3790953931
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00030492 HPWL: 3797821548
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00031847 HPWL: 3797207284
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00028692 HPWL: 3803425932
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00029634 HPWL: 3802589761
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00027359 HPWL: 3807931839
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00029117 HPWL: 3806646913
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00026649 HPWL: 3812151168
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00028967 HPWL: 3811056499
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00025216 HPWL: 3816105304
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00029241 HPWL: 3814750336
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00025397 HPWL: 3819994652
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00028260 HPWL: 3818569065
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00024656 HPWL: 3824055864
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00027707 HPWL: 3822505622
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00024764 HPWL: 3828137727
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.4000
+[INFO GPL-0024] Movable insts average area:     10.341 um^2
+[INFO GPL-0025] Ideal bin area:                 25.851 um^2
+[INFO GPL-0026] Ideal bin count:                310317
+[INFO GPL-0027] Total bin area:             8022092.573 um^2
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512
+[INFO GPL-0029] Bin size (W * H):       5.533 *  5.530 um
+[INFO GPL-0030] Number of bins:                 262144
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9964 |  2.540646e+06 |   +0.00% |  1.23e-17 |      
+       10 |   0.9773 |  3.396008e+06 |  +33.67% |  1.81e-17 |      
+       20 |   0.9696 |  3.555233e+06 |   +4.69% |  2.88e-17 |      
+       30 |   0.9647 |  3.687060e+06 |   +3.71% |  4.62e-17 |      
+       40 |   0.9611 |  3.807818e+06 |   +3.28% |  7.43e-17 |      
+       50 |   0.9583 |  3.923092e+06 |   +3.03% |  1.20e-16 |      
+       60 |   0.9556 |  4.016375e+06 |   +2.38% |  1.93e-16 |      
+       70 |   0.9536 |  4.103500e+06 |   +2.17% |  3.11e-16 |      
+       80 |   0.9516 |  4.179463e+06 |   +1.85% |  5.02e-16 |      
+       90 |   0.9500 |  4.228804e+06 |   +1.18% |  8.13e-16 |      
+      100 |   0.9486 |  4.268971e+06 |   +0.95% |  1.32e-15 |      
+      110 |   0.9473 |  4.308719e+06 |   +0.93% |  2.14e-15 |      
+      120 |   0.9463 |  4.348475e+06 |   +0.92% |  3.47e-15 |      
+      130 |   0.9450 |  4.390270e+06 |   +0.96% |  5.62e-15 |      
+      140 |   0.9436 |  4.433588e+06 |   +0.99% |  9.12e-15 |      
+      150 |   0.9427 |  4.477086e+06 |   +0.98% |  1.48e-14 |      
+      160 |   0.9419 |  4.516198e+06 |   +0.87% |  2.40e-14 |      
+      170 |   0.9409 |  4.548328e+06 |   +0.71% |  3.89e-14 |      
+      180 |   0.9402 |  4.576843e+06 |   +0.63% |  6.32e-14 |      
+      190 |   0.9392 |  4.606085e+06 |   +0.64% |  1.03e-13 |      
+      200 |   0.9379 |  4.634662e+06 |   +0.62% |  1.67e-13 |      
+      210 |   0.9363 |  4.665953e+06 |   +0.68% |  2.70e-13 |      
+      220 |   0.9340 |  4.706513e+06 |   +0.87% |  4.39e-13 |      
+      230 |   0.9308 |  4.758594e+06 |   +1.11% |  7.11e-13 |      
+      240 |   0.9262 |  4.831719e+06 |   +1.54% |  1.15e-12 |      
+      250 |   0.9194 |  4.941401e+06 |   +2.27% |  1.85e-12 |      
+      260 |   0.9088 |  5.106556e+06 |   +3.34% |  2.96e-12 |      
+      270 |   0.8927 |  5.341355e+06 |   +4.60% |  4.70e-12 |      
+      280 |   0.8711 |  5.682999e+06 |   +6.40% |  7.39e-12 |      
+      290 |   0.8447 |  6.228768e+06 |   +9.60% |  1.14e-11 |      
+      300 |   0.8168 |  6.820775e+06 |   +9.50% |  1.73e-11 |      
+      310 |   0.7909 |  7.139315e+06 |   +4.67% |  2.72e-11 |      
+      320 |   0.7634 |  7.361933e+06 |   +3.12% |  4.32e-11 |      
+      330 |   0.7345 |  7.779411e+06 |   +5.67% |  6.75e-11 |      
+      340 |   0.7082 |  8.397235e+06 |   +7.94% |  1.03e-10 |      
+      350 |   0.6866 |  8.733459e+06 |   +4.00% |  1.61e-10 |      
+      360 |   0.6639 |  8.885565e+06 |   +1.74% |  2.57e-10 |      
+      370 |   0.6391 |  8.816914e+06 |   -0.77% |  4.18e-10 |      
+      380 |   0.6117 |  8.969251e+06 |   +1.73% |  6.73e-10 |      
+      390 |   0.5814 |  8.820749e+06 |   -1.66% |  1.09e-09 |      
+      400 |   0.5455 |  8.791813e+06 |   -0.33% |  1.77e-09 |      
+      410 |   0.5128 |  8.808122e+06 |   +0.19% |  2.86e-09 |      
+      420 |   0.4779 |  8.444526e+06 |   -4.13% |  4.65e-09 |      
+      430 |   0.4373 |  8.230839e+06 |   -2.53% |  7.58e-09 |      
+      440 |   0.3972 |  8.026944e+06 |   -2.48% |  1.23e-08 |      
+      450 |   0.3571 |  7.881305e+06 |   -1.81% |  2.01e-08 |      
+      460 |   0.3216 |  7.765382e+06 |   -1.47% |  3.05e-08 |      
+      470 |   0.2903 |  7.670102e+06 |   -1.23% |  4.50e-08 |      
+      480 |   0.2581 |  7.599370e+06 |   -0.92% |  6.63e-08 |      
+      490 |   0.2283 |  7.549762e+06 |   -0.65% |  9.76e-08 |      
+      500 |   0.1987 |  7.523832e+06 |   -0.34% |  1.44e-07 |      
+      510 |   0.1720 |  7.510514e+06 |   -0.18% |  2.12e-07 |      
+      520 |   0.1482 |  7.505496e+06 |   -0.07% |  3.12e-07 |      
+      530 |   0.1276 |  7.505178e+06 |   -0.00% |  4.60e-07 |      
+      540 |   0.1101 |  7.509535e+06 |   +0.06% |  6.77e-07 |      
+      547 |   0.0996 |  7.513951e+06 |          |  9.23e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 547
+[INFO GPL-1002] Placed Cell Area            2178722.7291
+[INFO GPL-1003] Available Free Area         7877910.5408
+[INFO GPL-1004] Minimum Feasible Density        0.2800 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3073
+[INFO GPL-1008]     - For 80% usage of free space: 0.3457
+[INFO GPL-1009]     - For 50% usage of free space: 0.5531
+[INFO GPL-1014] Final placement area: 2178722.73 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 7513280.43
+=== PRE-REPAIR (placed) ===
+wns max -5804.02
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    211004
+    final |    +10.7% |    7132 |   14379 |          4431 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 4509 slew violations.
+[INFO RSZ-0035] Found 581 fanout violations.
+[INFO RSZ-0036] Found 1696 capacitance violations.
+[INFO RSZ-0039] Resized 7132 instances.
+[INFO RSZ-0038] Inserted 14379 buffers in 4431 nets.
+[INFO RSZ-0504] Runtime: 26.84s
+[INFO DPL-0006] Core area: 8022092.57 um^2
+[INFO DPL-0007] Movable instances area: 2237271.97 um^2
+[INFO DPL-0008] Fixed instances area within core: 144182.03 um^2
+[INFO DPL-0009] Utilization: 29.7%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 334066 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      20863 |      6183 |     14626
+        1 |        544 |        88 |       456
+        2 |        251 |        25 |       226
+        3 |         33 |         5 |        28
+        4 |         73 |         5 |        62
+        5 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 5.
+[INFO DPL-0500] Runtime: 6.88s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves              228133
+total displacement     565360.9 u
+average displacement        1.7 u
+max displacement           17.1 u
+original HPWL        11287931.5 u
+legalized HPWL       11525494.3 u
+delta HPWL                    2 %
+
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0233] Split 140 clock gates into 23733 copies, one per sink cluster.
+[INFO CTS-0232] Resized 20705 of 23733 clock gate sinks to drive like sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 23733 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 23733.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0024]  Normalized sink region: [(1.14721, 2.39346), (208.39, 208.689)].
+[INFO CTS-0025]     Width:  207.2426.
+[INFO CTS-0026]     Height: 206.2958.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 11867
+    Sub-region size: 103.6213 X 206.2958
+[INFO CTS-0034]     Segment length (rounded): 52.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 5934
+    Sub-region size: 103.6213 X 103.1479
+[INFO CTS-0034]     Segment length (rounded): 52.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 2967
+    Sub-region size: 51.8106 X 103.1479
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 1484
+    Sub-region size: 51.8106 X 51.5740
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 742
+    Sub-region size: 25.9053 X 51.5740
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 371
+    Sub-region size: 25.9053 X 25.7870
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 7
+    Direction: Horizontal
+    Sinks per sub-region: 186
+    Sub-region size: 12.9527 X 25.7870
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 8
+    Direction: Vertical
+    Sinks per sub-region: 93
+    Sub-region size: 12.9527 X 12.8935
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 9
+    Direction: Horizontal
+    Sinks per sub-region: 47
+    Sub-region size: 6.4763 X 12.8935
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 10
+    Direction: Vertical
+    Sinks per sub-region: 24
+    Sub-region size: 6.4763 X 6.4467
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 11
+    Direction: Horizontal
+    Sinks per sub-region: 12
+    Sub-region size: 3.2382 X 6.4467
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1790.879 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 23733.
+[INFO CTS-0018]     Created 2371 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 9.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 9.
+[INFO CTS-0015]     Created 2371 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 3:4, 4:45, 5:82, 6:118, 7:143, 8:183, 9:184, 10:183, 11:155, 12:165, 13:141, 14:123, 15:108, 16:106, 17:59, 18:82, 19:58, 20:36, 21:29, 22:20, 23:7, 24:9, 25:4, 27:1, 28:1, 32:1..
+[INFO CTS-0017]     Max level of the clock tree: 11.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 25506
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 4246.51 um
+[INFO CTS-0102]  Path depth 9 - 9
+[INFO CTS-0207]  Dummy loads inserted 1773
+[INFO CTS-0500] Runtime: 6.49s
+[INFO RSZ-0058] Using max wire length 1791um.
+[INFO RSZ-0047] Found 1 long wires.
+[INFO RSZ-0048] Inserted 1 buffers in 1 nets.
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    253121
+    final |     +2.6% |      45 |    4628 |           205 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 145 slew violations.
+[INFO RSZ-0035] Found 136 fanout violations.
+[INFO RSZ-0036] Found 40 capacitance violations.
+[INFO RSZ-0039] Resized 45 instances.
+[INFO RSZ-0038] Inserted 4628 buffers in 205 nets.
+[INFO RSZ-0504] Runtime: 17.05s
+[INFO DPL-0006] Core area: 8022092.57 um^2
+[INFO DPL-0007] Movable instances area: 2811634.08 um^2
+[INFO DPL-0008] Fixed instances area within core: 144182.03 um^2
+[INFO DPL-0009] Utilization: 36.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 366432 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      62706 |      8434 |     54038
+        1 |       8471 |      1021 |      7408
+        2 |       3296 |       348 |      2906
+        3 |       1656 |       176 |      1468
+        4 |        747 |        83 |       664
+        5 |        331 |        41 |       290
+        6 |        312 |        30 |       282
+        7 |        171 |        17 |       154
+        8 |         46 |         4 |        42
+        9 |         23 |         3 |        20
+       10 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 10.
+[INFO DPL-0500] Runtime: 11.17s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves              198717
+total displacement     166763.0 u
+average displacement        0.5 u
+max displacement           23.6 u
+original HPWL        13334157.9 u
+legalized HPWL       13423496.1 u
+delta HPWL                    1 %
+
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 5.42s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.54s
+[INFO DPL-0006] Core area: 8022092.57 um^2
+[INFO DPL-0007] Movable instances area: 2811634.08 um^2
+[INFO DPL-0008] Fixed instances area within core: 144182.03 um^2
+[INFO DPL-0009] Utilization: 36.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 366432 cells
+[INFO DPL-0500] Runtime: 2.54s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL        13423496.1 u
+legalized HPWL       13423496.1 u
+delta HPWL                    0 %
+
+=== POST-CTS (placement parasitics, propagated clock) ===
+Clock clk
+   3.26 source latency _386843_/CLK ^
+  -2.82 target latency _383847_/CLK ^
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.68 setup skew
+
+wns max 0.00
+tns max 0.00
+worst slack min 0.17
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 702890
+[INFO GRT-0019] Found 26106 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 51
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal    2640783       2042681          22.65%
+met2       Vertical      2200833       1689833          23.22%
+met3       Horizontal    1642660       1289548          21.50%
+met4       Vertical      1088128        789394          27.45%
+met5       Horizontal     241030        172742          28.33%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/100
+[INFO GRT-0102] Start extra iteration 2/100
+[INFO GRT-0102] Start extra iteration 3/100
+[INFO GRT-0102] Start extra iteration 4/100
+[INFO GRT-0102] Start extra iteration 5/100
+[INFO GRT-0102] Start extra iteration 6/100
+[INFO GRT-0102] Start extra iteration 7/100
+[INFO GRT-0197] Via related to pin nodes: 1560822
+[INFO GRT-0198] Via related Steiner nodes: 60655
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 2083078
+[INFO GRT-0112] Final usage 3D: 8593773
+
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1           2042681        898479           43.99%             0 /  0 /  0
+met2           1689833        835116           49.42%             0 /  0 /  0
+met3           1289548        323372           25.08%             0 /  0 /  0
+met4            789394        269609           34.15%             0 /  0 /  0
+met5            172742         17963           10.40%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total          5984198       2344539           39.18%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 21424665 um
+[INFO GRT-0014] Routed nets: 255976
+[INFO GRT-0303] Global routing runtime = 00:00:57
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 10.66s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 3.67s
+[INFO DPL-0006] Core area: 8022092.57 um^2
+[INFO DPL-0007] Movable instances area: 2811634.08 um^2
+[INFO DPL-0008] Fixed instances area within core: 144182.03 um^2
+[INFO DPL-0009] Utilization: 36.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 366432 cells
+[INFO DPL-0500] Runtime: 4.37s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL        13423496.1 u
+legalized HPWL       13423496.1 u
+delta HPWL                    0 %
+
+[WARNING EST-0026] Missing route to pin load_slew13301/A in net E\[0\].
+[WARNING EST-0026] Missing route to pin fanout13298/A in net E\[0\].
+[WARNING EST-0026] Missing route to pin fanout13297/A in net E\[0\].
+[WARNING EST-0026] Missing route to pin _264436_/A in net _143528_.
+[WARNING EST-0026] Missing route to pin _264280_/A_N in net _143528_.
+[WARNING EST-0026] Missing route to pin _264264_/C in net _143528_.
+[WARNING EST-0026] Missing route to pin _264263_/Y in net _143528_.
+[WARNING EST-0026] Missing route to pin _264281_/A in net _143529_.
+[WARNING EST-0026] Missing route to pin _264268_/A in net _143529_.
+[WARNING EST-0026] Missing route to pin _264264_/Y in net _143529_.
+[WARNING EST-0026] Missing route to pin _264281_/B in net _143531_.
+[WARNING EST-0026] Missing route to pin _264268_/B in net _143531_.
+[WARNING EST-0026] Missing route to pin _264267_/X in net _143531_.
+[WARNING EST-0026] Missing route to pin _264457_/A in net _143533_.
+[WARNING EST-0026] Missing route to pin _264270_/B in net _143533_.
+[WARNING EST-0026] Missing route to pin _264269_/Y in net _143533_.
+[WARNING EST-0026] Missing route to pin _264451_/A2 in net _143534_.
+[WARNING EST-0026] Missing route to pin _264271_/C in net _143534_.
+[WARNING EST-0026] Missing route to pin _264270_/Y in net _143534_.
+[WARNING EST-0026] Missing route to pin _264448_/A in net _143535_.
+[WARNING EST-0026] Missing route to pin _264274_/A in net _143535_.
+[WARNING EST-0026] Missing route to pin _264271_/Y in net _143535_.
+[WARNING EST-0026] Missing route to pin _264448_/B in net _143536_.
+[WARNING EST-0026] Missing route to pin _264273_/A in net _143536_.
+[WARNING EST-0026] Missing route to pin _264272_/Y in net _143536_.
+[WARNING EST-0026] Missing route to pin _264274_/B in net _143537_.
+[WARNING EST-0026] Missing route to pin _264273_/Y in net _143537_.
+[WARNING EST-0026] Missing route to pin _264445_/A in net _143538_.
+[WARNING EST-0026] Missing route to pin _264277_/A in net _143538_.
+[WARNING EST-0026] Missing route to pin _264274_/Y in net _143538_.
+[WARNING EST-0026] Missing route to pin _264445_/B in net _143539_.
+[WARNING EST-0026] Missing route to pin _264277_/B in net _143539_.
+[WARNING EST-0026] Missing route to pin _264275_/Y in net _143539_.
+[WARNING EST-0026] Missing route to pin fanout13291/A in net E\[0\].
+[WARNING EST-0026] Missing route to pin _264447_/A2 in net _143540_.
+[WARNING EST-0026] Missing route to pin _264441_/A1 in net _143540_.
+[WARNING EST-0026] Missing route to pin _189520_/A in net _071290_.
+[WARNING EST-0026] Missing route to pin _189509_/Y in net _071290_.
+[WARNING EST-0026] Missing route to pin _376553_/Q in net g_beat\[8\].g_col\[1\].u1_q\[22\].
+[WARNING EST-0026] Missing route to pin _236142_/A in net g_beat\[8\].g_col\[1\].u1_q\[22\].
+[WARNING EST-0026] Missing route to pin _189512_/A1 in net _071291_.
+[WARNING EST-0026] Missing route to pin _189510_/Y in net _071291_.
+[WARNING EST-0026] Missing route to pin _233708_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[22\].
+[WARNING EST-0026] Missing route to pin _189520_/B in net _071293_.
+[WARNING EST-0026] Missing route to pin _189512_/Y in net _071293_.
+[WARNING EST-0026] Missing route to pin _189515_/A1 in net _071294_.
+[WARNING EST-0026] Missing route to pin _189513_/Y in net _071294_.
+[WARNING EST-0026] Missing route to pin _264440_/A1 in net _143540_.
+[WARNING EST-0026] Missing route to pin _264279_/A in net _143540_.
+[WARNING EST-0026] Missing route to pin _264277_/X in net _143540_.
+[WARNING EST-0026] Missing route to pin _264441_/A2 in net _143541_.
+[WARNING EST-0026] Missing route to pin _264440_/A2 in net _143541_.
+[WARNING EST-0026] Missing route to pin _376554_/Q in net g_beat\[8\].g_col\[1\].u1_q\[23\].
+[WARNING EST-0026] Missing route to pin _236153_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[23\].
+[WARNING EST-0026] Missing route to pin _233731_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[23\].
+[WARNING EST-0026] Missing route to pin _264279_/B in net _143541_.
+[WARNING EST-0026] Missing route to pin _264278_/Y in net _143541_.
+[WARNING EST-0026] Missing route to pin _356353_/Q in net E\[0\].
+[WARNING EST-0026] Missing route to pin _376555_/Q in net g_beat\[8\].g_col\[1\].u1_q\[24\].
+[WARNING EST-0026] Missing route to pin _236202_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[24\].
+[WARNING EST-0026] Missing route to pin _233770_/A in net g_beat\[8\].g_col\[1\].u1_q\[24\].
+[WARNING EST-0026] Missing route to pin _376556_/Q in net g_beat\[8\].g_col\[1\].u1_q\[25\].
+[WARNING EST-0026] Missing route to pin _236222_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[25\].
+[WARNING EST-0026] Missing route to pin _233829_/A in net g_beat\[8\].g_col\[1\].u1_q\[25\].
+[WARNING EST-0026] Missing route to pin _264435_/B in net _143542_.
+[WARNING EST-0026] Missing route to pin _264280_/B in net _143542_.
+[WARNING EST-0026] Missing route to pin _264279_/Y in net _143542_.
+[WARNING EST-0026] Missing route to pin _189515_/A2 in net _071295_.
+[WARNING EST-0026] Missing route to pin _189514_/Y in net _071295_.
+[WARNING EST-0026] Missing route to pin _264433_/A1 in net _143543_.
+[WARNING EST-0026] Missing route to pin _264431_/A1 in net _143543_.
+[WARNING EST-0026] Missing route to pin _264282_/A1 in net _143543_.
+[WARNING EST-0026] Missing route to pin _264280_/Y in net _143543_.
+[WARNING EST-0026] Missing route to pin _376557_/Q in net g_beat\[8\].g_col\[1\].u1_q\[26\].
+[WARNING EST-0026] Missing route to pin _236273_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[26\].
+[WARNING EST-0026] Missing route to pin _233900_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[26\].
+[WARNING EST-0026] Missing route to pin _189520_/C in net _071296_.
+[WARNING EST-0026] Missing route to pin _189515_/Y in net _071296_.
+[WARNING EST-0026] Missing route to pin _189519_/A1 in net _071297_.
+[WARNING EST-0026] Missing route to pin wire13265/A in net E\[1\].
+[WARNING EST-0026] Missing route to pin fanout13257/A in net E\[1\].
+[WARNING EST-0026] Missing route to pin _356354_/Q in net E\[1\].
+[WARNING EST-0026] Missing route to pin wire13239/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _356355_/Q in net E\[2\].
+[WARNING EST-0026] Missing route to pin _310764_/C in net E\[2\].
+[WARNING EST-0026] Missing route to pin _310763_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _310713_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _310707_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _273694_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _273693_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _256083_/C in net E\[2\].
+[WARNING EST-0026] Missing route to pin _256061_/B in net E\[2\].
+[WARNING EST-0026] Missing route to pin _255950_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _226817_/B in net E\[2\].
+[WARNING EST-0026] Missing route to pin _226806_/B in net E\[2\].
+[WARNING EST-0026] Missing route to pin _226795_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _226783_/A in net E\[2\].
+[WARNING EST-0026] Missing route to pin _192556_/B in net E\[2\].
+[WARNING EST-0026] Missing route to pin _192507_/A1 in net E\[2\].
+[WARNING EST-0026] Missing route to pin _191483_/A1 in net E\[2\].
+[WARNING EST-0026] Missing route to pin _191432_/B2 in net E\[2\].
+[WARNING EST-0026] Missing route to pin load_slew13238/A in net E\[3\].
+[WARNING EST-0026] Missing route to pin load_slew13237/A in net E\[3\].
+[WARNING EST-0026] Missing route to pin _356356_/Q in net E\[3\].
+[WARNING EST-0026] Missing route to pin _310716_/A in net E\[3\].
+[WARNING EST-0026] Missing route to pin _274786_/A in net E\[3\].
+[WARNING EST-0026] Missing route to pin _189516_/Y in net _071297_.
+[WARNING EST-0026] Missing route to pin _376558_/Q in net g_beat\[8\].g_col\[1\].u1_q\[27\].
+[WARNING EST-0026] Missing route to pin _236309_/A in net g_beat\[8\].g_col\[1\].u1_q\[27\].
+[WARNING EST-0026] Missing route to pin _233956_/A in net g_beat\[8\].g_col\[1\].u1_q\[27\].
+[WARNING EST-0026] Missing route to pin _376560_/Q in net g_beat\[8\].g_col\[1\].u1_q\[29\].
+[WARNING EST-0026] Missing route to pin _236378_/A in net g_beat\[8\].g_col\[1\].u1_q\[29\].
+[WARNING EST-0026] Missing route to pin _235195_/A in net g_beat\[8\].g_col\[1\].u1_q\[29\].
+[WARNING EST-0026] Missing route to pin _376533_/Q in net g_beat\[8\].g_col\[1\].u1_q\[2\].
+[WARNING EST-0026] Missing route to pin _235444_/A in net g_beat\[8\].g_col\[1\].u1_q\[2\].
+[WARNING EST-0026] Missing route to pin _229518_/A in net g_beat\[8\].g_col\[1\].u1_q\[2\].
+[WARNING EST-0026] Missing route to pin _264433_/A2 in net _143544_.
+[WARNING EST-0026] Missing route to pin _189519_/A2 in net _071298_.
+[WARNING EST-0026] Missing route to pin _189518_/Y in net _071298_.
+[WARNING EST-0026] Missing route to pin _189520_/D in net _071299_.
+[WARNING EST-0026] Missing route to pin _189519_/Y in net _071299_.
+[WARNING EST-0026] Missing route to pin _274736_/A in net E\[3\].
+[WARNING EST-0026] Missing route to pin _191485_/A1 in net E\[3\].
+[WARNING EST-0026] Missing route to pin _191436_/A1 in net E\[3\].
+[WARNING EST-0026] Missing route to pin _264431_/A2 in net _143544_.
+[WARNING EST-0026] Missing route to pin _264282_/A2 in net _143544_.
+[WARNING EST-0026] Missing route to pin _264281_/Y in net _143544_.
+[WARNING EST-0026] Missing route to pin _191433_/A in net E\[3\].
+[WARNING EST-0026] Missing route to pin _190046_/A1 in net _071300_.
+[WARNING EST-0026] Missing route to pin _189535_/A in net _071300_.
+[WARNING EST-0026] Missing route to pin _376561_/Q in net g_beat\[8\].g_col\[1\].u1_q\[30\].
+[WARNING EST-0026] Missing route to pin _236414_/A in net g_beat\[8\].g_col\[1\].u1_q\[30\].
+[WARNING EST-0026] Missing route to pin _264428_/C in net _143545_.
+[WARNING EST-0026] Missing route to pin _189520_/X in net _071300_.
+[WARNING EST-0026] Missing route to pin wire13236/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _356357_/Q in net E\[4\].
+[WARNING EST-0026] Missing route to pin _310718_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _310706_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _274519_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _226917_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _226906_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _226850_/B1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _226839_/B in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192619_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192556_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192525_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192501_/B in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192486_/C in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192485_/C_N in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192482_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192479_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192474_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192472_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192470_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192468_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192467_/C1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _192464_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _191486_/A1 in net E\[4\].
+[WARNING EST-0026] Missing route to pin _191437_/A in net E\[4\].
+[WARNING EST-0026] Missing route to pin load_slew13234/A in net E\[5\].
+[WARNING EST-0026] Missing route to pin _356358_/Q in net E\[5\].
+[WARNING EST-0026] Missing route to pin _273722_/B1 in net E\[5\].
+[WARNING EST-0026] Missing route to pin wire13232/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _356359_/Q in net E\[6\].
+[WARNING EST-0026] Missing route to pin _189523_/A1 in net _071301_.
+[WARNING EST-0026] Missing route to pin _264283_/C in net _143545_.
+[WARNING EST-0026] Missing route to pin _189521_/Y in net _071301_.
+[WARNING EST-0026] Missing route to pin _264282_/Y in net _143545_.
+[WARNING EST-0026] Missing route to pin _189523_/A2 in net _071302_.
+[WARNING EST-0026] Missing route to pin _189522_/Y in net _071302_.
+[WARNING EST-0026] Missing route to pin _189534_/A in net _071303_.
+[WARNING EST-0026] Missing route to pin _189523_/Y in net _071303_.
+[WARNING EST-0026] Missing route to pin _189534_/C in net _071309_.
+[WARNING EST-0026] Missing route to pin _264426_/A in net _143546_.
+[WARNING EST-0026] Missing route to pin _235247_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[30\].
+[WARNING EST-0026] Missing route to pin _189530_/Y in net _071309_.
+[WARNING EST-0026] Missing route to pin _189533_/A1 in net _071310_.
+[WARNING EST-0026] Missing route to pin _264285_/C in net _143546_.
+[WARNING EST-0026] Missing route to pin _264283_/X in net _143546_.
+[WARNING EST-0026] Missing route to pin _264426_/B in net _143547_.
+[WARNING EST-0026] Missing route to pin _376563_/Q in net g_beat\[8\].g_col\[1\].u1_q\[32\].
+[WARNING EST-0026] Missing route to pin _236472_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[32\].
+[WARNING EST-0026] Missing route to pin _235312_/A in net g_beat\[8\].g_col\[1\].u1_q\[32\].
+[WARNING EST-0026] Missing route to pin _310767_/B1 in net E\[6\].
+[WARNING EST-0026] Missing route to pin _376564_/Q in net g_beat\[8\].g_col\[1\].u1_q\[33\].
+[WARNING EST-0026] Missing route to pin _189531_/Y in net _071310_.
+[WARNING EST-0026] Missing route to pin _264284_/Y in net _143547_.
+[WARNING EST-0026] Missing route to pin _310752_/A1 in net E\[6\].
+[WARNING EST-0026] Missing route to pin _310724_/A1 in net E\[6\].
+[WARNING EST-0026] Missing route to pin _310720_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _274325_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _273700_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _273698_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _226883_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _226872_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _264423_/B1 in net _143548_.
+[WARNING EST-0026] Missing route to pin _189534_/D in net _071312_.
+[WARNING EST-0026] Missing route to pin _189533_/Y in net _071312_.
+[WARNING EST-0026] Missing route to pin _335891_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[33\].
+[WARNING EST-0026] Missing route to pin _190046_/A2 in net _071313_.
+[WARNING EST-0026] Missing route to pin _264286_/B in net _143548_.
+[WARNING EST-0026] Missing route to pin _189535_/B in net _071313_.
+[WARNING EST-0026] Missing route to pin _264285_/X in net _143548_.
+[WARNING EST-0026] Missing route to pin _192540_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _264424_/A1 in net _143549_.
+[WARNING EST-0026] Missing route to pin _335786_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[33\].
+[WARNING EST-0026] Missing route to pin _376534_/Q in net g_beat\[8\].g_col\[1\].u1_q\[3\].
+[WARNING EST-0026] Missing route to pin _235492_/A in net g_beat\[8\].g_col\[1\].u1_q\[3\].
+[WARNING EST-0026] Missing route to pin _229567_/A in net g_beat\[8\].g_col\[1\].u1_q\[3\].
+[WARNING EST-0026] Missing route to pin _376535_/Q in net g_beat\[8\].g_col\[1\].u1_q\[4\].
+[WARNING EST-0026] Missing route to pin _235514_/A in net g_beat\[8\].g_col\[1\].u1_q\[4\].
+[WARNING EST-0026] Missing route to pin _229619_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[4\].
+[WARNING EST-0026] Missing route to pin _376536_/Q in net g_beat\[8\].g_col\[1\].u1_q\[5\].
+[WARNING EST-0026] Missing route to pin _235547_/A in net g_beat\[8\].g_col\[1\].u1_q\[5\].
+[WARNING EST-0026] Missing route to pin _229662_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[5\].
+[WARNING EST-0026] Missing route to pin _376537_/Q in net g_beat\[8\].g_col\[1\].u1_q\[6\].
+[WARNING EST-0026] Missing route to pin _235585_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[6\].
+[WARNING EST-0026] Missing route to pin _229697_/A3 in net g_beat\[8\].g_col\[1\].u1_q\[6\].
+[WARNING EST-0026] Missing route to pin _376539_/Q in net g_beat\[8\].g_col\[1\].u1_q\[8\].
+[WARNING EST-0026] Missing route to pin _235652_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[8\].
+[WARNING EST-0026] Missing route to pin _229818_/A in net g_beat\[8\].g_col\[1\].u1_q\[8\].
+[WARNING EST-0026] Missing route to pin _376540_/Q in net g_beat\[8\].g_col\[1\].u1_q\[9\].
+[WARNING EST-0026] Missing route to pin _235685_/A1 in net g_beat\[8\].g_col\[1\].u1_q\[9\].
+[WARNING EST-0026] Missing route to pin _230551_/A in net g_beat\[8\].g_col\[1\].u1_q\[9\].
+[WARNING EST-0026] Missing route to pin _376492_/Q in net g_beat\[8\].g_col\[1\].v_q\[11\].
+[WARNING EST-0026] Missing route to pin _319072_/A0 in net g_beat\[8\].g_col\[1\].v_q\[11\].
+[WARNING EST-0026] Missing route to pin _376495_/Q in net g_beat\[8\].g_col\[1\].v_q\[14\].
+[WARNING EST-0026] Missing route to pin _319029_/A0 in net g_beat\[8\].g_col\[1\].v_q\[14\].
+[WARNING EST-0026] Missing route to pin _376496_/Q in net g_beat\[8\].g_col\[1\].v_q\[15\].
+[WARNING EST-0026] Missing route to pin _318971_/A0 in net g_beat\[8\].g_col\[1\].v_q\[15\].
+[WARNING EST-0026] Missing route to pin _376483_/Q in net g_beat\[8\].g_col\[1\].v_q\[2\].
+[WARNING EST-0026] Missing route to pin _291938_/A0 in net g_beat\[8\].g_col\[1\].v_q\[2\].
+[WARNING EST-0026] Missing route to pin _376484_/Q in net g_beat\[8\].g_col\[1\].v_q\[3\].
+[WARNING EST-0026] Missing route to pin _291927_/A0 in net g_beat\[8\].g_col\[1\].v_q\[3\].
+[WARNING EST-0026] Missing route to pin _376485_/Q in net g_beat\[8\].g_col\[1\].v_q\[4\].
+[WARNING EST-0026] Missing route to pin _291914_/A0 in net g_beat\[8\].g_col\[1\].v_q\[4\].
+[WARNING EST-0026] Missing route to pin _376486_/Q in net g_beat\[8\].g_col\[1\].v_q\[5\].
+[WARNING EST-0026] Missing route to pin _291896_/A0 in net g_beat\[8\].g_col\[1\].v_q\[5\].
+[WARNING EST-0026] Missing route to pin _376488_/Q in net g_beat\[8\].g_col\[1\].v_q\[7\].
+[WARNING EST-0026] Missing route to pin _291863_/A0 in net g_beat\[8\].g_col\[1\].v_q\[7\].
+[WARNING EST-0026] Missing route to pin _376489_/Q in net g_beat\[8\].g_col\[1\].v_q\[8\].
+[WARNING EST-0026] Missing route to pin _291849_/A0 in net g_beat\[8\].g_col\[1\].v_q\[8\].
+[WARNING EST-0026] Missing route to pin _376490_/Q in net g_beat\[8\].g_col\[1\].v_q\[9\].
+[WARNING EST-0026] Missing route to pin _291837_/A0 in net g_beat\[8\].g_col\[1\].v_q\[9\].
+[WARNING EST-0026] Missing route to pin _376829_/Q in net g_beat\[8\].g_col\[2\].ak_q\[0\].
+[WARNING EST-0026] Missing route to pin _334486_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[0\].
+[WARNING EST-0026] Missing route to pin _318148_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[0\].
+[WARNING EST-0026] Missing route to pin _210583_/A in net g_beat\[8\].g_col\[2\].ak_q\[0\].
+[WARNING EST-0026] Missing route to pin _180828_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[0\].
+[WARNING EST-0026] Missing route to pin _376839_/Q in net g_beat\[8\].g_col\[2\].ak_q\[10\].
+[WARNING EST-0026] Missing route to pin _317743_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[10\].
+[WARNING EST-0026] Missing route to pin _250851_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[10\].
+[WARNING EST-0026] Missing route to pin _210604_/A in net g_beat\[8\].g_col\[2\].ak_q\[10\].
+[WARNING EST-0026] Missing route to pin _180530_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[10\].
+[WARNING EST-0026] Missing route to pin _376840_/Q in net g_beat\[8\].g_col\[2\].ak_q\[11\].
+[WARNING EST-0026] Missing route to pin _317737_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[11\].
+[WARNING EST-0026] Missing route to pin _250933_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[11\].
+[WARNING EST-0026] Missing route to pin _210607_/A in net g_beat\[8\].g_col\[2\].ak_q\[11\].
+[WARNING EST-0026] Missing route to pin _180505_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[11\].
+[WARNING EST-0026] Missing route to pin _376841_/Q in net g_beat\[8\].g_col\[2\].ak_q\[12\].
+[WARNING EST-0026] Missing route to pin _317717_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[12\].
+[WARNING EST-0026] Missing route to pin _251429_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[12\].
+[WARNING EST-0026] Missing route to pin _210609_/A in net g_beat\[8\].g_col\[2\].ak_q\[12\].
+[WARNING EST-0026] Missing route to pin _180476_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[12\].
+[WARNING EST-0026] Missing route to pin _376842_/Q in net g_beat\[8\].g_col\[2\].ak_q\[13\].
+[WARNING EST-0026] Missing route to pin _330127_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[13\].
+[WARNING EST-0026] Missing route to pin _317727_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[13\].
+[WARNING EST-0026] Missing route to pin _210611_/A in net g_beat\[8\].g_col\[2\].ak_q\[13\].
+[WARNING EST-0026] Missing route to pin _180436_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[13\].
+[WARNING EST-0026] Missing route to pin _376843_/Q in net g_beat\[8\].g_col\[2\].ak_q\[14\].
+[WARNING EST-0026] Missing route to pin _317773_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[14\].
+[WARNING EST-0026] Missing route to pin _251818_/A in net g_beat\[8\].g_col\[2\].ak_q\[14\].
+[WARNING EST-0026] Missing route to pin _210613_/A in net g_beat\[8\].g_col\[2\].ak_q\[14\].
+[WARNING EST-0026] Missing route to pin _180407_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[14\].
+[WARNING EST-0026] Missing route to pin _376844_/Q in net g_beat\[8\].g_col\[2\].ak_q\[15\].
+[WARNING EST-0026] Missing route to pin _317782_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[15\].
+[WARNING EST-0026] Missing route to pin _251310_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[15\].
+[WARNING EST-0026] Missing route to pin _210615_/A in net g_beat\[8\].g_col\[2\].ak_q\[15\].
+[WARNING EST-0026] Missing route to pin _180382_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[15\].
+[WARNING EST-0026] Missing route to pin _376845_/Q in net g_beat\[8\].g_col\[2\].ak_q\[16\].
+[WARNING EST-0026] Missing route to pin _330143_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[16\].
+[WARNING EST-0026] Missing route to pin _317755_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[16\].
+[WARNING EST-0026] Missing route to pin _210618_/A in net g_beat\[8\].g_col\[2\].ak_q\[16\].
+[WARNING EST-0026] Missing route to pin _180353_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[16\].
+[WARNING EST-0026] Missing route to pin _376846_/Q in net g_beat\[8\].g_col\[2\].ak_q\[17\].
+[WARNING EST-0026] Missing route to pin _330271_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[17\].
+[WARNING EST-0026] Missing route to pin _317760_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[17\].
+[WARNING EST-0026] Missing route to pin _210620_/A in net g_beat\[8\].g_col\[2\].ak_q\[17\].
+[WARNING EST-0026] Missing route to pin _180313_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[17\].
+[WARNING EST-0026] Missing route to pin _376847_/Q in net g_beat\[8\].g_col\[2\].ak_q\[18\].
+[WARNING EST-0026] Missing route to pin _330355_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[18\].
+[WARNING EST-0026] Missing route to pin _317970_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[18\].
+[WARNING EST-0026] Missing route to pin _210622_/A in net g_beat\[8\].g_col\[2\].ak_q\[18\].
+[WARNING EST-0026] Missing route to pin _180290_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[18\].
+[WARNING EST-0026] Missing route to pin _376848_/Q in net g_beat\[8\].g_col\[2\].ak_q\[19\].
+[WARNING EST-0026] Missing route to pin _317960_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[19\].
+[WARNING EST-0026] Missing route to pin _250869_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[19\].
+[WARNING EST-0026] Missing route to pin _210624_/A in net g_beat\[8\].g_col\[2\].ak_q\[19\].
+[WARNING EST-0026] Missing route to pin _180253_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[19\].
+[WARNING EST-0026] Missing route to pin _376830_/Q in net g_beat\[8\].g_col\[2\].ak_q\[1\].
+[WARNING EST-0026] Missing route to pin _318136_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[1\].
+[WARNING EST-0026] Missing route to pin _255767_/A in net g_beat\[8\].g_col\[2\].ak_q\[1\].
+[WARNING EST-0026] Missing route to pin _210586_/A in net g_beat\[8\].g_col\[2\].ak_q\[1\].
+[WARNING EST-0026] Missing route to pin _180800_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[1\].
+[WARNING EST-0026] Missing route to pin _376849_/Q in net g_beat\[8\].g_col\[2\].ak_q\[20\].
+[WARNING EST-0026] Missing route to pin _330046_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[20\].
+[WARNING EST-0026] Missing route to pin _317946_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[20\].
+[WARNING EST-0026] Missing route to pin _210626_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[20\].
+[WARNING EST-0026] Missing route to pin _180229_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[20\].
+[WARNING EST-0026] Missing route to pin _376850_/Q in net g_beat\[8\].g_col\[2\].ak_q\[21\].
+[WARNING EST-0026] Missing route to pin _330228_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[21\].
+[WARNING EST-0026] Missing route to pin _317950_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[21\].
+[WARNING EST-0026] Missing route to pin _210627_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[21\].
+[WARNING EST-0026] Missing route to pin _180197_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[21\].
+[WARNING EST-0026] Missing route to pin _376851_/Q in net g_beat\[8\].g_col\[2\].ak_q\[22\].
+[WARNING EST-0026] Missing route to pin _330457_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[22\].
+[WARNING EST-0026] Missing route to pin _317982_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[22\].
+[WARNING EST-0026] Missing route to pin _210629_/A in net g_beat\[8\].g_col\[2\].ak_q\[22\].
+[WARNING EST-0026] Missing route to pin _180167_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[22\].
+[WARNING EST-0026] Missing route to pin _376852_/Q in net g_beat\[8\].g_col\[2\].ak_q\[23\].
+[WARNING EST-0026] Missing route to pin _317990_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[23\].
+[WARNING EST-0026] Missing route to pin _247123_/A in net g_beat\[8\].g_col\[2\].ak_q\[23\].
+[WARNING EST-0026] Missing route to pin _210631_/A in net g_beat\[8\].g_col\[2\].ak_q\[23\].
+[WARNING EST-0026] Missing route to pin _180130_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[23\].
+[WARNING EST-0026] Missing route to pin _376853_/Q in net g_beat\[8\].g_col\[2\].ak_q\[24\].
+[WARNING EST-0026] Missing route to pin _317997_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[24\].
+[WARNING EST-0026] Missing route to pin _247197_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[24\].
+[WARNING EST-0026] Missing route to pin _210633_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[24\].
+[WARNING EST-0026] Missing route to pin _180099_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[24\].
+[WARNING EST-0026] Missing route to pin _376854_/Q in net g_beat\[8\].g_col\[2\].ak_q\[25\].
+[WARNING EST-0026] Missing route to pin _325075_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[25\].
+[WARNING EST-0026] Missing route to pin _318006_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[25\].
+[WARNING EST-0026] Missing route to pin _210634_/A in net g_beat\[8\].g_col\[2\].ak_q\[25\].
+[WARNING EST-0026] Missing route to pin _180067_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[25\].
+[WARNING EST-0026] Missing route to pin _376855_/Q in net g_beat\[8\].g_col\[2\].ak_q\[26\].
+[WARNING EST-0026] Missing route to pin _325255_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[26\].
+[WARNING EST-0026] Missing route to pin _317899_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[26\].
+[WARNING EST-0026] Missing route to pin _210636_/A in net g_beat\[8\].g_col\[2\].ak_q\[26\].
+[WARNING EST-0026] Missing route to pin _180037_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[26\].
+[WARNING EST-0026] Missing route to pin _376856_/Q in net g_beat\[8\].g_col\[2\].ak_q\[27\].
+[WARNING EST-0026] Missing route to pin _325374_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[27\].
+[WARNING EST-0026] Missing route to pin _317892_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[27\].
+[WARNING EST-0026] Missing route to pin _210638_/A in net g_beat\[8\].g_col\[2\].ak_q\[27\].
+[WARNING EST-0026] Missing route to pin _180012_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[27\].
+[WARNING EST-0026] Missing route to pin _376857_/Q in net g_beat\[8\].g_col\[2\].ak_q\[28\].
+[WARNING EST-0026] Missing route to pin _317880_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[28\].
+[WARNING EST-0026] Missing route to pin _247924_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[28\].
+[WARNING EST-0026] Missing route to pin _210641_/A in net g_beat\[8\].g_col\[2\].ak_q\[28\].
+[WARNING EST-0026] Missing route to pin _179982_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[28\].
+[WARNING EST-0026] Missing route to pin _376858_/Q in net g_beat\[8\].g_col\[2\].ak_q\[29\].
+[WARNING EST-0026] Missing route to pin _317870_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[29\].
+[WARNING EST-0026] Missing route to pin _247529_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[29\].
+[WARNING EST-0026] Missing route to pin _210643_/A in net g_beat\[8\].g_col\[2\].ak_q\[29\].
+[WARNING EST-0026] Missing route to pin _179944_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[29\].
+[WARNING EST-0026] Missing route to pin _376831_/Q in net g_beat\[8\].g_col\[2\].ak_q\[2\].
+[WARNING EST-0026] Missing route to pin _317811_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[2\].
+[WARNING EST-0026] Missing route to pin _255852_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[2\].
+[WARNING EST-0026] Missing route to pin _210588_/A in net g_beat\[8\].g_col\[2\].ak_q\[2\].
+[WARNING EST-0026] Missing route to pin _180775_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[2\].
+[WARNING EST-0026] Missing route to pin _376859_/Q in net g_beat\[8\].g_col\[2\].ak_q\[30\].
+[WARNING EST-0026] Missing route to pin _325320_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[30\].
+[WARNING EST-0026] Missing route to pin _317930_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[30\].
+[WARNING EST-0026] Missing route to pin _210645_/A in net g_beat\[8\].g_col\[2\].ak_q\[30\].
+[WARNING EST-0026] Missing route to pin _179921_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[30\].
+[WARNING EST-0026] Missing route to pin _376860_/Q in net g_beat\[8\].g_col\[2\].ak_q\[31\].
+[WARNING EST-0026] Missing route to pin _326123_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[31\].
+[WARNING EST-0026] Missing route to pin _317925_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[31\].
+[WARNING EST-0026] Missing route to pin _210647_/A in net g_beat\[8\].g_col\[2\].ak_q\[31\].
+[WARNING EST-0026] Missing route to pin _179888_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[31\].
+[WARNING EST-0026] Missing route to pin _376861_/Q in net g_beat\[8\].g_col\[2\].ak_q\[32\].
+[WARNING EST-0026] Missing route to pin _317908_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[32\].
+[WARNING EST-0026] Missing route to pin _247181_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[32\].
+[WARNING EST-0026] Missing route to pin _210649_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[32\].
+[WARNING EST-0026] Missing route to pin _179858_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[32\].
+[WARNING EST-0026] Missing route to pin _376862_/Q in net g_beat\[8\].g_col\[2\].ak_q\[33\].
+[WARNING EST-0026] Missing route to pin _325416_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[33\].
+[WARNING EST-0026] Missing route to pin _317913_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[33\].
+[WARNING EST-0026] Missing route to pin _210651_/A in net g_beat\[8\].g_col\[2\].ak_q\[33\].
+[WARNING EST-0026] Missing route to pin _179823_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[33\].
+[WARNING EST-0026] Missing route to pin _376863_/Q in net g_beat\[8\].g_col\[2\].ak_q\[34\].
+[WARNING EST-0026] Missing route to pin _325677_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[34\].
+[WARNING EST-0026] Missing route to pin _318036_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[34\].
+[WARNING EST-0026] Missing route to pin _210653_/A in net g_beat\[8\].g_col\[2\].ak_q\[34\].
+[WARNING EST-0026] Missing route to pin _179793_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[34\].
+[WARNING EST-0026] Missing route to pin _376864_/Q in net g_beat\[8\].g_col\[2\].ak_q\[35\].
+[WARNING EST-0026] Missing route to pin _325546_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[35\].
+[WARNING EST-0026] Missing route to pin _318045_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[35\].
+[WARNING EST-0026] Missing route to pin _210655_/A in net g_beat\[8\].g_col\[2\].ak_q\[35\].
+[WARNING EST-0026] Missing route to pin _180913_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[35\].
+[WARNING EST-0026] Missing route to pin _376865_/Q in net g_beat\[8\].g_col\[2\].ak_q\[36\].
+[WARNING EST-0026] Missing route to pin _318019_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[36\].
+[WARNING EST-0026] Missing route to pin _247222_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[36\].
+[WARNING EST-0026] Missing route to pin _210657_/A in net g_beat\[8\].g_col\[2\].ak_q\[36\].
+[WARNING EST-0026] Missing route to pin _180954_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[36\].
+[WARNING EST-0026] Missing route to pin _376866_/Q in net g_beat\[8\].g_col\[2\].ak_q\[37\].
+[WARNING EST-0026] Missing route to pin _325200_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[37\].
+[WARNING EST-0026] Missing route to pin _318028_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[37\].
+[WARNING EST-0026] Missing route to pin _210659_/A in net g_beat\[8\].g_col\[2\].ak_q\[37\].
+[WARNING EST-0026] Missing route to pin _180996_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[37\].
+[WARNING EST-0026] Missing route to pin _376867_/Q in net g_beat\[8\].g_col\[2\].ak_q\[38\].
+[WARNING EST-0026] Missing route to pin _325227_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[38\].
+[WARNING EST-0026] Missing route to pin _318075_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[38\].
+[WARNING EST-0026] Missing route to pin _210662_/A in net g_beat\[8\].g_col\[2\].ak_q\[38\].
+[WARNING EST-0026] Missing route to pin _181031_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[38\].
+[WARNING EST-0026] Missing route to pin _376868_/Q in net g_beat\[8\].g_col\[2\].ak_q\[39\].
+[WARNING EST-0026] Missing route to pin _318080_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[39\].
+[WARNING EST-0026] Missing route to pin _247956_/A in net g_beat\[8\].g_col\[2\].ak_q\[39\].
+[WARNING EST-0026] Missing route to pin _210664_/A in net g_beat\[8\].g_col\[2\].ak_q\[39\].
+[WARNING EST-0026] Missing route to pin _181060_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[39\].
+[WARNING EST-0026] Missing route to pin _376832_/Q in net g_beat\[8\].g_col\[2\].ak_q\[3\].
+[WARNING EST-0026] Missing route to pin _317817_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[3\].
+[WARNING EST-0026] Missing route to pin _255342_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[3\].
+[WARNING EST-0026] Missing route to pin _210590_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[3\].
+[WARNING EST-0026] Missing route to pin _180746_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[3\].
+[WARNING EST-0026] Missing route to pin _376869_/Q in net g_beat\[8\].g_col\[2\].ak_q\[40\].
+[WARNING EST-0026] Missing route to pin _318056_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[40\].
+[WARNING EST-0026] Missing route to pin _248175_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[40\].
+[WARNING EST-0026] Missing route to pin _210666_/A in net g_beat\[8\].g_col\[2\].ak_q\[40\].
+[WARNING EST-0026] Missing route to pin _181100_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[40\].
+[WARNING EST-0026] Missing route to pin _376870_/Q in net g_beat\[8\].g_col\[2\].ak_q\[41\].
+[WARNING EST-0026] Missing route to pin _325159_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[41\].
+[WARNING EST-0026] Missing route to pin _318062_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[41\].
+[WARNING EST-0026] Missing route to pin _210668_/A in net g_beat\[8\].g_col\[2\].ak_q\[41\].
+[WARNING EST-0026] Missing route to pin _181190_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[41\].
+[WARNING EST-0026] Missing route to pin _376871_/Q in net g_beat\[8\].g_col\[2\].ak_q\[42\].
+[WARNING EST-0026] Missing route to pin _325092_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[42\].
+[WARNING EST-0026] Missing route to pin _318100_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[42\].
+[WARNING EST-0026] Missing route to pin _210670_/A in net g_beat\[8\].g_col\[2\].ak_q\[42\].
+[WARNING EST-0026] Missing route to pin _181168_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[42\].
+[WARNING EST-0026] Missing route to pin _376872_/Q in net g_beat\[8\].g_col\[2\].ak_q\[43\].
+[WARNING EST-0026] Missing route to pin _325034_/A in net g_beat\[8\].g_col\[2\].ak_q\[43\].
+[WARNING EST-0026] Missing route to pin _317706_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[43\].
+[WARNING EST-0026] Missing route to pin _317629_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[43\].
+[WARNING EST-0026] Missing route to pin _181137_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[43\].
+[WARNING EST-0026] Missing route to pin _376833_/Q in net g_beat\[8\].g_col\[2\].ak_q\[4\].
+[WARNING EST-0026] Missing route to pin _334514_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[4\].
+[WARNING EST-0026] Missing route to pin _317792_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[4\].
+[WARNING EST-0026] Missing route to pin _210591_/A in net g_beat\[8\].g_col\[2\].ak_q\[4\].
+[WARNING EST-0026] Missing route to pin _180718_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[4\].
+[WARNING EST-0026] Missing route to pin _376834_/Q in net g_beat\[8\].g_col\[2\].ak_q\[5\].
+[WARNING EST-0026] Missing route to pin _334707_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[5\].
+[WARNING EST-0026] Missing route to pin _317803_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[5\].
+[WARNING EST-0026] Missing route to pin _210593_/A in net g_beat\[8\].g_col\[2\].ak_q\[5\].
+[WARNING EST-0026] Missing route to pin _180689_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[5\].
+[WARNING EST-0026] Missing route to pin _376835_/Q in net g_beat\[8\].g_col\[2\].ak_q\[6\].
+[WARNING EST-0026] Missing route to pin _317847_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[6\].
+[WARNING EST-0026] Missing route to pin _255409_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[6\].
+[WARNING EST-0026] Missing route to pin _210596_/A in net g_beat\[8\].g_col\[2\].ak_q\[6\].
+[WARNING EST-0026] Missing route to pin _180659_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[6\].
+[WARNING EST-0026] Missing route to pin _376836_/Q in net g_beat\[8\].g_col\[2\].ak_q\[7\].
+[WARNING EST-0026] Missing route to pin _334633_/A in net g_beat\[8\].g_col\[2\].ak_q\[7\].
+[WARNING EST-0026] Missing route to pin _317856_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[7\].
+[WARNING EST-0026] Missing route to pin _210598_/A in net g_beat\[8\].g_col\[2\].ak_q\[7\].
+[WARNING EST-0026] Missing route to pin _180622_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[7\].
+[WARNING EST-0026] Missing route to pin _376837_/Q in net g_beat\[8\].g_col\[2\].ak_q\[8\].
+[WARNING EST-0026] Missing route to pin _334760_/A in net g_beat\[8\].g_col\[2\].ak_q\[8\].
+[WARNING EST-0026] Missing route to pin _317828_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[8\].
+[WARNING EST-0026] Missing route to pin _210600_/A in net g_beat\[8\].g_col\[2\].ak_q\[8\].
+[WARNING EST-0026] Missing route to pin _180592_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[8\].
+[WARNING EST-0026] Missing route to pin _376838_/Q in net g_beat\[8\].g_col\[2\].ak_q\[9\].
+[WARNING EST-0026] Missing route to pin _334815_/A in net g_beat\[8\].g_col\[2\].ak_q\[9\].
+[WARNING EST-0026] Missing route to pin _317837_/A0 in net g_beat\[8\].g_col\[2\].ak_q\[9\].
+[WARNING EST-0026] Missing route to pin _210602_/A in net g_beat\[8\].g_col\[2\].ak_q\[9\].
+[WARNING EST-0026] Missing route to pin _180559_/A1 in net g_beat\[8\].g_col\[2\].ak_q\[9\].
+[WARNING EST-0026] Missing route to pin _376873_/Q in net g_beat\[8\].g_col\[2\].aq_q\[0\].
+[WARNING EST-0026] Missing route to pin _260357_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[0\].
+[WARNING EST-0026] Missing route to pin _210673_/A in net g_beat\[8\].g_col\[2\].aq_q\[0\].
+[WARNING EST-0026] Missing route to pin _180814_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[0\].
+[WARNING EST-0026] Missing route to pin _376883_/Q in net g_beat\[8\].g_col\[2\].aq_q\[10\].
+[WARNING EST-0026] Missing route to pin _260230_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[10\].
+[WARNING EST-0026] Missing route to pin _210694_/A in net g_beat\[8\].g_col\[2\].aq_q\[10\].
+[WARNING EST-0026] Missing route to pin _180515_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[10\].
+[WARNING EST-0026] Missing route to pin _376884_/Q in net g_beat\[8\].g_col\[2\].aq_q\[11\].
+[WARNING EST-0026] Missing route to pin _260221_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[11\].
+[WARNING EST-0026] Missing route to pin _210697_/A in net g_beat\[8\].g_col\[2\].aq_q\[11\].
+[WARNING EST-0026] Missing route to pin _180491_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[11\].
+[WARNING EST-0026] Missing route to pin _376885_/Q in net g_beat\[8\].g_col\[2\].aq_q\[12\].
+[WARNING EST-0026] Missing route to pin _260210_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[12\].
+[WARNING EST-0026] Missing route to pin _210699_/A in net g_beat\[8\].g_col\[2\].aq_q\[12\].
+[WARNING EST-0026] Missing route to pin _180460_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[12\].
+[WARNING EST-0026] Missing route to pin _376886_/Q in net g_beat\[8\].g_col\[2\].aq_q\[13\].
+[WARNING EST-0026] Missing route to pin _260200_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[13\].
+[WARNING EST-0026] Missing route to pin _210701_/A in net g_beat\[8\].g_col\[2\].aq_q\[13\].
+[WARNING EST-0026] Missing route to pin _180429_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[13\].
+[WARNING EST-0026] Missing route to pin _376887_/Q in net g_beat\[8\].g_col\[2\].aq_q\[14\].
+[WARNING EST-0026] Missing route to pin _260182_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[14\].
+[WARNING EST-0026] Missing route to pin _210703_/A in net g_beat\[8\].g_col\[2\].aq_q\[14\].
+[WARNING EST-0026] Missing route to pin _180392_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[14\].
+[WARNING EST-0026] Missing route to pin _376888_/Q in net g_beat\[8\].g_col\[2\].aq_q\[15\].
+[WARNING EST-0026] Missing route to pin _260173_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[15\].
+[WARNING EST-0026] Missing route to pin _210705_/A in net g_beat\[8\].g_col\[2\].aq_q\[15\].
+[WARNING EST-0026] Missing route to pin _180361_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[15\].
+[WARNING EST-0026] Missing route to pin _376889_/Q in net g_beat\[8\].g_col\[2\].aq_q\[16\].
+[WARNING EST-0026] Missing route to pin _260156_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[16\].
+[WARNING EST-0026] Missing route to pin _210708_/A in net g_beat\[8\].g_col\[2\].aq_q\[16\].
+[WARNING EST-0026] Missing route to pin _180337_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[16\].
+[WARNING EST-0026] Missing route to pin _376890_/Q in net g_beat\[8\].g_col\[2\].aq_q\[17\].
+[WARNING EST-0026] Missing route to pin _260146_/A0 in net g_beat\[8\].g_col\[2\].aq_q\[17\].
+[WARNING EST-0026] Missing route to pin _210710_/A in net g_beat\[8\].g_col\[2\].aq_q\[17\].
+[WARNING EST-0026] Missing route to pin _180305_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[17\].
+[WARNING EST-0026] Missing route to pin _376891_/Q in net g_beat\[8\].g_col\[2\].aq_q\[18\].
+[WARNING EST-0026] Missing route to pin _260133_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[18\].
+[WARNING EST-0026] Missing route to pin _210712_/A in net g_beat\[8\].g_col\[2\].aq_q\[18\].
+[WARNING EST-0026] Missing route to pin _180269_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[18\].
+[WARNING EST-0026] Missing route to pin _376892_/Q in net g_beat\[8\].g_col\[2\].aq_q\[19\].
+[WARNING EST-0026] Missing route to pin _260122_/A0 in net g_beat\[8\].g_col\[2\].aq_q\[19\].
+[WARNING EST-0026] Missing route to pin _210714_/A in net g_beat\[8\].g_col\[2\].aq_q\[19\].
+[WARNING EST-0026] Missing route to pin _180245_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[19\].
+[WARNING EST-0026] Missing route to pin _376874_/Q in net g_beat\[8\].g_col\[2\].aq_q\[1\].
+[WARNING EST-0026] Missing route to pin _260340_/A0 in net g_beat\[8\].g_col\[2\].aq_q\[1\].
+[WARNING EST-0026] Missing route to pin _210675_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[1\].
+[WARNING EST-0026] Missing route to pin _180790_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[1\].
+[WARNING EST-0026] Missing route to pin _376893_/Q in net g_beat\[8\].g_col\[2\].aq_q\[20\].
+[WARNING EST-0026] Missing route to pin _260110_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[20\].
+[WARNING EST-0026] Missing route to pin _210716_/A in net g_beat\[8\].g_col\[2\].aq_q\[20\].
+[WARNING EST-0026] Missing route to pin _180214_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[20\].
+[WARNING EST-0026] Missing route to pin _376894_/Q in net g_beat\[8\].g_col\[2\].aq_q\[21\].
+[WARNING EST-0026] Missing route to pin _260092_/A in net g_beat\[8\].g_col\[2\].aq_q\[21\].
+[WARNING EST-0026] Missing route to pin _210719_/A in net g_beat\[8\].g_col\[2\].aq_q\[21\].
+[WARNING EST-0026] Missing route to pin _180182_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[21\].
+[WARNING EST-0026] Missing route to pin _376895_/Q in net g_beat\[8\].g_col\[2\].aq_q\[22\].
+[WARNING EST-0026] Missing route to pin _260082_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[22\].
+[WARNING EST-0026] Missing route to pin _210721_/A in net g_beat\[8\].g_col\[2\].aq_q\[22\].
+[WARNING EST-0026] Missing route to pin _180153_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[22\].
+[WARNING EST-0026] Missing route to pin _376896_/Q in net g_beat\[8\].g_col\[2\].aq_q\[23\].
+[WARNING EST-0026] Missing route to pin _260073_/A0 in net g_beat\[8\].g_col\[2\].aq_q\[23\].
+[WARNING EST-0026] Missing route to pin _210723_/A in net g_beat\[8\].g_col\[2\].aq_q\[23\].
+[WARNING EST-0026] Missing route to pin _180114_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[23\].
+[WARNING EST-0026] Missing route to pin _376897_/Q in net g_beat\[8\].g_col\[2\].aq_q\[24\].
+[WARNING EST-0026] Missing route to pin _260063_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[24\].
+[WARNING EST-0026] Missing route to pin _210725_/A in net g_beat\[8\].g_col\[2\].aq_q\[24\].
+[WARNING EST-0026] Missing route to pin _180091_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[24\].
+[WARNING EST-0026] Missing route to pin _376898_/Q in net g_beat\[8\].g_col\[2\].aq_q\[25\].
+[WARNING EST-0026] Missing route to pin _260049_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[25\].
+[WARNING EST-0026] Missing route to pin _210727_/A in net g_beat\[8\].g_col\[2\].aq_q\[25\].
+[WARNING EST-0026] Missing route to pin _180059_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[25\].
+[WARNING EST-0026] Missing route to pin _376899_/Q in net g_beat\[8\].g_col\[2\].aq_q\[26\].
+[WARNING EST-0026] Missing route to pin _260030_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[26\].
+[WARNING EST-0026] Missing route to pin _210730_/A in net g_beat\[8\].g_col\[2\].aq_q\[26\].
+[WARNING EST-0026] Missing route to pin _180023_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[26\].
+[WARNING EST-0026] Missing route to pin _376900_/Q in net g_beat\[8\].g_col\[2\].aq_q\[27\].
+[WARNING EST-0026] Missing route to pin _260023_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[27\].
+[WARNING EST-0026] Missing route to pin _210732_/A in net g_beat\[8\].g_col\[2\].aq_q\[27\].
+[WARNING EST-0026] Missing route to pin _179991_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[27\].
+[WARNING EST-0026] Missing route to pin _376901_/Q in net g_beat\[8\].g_col\[2\].aq_q\[28\].
+[WARNING EST-0026] Missing route to pin _260006_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[28\].
+[WARNING EST-0026] Missing route to pin _210734_/A in net g_beat\[8\].g_col\[2\].aq_q\[28\].
+[WARNING EST-0026] Missing route to pin _179968_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[28\].
+[WARNING EST-0026] Missing route to pin _376902_/Q in net g_beat\[8\].g_col\[2\].aq_q\[29\].
+[WARNING EST-0026] Missing route to pin _259996_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[29\].
+[WARNING EST-0026] Missing route to pin _210736_/A in net g_beat\[8\].g_col\[2\].aq_q\[29\].
+[WARNING EST-0026] Missing route to pin _179936_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[29\].
+[WARNING EST-0026] Missing route to pin _376875_/Q in net g_beat\[8\].g_col\[2\].aq_q\[2\].
+[WARNING EST-0026] Missing route to pin _260330_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[2\].
+[WARNING EST-0026] Missing route to pin _210676_/A in net g_beat\[8\].g_col\[2\].aq_q\[2\].
+[WARNING EST-0026] Missing route to pin _180754_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[2\].
+[WARNING EST-0026] Missing route to pin _376903_/Q in net g_beat\[8\].g_col\[2\].aq_q\[30\].
+[WARNING EST-0026] Missing route to pin _259979_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[30\].
+[WARNING EST-0026] Missing route to pin _210738_/A in net g_beat\[8\].g_col\[2\].aq_q\[30\].
+[WARNING EST-0026] Missing route to pin _179899_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[30\].
+[WARNING EST-0026] Missing route to pin _376904_/Q in net g_beat\[8\].g_col\[2\].aq_q\[31\].
+[WARNING EST-0026] Missing route to pin _259969_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[31\].
+[WARNING EST-0026] Missing route to pin _210741_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[31\].
+[WARNING EST-0026] Missing route to pin _179867_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[31\].
+[WARNING EST-0026] Missing route to pin _376905_/Q in net g_beat\[8\].g_col\[2\].aq_q\[32\].
+[WARNING EST-0026] Missing route to pin _259956_/A0 in net g_beat\[8\].g_col\[2\].aq_q\[32\].
+[WARNING EST-0026] Missing route to pin _210742_/A in net g_beat\[8\].g_col\[2\].aq_q\[32\].
+[WARNING EST-0026] Missing route to pin _179837_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[32\].
+[WARNING EST-0026] Missing route to pin _376906_/Q in net g_beat\[8\].g_col\[2\].aq_q\[33\].
+[WARNING EST-0026] Missing route to pin _259943_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[33\].
+[WARNING EST-0026] Missing route to pin _210744_/A in net g_beat\[8\].g_col\[2\].aq_q\[33\].
+[WARNING EST-0026] Missing route to pin _179815_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[33\].
+[WARNING EST-0026] Missing route to pin _376907_/Q in net g_beat\[8\].g_col\[2\].aq_q\[34\].
+[WARNING EST-0026] Missing route to pin _259926_/A in net g_beat\[8\].g_col\[2\].aq_q\[34\].
+[WARNING EST-0026] Missing route to pin _210746_/A in net g_beat\[8\].g_col\[2\].aq_q\[34\].
+[WARNING EST-0026] Missing route to pin _179786_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[34\].
+[WARNING EST-0026] Missing route to pin _376908_/Q in net g_beat\[8\].g_col\[2\].aq_q\[35\].
+[WARNING EST-0026] Missing route to pin _259920_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[35\].
+[WARNING EST-0026] Missing route to pin _210748_/A in net g_beat\[8\].g_col\[2\].aq_q\[35\].
+[WARNING EST-0026] Missing route to pin _180898_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[35\].
+[WARNING EST-0026] Missing route to pin _376909_/Q in net g_beat\[8\].g_col\[2\].aq_q\[36\].
+[WARNING EST-0026] Missing route to pin _259902_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[36\].
+[WARNING EST-0026] Missing route to pin _210751_/A in net g_beat\[8\].g_col\[2\].aq_q\[36\].
+[WARNING EST-0026] Missing route to pin _180933_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[36\].
+[WARNING EST-0026] Missing route to pin _376910_/Q in net g_beat\[8\].g_col\[2\].aq_q\[37\].
+[WARNING EST-0026] Missing route to pin _259886_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[37\].
+[WARNING EST-0026] Missing route to pin _210753_/A in net g_beat\[8\].g_col\[2\].aq_q\[37\].
+[WARNING EST-0026] Missing route to pin _180981_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[37\].
+[WARNING EST-0026] Missing route to pin _376911_/Q in net g_beat\[8\].g_col\[2\].aq_q\[38\].
+[WARNING EST-0026] Missing route to pin _259879_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[38\].
+[WARNING EST-0026] Missing route to pin _210755_/A in net g_beat\[8\].g_col\[2\].aq_q\[38\].
+[WARNING EST-0026] Missing route to pin _181015_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[38\].
+[WARNING EST-0026] Missing route to pin _376912_/Q in net g_beat\[8\].g_col\[2\].aq_q\[39\].
+[WARNING EST-0026] Missing route to pin _259869_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[39\].
+[WARNING EST-0026] Missing route to pin _210757_/A in net g_beat\[8\].g_col\[2\].aq_q\[39\].
+[WARNING EST-0026] Missing route to pin _181053_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[39\].
+[WARNING EST-0026] Missing route to pin _376876_/Q in net g_beat\[8\].g_col\[2\].aq_q\[3\].
+[WARNING EST-0026] Missing route to pin _260320_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[3\].
+[WARNING EST-0026] Missing route to pin _210678_/A in net g_beat\[8\].g_col\[2\].aq_q\[3\].
+[WARNING EST-0026] Missing route to pin _180732_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[3\].
+[WARNING EST-0026] Missing route to pin _376913_/Q in net g_beat\[8\].g_col\[2\].aq_q\[40\].
+[WARNING EST-0026] Missing route to pin _259859_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[40\].
+[WARNING EST-0026] Missing route to pin _210759_/A in net g_beat\[8\].g_col\[2\].aq_q\[40\].
+[WARNING EST-0026] Missing route to pin _181079_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[40\].
+[WARNING EST-0026] Missing route to pin _376914_/Q in net g_beat\[8\].g_col\[2\].aq_q\[41\].
+[WARNING EST-0026] Missing route to pin _259848_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[41\].
+[WARNING EST-0026] Missing route to pin _210762_/A in net g_beat\[8\].g_col\[2\].aq_q\[41\].
+[WARNING EST-0026] Missing route to pin _181176_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[41\].
+[WARNING EST-0026] Missing route to pin _376915_/Q in net g_beat\[8\].g_col\[2\].aq_q\[42\].
+[WARNING EST-0026] Missing route to pin _259841_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[42\].
+[WARNING EST-0026] Missing route to pin _210764_/A in net g_beat\[8\].g_col\[2\].aq_q\[42\].
+[WARNING EST-0026] Missing route to pin _181147_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[42\].
+[WARNING EST-0026] Missing route to pin _376916_/Q in net g_beat\[8\].g_col\[2\].aq_q\[43\].
+[WARNING EST-0026] Missing route to pin _317632_/A in net g_beat\[8\].g_col\[2\].aq_q\[43\].
+[WARNING EST-0026] Missing route to pin _259827_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[43\].
+[WARNING EST-0026] Missing route to pin _181122_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[43\].
+[WARNING EST-0026] Missing route to pin _376877_/Q in net g_beat\[8\].g_col\[2\].aq_q\[4\].
+[WARNING EST-0026] Missing route to pin _260307_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[4\].
+[WARNING EST-0026] Missing route to pin _210680_/A in net g_beat\[8\].g_col\[2\].aq_q\[4\].
+[WARNING EST-0026] Missing route to pin _180697_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[4\].
+[WARNING EST-0026] Missing route to pin _376878_/Q in net g_beat\[8\].g_col\[2\].aq_q\[5\].
+[WARNING EST-0026] Missing route to pin _260290_/A0 in net g_beat\[8\].g_col\[2\].aq_q\[5\].
+[WARNING EST-0026] Missing route to pin _210682_/A in net g_beat\[8\].g_col\[2\].aq_q\[5\].
+[WARNING EST-0026] Missing route to pin _180667_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[5\].
+[WARNING EST-0026] Missing route to pin _376879_/Q in net g_beat\[8\].g_col\[2\].aq_q\[6\].
+[WARNING EST-0026] Missing route to pin _260280_/A2 in net g_beat\[8\].g_col\[2\].aq_q\[6\].
+[WARNING EST-0026] Missing route to pin _210686_/A in net g_beat\[8\].g_col\[2\].aq_q\[6\].
+[WARNING EST-0026] Missing route to pin _180645_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[6\].
+[WARNING EST-0026] Missing route to pin _376880_/Q in net g_beat\[8\].g_col\[2\].aq_q\[7\].
+[WARNING EST-0026] Missing route to pin _260274_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[7\].
+[WARNING EST-0026] Missing route to pin _210688_/A in net g_beat\[8\].g_col\[2\].aq_q\[7\].
+[WARNING EST-0026] Missing route to pin _180608_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[7\].
+[WARNING EST-0026] Missing route to pin _376881_/Q in net g_beat\[8\].g_col\[2\].aq_q\[8\].
+[WARNING EST-0026] Missing route to pin _260260_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[8\].
+[WARNING EST-0026] Missing route to pin _210690_/A in net g_beat\[8\].g_col\[2\].aq_q\[8\].
+[WARNING EST-0026] Missing route to pin _180585_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[8\].
+[WARNING EST-0026] Missing route to pin _376882_/Q in net g_beat\[8\].g_col\[2\].aq_q\[9\].
+[WARNING EST-0026] Missing route to pin _260244_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[9\].
+[WARNING EST-0026] Missing route to pin _210692_/A in net g_beat\[8\].g_col\[2\].aq_q\[9\].
+[WARNING EST-0026] Missing route to pin _180552_/A1 in net g_beat\[8\].g_col\[2\].aq_q\[9\].
+[WARNING EST-0026] Missing route to pin _376713_/Q in net g_beat\[8\].g_col\[2\].k0_q\[0\].
+[WARNING EST-0026] Missing route to pin _342945_/A in net g_beat\[8\].g_col\[2\].k0_q\[0\].
+[WARNING EST-0026] Missing route to pin _244237_/A in net g_beat\[8\].g_col\[2\].k0_q\[0\].
+[WARNING EST-0026] Missing route to pin _376723_/Q in net g_beat\[8\].g_col\[2\].k0_q\[10\].
+[WARNING EST-0026] Missing route to pin _236915_/A in net g_beat\[8\].g_col\[2\].k0_q\[10\].
+[WARNING EST-0026] Missing route to pin _234513_/A1 in net g_beat\[8\].g_col\[2\].k0_q\[10\].
+[WARNING EST-0026] Missing route to pin _376724_/Q in net g_beat\[8\].g_col\[2\].k0_q\[11\].
+[WARNING EST-0026] Missing route to pin _241140_/A in net g_beat\[8\].g_col\[2\].k0_q\[11\].
+[WARNING EST-0026] Missing route to pin _210991_/A in net g_beat\[8\].g_col\[2\].k0_q\[11\].
+[WARNING EST-0026] Missing route to pin _192531_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _264418_/C in net _143549_.
+[WARNING EST-0026] Missing route to pin _264288_/A2 in net _143549_.
+[WARNING EST-0026] Missing route to pin _264286_/Y in net _143549_.
+[WARNING EST-0026] Missing route to pin _189534_/X in net _071313_.
+[WARNING EST-0026] Missing route to pin _192527_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _192516_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _192513_/B1 in net E\[6\].
+[WARNING EST-0026] Missing route to pin _192512_/A1 in net E\[6\].
+[WARNING EST-0026] Missing route to pin _189538_/A2 in net _071316_.
+[WARNING EST-0026] Missing route to pin _189537_/Y in net _071316_.
+[WARNING EST-0026] Missing route to pin _376725_/Q in net g_beat\[8\].g_col\[2\].k0_q\[12\].
+[WARNING EST-0026] Missing route to pin _212196_/A in net g_beat\[8\].g_col\[2\].k0_q\[12\].
+[WARNING EST-0026] Missing route to pin _211744_/A in net g_beat\[8\].g_col\[2\].k0_q\[12\].
+[WARNING EST-0026] Missing route to pin _264419_/B in net _143550_.
+[WARNING EST-0026] Missing route to pin _192486_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _192456_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin _192455_/A in net E\[6\].
+[WARNING EST-0026] Missing route to pin wire13229/A in net P.
+[WARNING EST-0026] Missing route to pin fanout13219/A in net P.
+[WARNING EST-0026] Missing route to pin fanout13193/A in net P.
+[WARNING EST-0026] Missing route to pin _356361_/Q in net P.
+[WARNING EST-0026] Missing route to pin _310746_/S in net P.
+[WARNING EST-0026] Missing route to pin _357745_/D in net _000000_.
+[WARNING EST-0026] Missing route to pin _327307_/Y in net _000000_.
+[WARNING EST-0026] Missing route to pin _357755_/D in net _000001_.
+[WARNING EST-0026] Missing route to pin _327652_/Y in net _000001_.
+[WARNING EST-0026] Missing route to pin _357756_/D in net _000002_.
+[WARNING EST-0026] Missing route to pin _350973_/Y in net _000002_.
+[WARNING EST-0026] Missing route to pin _357757_/D in net _000003_.
+[WARNING EST-0026] Missing route to pin _327179_/Y in net _000003_.
+[WARNING EST-0026] Missing route to pin _357758_/D in net _000004_.
+[WARNING EST-0026] Missing route to pin _246743_/Y in net _000004_.
+[WARNING EST-0026] Missing route to pin _357759_/D in net _000005_.
+[WARNING EST-0026] Missing route to pin _326170_/Y in net _000005_.
+[WARNING EST-0026] Missing route to pin _357760_/D in net _000006_.
+[WARNING EST-0026] Missing route to pin _252490_/Y in net _000006_.
+[WARNING EST-0026] Missing route to pin _357761_/D in net _000007_.
+[WARNING EST-0026] Missing route to pin _246770_/Y in net _000007_.
+[WARNING EST-0026] Missing route to pin _357762_/D in net _000008_.
+[WARNING EST-0026] Missing route to pin _327160_/Y in net _000008_.
+[WARNING EST-0026] Missing route to pin _357763_/D in net _000009_.
+[WARNING EST-0026] Missing route to pin _256640_/Y in net _000009_.
+[WARNING EST-0026] Missing route to pin _357764_/D in net _000010_.
+[WARNING EST-0026] Missing route to pin _350419_/Y in net _000010_.
+[WARNING EST-0026] Missing route to pin _357746_/D in net _000011_.
+[WARNING EST-0026] Missing route to pin _258095_/Y in net _000011_.
+[WARNING EST-0026] Missing route to pin _357765_/D in net _000012_.
+[WARNING EST-0026] Missing route to pin _322044_/Y in net _000012_.
+[WARNING EST-0026] Missing route to pin _357766_/D in net _000013_.
+[WARNING EST-0026] Missing route to pin _216873_/Y in net _000013_.
+[WARNING EST-0026] Missing route to pin _357768_/D in net _000015_.
+[WARNING EST-0026] Missing route to pin _324511_/Y in net _000015_.
+[WARNING EST-0026] Missing route to pin _357769_/D in net _000016_.
+[WARNING EST-0026] Missing route to pin _339870_/Y in net _000016_.
+[WARNING EST-0026] Missing route to pin _357770_/D in net _000017_.
+[WARNING EST-0026] Missing route to pin _256583_/Y in net _000017_.
+[WARNING EST-0026] Missing route to pin _357771_/D in net _000018_.
+[WARNING EST-0026] Missing route to pin _327335_/Y in net _000018_.
+[WARNING EST-0026] Missing route to pin _357772_/D in net _000019_.
+[WARNING EST-0026] Missing route to pin _329608_/Y in net _000019_.
+[WARNING EST-0026] Missing route to pin _357773_/D in net _000020_.
+[WARNING EST-0026] Missing route to pin _330563_/Y in net _000020_.
+[WARNING EST-0026] Missing route to pin _357747_/D in net _000022_.
+[WARNING EST-0026] Missing route to pin _328445_/Y in net _000022_.
+[WARNING EST-0026] Missing route to pin _357775_/D in net _000023_.
+[WARNING EST-0026] Missing route to pin _258011_/Y in net _000023_.
+[WARNING EST-0026] Missing route to pin _357776_/D in net _000024_.
+[WARNING EST-0026] Missing route to pin _349551_/Y in net _000024_.
+[WARNING EST-0026] Missing route to pin _357777_/D in net _000025_.
+[WARNING EST-0026] Missing route to pin _347982_/Y in net _000025_.
+[WARNING EST-0026] Missing route to pin _357778_/D in net _000026_.
+[WARNING EST-0026] Missing route to pin _301580_/Y in net _000026_.
+[WARNING EST-0026] Missing route to pin _357779_/D in net _000027_.
+[WARNING EST-0026] Missing route to pin _319990_/Y in net _000027_.
+[WARNING EST-0026] Missing route to pin _357780_/D in net _000028_.
+[WARNING EST-0026] Missing route to pin _254696_/Y in net _000028_.
+[WARNING EST-0026] Missing route to pin _357781_/D in net _000029_.
+[WARNING EST-0026] Missing route to pin _228301_/Y in net _000029_.
+[WARNING EST-0026] Missing route to pin _357782_/D in net _000030_.
+[WARNING EST-0026] Missing route to pin _342757_/Y in net _000030_.
+[WARNING EST-0026] Missing route to pin _357783_/D in net _000031_.
+[WARNING EST-0026] Missing route to pin _336106_/Y in net _000031_.
+[WARNING EST-0026] Missing route to pin _357784_/D in net _000032_.
+[WARNING EST-0026] Missing route to pin _258068_/Y in net _000032_.
+[WARNING EST-0026] Missing route to pin _357748_/D in net _000033_.
+[WARNING EST-0026] Missing route to pin _339813_/Y in net _000033_.
+[WARNING EST-0026] Missing route to pin _357785_/D in net _000034_.
+[WARNING EST-0026] Missing route to pin _328679_/Y in net _000034_.
+[WARNING EST-0026] Missing route to pin _357786_/D in net _000035_.
+[WARNING EST-0026] Missing route to pin _334178_/Y in net _000035_.
+[WARNING EST-0026] Missing route to pin _357787_/D in net _000036_.
+[WARNING EST-0026] Missing route to pin _331337_/Y in net _000036_.
+[WARNING EST-0026] Missing route to pin _357788_/D in net _000037_.
+[WARNING EST-0026] Missing route to pin _200333_/Y in net _000037_.
+[WARNING EST-0026] Missing route to pin _357749_/D in net _000038_.
+[WARNING EST-0026] Missing route to pin _224375_/Y in net _000038_.
+[WARNING EST-0026] Missing route to pin _357750_/D in net _000039_.
+[WARNING EST-0026] Missing route to pin _256346_/Y in net _000039_.
+[WARNING EST-0026] Missing route to pin _357751_/D in net _000040_.
+[WARNING EST-0026] Missing route to pin _257715_/Y in net _000040_.
+[WARNING EST-0026] Missing route to pin _357752_/D in net _000041_.
+[WARNING EST-0026] Missing route to pin _322070_/Y in net _000041_.
+[WARNING EST-0026] Missing route to pin _357753_/D in net _000042_.
+[WARNING EST-0026] Missing route to pin _349614_/Y in net _000042_.
+[WARNING EST-0026] Missing route to pin _357754_/D in net _000043_.
+[WARNING EST-0026] Missing route to pin _257953_/Y in net _000043_.
+[WARNING EST-0026] Missing route to pin _361097_/D in net _000044_.
+[WARNING EST-0026] Missing route to pin _261421_/Y in net _000044_.
+[WARNING EST-0026] Missing route to pin _361107_/D in net _000045_.
+[WARNING EST-0026] Missing route to pin _261293_/Y in net _000045_.
+[WARNING EST-0026] Missing route to pin _361108_/D in net _000046_.
+[WARNING EST-0026] Missing route to pin _261284_/Y in net _000046_.
+[WARNING EST-0026] Missing route to pin _361109_/D in net _000047_.
+[WARNING EST-0026] Missing route to pin _261274_/Y in net _000047_.
+[WARNING EST-0026] Missing route to pin _361110_/D in net _000048_.
+[WARNING EST-0026] Missing route to pin _261264_/Y in net _000048_.
+[WARNING EST-0026] Missing route to pin _361111_/D in net _000049_.
+[WARNING EST-0026] Missing route to pin _261251_/Y in net _000049_.
+[WARNING EST-0026] Missing route to pin _361113_/D in net _000051_.
+[WARNING EST-0026] Missing route to pin _261226_/Y in net _000051_.
+[WARNING EST-0026] Missing route to pin _361115_/D in net _000053_.
+[WARNING EST-0026] Missing route to pin _261203_/Y in net _000053_.
+[WARNING EST-0026] Missing route to pin _361116_/D in net _000054_.
+[WARNING EST-0026] Missing route to pin _261190_/Y in net _000054_.
+[WARNING EST-0026] Missing route to pin _361098_/D in net _000055_.
+[WARNING EST-0026] Missing route to pin _261408_/Y in net _000055_.
+[WARNING EST-0026] Missing route to pin _361117_/D in net _000056_.
+[WARNING EST-0026] Missing route to pin _261177_/Y in net _000056_.
+[WARNING EST-0026] Missing route to pin _361118_/D in net _000057_.
+[WARNING EST-0026] Missing route to pin _261164_/Y in net _000057_.
+[WARNING EST-0026] Missing route to pin _361119_/D in net _000058_.
+[WARNING EST-0026] Missing route to pin _261151_/Y in net _000058_.
+[WARNING EST-0026] Missing route to pin _361120_/D in net _000059_.
+[WARNING EST-0026] Missing route to pin _261137_/Y in net _000059_.
+[WARNING EST-0026] Missing route to pin _361121_/D in net _000060_.
+[WARNING EST-0026] Missing route to pin _261123_/Y in net _000060_.
+[WARNING EST-0026] Missing route to pin _361122_/D in net _000061_.
+[WARNING EST-0026] Missing route to pin _261113_/Y in net _000061_.
+[WARNING EST-0026] Missing route to pin _361124_/D in net _000063_.
+[WARNING EST-0026] Missing route to pin _261093_/Y in net _000063_.
+[WARNING EST-0026] Missing route to pin _361125_/D in net _000064_.
+[WARNING EST-0026] Missing route to pin _261079_/Y in net _000064_.
+[WARNING EST-0026] Missing route to pin _361126_/D in net _000065_.
+[WARNING EST-0026] Missing route to pin _261069_/Y in net _000065_.
+[WARNING EST-0026] Missing route to pin _361099_/D in net _000066_.
+[WARNING EST-0026] Missing route to pin _261398_/Y in net _000066_.
+[WARNING EST-0026] Missing route to pin _361127_/D in net _000067_.
+[WARNING EST-0026] Missing route to pin _261059_/Y in net _000067_.
+[WARNING EST-0026] Missing route to pin _361129_/D in net _000069_.
+[WARNING EST-0026] Missing route to pin _261033_/Y in net _000069_.
+[WARNING EST-0026] Missing route to pin _361130_/D in net _000070_.
+[WARNING EST-0026] Missing route to pin _261020_/Y in net _000070_.
+[WARNING EST-0026] Missing route to pin _361131_/D in net _000071_.
+[WARNING EST-0026] Missing route to pin _261009_/Y in net _000071_.
+[WARNING EST-0026] Missing route to pin _361132_/D in net _000072_.
+[WARNING EST-0026] Missing route to pin _260999_/Y in net _000072_.
+[WARNING EST-0026] Missing route to pin _361133_/D in net _000073_.
+[WARNING EST-0026] Missing route to pin _260986_/Y in net _000073_.
+[WARNING EST-0026] Missing route to pin _361134_/D in net _000074_.
+[WARNING EST-0026] Missing route to pin _260973_/Y in net _000074_.
+[WARNING EST-0026] Missing route to pin _361135_/D in net _000075_.
+[WARNING EST-0026] Missing route to pin _260959_/Y in net _000075_.
+[WARNING EST-0026] Missing route to pin _361136_/D in net _000076_.
+[WARNING EST-0026] Missing route to pin _260949_/Y in net _000076_.
+[WARNING EST-0026] Missing route to pin _361100_/D in net _000077_.
+[WARNING EST-0026] Missing route to pin _261388_/Y in net _000077_.
+[WARNING EST-0026] Missing route to pin _361137_/D in net _000078_.
+[WARNING EST-0026] Missing route to pin _260936_/Y in net _000078_.
+[WARNING EST-0026] Missing route to pin _361139_/D in net _000080_.
+[WARNING EST-0026] Missing route to pin _260910_/Y in net _000080_.
+[WARNING EST-0026] Missing route to pin _361140_/D in net _000081_.
+[WARNING EST-0026] Missing route to pin _260899_/Y in net _000081_.
+[WARNING EST-0026] Missing route to pin _361102_/D in net _000083_.
+[WARNING EST-0026] Missing route to pin _261362_/Y in net _000083_.
+[WARNING EST-0026] Missing route to pin _361103_/D in net _000084_.
+[WARNING EST-0026] Missing route to pin _261347_/Y in net _000084_.
+[WARNING EST-0026] Missing route to pin _361104_/D in net _000085_.
+[WARNING EST-0026] Missing route to pin _261334_/Y in net _000085_.
+[WARNING EST-0026] Missing route to pin _361105_/D in net _000086_.
+[WARNING EST-0026] Missing route to pin _261321_/Y in net _000086_.
+[WARNING EST-0026] Missing route to pin _361106_/D in net _000087_.
+[WARNING EST-0026] Missing route to pin _261308_/Y in net _000087_.
+[WARNING EST-0026] Missing route to pin _357789_/D in net _000088_.
+[WARNING EST-0026] Missing route to pin _256475_/Y in net _000088_.
+[WARNING EST-0026] Missing route to pin _357799_/D in net _000089_.
+[WARNING EST-0026] Missing route to pin _335431_/Y in net _000089_.
+[WARNING EST-0026] Missing route to pin _357800_/D in net _000090_.
+[WARNING EST-0026] Missing route to pin _335876_/Y in net _000090_.
+[WARNING EST-0026] Missing route to pin _357801_/D in net _000091_.
+[WARNING EST-0026] Missing route to pin _335707_/Y in net _000091_.
+[WARNING EST-0026] Missing route to pin _357802_/D in net _000092_.
+[WARNING EST-0026] Missing route to pin _238213_/Y in net _000092_.
+[WARNING EST-0026] Missing route to pin _357803_/D in net _000093_.
+[WARNING EST-0026] Missing route to pin _347646_/Y in net _000093_.
+[WARNING EST-0026] Missing route to pin _357804_/D in net _000094_.
+[WARNING EST-0026] Missing route to pin _244207_/Y in net _000094_.
+[WARNING EST-0026] Missing route to pin _357805_/D in net _000095_.
+[WARNING EST-0026] Missing route to pin _246271_/Y in net _000095_.
+[WARNING EST-0026] Missing route to pin _357806_/D in net _000096_.
+[WARNING EST-0026] Missing route to pin _254660_/Y in net _000096_.
+[WARNING EST-0026] Missing route to pin _357807_/D in net _000097_.
+[WARNING EST-0026] Missing route to pin _246299_/Y in net _000097_.
+[WARNING EST-0026] Missing route to pin _357808_/D in net _000098_.
+[WARNING EST-0026] Missing route to pin _256314_/Y in net _000098_.
+[WARNING EST-0026] Missing route to pin _357809_/D in net _000100_.
+[WARNING EST-0026] Missing route to pin _248542_/Y in net _000100_.
+[WARNING EST-0026] Missing route to pin _357810_/D in net _000101_.
+[WARNING EST-0026] Missing route to pin _347588_/Y in net _000101_.
+[WARNING EST-0026] Missing route to pin _357811_/D in net _000102_.
+[WARNING EST-0026] Missing route to pin _347899_/Y in net _000102_.
+[WARNING EST-0026] Missing route to pin _357812_/D in net _000103_.
+[WARNING EST-0026] Missing route to pin _254977_/Y in net _000103_.
+[WARNING EST-0026] Missing route to pin _357813_/D in net _000104_.
+[WARNING EST-0026] Missing route to pin _347729_/Y in net _000104_.
+[WARNING EST-0026] Missing route to pin _357814_/D in net _000105_.
+[WARNING EST-0026] Missing route to pin _347926_/Y in net _000105_.
+[WARNING EST-0026] Missing route to pin _357815_/D in net _000106_.
+[WARNING EST-0026] Missing route to pin _347954_/Y in net _000106_.
+[WARNING EST-0026] Missing route to pin _357816_/D in net _000107_.
+[WARNING EST-0026] Missing route to pin _258629_/Y in net _000107_.
+[WARNING EST-0026] Missing route to pin _357817_/D in net _000108_.
+[WARNING EST-0026] Missing route to pin _258723_/Y in net _000108_.
+[WARNING EST-0026] Missing route to pin _357818_/D in net _000109_.
+[WARNING EST-0026] Missing route to pin _259115_/Y in net _000109_.
+[WARNING EST-0026] Missing route to pin _357791_/D in net _000110_.
+[WARNING EST-0026] Missing route to pin _335619_/Y in net _000110_.
+[WARNING EST-0026] Missing route to pin _357819_/D in net _000111_.
+[WARNING EST-0026] Missing route to pin _341745_/Y in net _000111_.
+[WARNING EST-0026] Missing route to pin _357820_/D in net _000112_.
+[WARNING EST-0026] Missing route to pin _259240_/Y in net _000112_.
+[WARNING EST-0026] Missing route to pin _357821_/D in net _000113_.
+[WARNING EST-0026] Missing route to pin _259020_/Y in net _000113_.
+[WARNING EST-0026] Missing route to pin _357822_/D in net _000114_.
+[WARNING EST-0026] Missing route to pin _341791_/Y in net _000114_.
+[WARNING EST-0026] Missing route to pin _357823_/D in net _000115_.
+[WARNING EST-0026] Missing route to pin _341983_/Y in net _000115_.
+[WARNING EST-0026] Missing route to pin _357824_/D in net _000116_.
+[WARNING EST-0026] Missing route to pin _342533_/Y in net _000116_.
+[WARNING EST-0026] Missing route to pin _357825_/D in net _000117_.
+[WARNING EST-0026] Missing route to pin _258656_/Y in net _000117_.
+[WARNING EST-0026] Missing route to pin _357826_/D in net _000118_.
+[WARNING EST-0026] Missing route to pin _341699_/Y in net _000118_.
+[WARNING EST-0026] Missing route to pin _357827_/D in net _000119_.
+[WARNING EST-0026] Missing route to pin _341846_/Y in net _000119_.
+[WARNING EST-0026] Missing route to pin _357828_/D in net _000120_.
+[WARNING EST-0026] Missing route to pin _342626_/Y in net _000120_.
+[WARNING EST-0026] Missing route to pin _357792_/D in net _000121_.
+[WARNING EST-0026] Missing route to pin _350448_/Y in net _000121_.
+[WARNING EST-0026] Missing route to pin _357829_/D in net _000122_.
+[WARNING EST-0026] Missing route to pin _255336_/Y in net _000122_.
+[WARNING EST-0026] Missing route to pin _357830_/D in net _000123_.
+[WARNING EST-0026] Missing route to pin _255488_/Y in net _000123_.
+[WARNING EST-0026] Missing route to pin _357831_/D in net _000124_.
+[WARNING EST-0026] Missing route to pin _334411_/Y in net _000124_.
+[WARNING EST-0026] Missing route to pin _357832_/D in net _000125_.
+[WARNING EST-0026] Missing route to pin _334481_/Y in net _000125_.
+[WARNING EST-0026] Missing route to pin _357793_/D in net _000126_.
+[WARNING EST-0026] Missing route to pin _335355_/Y in net _000126_.
+[WARNING EST-0026] Missing route to pin _357794_/D in net _000127_.
+[WARNING EST-0026] Missing route to pin _348955_/Y in net _000127_.
+[WARNING EST-0026] Missing route to pin _357795_/D in net _000128_.
+[WARNING EST-0026] Missing route to pin _254884_/Y in net _000128_.
+[WARNING EST-0026] Missing route to pin _357796_/D in net _000129_.
+[WARNING EST-0026] Missing route to pin _334005_/Y in net _000129_.
+[WARNING EST-0026] Missing route to pin _357797_/D in net _000130_.
+[WARNING EST-0026] Missing route to pin _335968_/Y in net _000130_.
+[WARNING EST-0026] Missing route to pin _357798_/D in net _000131_.
+[WARNING EST-0026] Missing route to pin _243674_/Y in net _000131_.
+[WARNING EST-0026] Missing route to pin _361141_/D in net _000132_.
+[WARNING EST-0026] Missing route to pin _260889_/Y in net _000132_.
+[WARNING EST-0026] Missing route to pin _361151_/D in net _000133_.
+[WARNING EST-0026] Missing route to pin _260758_/Y in net _000133_.
+[WARNING EST-0026] Missing route to pin _361153_/D in net _000135_.
+[WARNING EST-0026] Missing route to pin _260735_/Y in net _000135_.
+[WARNING EST-0026] Missing route to pin _361154_/D in net _000136_.
+[WARNING EST-0026] Missing route to pin _260725_/Y in net _000136_.
+[WARNING EST-0026] Missing route to pin _361155_/D in net _000137_.
+[WARNING EST-0026] Missing route to pin _260712_/Y in net _000137_.
+[WARNING EST-0026] Missing route to pin _361156_/D in net _000138_.
+[WARNING EST-0026] Missing route to pin _260699_/Y in net _000138_.
+[WARNING EST-0026] Missing route to pin _361157_/D in net _000139_.
+[WARNING EST-0026] Missing route to pin _260686_/Y in net _000139_.
+[WARNING EST-0026] Missing route to pin _361158_/D in net _000140_.
+[WARNING EST-0026] Missing route to pin _260675_/Y in net _000140_.
+[WARNING EST-0026] Missing route to pin _361159_/D in net _000141_.
+[WARNING EST-0026] Missing route to pin _260665_/Y in net _000141_.
+[WARNING EST-0026] Missing route to pin _361160_/D in net _000142_.
+[WARNING EST-0026] Missing route to pin _260652_/Y in net _000142_.
+[WARNING EST-0026] Missing route to pin _361142_/D in net _000143_.
+[WARNING EST-0026] Missing route to pin _260876_/Y in net _000143_.
+[WARNING EST-0026] Missing route to pin _361161_/D in net _000144_.
+[WARNING EST-0026] Missing route to pin _260642_/Y in net _000144_.
+[WARNING EST-0026] Missing route to pin _361162_/D in net _000145_.
+[WARNING EST-0026] Missing route to pin _260629_/Y in net _000145_.
+[WARNING EST-0026] Missing route to pin _361163_/D in net _000146_.
+[WARNING EST-0026] Missing route to pin _260619_/Y in net _000146_.
+[WARNING EST-0026] Missing route to pin _361164_/D in net _000147_.
+[WARNING EST-0026] Missing route to pin _260609_/X in net _000147_.
+[WARNING EST-0026] Missing route to pin _189549_/A in net _071317_.
+[WARNING EST-0026] Missing route to pin _189538_/Y in net _071317_.
+[WARNING EST-0026] Missing route to pin _189542_/A1 in net _071318_.
+[WARNING EST-0026] Missing route to pin _189540_/Y in net _071318_.
+[WARNING EST-0026] Missing route to pin _189542_/A2 in net _071319_.
+[WARNING EST-0026] Missing route to pin _189541_/Y in net _071319_.
+[WARNING EST-0026] Missing route to pin _189566_/A1 in net _071320_.
+[WARNING EST-0026] Missing route to pin _189565_/A in net _071320_.
+[WARNING EST-0026] Missing route to pin _189542_/Y in net _071320_.
+[WARNING EST-0026] Missing route to pin _189545_/A1 in net _071321_.
+[WARNING EST-0026] Missing route to pin _189543_/Y in net _071321_.
+[WARNING EST-0026] Missing route to pin _189545_/A2 in net _071322_.
+[WARNING EST-0026] Missing route to pin _189544_/Y in net _071322_.
+[WARNING EST-0026] Missing route to pin _189548_/A1 in net _071324_.
+[WARNING EST-0026] Missing route to pin _189546_/Y in net _071324_.
+[WARNING EST-0026] Missing route to pin _189549_/C in net _071326_.
+[WARNING EST-0026] Missing route to pin _189548_/Y in net _071326_.
+[WARNING EST-0026] Missing route to pin _189566_/A2 in net _071327_.
+[WARNING EST-0026] Missing route to pin _189565_/B in net _071327_.
+[WARNING EST-0026] Missing route to pin _189549_/X in net _071327_.
+[WARNING EST-0026] Missing route to pin _189553_/A1 in net _071328_.
+[WARNING EST-0026] Missing route to pin _189551_/Y in net _071328_.
+[WARNING EST-0026] Missing route to pin _189553_/A2 in net _071329_.
+[WARNING EST-0026] Missing route to pin _189552_/Y in net _071329_.
+[WARNING EST-0026] Missing route to pin _189564_/A in net _071330_.
+[WARNING EST-0026] Missing route to pin _189553_/Y in net _071330_.
+[WARNING EST-0026] Missing route to pin _189556_/A1 in net _071331_.
+[WARNING EST-0026] Missing route to pin _189554_/Y in net _071331_.
+[WARNING EST-0026] Missing route to pin _189566_/B1 in net _071333_.
+[WARNING EST-0026] Missing route to pin _189565_/C in net _071333_.
+[WARNING EST-0026] Missing route to pin _189556_/Y in net _071333_.
+[WARNING EST-0026] Missing route to pin _189559_/A1 in net _071334_.
+[WARNING EST-0026] Missing route to pin _189557_/Y in net _071334_.
+[WARNING EST-0026] Missing route to pin _189559_/A2 in net _071335_.
+[WARNING EST-0026] Missing route to pin _189558_/Y in net _071335_.
+[WARNING EST-0026] Missing route to pin _189564_/B in net _071336_.
+[WARNING EST-0026] Missing route to pin _189559_/Y in net _071336_.
+[WARNING EST-0026] Missing route to pin _189563_/A1 in net _071337_.
+[WARNING EST-0026] Missing route to pin _189560_/Y in net _071337_.
+[WARNING EST-0026] Missing route to pin _189563_/A2 in net _071338_.
+[WARNING EST-0026] Missing route to pin _189562_/Y in net _071338_.
+[WARNING EST-0026] Missing route to pin _189566_/B2 in net _071340_.
+[WARNING EST-0026] Missing route to pin _189565_/D in net _071340_.
+[WARNING EST-0026] Missing route to pin _189564_/X in net _071340_.
+[WARNING EST-0026] Missing route to pin _190355_/A in net _071341_.
+[WARNING EST-0026] Missing route to pin _190045_/A1 in net _071341_.
+[WARNING EST-0026] Missing route to pin _189565_/Y in net _071341_.
+[WARNING EST-0026] Missing route to pin _190355_/B_N in net _071342_.
+[WARNING EST-0026] Missing route to pin _190045_/B1 in net _071342_.
+[WARNING EST-0026] message limit (1000) reached. This message will no longer print.
+[WARNING EST-0026] Missing route to pin _264415_/A in net _143550_.
+[WARNING EST-0026] Missing route to pin _376726_/Q in net g_beat\[8\].g_col\[2\].k0_q\[13\].
+[WARNING EST-0026] Missing route to pin _361165_/D in net _000148_.
+[INFO DPL-0001] Placed 791908 filler instances.
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   gdn_head_tile_cg
+Die area:                 ( 0 0 ) ( 2853600 2853600 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     1158340
+Number of terminals:      1166
+Number of snets:          2
+Number of nets:           255976
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+  Complete 200000 instances.
+  Complete 300000 instances.
+  Complete 400000 instances.
+  Complete 500000 instances.
+  Complete 600000 instances.
+  Complete 700000 instances.
+  Complete 800000 instances.
+  Complete 900000 instances.
+  Complete 1000000 instances.
+[INFO DRT-0164] Number of unique instances = 358.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0018]   Complete 200000 insts.
+[INFO DRT-0018]   Complete 300000 insts.
+[INFO DRT-0018]   Complete 400000 insts.
+[INFO DRT-0018]   Complete 500000 insts.
+[INFO DRT-0018]   Complete 600000 insts.
+[INFO DRT-0018]   Complete 700000 insts.
+[INFO DRT-0018]   Complete 800000 insts.
+[INFO DRT-0018]   Complete 900000 insts.
+[INFO DRT-0019]   Complete 1000000 insts.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 10030874.
+[INFO DRT-0033] mcon shape region query size = 13193646.
+[INFO DRT-0033] met1 shape region query size = 3017010.
+[INFO DRT-0033] via shape region query size = 543934.
+[INFO DRT-0033] met2 shape region query size = 326551.
+[INFO DRT-0033] via2 shape region query size = 435566.
+[INFO DRT-0033] met3 shape region query size = 327266.
+[INFO DRT-0033] via3 shape region query size = 436264.
+[INFO DRT-0033] met4 shape region query size = 131604.
+[INFO DRT-0033] via4 shape region query size = 21632.
+[INFO DRT-0033] met5 shape region query size = 23585.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2812 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 358 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0084]   Complete 186136 groups.
+#scanned instances     = 1158340
+#unique  instances     = 358
+#stdCellGenAp          = 10963
+#stdCellValidPlanarAp  = 355
+#stdCellValidViaAp     = 7805
+#stdCellPinNoAp        = 6
+#stdCellPinCnt         = 902747
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:08:16, elapsed time = 00:02:11, memory = 5740.32 (MB), peak = 6118.41 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0156] guideIn read 600000 guides.
+[INFO DRT-0156] guideIn read 700000 guides.
+[INFO DRT-0156] guideIn read 800000 guides.
+[INFO DRT-0156] guideIn read 900000 guides.
+[INFO DRT-0156] guideIn read 1000000 guides.
+[INFO DRT-0156] guideIn read 2000000 guides.
+
+[INFO DRT-0157] Number of guides:     2308882
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 413 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 413 STEP 6900 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0026]   Complete 600000 origin guides.
+[INFO DRT-0026]   Complete 700000 origin guides.
+[INFO DRT-0026]   Complete 800000 origin guides.
+[INFO DRT-0026]   Complete 900000 origin guides.
+[INFO DRT-0027]   Complete 1000000 origin guides.
+[INFO DRT-0027]   Complete 2000000 origin guides.
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+  complete 100000 nets.
+  complete 200000 nets.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0029]   Complete 100000 nets (guide).
+[INFO DRT-0029]   Complete 200000 nets (guide).
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 725871.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 674538.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 370977.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 59707.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 28463.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 444.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:05, elapsed time = 00:00:04, memory = 6534.57 (MB), peak = 6534.04 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 1125311 vertical wires in 9 frboxes and 734689 horizontal wires in 9 frboxes.
+[INFO DRT-0186] Done with 163558 vertical wires in 9 frboxes and 269267 horizontal wires in 9 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:02:44, elapsed time = 00:00:57, memory = 7537.89 (MB), peak = 10231.51 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:02, memory = 7538.07 (MB), peak = 10231.51 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+[INFO DRT-0199]   Number of violations = 413040.
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4   via4   met5
+Cut Spacing          0    728      0     21      0      8      0      8      0      5      0
+Metal Spacing        0      0  56762      0  17113      0   4055      0    547      0    435
+Min Hole             0      0    144      0     15      0      0      0      0      0      0
+NS Metal             0      0      7      0      0      0      0      0      0      0      0
+Recheck             97      0  17158      0   8613      0   2696      0   1767      0    605
+Short                0     25 247142    606  46178      5   5732     28   2043      7    490
+[INFO DRT-0267] cpu time = 02:49:09, elapsed time = 00:49:12, memory = 4506.55 (MB), peak = 13808.20 (MB)
+Total wire length = 16936344 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 6493141 um.
+Total wire length on LAYER met2 = 6204591 um.
+Total wire length on LAYER met3 = 2367237 um.
+Total wire length on LAYER met4 = 1757018 um.
+Total wire length on LAYER met5 = 114355 um.
+Total number of vias = 2247577.
+Up-via summary (total 2247577):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880300
+           met1    1204317
+           met2     115836
+           met3      46328
+           met4        796
+--------------------------
+               2247577
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+[INFO DRT-0199]   Number of violations = 264458.
+Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5
+Cut Spacing        850      0      9      0      2      0      0      0
+Metal Spacing        0  41534      0   8877      0   2291    193     88
+Min Hole             0     23      0      4      0      0      0      0
+NS Metal             0      2      0      0      0      0      0      0
+Short                0 186067     21  22680      1   1292    447     77
+[INFO DRT-0267] cpu time = 02:32:00, elapsed time = 00:46:45, memory = 6016.08 (MB), peak = 13808.20 (MB)
+Total wire length = 16825886 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 6413664 um.
+Total wire length on LAYER met2 = 6170336 um.
+Total wire length on LAYER met3 = 2385010 um.
+Total wire length on LAYER met4 = 1744356 um.
+Total wire length on LAYER met5 = 112517 um.
+Total number of vias = 2221079.
+Up-via summary (total 2221079):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880177
+           met1    1179393
+           met2     116920
+           met3      43854
+           met4        735
+--------------------------
+               2221079
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+[INFO DRT-0199]   Number of violations = 246833.
+Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5
+Cut Spacing        847      0      8      0      1      0      0      0
+Metal Spacing        0  38762      0   8481      0   2180    153     43
+Min Hole             0     14      0      6      0      0      0      0
+NS Metal             0      2      0      0      0      0      0      0
+Recheck              0      3      0     11      0      0      0      0
+Short                0 174183     19  20587      1   1059    428     45
+[INFO DRT-0267] cpu time = 02:36:29, elapsed time = 00:46:07, memory = 6923.30 (MB), peak = 13808.20 (MB)
+Total wire length = 16787327 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 6396340 um.
+Total wire length on LAYER met2 = 6158125 um.
+Total wire length on LAYER met3 = 2378805 um.
+Total wire length on LAYER met4 = 1742535 um.
+Total wire length on LAYER met5 = 111519 um.
+Total number of vias = 2205951.
+Up-via summary (total 2205951):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880355
+           met1    1168454
+           met2     113612
+           met3      42817
+           met4        713
+--------------------------
+               2205951
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+[INFO DRT-0199]   Number of violations = 57506.
+Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5
+Cut Spacing        114      0     46      0      1      0      0      0
+Metal Spacing        0  14406      0   3598      0    575     39     13
+Min Hole             0     36      0      5      0      0      0      0
+NS Metal             0     12      0      0      0      0      0      0
+Recheck              0      0      0      2      0      0      0      0
+Short                0  32879     12   5126      0    580     49     13
+[INFO DRT-0267] cpu time = 02:24:04, elapsed time = 00:40:43, memory = 7808.49 (MB), peak = 14113.69 (MB)
+Total wire length = 16789371 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5856344 um.
+Total wire length on LAYER met2 = 6093763 um.
+Total wire length on LAYER met3 = 2892089 um.
+Total wire length on LAYER met4 = 1835581 um.
+Total wire length on LAYER met5 = 111592 um.
+Total number of vias = 2304357.
+Up-via summary (total 2304357):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880285
+           met1    1185152
+           met2     186335
+           met3      51840
+           met4        745
+--------------------------
+               2304357
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+[INFO DRT-0199]   Number of violations = 15767.
+Viol/Layer        mcon   met1    via   met2   via2   met3   met4
+Cut Spacing         28      0      4      0      1      0      0
+Metal Spacing        0   3623      0    994      0    143      8
+Min Hole             0      3      0      1      0      0      0
+NS Metal             0      1      0      0      0      0      0
+Recheck              0      5      0      1      0      0      0
+Short                0   9084      2   1712      0    134     23
+[INFO DRT-0267] cpu time = 00:41:34, elapsed time = 00:11:06, memory = 8905.01 (MB), peak = 14113.69 (MB)
+Total wire length = 16790870 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5824035 um.
+Total wire length on LAYER met2 = 6085683 um.
+Total wire length on LAYER met3 = 2922259 um.
+Total wire length on LAYER met4 = 1847213 um.
+Total wire length on LAYER met5 = 111678 um.
+Total number of vias = 2310466.
+Up-via summary (total 2310466):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880279
+           met1    1186621
+           met2     189978
+           met3      52843
+           met4        745
+--------------------------
+               2310466
+
+
+[INFO DRT-0195] Start 5th optimization iteration.
+[INFO DRT-0199]   Number of violations = 7660.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing         11      0      3      0      0      0
+Metal Spacing        0   1598      0    606     72      5
+Min Hole             0      1      0      0      0      0
+NS Metal             0      1      0      0      0      0
+Recheck              0      4      0      1      0      0
+Short                0   4198      2   1089     63      6
+[INFO DRT-0267] cpu time = 00:20:34, elapsed time = 00:05:26, memory = 8482.21 (MB), peak = 14113.69 (MB)
+Total wire length = 16791211 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5819870 um.
+Total wire length on LAYER met2 = 6083823 um.
+Total wire length on LAYER met3 = 2925824 um.
+Total wire length on LAYER met4 = 1849999 um.
+Total wire length on LAYER met5 = 111693 um.
+Total number of vias = 2311676.
+Up-via summary (total 2311676):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880270
+           met1    1187162
+           met2     190443
+           met3      53056
+           met4        745
+--------------------------
+               2311676
+
+
+[INFO DRT-0195] Start 6th optimization iteration.
+[INFO DRT-0199]   Number of violations = 5137.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing          7      0      0      0      0      0
+Metal Spacing        0    993      0    455     13      4
+Min Hole             0      0      0      1      0      0
+Short                0   2800      1    849      5      9
+[INFO DRT-0267] cpu time = 00:13:24, elapsed time = 00:03:41, memory = 8424.30 (MB), peak = 14113.69 (MB)
+Total wire length = 16791688 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5818248 um.
+Total wire length on LAYER met2 = 6082545 um.
+Total wire length on LAYER met3 = 2927234 um.
+Total wire length on LAYER met4 = 1851953 um.
+Total wire length on LAYER met5 = 111706 um.
+Total number of vias = 2312366.
+Up-via summary (total 2312366):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880274
+           met1    1187457
+           met2     190678
+           met3      53212
+           met4        745
+--------------------------
+               2312366
+
+
+[INFO DRT-0195] Start 7th optimization iteration.
+[INFO DRT-0199]   Number of violations = 3606.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing          4      0      0      0      0      0
+Metal Spacing        0    727      0    270      8      2
+Short                0   2032      1    545      5     12
+[INFO DRT-0267] cpu time = 00:09:06, elapsed time = 00:02:40, memory = 8410.68 (MB), peak = 14113.69 (MB)
+Total wire length = 16791667 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5817388 um.
+Total wire length on LAYER met2 = 6081588 um.
+Total wire length on LAYER met3 = 2927855 um.
+Total wire length on LAYER met4 = 1853129 um.
+Total wire length on LAYER met5 = 111706 um.
+Total number of vias = 2312582.
+Up-via summary (total 2312582):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880275
+           met1    1187461
+           met2     190793
+           met3      53308
+           met4        745
+--------------------------
+               2312582
+
+
+[INFO DRT-0195] Start 8th optimization iteration.
+[INFO DRT-0199]   Number of violations = 2832.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          6      0      0      0      0
+Metal Spacing        0    572    197      3      2
+Short                0   1620    426      3      3
+[INFO DRT-0267] cpu time = 00:11:06, elapsed time = 00:03:09, memory = 8581.39 (MB), peak = 14113.69 (MB)
+Total wire length = 16791494 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5817122 um.
+Total wire length on LAYER met2 = 6081123 um.
+Total wire length on LAYER met3 = 2928015 um.
+Total wire length on LAYER met4 = 1853567 um.
+Total wire length on LAYER met5 = 111665 um.
+Total number of vias = 2312623.
+Up-via summary (total 2312623):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880280
+           met1    1187470
+           met2     190804
+           met3      53326
+           met4        743
+--------------------------
+               2312623
+
+
+[INFO DRT-0195] Start 9th optimization iteration.
+[INFO DRT-0199]   Number of violations = 2071.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          5      0      0      0      0
+Metal Spacing        0    449    169      3      1
+Min Hole             0      1      0      0      0
+NS Metal             0      1      0      0      0
+Short                0   1123    318      0      1
+[INFO DRT-0267] cpu time = 00:15:16, elapsed time = 00:04:29, memory = 9104.97 (MB), peak = 14113.69 (MB)
+Total wire length = 16790732 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5816363 um.
+Total wire length on LAYER met2 = 6080703 um.
+Total wire length on LAYER met3 = 2927987 um.
+Total wire length on LAYER met4 = 1853945 um.
+Total wire length on LAYER met5 = 111732 um.
+Total number of vias = 2312383.
+Up-via summary (total 2312383):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880274
+           met1    1187311
+           met2     190735
+           met3      53320
+           met4        743
+--------------------------
+               2312383
+
+
+[INFO DRT-0195] Start 10th optimization iteration.
+[INFO DRT-0199]   Number of violations = 925.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          2      0      0      0      0
+Metal Spacing        0    272     75      1      1
+Short                0    476     97      0      1
+[INFO DRT-0267] cpu time = 00:11:43, elapsed time = 00:04:19, memory = 9321.96 (MB), peak = 14113.69 (MB)
+Total wire length = 16791071 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5816000 um.
+Total wire length on LAYER met2 = 6080369 um.
+Total wire length on LAYER met3 = 2928228 um.
+Total wire length on LAYER met4 = 1854739 um.
+Total wire length on LAYER met5 = 111732 um.
+Total number of vias = 2312770.
+Up-via summary (total 2312770):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880275
+           met1    1187555
+           met2     190811
+           met3      53386
+           met4        743
+--------------------------
+               2312770
+
+
+[INFO DRT-0195] Start 11th optimization iteration.
+[INFO DRT-0199]   Number of violations = 513.
+Viol/Layer        mcon   met1   met2
+Cut Spacing          1      0      0
+Metal Spacing        0    135     35
+Short                0    279     63
+[INFO DRT-0267] cpu time = 00:09:18, elapsed time = 00:04:06, memory = 10118.45 (MB), peak = 14113.69 (MB)
+Total wire length = 16791022 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5815476 um.
+Total wire length on LAYER met2 = 6080091 um.
+Total wire length on LAYER met3 = 2928282 um.
+Total wire length on LAYER met4 = 1855439 um.
+Total wire length on LAYER met5 = 111732 um.
+Total number of vias = 2312901.
+Up-via summary (total 2312901):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880279
+           met1    1187596
+           met2     190851
+           met3      53432
+           met4        743
+--------------------------
+               2312901
+
+
+[INFO DRT-0195] Start 12th optimization iteration.
+[INFO DRT-0199]   Number of violations = 305.
+Viol/Layer        mcon   met1   met2   met3
+Cut Spacing          1      0      0      0
+Metal Spacing        0     93     20      2
+Short                0    134     55      0
+[INFO DRT-0267] cpu time = 00:09:00, elapsed time = 00:04:12, memory = 10846.21 (MB), peak = 14113.69 (MB)
+Total wire length = 16791152 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5815289 um.
+Total wire length on LAYER met2 = 6080238 um.
+Total wire length on LAYER met3 = 2928335 um.
+Total wire length on LAYER met4 = 1855554 um.
+Total wire length on LAYER met5 = 111732 um.
+Total number of vias = 2312952.
+Up-via summary (total 2312952):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187650
+           met2     190854
+           met3      53427
+           met4        743
+--------------------------
+               2312952
+
+
+[INFO DRT-0195] Start 13th optimization iteration.
+[INFO DRT-0199]   Number of violations = 244.
+Viol/Layer        mcon   met1   met2   met3
+Cut Spacing          1      0      0      0
+Metal Spacing        0     81      6      3
+Short                0    134     19      0
+[INFO DRT-0267] cpu time = 00:07:45, elapsed time = 00:03:04, memory = 11149.33 (MB), peak = 14113.69 (MB)
+Total wire length = 16791140 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5815079 um.
+Total wire length on LAYER met2 = 6080206 um.
+Total wire length on LAYER met3 = 2928316 um.
+Total wire length on LAYER met4 = 1855698 um.
+Total wire length on LAYER met5 = 111840 um.
+Total number of vias = 2312969.
+Up-via summary (total 2312969):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880277
+           met1    1187663
+           met2     190842
+           met3      53442
+           met4        745
+--------------------------
+               2312969
+
+
+[INFO DRT-0195] Start 14th optimization iteration.
+[INFO DRT-0199]   Number of violations = 153.
+Viol/Layer        met1   met2   met3
+Metal Spacing       49      7      1
+Short               79     17      0
+[INFO DRT-0267] cpu time = 00:13:35, elapsed time = 00:08:28, memory = 11142.88 (MB), peak = 14113.69 (MB)
+Total wire length = 16791257 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814862 um.
+Total wire length on LAYER met2 = 6080146 um.
+Total wire length on LAYER met3 = 2928400 um.
+Total wire length on LAYER met4 = 1855926 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2312989.
+Up-via summary (total 2312989):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187649
+           met2     190857
+           met3      53458
+           met4        747
+--------------------------
+               2312989
+
+
+[INFO DRT-0195] Start 15th optimization iteration.
+[INFO DRT-0199]   Number of violations = 124.
+Viol/Layer        met1   met2   met3
+Metal Spacing       40      6      1
+Short               61     16      0
+[INFO DRT-0267] cpu time = 00:14:05, elapsed time = 00:08:06, memory = 11142.05 (MB), peak = 14113.69 (MB)
+Total wire length = 16791270 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814743 um.
+Total wire length on LAYER met2 = 6079911 um.
+Total wire length on LAYER met3 = 2928416 um.
+Total wire length on LAYER met4 = 1856277 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2312976.
+Up-via summary (total 2312976):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187631
+           met2     190849
+           met3      53471
+           met4        747
+--------------------------
+               2312976
+
+
+[INFO DRT-0195] Start 16th optimization iteration.
+[INFO DRT-0199]   Number of violations = 89.
+Viol/Layer        met1   met2   met3
+Metal Spacing       24      6      1
+Short               57      1      0
+[INFO DRT-0267] cpu time = 00:06:03, elapsed time = 00:03:52, memory = 11142.62 (MB), peak = 14113.69 (MB)
+Total wire length = 16791237 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814680 um.
+Total wire length on LAYER met2 = 6079685 um.
+Total wire length on LAYER met3 = 2928470 um.
+Total wire length on LAYER met4 = 1856481 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2312966.
+Up-via summary (total 2312966):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187612
+           met2     190850
+           met3      53479
+           met4        747
+--------------------------
+               2312966
+
+
+[INFO DRT-0195] Start 17th optimization iteration.
+[INFO DRT-0199]   Number of violations = 89.
+Viol/Layer        met1   met2   met3
+Metal Spacing       24      6      1
+Short               57      1      0
+[INFO DRT-0267] cpu time = 00:05:44, elapsed time = 00:01:57, memory = 11154.53 (MB), peak = 14113.69 (MB)
+Total wire length = 16791237 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814680 um.
+Total wire length on LAYER met2 = 6079685 um.
+Total wire length on LAYER met3 = 2928470 um.
+Total wire length on LAYER met4 = 1856481 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2312966.
+Up-via summary (total 2312966):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187612
+           met2     190850
+           met3      53479
+           met4        747
+--------------------------
+               2312966
+
+
+[INFO DRT-0195] Start 18th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 49.
+Viol/Layer        met1   met2   met3
+Metal Spacing       11      2      1
+Short               33      2      0
+[INFO DRT-0267] cpu time = 00:00:14, elapsed time = 00:00:10, memory = 11161.29 (MB), peak = 14113.69 (MB)
+Total wire length = 16791274 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814674 um.
+Total wire length on LAYER met2 = 6079712 um.
+Total wire length on LAYER met3 = 2928484 um.
+Total wire length on LAYER met4 = 1856481 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2312983.
+Up-via summary (total 2312983):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187621
+           met2     190858
+           met3      53479
+           met4        747
+--------------------------
+               2312983
+
+
+[INFO DRT-0195] Start 19th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 44.
+Viol/Layer        met1   met2   met3
+Metal Spacing        8      2      1
+Short               31      2      0
+[INFO DRT-0267] cpu time = 00:00:10, elapsed time = 00:00:06, memory = 11162.27 (MB), peak = 14113.69 (MB)
+Total wire length = 16791279 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814675 um.
+Total wire length on LAYER met2 = 6079716 um.
+Total wire length on LAYER met3 = 2928484 um.
+Total wire length on LAYER met4 = 1856481 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2312985.
+Up-via summary (total 2312985):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187623
+           met2     190858
+           met3      53479
+           met4        747
+--------------------------
+               2312985
+
+
+[INFO DRT-0195] Start 20th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 24.
+Viol/Layer        met1   met3
+Metal Spacing        9      1
+Short               14      0
+[INFO DRT-0267] cpu time = 00:00:14, elapsed time = 00:00:11, memory = 11162.20 (MB), peak = 14113.69 (MB)
+Total wire length = 16791300 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814670 um.
+Total wire length on LAYER met2 = 6079715 um.
+Total wire length on LAYER met3 = 2928507 um.
+Total wire length on LAYER met4 = 1856486 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2313014.
+Up-via summary (total 2313014):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187639
+           met2     190869
+           met3      53481
+           met4        747
+--------------------------
+               2313014
+
+
+[INFO DRT-0195] Start 21st guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 21.
+Viol/Layer        met1   met2   met3
+Metal Spacing        5      0      1
+Short               13      2      0
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:01, memory = 11162.23 (MB), peak = 14113.69 (MB)
+Total wire length = 16791310 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814671 um.
+Total wire length on LAYER met2 = 6079718 um.
+Total wire length on LAYER met3 = 2928510 um.
+Total wire length on LAYER met4 = 1856488 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2313020.
+Up-via summary (total 2313020):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187641
+           met2     190871
+           met3      53483
+           met4        747
+--------------------------
+               2313020
+
+
+[INFO DRT-0195] Start 22nd guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 15.
+Viol/Layer        met1   met3
+Metal Spacing        4      1
+Short               10      0
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:01, memory = 11162.36 (MB), peak = 14113.69 (MB)
+Total wire length = 16791309 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814671 um.
+Total wire length on LAYER met2 = 6079718 um.
+Total wire length on LAYER met3 = 2928510 um.
+Total wire length on LAYER met4 = 1856488 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2313018.
+Up-via summary (total 2313018):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187639
+           met2     190871
+           met3      53483
+           met4        747
+--------------------------
+               2313018
+
+
+[INFO DRT-0195] Start 23rd guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 15.
+Viol/Layer        met1   met3
+Metal Spacing        4      1
+Short               10      0
+[INFO DRT-0267] cpu time = 00:00:10, elapsed time = 00:00:04, memory = 11162.36 (MB), peak = 14113.69 (MB)
+Total wire length = 16791309 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814671 um.
+Total wire length on LAYER met2 = 6079718 um.
+Total wire length on LAYER met3 = 2928510 um.
+Total wire length on LAYER met4 = 1856488 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2313018.
+Up-via summary (total 2313018):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187639
+           met2     190871
+           met3      53483
+           met4        747
+--------------------------
+               2313018
+
+
+[INFO DRT-0195] Start 24th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 15.
+Viol/Layer        met1   met3
+Metal Spacing        4      1
+Short               10      0
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 11162.36 (MB), peak = 14113.69 (MB)
+Total wire length = 16791309 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814670 um.
+Total wire length on LAYER met2 = 6079718 um.
+Total wire length on LAYER met3 = 2928510 um.
+Total wire length on LAYER met4 = 1856488 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2313018.
+Up-via summary (total 2313018):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187639
+           met2     190871
+           met3      53483
+           met4        747
+--------------------------
+               2313018
+
+
+[INFO DRT-0195] Start 25th optimization iteration.
+[INFO DRT-0199]   Number of violations = 15.
+Viol/Layer        met1   met3
+Metal Spacing        4      1
+Short               10      0
+[INFO DRT-0267] cpu time = 00:00:40, elapsed time = 00:00:34, memory = 11160.77 (MB), peak = 14113.69 (MB)
+Total wire length = 16791309 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814670 um.
+Total wire length on LAYER met2 = 6079718 um.
+Total wire length on LAYER met3 = 2928510 um.
+Total wire length on LAYER met4 = 1856488 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2313018.
+Up-via summary (total 2313018):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187639
+           met2     190871
+           met3      53483
+           met4        747
+--------------------------
+               2313018
+
+
+[INFO DRT-0195] Start 26th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 15.
+Viol/Layer        met1   met3
+Metal Spacing        4      1
+Short               10      0
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 11161.68 (MB), peak = 14113.69 (MB)
+Total wire length = 16791309 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814670 um.
+Total wire length on LAYER met2 = 6079718 um.
+Total wire length on LAYER met3 = 2928510 um.
+Total wire length on LAYER met4 = 1856488 um.
+Total wire length on LAYER met5 = 111921 um.
+Total number of vias = 2313018.
+Up-via summary (total 2313018):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880278
+           met1    1187639
+           met2     190871
+           met3      53483
+           met4        747
+--------------------------
+               2313018
+
+
+[INFO DRT-0195] Start 27th stubborn tiles iteration.
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:14:59, elapsed time = 00:03:54, memory = 11555.47 (MB), peak = 14113.69 (MB)
+Total wire length = 16791542 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814655 um.
+Total wire length on LAYER met2 = 6079789 um.
+Total wire length on LAYER met3 = 2928546 um.
+Total wire length on LAYER met4 = 1856614 um.
+Total wire length on LAYER met5 = 111935 um.
+Total number of vias = 2313086.
+Up-via summary (total 2313086):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880277
+           met1    1187662
+           met2     190894
+           met3      53504
+           met4        749
+--------------------------
+               2313086
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 16791542 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 5814655 um.
+Total wire length on LAYER met2 = 6079789 um.
+Total wire length on LAYER met3 = 2928546 um.
+Total wire length on LAYER met4 = 1856614 um.
+Total wire length on LAYER met5 = 111935 um.
+Total number of vias = 2313086.
+Up-via summary (total 2313086):
+
+--------------------------
+ FR_MASTERSLICE          0
+            li1     880277
+           met1    1187662
+           met2     190894
+           met3      53504
+           met4        749
+--------------------------
+               2313086
+
+
+[INFO DRT-0267] cpu time = 13:47:01, elapsed time = 04:17:00, memory = 11556.15 (MB), peak = 14113.69 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 15650.82s
+=== DETAILED ROUTE DONE ===
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file ~/pdk/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation gdn_head_tile_cg (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 1228789 rc segments
+[INFO RCX-0439] Coupling Cap extraction gdn_head_tile_cg ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 12% of 2882761 wires extracted
+[INFO RCX-0442] 24% of 2882761 wires extracted
+[INFO RCX-0442] 37% of 2882761 wires extracted
+[INFO RCX-0442] 48% of 2882761 wires extracted
+[INFO RCX-0442] 54% of 2882761 wires extracted
+[INFO RCX-0442] 59% of 2882761 wires extracted
+[INFO RCX-0442] 66% of 2882761 wires extracted
+[INFO RCX-0442] 74% of 2882761 wires extracted
+[INFO RCX-0442] 83% of 2882761 wires extracted
+[INFO RCX-0442] 92% of 2882761 wires extracted
+[INFO RCX-0442] 100% of 2882761 wires extracted
+[INFO RCX-0045] Extract 255976 nets, 1484719 rsegs, 1484719 caps, 3528094 ccs
+[INFO RCX-0042] 100000 nets finished
+[INFO RCX-0042] 200000 nets finished
+[INFO RCX-0443] 255976 nets finished
+=== POST-ROUTE (OpenRCX SPEF, propagated clock) ===
+wns max 0.00
+tns max 0.00
+worst slack max 0.89
+worst slack min 0.07
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _355998_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (propagated)
+                     8.000    8.000 ^ input external delay
+   0.166    0.792    0.557    8.557 ^ rst_n (in)
+   0.270    0.305    0.316    8.874 ^ wire13867/X (sky130_fd_sc_hd__buf_12)
+   0.176    0.207    0.370    9.243 ^ load_slew13866/X (sky130_fd_sc_hd__buf_12)
+   0.241    1.155    0.912   10.156 ^ fanout13862/X (sky130_fd_sc_hd__buf_2)
+   0.058    0.286    0.520   10.676 ^ fanout13859/X (sky130_fd_sc_hd__buf_2)
+   0.270    0.289    0.254   10.930 ^ wire13861/X (sky130_fd_sc_hd__buf_12)
+   0.199    0.231    0.445   11.375 ^ load_slew13860/X (sky130_fd_sc_hd__buf_12)
+   0.130    0.629    0.569   11.944 ^ fanout13857/X (sky130_fd_sc_hd__buf_2)
+   0.274    1.305    1.080   13.024 ^ fanout13856/X (sky130_fd_sc_hd__buf_2)
+            1.309    0.055   13.079 ^ _355998_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+                             13.079   data arrival time
+
+                    40.000   40.000   clock clk (rise edge)
+                     2.914   42.914   clock network delay (propagated)
+                    -0.250   42.664   clock uncertainty
+                     0.000   42.664   clock reconvergence pessimism
+                             42.664 ^ _355998_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                    -0.104   42.560   library recovery time
+                             42.560   data required time
+---------------------------------------------------------------------------
+                             42.560   data required time
+                            -13.079   data arrival time
+---------------------------------------------------------------------------
+                             29.481   slack (MET)
+
+
+Startpoint: _356382_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _358275_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     3.001    3.001   clock network delay (propagated)
+            0.110    0.000    3.001 ^ _356382_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.055    0.480    0.657    3.659 ^ _356382_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.017    0.186    0.272    3.931 ^ _218127_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.437    1.244    0.977    4.908 ^ _218572_/Y (sky130_fd_sc_hd__nand2b_4)
+   0.305    1.439    1.274    6.182 ^ fanout10871/X (sky130_fd_sc_hd__buf_2)
+   0.251    1.184    1.090    7.272 ^ fanout10870/X (sky130_fd_sc_hd__buf_2)
+   0.272    1.294    1.128    8.400 ^ fanout10869/X (sky130_fd_sc_hd__buf_2)
+   0.056    0.867    1.055    9.455 v _285846_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.041    0.858    0.980   10.435 ^ _285847_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.014    0.209    0.232   10.667 v _285850_/Y (sky130_fd_sc_hd__nor3_1)
+   0.092    1.581    1.226   11.893 ^ _285851_/Y (sky130_fd_sc_hd__nor2_1)
+   0.005    0.234    0.288   12.182 v _286308_/Y (sky130_fd_sc_hd__a22oi_1)
+   0.008    0.218    0.281   12.463 ^ _286311_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.008    0.208    0.238   12.701 ^ _286313_/X (sky130_fd_sc_hd__xor2_1)
+   0.012    0.295    0.212   12.913 ^ _286337_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.005    0.151    0.172   13.085 ^ _286338_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.020    0.426    0.390   13.475 ^ _286359_/X (sky130_fd_sc_hd__xor2_1)
+   0.005    0.089    0.122   13.597 v _286360_/Y (sky130_fd_sc_hd__nand2_1)
+   0.012    0.294    0.299   13.896 ^ _286377_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.006    0.140    0.215   14.110 ^ _286378_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.016    0.231    0.268   14.379 ^ _286380_/X (sky130_fd_sc_hd__and2_0)
+   0.013    0.124    0.158   14.536 v _286383_/Y (sky130_fd_sc_hd__nand2_1)
+   0.004    0.048    0.078   14.614 ^ _286384_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.017    0.178    0.253   14.867 ^ _286386_/X (sky130_fd_sc_hd__maj3_1)
+   0.014    0.141    0.225   15.092 ^ _286390_/X (sky130_fd_sc_hd__a22o_1)
+   0.014    0.125    0.145   15.237 v _286393_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.014    0.453    0.423   15.660 ^ _286395_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.015    0.160    0.348   16.008 ^ _286397_/X (sky130_fd_sc_hd__maj3_1)
+   0.004    0.057    0.091   16.099 v _286399_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.014    0.121    0.418   16.517 v _286401_/X (sky130_fd_sc_hd__maj3_1)
+   0.013    0.298    0.312   16.829 ^ _286402_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.030    0.300    0.419   17.248 ^ _286407_/X (sky130_fd_sc_hd__maj3_1)
+   0.017    0.168    0.213   17.460 v _286485_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.003    0.094    0.149   17.609 ^ _286549_/Y (sky130_fd_sc_hd__nor2_1)
+   0.015    0.164    0.095   17.704 v _286553_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.012    0.109    0.425   18.129 v _286624_/X (sky130_fd_sc_hd__maj3_1)
+   0.008    0.094    0.194   18.323 v _286697_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.003    0.035    0.059   18.382 ^ _286699_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.016    0.147    0.120   18.502 v _286780_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.015    0.123    0.434   18.936 v _286937_/X (sky130_fd_sc_hd__maj3_1)
+   0.012    0.111    0.429   19.366 v _286941_/X (sky130_fd_sc_hd__maj3_1)
+   0.003    0.061    0.165   19.530 v _287008_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.014    0.447    0.188   19.718 ^ _287012_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.020    0.207    0.262   19.980 v _287086_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.014    0.446    0.449   20.428 ^ _287164_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.012    0.166    0.211   20.640 v _287246_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.025    0.736    0.643   21.283 ^ _287327_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.004    0.112    0.229   21.512 ^ _287407_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.013    0.149    0.098   21.609 v _287485_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.021    0.156    0.481   22.090 v _287489_/X (sky130_fd_sc_hd__maj3_1)
+   0.004    0.053    0.086   22.176 ^ _287490_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.014    0.153    0.228   22.404 ^ _287649_/X (sky130_fd_sc_hd__maj3_1)
+   0.019    0.197    0.302   22.706 ^ _287652_/X (sky130_fd_sc_hd__maj3_1)
+   0.003    0.058    0.091   22.797 v _287653_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.018    0.140    0.433   23.230 v _287813_/X (sky130_fd_sc_hd__maj3_1)
+   0.023    0.158    0.488   23.718 v _287816_/X (sky130_fd_sc_hd__maj3_1)
+   0.028    0.823    0.704   24.422 ^ _287893_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.015    0.247    0.292   24.714 v _287963_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.014    0.118    0.483   25.197 v _288031_/X (sky130_fd_sc_hd__maj3_1)
+   0.015    0.319    0.322   25.520 ^ _288092_/Y (sky130_fd_sc_hd__o21bai_1)
+   0.014    0.146    0.198   25.718 v _288152_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.003    0.060    0.181   25.898 v _288207_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.014    0.448    0.188   26.086 ^ _288210_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.014    0.173    0.226   26.312 v _288316_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.012    0.109    0.446   26.759 v _288493_/X (sky130_fd_sc_hd__maj3_1)
+   0.019    0.412    0.391   27.149 ^ _288557_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.006    0.146    0.231   27.380 ^ _288558_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.020    0.165    0.186   27.566 v _288605_/Y (sky130_fd_sc_hd__o31ai_1)
+   0.012    0.381    0.385   27.951 ^ _288697_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.019    0.257    0.304   28.255 v _288739_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.022    0.652    0.611   28.867 ^ _288742_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.010    0.120    0.329   29.196 ^ _292081_/X (sky130_fd_sc_hd__maj3_1)
+   0.084    1.604    1.222   30.418 ^ _292181_/X (sky130_fd_sc_hd__xor2_1)
+   0.027    0.505    0.594   31.012 v _292182_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.007    0.290    0.424   31.436 ^ _292184_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.011    0.264    0.172   31.608 v _292186_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.022    0.670    0.623   32.231 ^ _292189_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.009    0.240    0.218   32.449 v _292698_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.017    0.392    0.414   32.863 ^ _292700_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.007    0.293    0.141   33.003 v _292711_/Y (sky130_fd_sc_hd__a32oi_1)
+   0.012    0.280    0.360   33.363 ^ _292712_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.008    0.129    0.224   33.588 ^ _292713_/X (sky130_fd_sc_hd__and2_0)
+   0.007    0.160    0.202   33.789 ^ _292714_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.008    0.211    0.161   33.950 v _292715_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.013    0.254    0.276   34.226 ^ _292716_/Y (sky130_fd_sc_hd__nor2_1)
+   0.009    0.147    0.189   34.415 v _292718_/Y (sky130_fd_sc_hd__nand4_1)
+   0.018    0.157    0.338   34.753 v _292719_/X (sky130_fd_sc_hd__or2_0)
+   0.011    0.212    0.236   34.989 ^ _327274_/Y (sky130_fd_sc_hd__nor2_1)
+   0.010    0.115    0.237   35.226 ^ _327275_/X (sky130_fd_sc_hd__and3_1)
+   0.008    0.170    0.204   35.430 ^ _327277_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.007    0.164    0.210   35.640 ^ _327278_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.007    0.168    0.211   35.851 ^ _327279_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.008    0.136    0.163   36.014 v _331382_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.005    0.056    0.191   36.205 v _333850_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.020    0.168    0.331   36.536 v _333861_/X (sky130_fd_sc_hd__or2_0)
+   0.008    0.406    0.454   36.990 ^ _333940_/Y (sky130_fd_sc_hd__nor4_1)
+   0.009    0.252    0.248   37.238 v _333948_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.011    0.107    0.489   37.727 v _333962_/X (sky130_fd_sc_hd__or3_1)
+   0.009    0.181    0.200   37.927 ^ _333972_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.006    0.107    0.099   38.026 v _334009_/Y (sky130_fd_sc_hd__nand2_1)
+   0.008    0.086    0.274   38.300 v _334018_/X (sky130_fd_sc_hd__or2_0)
+   0.009    0.188    0.184   38.484 ^ _334050_/Y (sky130_fd_sc_hd__nor2_1)
+   0.008    0.088    0.115   38.599 v _334061_/Y (sky130_fd_sc_hd__nand2_1)
+   0.009    0.197    0.192   38.791 ^ _334081_/Y (sky130_fd_sc_hd__nor2_1)
+   0.011    0.103    0.133   38.924 v _334140_/Y (sky130_fd_sc_hd__nand2_1)
+   0.012    0.112    0.446   39.370 v _334209_/X (sky130_fd_sc_hd__or3_1)
+   0.013    0.251    0.254   39.624 ^ _344824_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.008    0.111    0.130   39.754 v _344825_/Y (sky130_fd_sc_hd__nand2_1)
+   0.011    0.219    0.214   39.967 ^ _344826_/Y (sky130_fd_sc_hd__nor2_1)
+   0.013    0.142    0.258   40.226 ^ _344828_/X (sky130_fd_sc_hd__and3_1)
+   0.012    0.134    0.238   40.464 ^ _344830_/X (sky130_fd_sc_hd__and3_1)
+   0.008    0.097    0.206   40.670 ^ _344833_/X (sky130_fd_sc_hd__and3_1)
+   0.006    0.102    0.165   40.834 ^ _224378_/X (sky130_fd_sc_hd__and2_0)
+   0.005    0.163    0.062   40.896 v _224379_/Y (sky130_fd_sc_hd__nor2_1)
+   0.003    0.128    0.115   41.011 ^ _224380_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.037    0.563    0.418   41.429 v _224381_/Y (sky130_fd_sc_hd__o21ai_0)
+            0.563    0.002   41.431 v _358275_/D (sky130_fd_sc_hd__edfxtp_1)
+                             41.431   data arrival time
+
+                    40.000   40.000   clock clk (rise edge)
+                     2.997   42.997   clock network delay (propagated)
+                    -0.250   42.747   clock uncertainty
+                     0.000   42.747   clock reconvergence pessimism
+                             42.747 ^ _358275_/CLK (sky130_fd_sc_hd__edfxtp_1)
+                    -0.425   42.322   library setup time
+                             42.322   data required time
+---------------------------------------------------------------------------
+                             42.322   data required time
+                            -41.431   data arrival time
+---------------------------------------------------------------------------
+                              0.891   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _357241_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (propagated)
+   8.000    8.000 ^ input external delay
+   0.557    8.557 ^ rst_n (in)
+   0.316    8.874 ^ wire13867/X (sky130_fd_sc_hd__buf_12)
+   0.108    8.981 ^ _357241_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+            8.981   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   2.982    2.982   clock network delay (propagated)
+   0.250    3.232   clock uncertainty
+   0.000    3.232   clock reconvergence pessimism
+            3.232 ^ _357241_/CLK (sky130_fd_sc_hd__dfrtp_2)
+   0.422    3.654   library removal time
+            3.654   data required time
+-----------------------------------------------------------
+            3.654   data required time
+           -8.981   data arrival time
+-----------------------------------------------------------
+            5.327   slack (MET)
+
+
+Startpoint: _386871_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _386886_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   2.853    2.853   clock network delay (propagated)
+   0.000    2.853 ^ _386871_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.409    3.262 ^ _386871_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.001    3.263 ^ _386886_/D (sky130_fd_sc_hd__dfrtp_1)
+            3.263   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   2.987    2.987   clock network delay (propagated)
+   0.250    3.237   clock uncertainty
+   0.000    3.237   clock reconvergence pessimism
+            3.237 ^ _386886_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.047    3.190   library hold time
+            3.190   data required time
+-----------------------------------------------------------
+            3.190   data required time
+           -3.263   data arrival time
+-----------------------------------------------------------
+            0.073   slack (MET)
+
+
+Design area 2955816 um^2 37% utilization.
+Cell type report:                         Count         Area
+  Fill cell                              791908   5066276.46
+  Tap cell                               106907    133762.04
+  Other                                    2082     10419.99
+  Clock buffer                             2581     58340.95
+  Timing Repair Buffer                    19007    281102.10
+  Inverter                                 3868     14562.72
+  Clock inverter                           1564     23477.52
+  Clock gate cell                         23733    419751.32
+  Sequential cell                         32264    852536.40
+  Multi-Input combinational cell         174426   1161863.07
+  Total                                 1158340   8022092.57
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.64e-03   1.25e-03   2.80e-07   4.89e-03   4.9%
+Combinational          1.27e-02   3.39e-02   5.11e-07   4.66e-02  46.9%
+Clock                  2.84e-02   1.94e-02   3.06e-07   4.78e-02  48.2%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  4.47e-02   5.46e-02   1.10e-06   9.93e-02 100.0%
+                          45.0%      55.0%       0.0%
+DIE_AREA_UM2 8143032.96
+CORE_AREA_UM2 8022092.5728
+ROUTE_DONE

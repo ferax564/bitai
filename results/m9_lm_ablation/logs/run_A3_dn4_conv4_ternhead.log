@@ -1,0 +1,49 @@
+  step 0 loss 8.5039  2s
+  step 200 loss 6.2450  203s
+  CKPT {"step": 366, "tokens": 49920, "mark": 1500000, "bpb": 2.1088, "ppl": 172.933, "chars": 175985, "train_s": 370.6}
+  step 400 loss 5.2571  405s
+  step 600 loss 5.0460  628s
+  CKPT {"step": 732, "tokens": 49920, "mark": 3000000, "bpb": 2.0069, "ppl": 134.831, "chars": 175985, "train_s": 773.0}
+  step 800 loss 4.9442  844s
+  step 1000 loss 4.8684  1051s
+  step 1200 loss 4.8005  1261s
+  step 1400 loss 4.7844  1463s
+  CKPT {"step": 1465, "tokens": 49920, "mark": 6000000, "bpb": 1.9515, "ppl": 117.749, "chars": 175985, "train_s": 1521.4}
+  step 1600 loss 4.7846  1647s
+  step 1800 loss 4.7642  1829s
+  step 2000 loss 4.7077  2015s
+  step 2200 loss 4.6710  2199s
+  step 2400 loss 4.6744  2386s
+  step 2600 loss 4.6873  2586s
+  step 2800 loss 4.6653  2792s
+  CKPT {"step": 2930, "tokens": 49920, "mark": 12000000, "bpb": 1.8937, "ppl": 102.254, "chars": 175985, "train_s": 2918.0}
+  step 3000 loss 4.6566  2987s
+  step 3200 loss 4.5658  3181s
+  step 3400 loss 4.5102  3378s
+  step 3600 loss 4.4917  3588s
+  step 3800 loss 4.4659  3783s
+  step 4000 loss 4.4418  3976s
+  step 4200 loss 4.4159  4168s
+  CKPT {"step": 4395, "tokens": 49920, "mark": 18000000, "bpb": 1.7812, "ppl": 77.665, "chars": 175985, "train_s": 4353.8}
+  step 4400 loss 4.3800  4360s
+  step 4600 loss 4.3837  4552s
+  step 4800 loss 4.3481  4745s
+  step 5000 loss 4.3387  4936s
+  step 5200 loss 4.3143  5134s
+  step 5400 loss 4.3119  5323s
+  step 5600 loss 4.2913  5531s
+  step 5800 loss 4.2845  5738s
+  CKPT {"step": 5859, "tokens": 49920, "mark": 24000000, "bpb": 1.7301, "ppl": 68.557, "chars": 175985, "train_s": 5797.4}
+  step 6000 loss 4.2519  5951s
+  step 6200 loss 4.2445  6167s
+  step 6400 loss 4.2338  6389s
+  step 6600 loss 4.2221  6598s
+  step 6800 loss 4.2157  6812s
+  step 7000 loss 4.2156  7014s
+  step 7200 loss 4.2037  7246s
+  step 7400 loss 4.1980  7436s
+  step 7600 loss 4.1964  7630s
+  step 7800 loss 4.1822  7833s
+  step 7999 loss 4.1762  8023s
+  CKPT {"step": 8000, "tokens": 49920, "mark": 32768000, "bpb": 1.7003, "ppl": 63.742, "chars": 175985, "train_s": 8023.4}
+{"arm": "A3_dn4_conv4_ternhead", "seed": 0, "steps": 8000, "B": 16, "T": 256, "train_tokens": 32768000, "lr": 0.003, "params": 4217120, "tokens_per_param": 7.77, "pattern": "CCCC", "train_s": 8023.4, "s_per_step": 1.003, "torch": "2.15.0+cpu", "threads": 2, "val_T256": {"bpb": 1.7003, "ppl": 63.742, "tokens": 49920, "chars": 175985}, "test_T256": {"bpb": 1.7903, "ppl": 67.277, "tokens": 49920, "chars": 169313}, "long": {"spec4": {"windows": 4, "full": {"bpb": 1.8309, "ppl": 67.602, "tokens": 8192, "chars": 27199}, "[0,256)": {"bpb": 2.0413, "ppl": 71.595, "tokens": 1024, "chars": 3091}, "[256,512)": {"bpb": 1.6856, "ppl": 59.625, "tokens": 1024, "chars": 3583}, "[512,1024)": {"bpb": 1.7901, "ppl": 64.415, "tokens": 2048, "chars": 6875}, "[1024,2048)": {"bpb": 1.842, "ppl": 70.445, "tokens": 4096, "chars": 13650}, "ppl_ratio_last_over_first": 0.9839}, "all16": {"windows": 16, "full": {"bpb": 1.7324, "ppl": 64.675, "tokens": 32768, "chars": 113777}, "[0,256)": {"bpb": 1.736, "ppl": 63.483, "tokens": 4096, "chars": 14129}, "[256,512)": {"bpb": 1.7091, "ppl": 61.918, "tokens": 4096, "chars": 14265}, "[512,1024)": {"bpb": 1.7098, "ppl": 64.899, "tokens": 8192, "chars": 28844}, "[1024,2048)": {"bpb": 1.7489, "ppl": 65.575, "tokens": 16384, "chars": 56539}, "ppl_ratio_last_over_first": 1.033}}, "float_eval_s": 15.2, "int_test_T256": {"sim_bpb_tern": 1.79027, "i32": {"bpb_tern": 1.79066, "minus_sim_bpb_tern": 0.00039, "argmax_agree_vs_sim": 0.92634, "int_max_abs": 6537804, "int32_safe": true, "eval_s": 44.5, "L0_maxS": 373994, "L0_maxE": 0, "L0_clip": 0, "L0_preshift": 0, "L1_maxS": 478190, "L1_maxE": 0, "L1_clip": 0, "L1_preshift": 0, "L2_maxS": 635465, "L2_maxE": 0, "L2_clip": 0, "L2_preshift": 0, "L3_maxS": 826504, "L3_maxE": 0, "L3_clip": 0, "L3_preshift": 0, "clip_total": 0, "maxS_all": 826504}, "i16post": {"bpb_tern": 1.79079, "minus_sim_bpb_tern": 0.00052, "argmax_agree_vs_sim": 0.92073, "int_max_abs": 6482121, "int32_safe": true, "eval_s": 53.9, "L0_maxS": 16384, "L0_maxE": 5, "L0_clip": 174747, "L0_preshift": 0, "L1_maxS": 16384, "L1_maxE": 5, "L1_clip": 524446, "L1_preshift": 0, "L2_maxS": 16384, "L2_maxE": 6, "L2_clip": 436149, "L2_preshift": 0, "L3_maxS": 16384, "L3_maxE": 6, "L3_clip": 484305, "L3_preshift": 0, "clip_total": 1619647, "maxS_all": 16384, "minus_i32_bpb_tern": 0.00013}, "i16pre": {"bpb_tern": 1.7908, "minus_sim_bpb_tern": 0.00053, "argmax_agree_vs_sim": 0.92492, "int_max_abs": 6312681, "int32_safe": true, "eval_s": 66.9, "L0_maxS": 16384, "L0_maxE": 5, "L0_clip": 0, "L0_preshift": 150320, "L1_maxS": 16384, "L1_maxE": 5, "L1_clip": 0, "L1_preshift": 52189, "L2_maxS": 16384, "L2_maxE": 6, "L2_clip": 0, "L2_preshift": 69100, "L3_maxS": 16384, "L3_maxE": 6, "L3_clip": 0, "L3_preshift": 57049, "clip_total": 0, "maxS_all": 16384, "minus_i32_bpb_tern": 0.00014}, "state_writes_total": 408944640}, "int_long_T2048_4win": {"sim_bpb_tern": 1.83092, "i32": {"bpb_tern": 1.82969, "minus_sim_bpb_tern": -0.00123, "argmax_agree_vs_sim": 0.927, "int_max_abs": 6941932, "int32_safe": true, "eval_s": 9.9, "L0_maxS": 315019, "L0_maxE": 0, "L0_clip": 0, "L0_preshift": 0, "L1_maxS": 395867, "L1_maxE": 0, "L1_clip": 0, "L1_preshift": 0, "L2_maxS": 539161, "L2_maxE": 0, "L2_clip": 0, "L2_preshift": 0, "L3_maxS": 672309, "L3_maxE": 0, "L3_clip": 0, "L3_preshift": 0, "clip_total": 0, "maxS_all": 672309}, "i16post": {"bpb_tern": 1.83068, "minus_sim_bpb_tern": -0.00024, "argmax_agree_vs_sim": 0.92273, "int_max_abs": 6900748, "int32_safe": true, "eval_s": 12.4, "L0_maxS": 16384, "L0_maxE": 5, "L0_clip": 3249, "L0_preshift": 0, "L1_maxS": 16384, "L1_maxE": 5, "L1_clip": 11423, "L1_preshift": 0, "L2_maxS": 16384, "L2_maxE": 6, "L2_clip": 9357, "L2_preshift": 0, "L3_maxS": 16384, "L3_maxE": 6, "L3_clip": 12221, "L3_preshift": 0, "clip_total": 36250, "maxS_all": 16384, "minus_i32_bpb_tern": 0.00099}, "i16pre": {"bpb_tern": 1.83022, "minus_sim_bpb_tern": -0.0007, "argmax_agree_vs_sim": 0.92493, "int_max_abs": 6879276, "int32_safe": true, "eval_s": 16.3, "L0_maxS": 16384, "L0_maxE": 5, "L0_clip": 0, "L0_preshift": 24615, "L1_maxS": 16384, "L1_maxE": 5, "L1_clip": 0, "L1_preshift": 7965, "L2_maxS": 16384, "L2_maxE": 6, "L2_clip": 0, "L2_preshift": 10510, "L3_maxS": 16384, "L3_maxE": 6, "L3_clip": 0, "L3_preshift": 8646, "clip_total": 0, "maxS_all": 16384, "minus_i32_bpb_tern": 0.00053}, "state_writes_total": 67108864}}

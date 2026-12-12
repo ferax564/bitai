@@ -1,0 +1,114 @@
+OpenSTA 3.2.0 065bd434ee Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+=== TIMING (post-synthesis, no wires/parasitics, tt corner) ===
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _156276_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     0.000    0.000 ^ input external delay
+   0.014    0.079    0.055    0.055 ^ rst_n (in)
+   0.360    0.379    0.348    0.403 ^ input311/X (sky130_fd_sc_hd__buf_16)
+            0.379    0.000    0.403 ^ _156276_/RESET_B (sky130_fd_sc_hd__dfrtp_4)
+                              0.403   data arrival time
+
+            0.000   20.000   20.000   clock clk (rise edge)
+                     0.000   20.000   clock network delay (ideal)
+                     0.000   20.000   clock reconvergence pessimism
+                             20.000 ^ _156276_/CLK (sky130_fd_sc_hd__dfrtp_4)
+                     0.094   20.094   library recovery time
+                             20.094   data required time
+---------------------------------------------------------------------------
+                             20.094   data required time
+                             -0.403   data arrival time
+---------------------------------------------------------------------------
+                             19.691   slack (MET)
+
+
+Startpoint: _153948_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _153901_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+            0.000    0.000    0.000 ^ _153948_/CLK (sky130_fd_sc_hd__dfxtp_4)
+   0.016    0.063    0.340    0.340 ^ _153948_/Q (sky130_fd_sc_hd__dfxtp_4)
+   0.279    0.804    0.657    0.997 ^ _087239_/Y (sky130_fd_sc_hd__nand2b_4)
+   0.007    0.150    0.144    1.141 v _087242_/Y (sky130_fd_sc_hd__mux2i_4)
+   0.007    0.088    0.408    1.549 v _087274_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.085    0.361    1.910 v _087314_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.363    2.273 v _087338_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.085    0.361    2.633 v _087356_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.363    2.996 v _087374_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.085    0.361    3.357 v _087393_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.363    3.720 v _087412_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.085    0.361    4.080 v _087429_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.363    4.443 v _087446_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.364    4.807 v _087463_/X (sky130_fd_sc_hd__maj3_1)
+   0.009    0.073    0.329    5.136 v _087478_/X (sky130_fd_sc_hd__maj3_2)
+   0.006    0.087    0.359    5.495 v _087494_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.091    0.369    5.864 v _087511_/X (sky130_fd_sc_hd__maj3_1)
+   0.009    0.074    0.332    6.196 v _087526_/X (sky130_fd_sc_hd__maj3_2)
+   0.011    0.078    0.333    6.529 v _087543_/X (sky130_fd_sc_hd__maj3_2)
+   0.006    0.087    0.361    6.889 v _087559_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.089    0.366    7.256 v _087575_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.364    7.619 v _087590_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.091    0.369    7.988 v _087605_/X (sky130_fd_sc_hd__maj3_1)
+   0.009    0.074    0.332    8.321 v _087619_/X (sky130_fd_sc_hd__maj3_2)
+   0.007    0.066    0.315    8.635 v _087633_/X (sky130_fd_sc_hd__maj3_2)
+   0.006    0.087    0.357    8.992 v _087645_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.089    0.366    9.358 v _087658_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.089    0.367    9.725 v _087670_/X (sky130_fd_sc_hd__maj3_1)
+   0.011    0.078    0.338   10.063 v _087682_/X (sky130_fd_sc_hd__maj3_2)
+   0.006    0.087    0.361   10.424 v _087692_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.089    0.366   10.790 v _087702_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.364   11.153 v _087711_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.089    0.366   11.520 v _087722_/X (sky130_fd_sc_hd__maj3_1)
+   0.006    0.087    0.364   11.883 v _087732_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.089    0.366   12.249 v _087743_/X (sky130_fd_sc_hd__maj3_1)
+   0.007    0.088    0.366   12.615 v _087751_/X (sky130_fd_sc_hd__maj3_1)
+   0.002    0.057    0.323   12.938 v _087760_/X (sky130_fd_sc_hd__maj3_1)
+   0.002    0.112    0.125   13.064 ^ _087762_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.002    0.037    0.131   13.195 ^ _087763_/X (sky130_fd_sc_hd__mux2_1)
+            0.037    0.000   13.195 ^ _153901_/D (sky130_fd_sc_hd__dfxtp_1)
+                             13.195   data arrival time
+
+            0.000   20.000   20.000   clock clk (rise edge)
+                     0.000   20.000   clock network delay (ideal)
+                     0.000   20.000   clock reconvergence pessimism
+                             20.000 ^ _153901_/CLK (sky130_fd_sc_hd__dfxtp_1)
+                    -0.058   19.942   library setup time
+                             19.942   data required time
+---------------------------------------------------------------------------
+                             19.942   data required time
+                            -13.195   data arrival time
+---------------------------------------------------------------------------
+                              6.747   slack (MET)
+
+
+wns max 0.00
+tns max 0.00
+Annotated 309085 pin activities.
+=== POWER (VCD-annotated real-text8 activity) ===
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           1.108836e-02 6.437198e-05 4.773315e-08 1.115278e-02  89.6%
+Combinational        6.704894e-04 6.223644e-04 2.477336e-07 1.293102e-03  10.4%
+Clock                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                1.175878e-02 6.867360e-04 2.954848e-07 1.244581e-02 100.0%
+                            94.5%         5.5%         0.0%

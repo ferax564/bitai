@@ -1,0 +1,180 @@
+{
+  "kind": "qwen3.6_m3pro_persistent_expert_pool_abba",
+  "date": "2026-07-16",
+  "compression_candidate": false,
+  "compression_gate": {
+    "status": "WAITING_FOR_GOLDEN_TEACHER",
+    "compression_allowed": false
+  },
+  "host": {
+    "model": "Mac15,6",
+    "cpu": "Apple M3 Pro",
+    "logical_cores": 11,
+    "performance_cores": 5,
+    "efficiency_cores": 6,
+    "memory_bytes": 19327352832
+  },
+  "model": {
+    "source": "unsloth/Qwen3.6-35B-A3B-UD-MLX-4bit",
+    "snapshot": "6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+    "pack": "generated_packs/qwen3.6-k192-rolling-routed"
+  },
+  "case": {
+    "prompt": "The capital of France is",
+    "generated_tokens": 8,
+    "last_tokens": 64,
+    "layers": 40,
+    "router_topk": 8,
+    "logits_topk": 20,
+    "chunk_rows": 8192,
+    "rmsnorm_mode": "plain",
+    "load_missing_experts": true,
+    "direct_q4_experts": true,
+    "native_q4_experts": true,
+    "native_lowbit_linear": true,
+    "lowbit_linear_cache_mib": 1428,
+    "q4_cache_mib": 0,
+    "packed_q4_cache": false,
+    "profile_timing": true,
+    "record_route_timeline": true
+  },
+  "method": {
+    "order": [
+      1,
+      8,
+      8,
+      1
+    ],
+    "same_process": true,
+    "native_library_loaded_once": true,
+    "cache_reinitialized_before_each_case": true,
+    "pause_before_first_measurement_s": 15,
+    "pause_between_measurements_s": 3,
+    "comparison": "median of two one-worker controls versus median of two eight-worker candidates"
+  },
+  "rows": [
+    {
+      "index": 1,
+      "expert_workers": 1,
+      "wall_s": 33.74965454102494,
+      "tokens_per_s": 0.2370394633306682,
+      "native_kernel_s": 14.701749176951125,
+      "parallel_moe_calls": 0,
+      "library_cache_hit": true,
+      "load_average": [
+        6.19921875,
+        8.26806640625,
+        10.42236328125
+      ]
+    },
+    {
+      "index": 2,
+      "expert_workers": 8,
+      "wall_s": 20.60685141594149,
+      "tokens_per_s": 0.388220395174548,
+      "native_kernel_s": 6.129827338038012,
+      "parallel_moe_calls": 520,
+      "library_cache_hit": true,
+      "load_average": [
+        8.10009765625,
+        8.5751953125,
+        10.4716796875
+      ]
+    },
+    {
+      "index": 3,
+      "expert_workers": 8,
+      "wall_s": 21.773739374941215,
+      "tokens_per_s": 0.3674150710744235,
+      "native_kernel_s": 7.037457783939317,
+      "parallel_moe_calls": 520,
+      "library_cache_hit": true,
+      "load_average": [
+        6.666015625,
+        8.19189453125,
+        10.27734375
+      ]
+    },
+    {
+      "index": 4,
+      "expert_workers": 1,
+      "wall_s": 30.107683917041868,
+      "tokens_per_s": 0.2657128998046826,
+      "native_kernel_s": 15.619937615236267,
+      "parallel_moe_calls": 0,
+      "library_cache_hit": true,
+      "load_average": [
+        7.4833984375,
+        8.2373046875,
+        10.220703125
+      ]
+    }
+  ],
+  "result": {
+    "throughput_metric": "generated tokens divided by end-to-end run wall time, including setup, prompt prefill, decode, and profiling",
+    "control_median_wall_s": 31.928669229033403,
+    "candidate_median_wall_s": 21.190295395441353,
+    "wall_speedup": 1.506759043854678,
+    "wall_reduction_percent": 33.632387734554946,
+    "control_median_tokens_per_s": 0.2513761815676754,
+    "candidate_median_tokens_per_s": 0.37781773312448574,
+    "throughput_speedup": 1.5029973435361847,
+    "throughput_gain_percent": 50.299734353618476,
+    "target_gain_percent": 50.0,
+    "sample_count_per_arm": 2,
+    "measured_abba_target_passed": true,
+    "robust_target_passed": false,
+    "robustness_note": "The measured median clears the target by 0.30 percentage points; additional low-load repetitions are required before claiming a confidence-bound or cross-host 50% gain.",
+    "max_rss_bytes": 3132866560,
+    "max_rss_limit_bytes": 8589934592,
+    "max_rss_within_limit": true
+  },
+  "fidelity": {
+    "token_ids_match": true,
+    "generated_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "route_hashes_match": true,
+    "route_sha256": "2f11f50ee01d868f6552ec63b59a96652492efa18fbb461f1e4fd7df0ff4c0e9",
+    "exact_top8_invariant_passed": true,
+    "selected_expert_slots_per_run": 4160,
+    "exact_expert_slots_executed_per_run": 4160,
+    "missing_expert_slots_per_run": 0,
+    "skipped_expert_slots_per_run": 0
+  },
+  "packed_cache_smoke": {
+    "purpose": "Verify one-worker versus eight-worker parity when resident packed q4 payloads use the pool in the persistent-suite path; wall time is not an acceptance comparison.",
+    "control_wall_s": 20.268019958166406,
+    "candidate_wall_s": 15.714008874958381,
+    "control_expert_workers": 1,
+    "candidate_expert_workers": 8,
+    "generated_token_ids": [
+      11751
+    ],
+    "text": "The capital of France is Paris",
+    "generated_score_control": 17.766305923461914,
+    "generated_score_candidate": 17.766305923461914,
+    "generated_score_exact_match": true,
+    "route_timelines_match": true,
+    "route_sha256": "aa020a08ac518e61427b9110533cd6352885f521a9d349b47324b12412dbe784",
+    "selected_expert_slots": 1920,
+    "exact_expert_slots_executed": 1920,
+    "missing_expert_slots": 0,
+    "skipped_expert_slots": 0,
+    "parallel_moe_calls": 346,
+    "expert_workers": 8,
+    "library_cache_hit": true,
+    "control_sequential_native_calls": 1920,
+    "candidate_sequential_native_calls": 70,
+    "max_rss_bytes": 3859972096,
+    "max_rss_within_limit": true
+  },
+  "decision": "Use the persistent eight-worker native q4 expert pool on the validated 11-core M3 Pro and retain --native-expert-workers 1 as the sequential control. Other Apple Silicon hosts use a logical-core-capped default but require their own throughput validation."
+}

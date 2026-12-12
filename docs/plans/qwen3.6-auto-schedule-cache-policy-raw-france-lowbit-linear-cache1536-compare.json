@@ -1,0 +1,141 @@
+{
+  "artifacts": {
+    "baseline_native_lowbit_linear_no_linear_cache": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-native-lowbit-linear.json",
+    "lowbit_linear_cache1536": "docs/plans/qwen3.6-auto-schedule-cache-policy-raw-france-8tok-lowbit-linear-cache1536.json"
+  },
+  "case": "raw_france",
+  "fidelity": {
+    "first_id_mismatch": null,
+    "generated_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "generated_token_texts": [
+      " Paris",
+      ",",
+      " a",
+      " city",
+      " renowned",
+      " for",
+      " its",
+      " iconic"
+    ],
+    "layers_compared": 520,
+    "max_abs_score_delta": 0.0,
+    "max_weight_abs_delta": 0.0,
+    "mean_weight_abs_delta": 0.0,
+    "route_json_exact_match": true,
+    "rows_compared": 13,
+    "score_deltas": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "text_matches": true,
+    "token_ids_match": true,
+    "token_texts_match": true,
+    "top_expert_id_mismatch_layers": 0,
+    "top_expert_ids_match": true
+  },
+  "kind": "qwen3.6_lowbit_linear_cache1536_compare",
+  "lowbit_linear_cache": {
+    "budget_bytes": 1610612736,
+    "enabled": true,
+    "entries": 310,
+    "evictions": 0,
+    "hits": 3720,
+    "loaded_bytes": 1497088000,
+    "loaded_entries": 310,
+    "misses": 310,
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 1497088000,
+    "skipped_insertions": 0
+  },
+  "native_stats": {
+    "compiled": true,
+    "enabled": true,
+    "expert_calls": 4160,
+    "fallback_expert_calls": 0,
+    "fused_expert_calls": 4160,
+    "linear_calls": 4030,
+    "native_linear_calls": 4030,
+    "python_expert_calls": 0,
+    "python_linear_calls": 0
+  },
+  "notes": [
+    "Exact local-source runtime optimization only; compression gate remains closed.",
+    "Cache stores packed q4/q8 qlinear tensors, not dequantized matrices."
+  ],
+  "resource_guard": {
+    "baseline_max_rss_bytes": 2334162944,
+    "cache_max_rss_bytes": 3926835200,
+    "cache_max_rss_within_limit": true,
+    "max_rss_limit_bytes": 8589934592
+  },
+  "status": "accepted_exact_local_runtime_candidate",
+  "timing_s": {
+    "baseline_wall": 24.281667459057644,
+    "cache_wall": 14.403350375010632,
+    "sections": {
+      "decode.feedback_step": {
+        "baseline": 12.283189958892763,
+        "cache": 7.252874125144444,
+        "delta_s": -5.030315833748318
+      },
+      "decode.logits": {
+        "baseline": 2.879567999858409,
+        "cache": 2.814979582792148,
+        "delta_s": -0.06458841706626117
+      },
+      "mixer.full_attention": {
+        "baseline": 1.6143617088673636,
+        "cache": 0.6022325411904603,
+        "delta_s": -1.0121291676769033
+      },
+      "mixer.linear_attention": {
+        "baseline": 6.6295656689908355,
+        "cache": 2.463534238981083,
+        "delta_s": -4.1660314300097525
+      },
+      "packed_cache_schedule.before": {
+        "baseline": 5.762470417656004,
+        "cache": 4.848276791162789,
+        "delta_s": -0.9141936264932156
+      },
+      "prefill": {
+        "baseline": 8.831980583025143,
+        "cache": 4.0413904580054805,
+        "delta_s": -4.790590125019662
+      },
+      "source_cache_schedule.before": {
+        "baseline": 1.1740737492218614,
+        "cache": 0.7203473729314283,
+        "delta_s": -0.4537263762904331
+      },
+      "sparse_moe": {
+        "baseline": 5.84330503095407,
+        "cache": 2.6121986667858437,
+        "delta_s": -3.2311063641682267
+      },
+      "step_token_total": {
+        "baseline": 14.155425581964664,
+        "cache": 5.702634293702431,
+        "delta_s": -8.452791288262233
+      }
+    },
+    "wall_delta_s": -9.878317084047012,
+    "wall_speedup_pct": 40.682202326933535
+  }
+}

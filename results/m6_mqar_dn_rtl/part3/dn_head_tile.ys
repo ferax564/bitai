@@ -1,0 +1,27 @@
+# Copyright 2026 BitAi Contributors
+# SPDX-License-Identifier: Apache-2.0
+# Yosys template for the M6 head tiles (run_dn.sh substitutes dn_head_tile /home/user/pdk/sky130_fd_sc_hd__tt_025C_1v80.lib rpt/dn_head_tile 20000). Same recipe as
+# rtl_xrac/synth.ys: coarse RTL stat ($mul gate, before alumacc folds $mul into $macc), then sky130hd ABC mapping.
+read_verilog -sv dn_head_tile.sv
+hierarchy -check -top dn_head_tile
+proc
+flatten
+opt_expr
+opt_clean
+check -assert
+opt -nodffe -nosdff
+wreduce
+peepopt
+opt_clean
+tee -o rpt/dn_head_tile_coarse_stat.txt stat -width
+synth -top dn_head_tile -flatten
+tee -o rpt/dn_head_tile_generic_stat.txt stat
+dfflibmap -liberty /home/user/pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -D 20000 -liberty /home/user/pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt_clean
+hilomap -singleton -hicell sky130_fd_sc_hd__conb_1 HI -locell sky130_fd_sc_hd__conb_1 LO
+setundef -zero
+splitnets
+opt_clean
+tee -o rpt/dn_head_tile_mapped_stat.txt stat -liberty /home/user/pdk/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr -noexpr rpt/dn_head_tile_netlist.v

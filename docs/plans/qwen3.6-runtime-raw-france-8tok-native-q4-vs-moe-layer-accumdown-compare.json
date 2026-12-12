@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "moe_layer_accumdown": "docs/plans/qwen3.6-runtime-raw-france-8tok-native-moe-layer-accumdown.json",
+    "per_expert": "docs/plans/qwen3.6-runtime-raw-france-8tok-native-q4-perexpert-accumdown-baseline.json"
+  },
+  "decision": "keep_native_moe_layer_experimental_until_cross_prompt_32tok_confirms",
+  "exact_top8_invariant_passed": true,
+  "generated_token_ids": [
+    11751,
+    11,
+    264,
+    3177,
+    34756,
+    364,
+    1141,
+    25438
+  ],
+  "interpretation": "The direct-accumulation fused kernel preserves exact routed execution, but it is slower than per-expert native q4 on this 8-token raw-France trace. Keep native MoE-layer experimental and off by default. This is speed evidence only, not compression approval.",
+  "kernel_speedup_moe_vs_per_expert": 0.8208078084848577,
+  "kind": "qwen_native_q4_perexpert_vs_moe_layer_accumdown_8tok_compare",
+  "missing_expert_slots": 0,
+  "moe_layer_accumdown": {
+    "max_rss_bytes": 3247751168,
+    "native_compute_s": 11.574043383472599,
+    "native_expert_calls": 4160,
+    "native_moe_layer_calls_actual": 520,
+    "native_moe_layer_expert_slots": 4160,
+    "native_moe_layer_non_kernel_s_estimate": 0.020021209842525423,
+    "native_moe_layer_prepare_s": 0.018605913151986897,
+    "native_moe_layer_s": 11.594064593315125,
+    "wall_s": 20.026187667041086
+  },
+  "per_expert": {
+    "max_rss_bytes": 3216539648,
+    "native_compute_s": 9.500065184896812,
+    "native_expert_calls": 4160,
+    "native_expert_total_s": 9.511039084638469,
+    "native_moe_layer_calls_actual": 0,
+    "native_python_dispatch_s_estimate": 0.010973899741657078,
+    "wall_s": 18.612934291013516
+  },
+  "prompt": "The capital of France is",
+  "same_token_ids": true,
+  "selected_expert_slots": 4160,
+  "skipped_expert_slots": 0,
+  "text": "The capital of France is Paris, a city renowned for its iconic",
+  "wall_speedup_moe_vs_per_expert": 0.9294297347291173
+}

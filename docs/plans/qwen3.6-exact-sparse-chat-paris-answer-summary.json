@@ -1,0 +1,73 @@
+{
+  "answer_token_observed": "Paris",
+  "combined_generated_text": "The capital of France is **Paris",
+  "conclusion": "The exact sparse plain path produces the answer token Paris after a markdown-bold opener. No selected top-8 experts were dropped in the probes.",
+  "final_full_prefix_q4_bytes": 741408768,
+  "final_full_prefix_q4_slots": 419,
+  "kind": "qwen_exact_sparse_chat_answer_probe",
+  "max_observed_rss_bytes": 2580791296,
+  "minimum_no_evict_q4_cache_mb": 708,
+  "runs": [
+    {
+      "artifact": "docs/plans/qwen3.6-greedy-chat-5tok-plain-routeprefetch704.json",
+      "fallback_source_quant_bytes_last_step": 681246720,
+      "fallback_unique_layer_experts_last_step": 385,
+      "generated_tokens": [
+        "The",
+        " capital",
+        " of",
+        " France",
+        " is"
+      ],
+      "missing_expert_count_last_step": 0,
+      "q4_cache": {
+        "budget_bytes": 738197504,
+        "enabled": true,
+        "entries": 385,
+        "evictions": 0,
+        "hits": 1751,
+        "misses": 385,
+        "resident_bytes": 681246720
+      },
+      "text_tail": "m_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-greedy-chat-after-france-is-1tok-routeprefetch704.json",
+      "fallback_source_quant_bytes_last_step": 713097216,
+      "fallback_unique_layer_experts_last_step": 403,
+      "generated_tokens": [
+        " **"
+      ],
+      "missing_expert_count_last_step": 0,
+      "q4_cache": {
+        "budget_bytes": 738197504,
+        "enabled": true,
+        "entries": 403,
+        "evictions": 0,
+        "hits": 336,
+        "misses": 403,
+        "resident_bytes": 713097216
+      },
+      "text_tail": "tart|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **"
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-greedy-chat-after-france-is-bold-1tok-routeprefetch768.json",
+      "fallback_source_quant_bytes_last_step": 741408768,
+      "fallback_unique_layer_experts_last_step": 419,
+      "generated_tokens": [
+        "Paris"
+      ],
+      "missing_expert_count_last_step": 0,
+      "q4_cache": {
+        "budget_bytes": 805306368,
+        "enabled": true,
+        "entries": 419,
+        "evictions": 0,
+        "hits": 336,
+        "misses": 419,
+        "resident_bytes": 741408768
+      },
+      "text_tail": ">user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **Paris"
+    }
+  ]
+}

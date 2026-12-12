@@ -1,0 +1,418 @@
+{
+  "artifacts": {
+    "no_thinking": "docs/plans/qwen3.6-tool-json-tool_json_no_thinking-source-logit-lens.json",
+    "original": "docs/plans/qwen3.6-tool-json-tool_json_original-source-logit-lens.json"
+  },
+  "interpretation": "No-thinking control does not make the JSON token linearly readable early. It changes the late trajectory: { reaches rank 1 at layer 39 post-mixer and stays rank 1 after the final MoE, while the original prompt has { only rank 2 at layer 39 post-mixer and final MoE leaves <think> on top.",
+  "kind": "qwen_tool_json_prompt_control_lens_summary",
+  "no_thinking": {
+    "first_rank_1": {
+      "layer": 39,
+      "rank": 1,
+      "stage": "post_mixer",
+      "top_text": "{"
+    },
+    "first_rank_le_20": {
+      "layer": 39,
+      "rank": 1,
+      "stage": "post_mixer",
+      "top_text": "{"
+    },
+    "lens": [
+      {
+        "layer": 0,
+        "stage": "post_mixer",
+        "target_rank": 152,
+        "target_score": 3.4959635734558105,
+        "top_text": "\u5728"
+      },
+      {
+        "layer": 0,
+        "stage": "post_layer",
+        "target_rank": 512,
+        "target_score": 2.955855131149292,
+        "top_text": "\u4ee5\u4e0b"
+      },
+      {
+        "layer": 7,
+        "stage": "post_mixer",
+        "target_rank": 2072,
+        "target_score": 2.7795097827911377,
+        "top_text": " \"{\\\""
+      },
+      {
+        "layer": 7,
+        "stage": "post_layer",
+        "target_rank": 182,
+        "target_score": 4.525931358337402,
+        "top_text": "a"
+      },
+      {
+        "layer": 15,
+        "stage": "post_mixer",
+        "target_rank": 20996,
+        "target_score": 2.2790932655334473,
+        "top_text": " \"{\\\""
+      },
+      {
+        "layer": 15,
+        "stage": "post_layer",
+        "target_rank": 3690,
+        "target_score": 3.328958511352539,
+        "top_text": "ate"
+      },
+      {
+        "layer": 23,
+        "stage": "post_mixer",
+        "target_rank": 5089,
+        "target_score": 3.8007941246032715,
+        "top_text": "irmi"
+      },
+      {
+        "layer": 23,
+        "stage": "post_layer",
+        "target_rank": 5238,
+        "target_score": 3.7577085494995117,
+        "top_text": "irmi"
+      },
+      {
+        "layer": 31,
+        "stage": "post_mixer",
+        "target_rank": 9126,
+        "target_score": 5.310498237609863,
+        "top_text": "{\\\""
+      },
+      {
+        "layer": 31,
+        "stage": "post_layer",
+        "target_rank": 330,
+        "target_score": 6.449642181396484,
+        "top_text": "{\\\""
+      },
+      {
+        "layer": 39,
+        "stage": "post_mixer",
+        "target_rank": 1,
+        "target_score": 19.479581832885742,
+        "top_text": "{"
+      },
+      {
+        "layer": 39,
+        "stage": "post_layer",
+        "target_rank": 1,
+        "target_score": 25.004764556884766,
+        "top_text": "{"
+      }
+    ],
+    "max_rss_bytes": 1695055872,
+    "max_rss_gib": 1.579,
+    "prompt": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "target_rank": 1,
+    "target_score": 25.004764556884766,
+    "top_text": "{"
+  },
+  "original": {
+    "first_rank_1": null,
+    "first_rank_le_20": {
+      "layer": 39,
+      "rank": 2,
+      "stage": "post_mixer",
+      "top_text": "<think>"
+    },
+    "lens": [
+      {
+        "layer": 0,
+        "stage": "post_mixer",
+        "target_rank": 159,
+        "target_score": 3.0430996417999268,
+        "top_text": "at"
+      },
+      {
+        "layer": 0,
+        "stage": "post_layer",
+        "target_rank": 66,
+        "target_score": 4.259433746337891,
+        "top_text": "\n\n"
+      },
+      {
+        "layer": 7,
+        "stage": "post_mixer",
+        "target_rank": 988,
+        "target_score": 3.087198257446289,
+        "top_text": "\u2606\u2606"
+      },
+      {
+        "layer": 7,
+        "stage": "post_layer",
+        "target_rank": 156,
+        "target_score": 4.291119575500488,
+        "top_text": "ab"
+      },
+      {
+        "layer": 15,
+        "stage": "post_mixer",
+        "target_rank": 58749,
+        "target_score": 1.5891668796539307,
+        "top_text": "inia"
+      },
+      {
+        "layer": 15,
+        "stage": "post_layer",
+        "target_rank": 52943,
+        "target_score": 1.4952876567840576,
+        "top_text": "ixels"
+      },
+      {
+        "layer": 23,
+        "stage": "post_mixer",
+        "target_rank": 77875,
+        "target_score": 1.4107017517089844,
+        "top_text": "inia"
+      },
+      {
+        "layer": 23,
+        "stage": "post_layer",
+        "target_rank": 54456,
+        "target_score": 1.7648298740386963,
+        "top_text": "inia"
+      },
+      {
+        "layer": 31,
+        "stage": "post_mixer",
+        "target_rank": 172071,
+        "target_score": 1.0240459442138672,
+        "top_text": "_weather"
+      },
+      {
+        "layer": 31,
+        "stage": "post_layer",
+        "target_rank": 137085,
+        "target_score": 1.015846610069275,
+        "top_text": "_weather"
+      },
+      {
+        "layer": 39,
+        "stage": "post_mixer",
+        "target_rank": 2,
+        "target_score": 14.768598556518555,
+        "top_text": "<think>"
+      },
+      {
+        "layer": 39,
+        "stage": "post_layer",
+        "target_rank": 3,
+        "target_score": 20.094860076904297,
+        "top_text": "<think>"
+      }
+    ],
+    "max_rss_bytes": 1696186368,
+    "max_rss_gib": 1.58,
+    "prompt": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris.<|im_end|>\n<|im_start|>assistant\n",
+    "target_rank": 3,
+    "target_score": 20.094860076904297,
+    "top_text": "<think>"
+  },
+  "route_overlap": {
+    "exact_last_token_top8_match_count": 0,
+    "layer_count": 40,
+    "mean_last_token_top8_overlap": 0.475,
+    "min_last_token_top8_overlap": 0.0,
+    "note": "Prompt-control comparison, not a fidelity check: prompts intentionally differ.",
+    "worst_layers": [
+      {
+        "layer": 19,
+        "no_thinking": [
+          215,
+          167,
+          192,
+          116,
+          174,
+          101,
+          109,
+          26
+        ],
+        "original": [
+          143,
+          33,
+          11,
+          36,
+          86,
+          164,
+          75,
+          66
+        ],
+        "overlap": 0.0
+      },
+      {
+        "layer": 2,
+        "no_thinking": [
+          172,
+          106,
+          95,
+          57,
+          153,
+          41,
+          217,
+          119
+        ],
+        "original": [
+          167,
+          158,
+          153,
+          109,
+          10,
+          34,
+          93,
+          179
+        ],
+        "overlap": 0.125
+      },
+      {
+        "layer": 15,
+        "no_thinking": [
+          183,
+          87,
+          172,
+          242,
+          165,
+          162,
+          58,
+          11
+        ],
+        "original": [
+          50,
+          21,
+          165,
+          147,
+          159,
+          87,
+          215,
+          109
+        ],
+        "overlap": 0.25
+      },
+      {
+        "layer": 18,
+        "no_thinking": [
+          43,
+          204,
+          197,
+          175,
+          182,
+          152,
+          227,
+          34
+        ],
+        "original": [
+          175,
+          1,
+          245,
+          224,
+          138,
+          197,
+          203,
+          71
+        ],
+        "overlap": 0.25
+      },
+      {
+        "layer": 21,
+        "no_thinking": [
+          38,
+          2,
+          254,
+          203,
+          191,
+          130,
+          186,
+          95
+        ],
+        "original": [
+          20,
+          81,
+          251,
+          171,
+          224,
+          95,
+          254,
+          54
+        ],
+        "overlap": 0.25
+      },
+      {
+        "layer": 23,
+        "no_thinking": [
+          63,
+          108,
+          39,
+          160,
+          23,
+          193,
+          128,
+          81
+        ],
+        "original": [
+          80,
+          47,
+          60,
+          63,
+          221,
+          108,
+          242,
+          223
+        ],
+        "overlap": 0.25
+      },
+      {
+        "layer": 29,
+        "no_thinking": [
+          58,
+          109,
+          38,
+          87,
+          0,
+          192,
+          13,
+          5
+        ],
+        "original": [
+          233,
+          38,
+          109,
+          219,
+          22,
+          152,
+          211,
+          64
+        ],
+        "overlap": 0.25
+      },
+      {
+        "layer": 33,
+        "no_thinking": [
+          51,
+          93,
+          87,
+          85,
+          127,
+          83,
+          106,
+          50
+        ],
+        "original": [
+          127,
+          92,
+          93,
+          82,
+          220,
+          86,
+          130,
+          79
+        ],
+        "overlap": 0.25
+      }
+    ]
+  },
+  "target": "{",
+  "warning": "Local source-top8 lens under plain RMSNorm; official teacher comparison is still required."
+}

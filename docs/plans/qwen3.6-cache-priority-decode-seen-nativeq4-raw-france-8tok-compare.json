@@ -1,0 +1,201 @@
+{
+  "kind": "qwen_cache_priority_decode_seen_nativeq4_raw_france_8tok_compare",
+  "date": "2026-07-02",
+  "scope": "Raw France 8-token exact sparse native-q4 comparison: no-priority q4cache256 baseline vs reduced 5-slot decode-seen priority. Includes older full hotspot prefetch192 native-q4 run as context, not a same-plan match.",
+  "inputs": {
+    "baseline": "docs/plans/qwen3.6-cache-priority-nativeq4-raw-france-8tok-baseline-q4cache256.json",
+    "decode_seen_priority": "docs/plans/qwen3.6-cache-priority-decode-seen-nativeq4-raw-france-8tok-q4cache256.json",
+    "older_hotspot_prefetch192_nativeq4": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-8tok-nativeq4-q4cache256-prefetch192-pin-current.json",
+    "decode_seen_plan": "docs/plans/qwen3.6-cache-priority-decode-seen-plan.json"
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "baseline": {
+    "artifact_text": "The capital of France is Paris, a city renowned for its iconic",
+    "generated_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "generated_texts": [
+      " Paris",
+      ",",
+      " a",
+      " city",
+      " renowned",
+      " for",
+      " its",
+      " iconic"
+    ],
+    "max_rss_bytes": 1720565760,
+    "max_rss_within_limit": true,
+    "wall_s": 50.29335333395284,
+    "cache_priority": {
+      "available_rows": 0,
+      "budget_mib": 0,
+      "enabled": false,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 0,
+      "load_requests": 0,
+      "load_skipped": 0,
+      "path": "",
+      "selected_packed_slots": 0,
+      "selected_slots": 0,
+      "selected_source_slots": 0,
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "q4": {
+      "hits": 533,
+      "misses": 355,
+      "evictions": 204,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 355,
+      "loaded_bytes": 628162560
+    }
+  },
+  "decode_seen_priority": {
+    "artifact_text": "The capital of France is Paris, a city renowned for its iconic",
+    "generated_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "generated_texts": [
+      " Paris",
+      ",",
+      " a",
+      " city",
+      " renowned",
+      " for",
+      " its",
+      " iconic"
+    ],
+    "max_rss_bytes": 1798537216,
+    "max_rss_within_limit": true,
+    "wall_s": 49.661926792003214,
+    "cache_priority": {
+      "available_rows": 5,
+      "budget_mib": 16,
+      "enabled": true,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 5,
+      "load_requests": 5,
+      "load_skipped": 0,
+      "packed_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 0,
+        "requests": 0,
+        "skipped": 0
+      },
+      "path": "docs/plans/qwen3.6-cache-priority-decode-seen-plan.json",
+      "selected_packed_slots": 0,
+      "selected_slots": 5,
+      "selected_source_slots": 5,
+      "source_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 5,
+        "requests": 5,
+        "skipped": 0
+      },
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "q4": {
+      "hits": 538,
+      "misses": 355,
+      "evictions": 204,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 8847360,
+      "pinned_entries": 5,
+      "loaded_entries": 355,
+      "loaded_bytes": 628162560
+    }
+  },
+  "older_hotspot_prefetch192_nativeq4": {
+    "artifact_text": "The capital of France is Paris, a city renowned for its iconic",
+    "generated_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "generated_texts": [
+      " Paris",
+      ",",
+      " a",
+      " city",
+      " renowned",
+      " for",
+      " its",
+      " iconic"
+    ],
+    "max_rss_bytes": 1701216256,
+    "max_rss_within_limit": true,
+    "wall_s": 51.17908304196317,
+    "cache_priority": {
+      "enabled": false
+    },
+    "q4": {
+      "hits": 660,
+      "misses": 341,
+      "evictions": 190,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 199950336,
+      "pinned_entries": 113,
+      "loaded_entries": 341,
+      "loaded_bytes": 603389952
+    }
+  },
+  "delta_decode_seen_minus_baseline": {
+    "same_generated_token_ids": true,
+    "same_text": true,
+    "max_rss_bytes": 77971456,
+    "wall_s": -0.6314265419496223,
+    "q4": {
+      "hits": 5,
+      "misses": 0,
+      "evictions": 0,
+      "resident_bytes": 0,
+      "pinned_bytes": 8847360,
+      "pinned_entries": 5,
+      "loaded_entries": 0,
+      "loaded_bytes": 0
+    }
+  },
+  "delta_decode_seen_minus_older_hotspot_prefetch192": {
+    "same_generated_token_ids": true,
+    "same_text": true,
+    "max_rss_bytes": 97320960,
+    "wall_s": -1.5171562499599531,
+    "q4": {
+      "hits": -122,
+      "misses": 14,
+      "evictions": 14,
+      "resident_bytes": 0,
+      "pinned_bytes": -191102976,
+      "pinned_entries": -108,
+      "loaded_entries": 14,
+      "loaded_bytes": 24772608
+    }
+  },
+  "decision": "The reduced 5-slot exact pinning plan preserves the 8-token raw-France output under 8 GiB. In this single native-q4 run it is slightly faster than the no-priority baseline, but RSS is higher by about 78 MB and q4 miss/eviction counts are unchanged. It remains a small exact pinning hint, not an automatic policy."
+}

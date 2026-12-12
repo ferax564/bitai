@@ -1,0 +1,50 @@
+  step 0 loss 8.5001  2s
+  step 200 loss 6.0354  439s
+  CKPT {"step": 366, "tokens": 49920, "mark": 1500000, "bpb": 2.0501, "ppl": 149.85, "chars": 175985, "train_s": 790.1}
+  step 400 loss 5.1270  875s
+  step 600 loss 4.9017  1350s
+  CKPT {"step": 732, "tokens": 49920, "mark": 3000000, "bpb": 1.9396, "ppl": 114.39, "chars": 175985, "train_s": 1673.2}
+  step 800 loss 4.7623  1835s
+  step 1000 loss 4.6661  2179s
+  step 1200 loss 4.6055  2582s
+  step 1400 loss 4.5483  3102s
+  CKPT {"step": 1465, "tokens": 49920, "mark": 6000000, "bpb": 1.84, "ppl": 89.684, "chars": 175985, "train_s": 3218.1}
+  step 1600 loss 4.4974  3521s
+  step 1800 loss 4.4625  3993s
+  step 2000 loss 4.4232  4410s
+  step 2200 loss 4.3863  4803s
+  step 2400 loss 4.3698  5269s
+  step 2600 loss 4.3378  5684s
+  step 2800 loss 4.3139  6148s
+  CKPT {"step": 2930, "tokens": 49920, "mark": 12000000, "bpb": 1.7491, "ppl": 71.816, "chars": 175985, "train_s": 6453.2}
+  step 3000 loss 4.2966  6588s
+  step 3200 loss 4.2601  6994s
+  step 3400 loss 4.2398  7409s
+  step 3600 loss 4.2130  7872s
+  step 3800 loss 4.2017  8356s
+  step 4000 loss 4.1828  8741s
+  step 4200 loss 4.1584  9152s
+  CKPT {"step": 4395, "tokens": 49920, "mark": 18000000, "bpb": 1.6808, "ppl": 60.781, "chars": 175985, "train_s": 9614.6}
+  step 4400 loss 4.1264  9627s
+  step 4600 loss 4.1307  10075s
+  step 4800 loss 4.0967  10472s
+  step 5000 loss 4.0893  10871s
+  step 5200 loss 4.0605  11173s
+  step 5400 loss 4.0556  11550s
+  step 5600 loss 4.0402  11988s
+  step 5800 loss 4.0332  12387s
+  CKPT {"step": 5859, "tokens": 49920, "mark": 24000000, "bpb": 1.6332, "ppl": 54.106, "chars": 175985, "train_s": 12500.1}
+  step 6000 loss 4.0098  12798s
+  step 6200 loss 4.0013  13262s
+  step 6400 loss 3.9857  13823s
+  step 6600 loss 3.9714  14395s
+  step 6800 loss 3.9680  14947s
+  step 7000 loss 3.9660  15666s
+  step 7200 loss 3.9584  16264s
+  step 7400 loss 3.9575  16636s
+  step 7600 loss 3.9637  17063s
+  step 7800 loss 3.9529  17448s
+  step 7999 loss 3.9502  17866s
+  CKPT {"step": 8000, "tokens": 49920, "mark": 32768000, "bpb": 1.6077, "ppl": 50.831, "chars": 175985, "train_s": 17866.0}
+{"arm": "A1_topk8_dk256", "seed": 0, "steps": 8000, "B": 16, "T": 256, "train_tokens": 32768000, "lr": 0.006, "lr_source": "sweep optimum (300-step val BPB)", "params": 4210952, "tokens_per_param": 7.78, "pattern": "GLM:mix=conv,ffn=relu2,gate=sigmoid,topk=8,H=1", "train_s": 17866.0, "s_per_step": 2.2333, "train_wall_s_incl_val_marks": 17938.3, "flops_per_step_counted": 99673440256, "train_flops_counted": 797387522048000, "flops_note": "torch FlopCounterMode fwd+bwd of one B=16,T=256 step (matmul/conv-class ops; elementwise and solve_triangular not counted)", "torch": "2.15.0+cpu", "numpy": "2.5.5", "threads": 2, "ckpt_name": "A1_topk8_dk256_s0.pt", "ckpt_sha256": "d2aad81b137727d2fac29b597d650fd30c74ee116904616943209f174daaec62", "status": "complete", "eval_s": 1202.3}
+RUN DONE A1_topk8_dk256 0 {'bpb': 1.6983, 'ppl': 54.198, 'tokens': 49920, 'chars': 169313}

@@ -1,0 +1,213 @@
+{
+  "acceptance_passed": true,
+  "cache_profile": "perf",
+  "compression_candidate": false,
+  "device": "gpu",
+  "expected_token_ids": [
+    11751,
+    11,
+    264,
+    3177,
+    34756,
+    364,
+    1141,
+    25438
+  ],
+  "expert_bank": {
+    "bank_hits": 2792,
+    "bank_misses": 88,
+    "device_map_calls": 2792,
+    "experts": 2133,
+    "fallback_calls": 88,
+    "finalize": {
+      "device_lookup": true,
+      "experts": 2133,
+      "finalize_s": 0.6307905830908567,
+      "layers": 40,
+      "resident_sha256": "04ffaa9c2459b4aa0ca10f7325c68c065e206a15bd60f886ffd0d409bfec5aa4",
+      "trust_complete": false,
+      "validation_fallbacks": 22,
+      "validation_misses": 22
+    },
+    "finalize_s": 0.6307905830908567,
+    "finalized": true,
+    "layers": 40,
+    "resident_sha256": "04ffaa9c2459b4aa0ca10f7325c68c065e206a15bd60f886ffd0d409bfec5aa4"
+  },
+  "expert_cache": {
+    "budget_bytes": 4194304000,
+    "entries": 544,
+    "evictions": 1906,
+    "hits": 10457,
+    "load_s": 11.01691390061751,
+    "load_workers": 5,
+    "loaded_bytes": 9010544640,
+    "measurement_delta": {
+      "evictions": 0,
+      "hits": 1632,
+      "load_s": 0.0,
+      "load_workers": 0,
+      "loaded_bytes": 0,
+      "misses": 0
+    },
+    "misses": 4583,
+    "resident_bytes": 1069547520
+  },
+  "expert_layout": {
+    "layer_packs": 0,
+    "pack_budget_bytes": 0,
+    "pack_hits": 0,
+    "pack_misses": 0,
+    "pack_resident_bytes": 0,
+    "pack_retain_enabled": false,
+    "packed_experts": 0,
+    "source_loads": 4583
+  },
+  "float32_activations": true,
+  "generated_text": "Paris, a city renowned for its iconic landmarks such as the Eiffel Tower,",
+  "generated_token_ids": [
+    11751,
+    11,
+    264,
+    3177,
+    34756,
+    364,
+    1141,
+    25438,
+    57902,
+    1680,
+    430,
+    279,
+    242476,
+    300,
+    21262,
+    11
+  ],
+  "kind": "qwen_mlx_sparse_generate",
+  "local_dir": "~/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "memory": {
+    "core_active_bytes": 2818263560,
+    "final_active_bytes": 8097491468,
+    "limit_scope": "post-run observations, not hard guards; MLX Metal allocation and process RSS can overlap in unified memory; Metal values are zero and the Metal limit is ignored for --device cpu",
+    "max_metal_memory_bytes": 10737418240,
+    "max_rss_bytes": 10737418240,
+    "metal_cache_bytes": 100682680,
+    "peak_metal_bytes": 8199270820,
+    "peak_rss_bytes": 10700423168,
+    "within_metal_memory_limit": true,
+    "within_rss_limit": true
+  },
+  "pld": null,
+  "prefill": {
+    "step_size": 64
+  },
+  "prompt": "The capital of France is",
+  "prompt_token_count": 5,
+  "reference_match_scope": "known generated-token prefix for the built-in prompt; route IDs are recorded separately; bit-exact logits and hidden states are not validated",
+  "routes": {
+    "calls": 720,
+    "device_warm_calls": 698,
+    "dropped_selected_experts": 0,
+    "exact_top8_definition": "every router-selected top-8 expert row was resolved from the source q4 path and scheduled; this does not assert bit-exact logits",
+    "exact_top8_invariant": true,
+    "missing_source_q4_rows": 0,
+    "resident_fingerprint": "04ffaa9c2459b4aa0ca10f7325c68c065e206a15bd60f886ffd0d409bfec5aa4",
+    "route_sha256": "afe5edc258ba886af315acd51f47ea608bca53cdf8aa176d717c5e1b7c54feb8",
+    "route_sync_s": 0.0009325016289949417,
+    "scheduled_source_q4_slots": 6720,
+    "selected_expert_slots": 6720,
+    "unique_expert_requests": 6560
+  },
+  "runtime": {
+    "cpu_qmm_threads": null,
+    "default_device": "Device(gpu, 0)",
+    "device": "gpu",
+    "generation_stream_device": "gpu",
+    "mlx": "0.32.0",
+    "pid": 39015,
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "python": "3.11.11"
+  },
+  "target_10_tps_passed": null,
+  "target_tps": 0.0,
+  "teacher_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "technique": {
+    "path_b_expert_bank": true,
+    "pld": false,
+    "pld_max_draft": null,
+    "pld_max_ngram": null
+  },
+  "text": "The capital of France isParis, a city renowned for its iconic landmarks such as the Eiffel Tower,",
+  "timing": {
+    "conservative_decode_tps": 10.17457650932004,
+    "first_quartile_decode_tps": 10.010497458153354,
+    "generation_s": 2.20346283307299,
+    "last_quartile_decode_tps": 9.870844102824174,
+    "last_to_first_quartile_ratio": 0.9860493091464265,
+    "model_load_s": 0.7283496670424938,
+    "official_mlx_generation_tps": 10.852660465867771,
+    "prompt_tps": 11.584374651439493,
+    "sustain_min_ratio": 0.9,
+    "sustain_min_tokens": 8,
+    "sustainability_passed": true,
+    "tokenizer_load_s": 1.916886999970302,
+    "warm_request_scope": "measured stream_generate call only; excludes model/tokenizer load and the prompt-specific cold-fill run",
+    "warm_request_tps_including_prefill": 7.261297880702668,
+    "warm_sample_best_decode_tps": 10.480962034275262,
+    "warm_sample_decode_tps": [
+      9.318691324131239,
+      10.17457650932004,
+      10.480962034275262
+    ],
+    "warm_sample_median_decode_tps": 10.17457650932004,
+    "warm_samples": 3,
+    "warmups": [
+      {
+        "generation_s": 11.073514916934073,
+        "phase": "sequential",
+        "token_ids": [
+          11751,
+          11,
+          264,
+          3177,
+          34756,
+          364,
+          1141,
+          25438,
+          57902,
+          1680,
+          430,
+          279,
+          242476,
+          300,
+          21262,
+          11
+        ]
+      },
+      {
+        "generation_s": 3.979975791880861,
+        "phase": "sequential",
+        "token_ids": [
+          11751,
+          11,
+          264,
+          3177,
+          34756,
+          364,
+          1141,
+          25438,
+          57902,
+          1680,
+          430,
+          279,
+          242476,
+          300,
+          21262,
+          11
+        ]
+      }
+    ]
+  },
+  "token_id_reference_checked": true,
+  "token_id_reference_match": true
+}

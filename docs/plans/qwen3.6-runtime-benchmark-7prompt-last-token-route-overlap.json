@@ -1,0 +1,1066 @@
+{
+  "benchmark": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+  "cases": [
+    {
+      "case": "raw_france",
+      "extension_pack": "generated_packs/qwen3.6-runtime-hot-missing-extension256-routed",
+      "generated_count": 32,
+      "generated_suffix": " Paris, a city renowned for its iconic landmarks such as the Eiffel Tower, the Louvre Museum, and the Notre-Dame Cathedral. Paris is also famous",
+      "max_rss_bytes": 3073982464,
+      "prompt": "The capital of France is",
+      "unique_last_token_slots": 320
+    },
+    {
+      "case": "raw_fox",
+      "extension_pack": "",
+      "generated_count": 32,
+      "generated_suffix": " jumps over the lazy dog.\nThe quick brown fox jumps over the lazy dog.\nThe quick brown fox jumps over the lazy dog.\nThe quick brown",
+      "max_rss_bytes": 3082092544,
+      "prompt": "The quick brown fox",
+      "unique_last_token_slots": 320
+    },
+    {
+      "case": "raw_arithmetic",
+      "extension_pack": "",
+      "generated_count": 32,
+      "generated_suffix": "5 is a famous example of a mathematical error, often used to illustrate the concept of logical fallacies. This equation is not true in standard arithmetic, but it",
+      "max_rss_bytes": 3302096896,
+      "prompt": "2 + 2 = ",
+      "unique_last_token_slots": 320
+    },
+    {
+      "case": "tool_json_no_thinking",
+      "extension_pack": "generated_packs/qwen3.6-runtime-hot-missing-extension256-routed",
+      "generated_count": 32,
+      "generated_suffix": "\n\n<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Request:** \"Return only valid JSON with keys",
+      "max_rss_bytes": 3302096896,
+      "prompt": "Return only valid JSON with keys location and unit for the weather in Paris.",
+      "unique_last_token_slots": 320
+    },
+    {
+      "case": "chat_france_no_thinking",
+      "extension_pack": "",
+      "generated_count": 7,
+      "generated_suffix": "\n\n<think>\n\n</think>\n\nParis<|endoftext|>",
+      "max_rss_bytes": 3311026176,
+      "prompt": "Answer with one word only. What is the capital of France?",
+      "unique_last_token_slots": 320
+    },
+    {
+      "case": "coding_completion",
+      "extension_pack": "",
+      "generated_count": 32,
+      "generated_suffix": " a + b\n\ndef subtract(a, b):\n    return a - b\n\ndef multiply(a, b):\n    return a * b\n\ndef divide",
+      "max_rss_bytes": 3311026176,
+      "prompt": "def add(a, b):\n    return",
+      "unique_last_token_slots": 320
+    },
+    {
+      "case": "unknown_prose",
+      "extension_pack": "",
+      "generated_count": 32,
+      "generated_suffix": ", there was a young adventurer named Alex who loved exploring the mysterious world of computers. One day, Alex found himself in a very strange place called the \"Code",
+      "max_rss_bytes": 3311026176,
+      "prompt": "Once upon a time",
+      "unique_last_token_slots": 320
+    }
+  ],
+  "interpretation": "Last generated-token route overlap only. Useful for cache anchors and prompt-sensitivity inspection; not full trace coverage and not pruning/compression evidence.",
+  "kind": "qwen_benchmark_last_token_route_overlap",
+  "pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "pairwise_overlaps": [
+    {
+      "a": "raw_france",
+      "b": "raw_arithmetic",
+      "intersection": 64,
+      "jaccard": 0.1111111111111111,
+      "union": 576
+    },
+    {
+      "a": "raw_france",
+      "b": "unknown_prose",
+      "intersection": 43,
+      "jaccard": 0.07202680067001675,
+      "union": 597
+    },
+    {
+      "a": "raw_fox",
+      "b": "tool_json_no_thinking",
+      "intersection": 36,
+      "jaccard": 0.059602649006622516,
+      "union": 604
+    },
+    {
+      "a": "raw_arithmetic",
+      "b": "unknown_prose",
+      "intersection": 33,
+      "jaccard": 0.054365733113673806,
+      "union": 607
+    },
+    {
+      "a": "raw_fox",
+      "b": "unknown_prose",
+      "intersection": 30,
+      "jaccard": 0.04918032786885246,
+      "union": 610
+    },
+    {
+      "a": "raw_france",
+      "b": "chat_france_no_thinking",
+      "intersection": 23,
+      "jaccard": 0.03727714748784441,
+      "union": 617
+    },
+    {
+      "a": "raw_fox",
+      "b": "chat_france_no_thinking",
+      "intersection": 16,
+      "jaccard": 0.02564102564102564,
+      "union": 624
+    },
+    {
+      "a": "chat_france_no_thinking",
+      "b": "unknown_prose",
+      "intersection": 15,
+      "jaccard": 0.024,
+      "union": 625
+    },
+    {
+      "a": "raw_fox",
+      "b": "raw_arithmetic",
+      "intersection": 14,
+      "jaccard": 0.022364217252396165,
+      "union": 626
+    },
+    {
+      "a": "coding_completion",
+      "b": "unknown_prose",
+      "intersection": 13,
+      "jaccard": 0.02073365231259968,
+      "union": 627
+    },
+    {
+      "a": "chat_france_no_thinking",
+      "b": "coding_completion",
+      "intersection": 12,
+      "jaccard": 0.01910828025477707,
+      "union": 628
+    },
+    {
+      "a": "raw_france",
+      "b": "raw_fox",
+      "intersection": 12,
+      "jaccard": 0.01910828025477707,
+      "union": 628
+    },
+    {
+      "a": "raw_arithmetic",
+      "b": "tool_json_no_thinking",
+      "intersection": 11,
+      "jaccard": 0.017488076311605722,
+      "union": 629
+    },
+    {
+      "a": "raw_fox",
+      "b": "coding_completion",
+      "intersection": 11,
+      "jaccard": 0.017488076311605722,
+      "union": 629
+    },
+    {
+      "a": "tool_json_no_thinking",
+      "b": "chat_france_no_thinking",
+      "intersection": 10,
+      "jaccard": 0.015873015873015872,
+      "union": 630
+    },
+    {
+      "a": "tool_json_no_thinking",
+      "b": "coding_completion",
+      "intersection": 10,
+      "jaccard": 0.015873015873015872,
+      "union": 630
+    },
+    {
+      "a": "raw_arithmetic",
+      "b": "coding_completion",
+      "intersection": 9,
+      "jaccard": 0.014263074484944533,
+      "union": 631
+    },
+    {
+      "a": "raw_france",
+      "b": "coding_completion",
+      "intersection": 9,
+      "jaccard": 0.014263074484944533,
+      "union": 631
+    },
+    {
+      "a": "raw_france",
+      "b": "tool_json_no_thinking",
+      "intersection": 7,
+      "jaccard": 0.011058451816745656,
+      "union": 633
+    },
+    {
+      "a": "tool_json_no_thinking",
+      "b": "unknown_prose",
+      "intersection": 6,
+      "jaccard": 0.00946372239747634,
+      "union": 634
+    },
+    {
+      "a": "raw_arithmetic",
+      "b": "chat_france_no_thinking",
+      "intersection": 3,
+      "jaccard": 0.004709576138147566,
+      "union": 637
+    }
+  ],
+  "q4_bytes_per_expert": 1769472,
+  "top_global_slots_by_summed_weight": [
+    {
+      "expert": 148,
+      "layer": 27,
+      "max_weight": 0.27878645062446594,
+      "resident": true,
+      "summed_weight": 0.7447140216827393,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 130,
+      "layer": 16,
+      "max_weight": 0.24038642644882202,
+      "resident": true,
+      "summed_weight": 0.733878493309021,
+      "trace_count": 6,
+      "traces": [
+        "raw_france",
+        "raw_fox",
+        "raw_arithmetic",
+        "tool_json_no_thinking",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 6
+    },
+    {
+      "expert": 30,
+      "layer": 18,
+      "max_weight": 0.1716948002576828,
+      "resident": true,
+      "summed_weight": 0.6111521869897842,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "raw_arithmetic",
+        "tool_json_no_thinking",
+        "chat_france_no_thinking"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 52,
+      "layer": 8,
+      "max_weight": 0.31099173426628113,
+      "resident": true,
+      "summed_weight": 0.5829750299453735,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 221,
+      "layer": 2,
+      "max_weight": 0.46705663204193115,
+      "resident": true,
+      "summed_weight": 0.5774558782577515,
+      "trace_count": 2,
+      "traces": [
+        "raw_fox",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 9,
+      "layer": 9,
+      "max_weight": 0.3482590317726135,
+      "resident": true,
+      "summed_weight": 0.5713618919253349,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 173,
+      "layer": 38,
+      "max_weight": 0.37835294008255005,
+      "resident": true,
+      "summed_weight": 0.5577648282051086,
+      "trace_count": 2,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 199,
+      "layer": 3,
+      "max_weight": 0.45321083068847656,
+      "resident": true,
+      "summed_weight": 0.5324530452489853,
+      "trace_count": 2,
+      "traces": [
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 240,
+      "layer": 9,
+      "max_weight": 0.29274290800094604,
+      "resident": true,
+      "summed_weight": 0.5293149799108505,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 51,
+      "layer": 28,
+      "max_weight": 0.2115166038274765,
+      "resident": true,
+      "summed_weight": 0.5239043906331062,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 176,
+      "layer": 18,
+      "max_weight": 0.34019866585731506,
+      "resident": true,
+      "summed_weight": 0.5181853473186493,
+      "trace_count": 3,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "coding_completion"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 109,
+      "layer": 0,
+      "max_weight": 0.31493377685546875,
+      "resident": true,
+      "summed_weight": 0.515110194683075,
+      "trace_count": 2,
+      "traces": [
+        "raw_fox",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 194,
+      "layer": 22,
+      "max_weight": 0.3350261151790619,
+      "resident": true,
+      "summed_weight": 0.5022438019514084,
+      "trace_count": 2,
+      "traces": [
+        "raw_fox",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 54,
+      "layer": 26,
+      "max_weight": 0.17152053117752075,
+      "resident": true,
+      "summed_weight": 0.4987096041440964,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "raw_arithmetic",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 72,
+      "layer": 20,
+      "max_weight": 0.17999878525733948,
+      "resident": true,
+      "summed_weight": 0.4980134591460228,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 6,
+      "layer": 7,
+      "max_weight": 0.4914478659629822,
+      "resident": true,
+      "summed_weight": 0.4914478659629822,
+      "trace_count": 1,
+      "traces": [
+        "chat_france_no_thinking"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 70,
+      "layer": 22,
+      "max_weight": 0.20557650923728943,
+      "resident": true,
+      "summed_weight": 0.48737505823373795,
+      "trace_count": 3,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "chat_france_no_thinking"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 100,
+      "layer": 21,
+      "max_weight": 0.3380686640739441,
+      "resident": true,
+      "summed_weight": 0.48209626972675323,
+      "trace_count": 2,
+      "traces": [
+        "raw_arithmetic",
+        "coding_completion"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 176,
+      "layer": 30,
+      "max_weight": 0.4810229241847992,
+      "resident": true,
+      "summed_weight": 0.4810229241847992,
+      "trace_count": 1,
+      "traces": [
+        "coding_completion"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 196,
+      "layer": 6,
+      "max_weight": 0.2481217086315155,
+      "resident": true,
+      "summed_weight": 0.4767058789730072,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    }
+  ],
+  "top_global_slots_by_trace_count": [
+    {
+      "expert": 130,
+      "layer": 16,
+      "max_weight": 0.24038642644882202,
+      "resident": true,
+      "summed_weight": 0.733878493309021,
+      "trace_count": 6,
+      "traces": [
+        "raw_france",
+        "raw_fox",
+        "raw_arithmetic",
+        "tool_json_no_thinking",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 6
+    },
+    {
+      "expert": 30,
+      "layer": 18,
+      "max_weight": 0.1716948002576828,
+      "resident": true,
+      "summed_weight": 0.6111521869897842,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "raw_arithmetic",
+        "tool_json_no_thinking",
+        "chat_france_no_thinking"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 54,
+      "layer": 26,
+      "max_weight": 0.17152053117752075,
+      "resident": true,
+      "summed_weight": 0.4987096041440964,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "raw_arithmetic",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 72,
+      "layer": 20,
+      "max_weight": 0.17999878525733948,
+      "resident": true,
+      "summed_weight": 0.4980134591460228,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 73,
+      "layer": 36,
+      "max_weight": 0.14696650207042694,
+      "resident": true,
+      "summed_weight": 0.4678606241941452,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "chat_france_no_thinking",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 186,
+      "layer": 20,
+      "max_weight": 0.14319893717765808,
+      "resident": true,
+      "summed_weight": 0.457897424697876,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "chat_france_no_thinking",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 199,
+      "layer": 7,
+      "max_weight": 0.16855710744857788,
+      "resident": true,
+      "summed_weight": 0.4438830018043518,
+      "trace_count": 4,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "coding_completion",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 1,
+      "layer": 12,
+      "max_weight": 0.18001243472099304,
+      "resident": true,
+      "summed_weight": 0.43755318224430084,
+      "trace_count": 4,
+      "traces": [
+        "raw_france",
+        "raw_fox",
+        "raw_arithmetic",
+        "tool_json_no_thinking"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 233,
+      "layer": 16,
+      "max_weight": 0.129030242562294,
+      "resident": true,
+      "summed_weight": 0.42599229514598846,
+      "trace_count": 4,
+      "traces": [
+        "raw_fox",
+        "raw_arithmetic",
+        "chat_france_no_thinking",
+        "unknown_prose"
+      ],
+      "uses": 4
+    },
+    {
+      "expert": 148,
+      "layer": 27,
+      "max_weight": 0.27878645062446594,
+      "resident": true,
+      "summed_weight": 0.7447140216827393,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 52,
+      "layer": 8,
+      "max_weight": 0.31099173426628113,
+      "resident": true,
+      "summed_weight": 0.5829750299453735,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 9,
+      "layer": 9,
+      "max_weight": 0.3482590317726135,
+      "resident": true,
+      "summed_weight": 0.5713618919253349,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 51,
+      "layer": 28,
+      "max_weight": 0.2115166038274765,
+      "resident": true,
+      "summed_weight": 0.5239043906331062,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 176,
+      "layer": 18,
+      "max_weight": 0.34019866585731506,
+      "resident": true,
+      "summed_weight": 0.5181853473186493,
+      "trace_count": 3,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "coding_completion"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 70,
+      "layer": 22,
+      "max_weight": 0.20557650923728943,
+      "resident": true,
+      "summed_weight": 0.48737505823373795,
+      "trace_count": 3,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "chat_france_no_thinking"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 196,
+      "layer": 6,
+      "max_weight": 0.2481217086315155,
+      "resident": true,
+      "summed_weight": 0.4767058789730072,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 0,
+      "layer": 21,
+      "max_weight": 0.19276157021522522,
+      "resident": true,
+      "summed_weight": 0.4416734501719475,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_fox",
+        "raw_arithmetic"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 225,
+      "layer": 14,
+      "max_weight": 0.2713346481323242,
+      "resident": true,
+      "summed_weight": 0.4405865967273712,
+      "trace_count": 3,
+      "traces": [
+        "raw_fox",
+        "tool_json_no_thinking",
+        "chat_france_no_thinking"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 101,
+      "layer": 11,
+      "max_weight": 0.16703173518180847,
+      "resident": true,
+      "summed_weight": 0.438593789935112,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 40,
+      "layer": 10,
+      "max_weight": 0.18650437891483307,
+      "resident": true,
+      "summed_weight": 0.43377361446619034,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 3
+    }
+  ],
+  "top_missing_slots_by_summed_weight": [
+    {
+      "expert": 231,
+      "layer": 16,
+      "max_weight": 0.23890532553195953,
+      "resident": false,
+      "summed_weight": 0.40791091322898865,
+      "trace_count": 2,
+      "traces": [
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 9,
+      "layer": 21,
+      "max_weight": 0.26718592643737793,
+      "resident": false,
+      "summed_weight": 0.3781641572713852,
+      "trace_count": 2,
+      "traces": [
+        "raw_arithmetic",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 104,
+      "layer": 14,
+      "max_weight": 0.3779424726963043,
+      "resident": false,
+      "summed_weight": 0.3779424726963043,
+      "trace_count": 1,
+      "traces": [
+        "chat_france_no_thinking"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 187,
+      "layer": 6,
+      "max_weight": 0.28405243158340454,
+      "resident": false,
+      "summed_weight": 0.37713080644607544,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "chat_france_no_thinking"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 232,
+      "layer": 29,
+      "max_weight": 0.2216423600912094,
+      "resident": false,
+      "summed_weight": 0.3614116460084915,
+      "trace_count": 2,
+      "traces": [
+        "raw_fox",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 30,
+      "layer": 28,
+      "max_weight": 0.2691025733947754,
+      "resident": false,
+      "summed_weight": 0.349919855594635,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "unknown_prose"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 161,
+      "layer": 5,
+      "max_weight": 0.2918396294116974,
+      "resident": false,
+      "summed_weight": 0.3369010388851166,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 94,
+      "layer": 7,
+      "max_weight": 0.12286457419395447,
+      "resident": false,
+      "summed_weight": 0.3263471946120262,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "chat_france_no_thinking",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 241,
+      "layer": 39,
+      "max_weight": 0.3260210454463959,
+      "resident": false,
+      "summed_weight": 0.3260210454463959,
+      "trace_count": 1,
+      "traces": [
+        "raw_arithmetic"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 235,
+      "layer": 18,
+      "max_weight": 0.1761067509651184,
+      "resident": false,
+      "summed_weight": 0.32492968440055847,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "chat_france_no_thinking"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 241,
+      "layer": 32,
+      "max_weight": 0.2934807538986206,
+      "resident": false,
+      "summed_weight": 0.2934807538986206,
+      "trace_count": 1,
+      "traces": [
+        "coding_completion"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 212,
+      "layer": 20,
+      "max_weight": 0.14801029860973358,
+      "resident": false,
+      "summed_weight": 0.2909623086452484,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 0,
+      "layer": 9,
+      "max_weight": 0.12899307906627655,
+      "resident": false,
+      "summed_weight": 0.29002440348267555,
+      "trace_count": 3,
+      "traces": [
+        "raw_france",
+        "chat_france_no_thinking",
+        "unknown_prose"
+      ],
+      "uses": 3
+    },
+    {
+      "expert": 77,
+      "layer": 32,
+      "max_weight": 0.17781563103199005,
+      "resident": false,
+      "summed_weight": 0.2860579714179039,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 191,
+      "layer": 12,
+      "max_weight": 0.28330883383750916,
+      "resident": false,
+      "summed_weight": 0.28330883383750916,
+      "trace_count": 1,
+      "traces": [
+        "raw_france"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 203,
+      "layer": 16,
+      "max_weight": 0.2719758152961731,
+      "resident": false,
+      "summed_weight": 0.2719758152961731,
+      "trace_count": 1,
+      "traces": [
+        "coding_completion"
+      ],
+      "uses": 1
+    },
+    {
+      "expert": 228,
+      "layer": 4,
+      "max_weight": 0.2014644742012024,
+      "resident": false,
+      "summed_weight": 0.26921506971120834,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "tool_json_no_thinking"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 229,
+      "layer": 29,
+      "max_weight": 0.16536490619182587,
+      "resident": false,
+      "summed_weight": 0.2654314860701561,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "raw_arithmetic"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 85,
+      "layer": 6,
+      "max_weight": 0.19394057989120483,
+      "resident": false,
+      "summed_weight": 0.26458144932985306,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "chat_france_no_thinking"
+      ],
+      "uses": 2
+    },
+    {
+      "expert": 139,
+      "layer": 21,
+      "max_weight": 0.16315169632434845,
+      "resident": false,
+      "summed_weight": 0.2636607140302658,
+      "trace_count": 2,
+      "traces": [
+        "raw_france",
+        "chat_france_no_thinking"
+      ],
+      "uses": 2
+    }
+  ],
+  "top_shared_slots_by_summed_weight": [],
+  "totals": {
+    "case_count": 7,
+    "last_token_slots_per_case": 320,
+    "pack_coverage_union": {
+      "missing_q4_bytes": 619315200,
+      "missing_q4_mib": 590.625,
+      "missing_slots": 350,
+      "resident_slot_fraction": 0.8177083333333334,
+      "resident_slots": 1570
+    },
+    "shared_slots_all_cases": 0,
+    "union_q4_bytes": 3397386240,
+    "union_q4_mib": 3240.0,
+    "unique_layer_expert_slots_union": 1920
+  }
+}

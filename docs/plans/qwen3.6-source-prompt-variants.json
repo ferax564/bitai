@@ -1,0 +1,45 @@
+{
+  "kind": "qwen3.6-source-top8-prompt-variant-summary",
+  "max_rss_gib": 1.57,
+  "cases": [
+    {
+      "prompt": "2 + 2 = ",
+      "top_text": " ",
+      "target": "4",
+      "target_rank": 14,
+      "note": "best arithmetic target rank, but greedy starts with another space"
+    },
+    {
+      "prompt": "2 + 2 =",
+      "top_text": "a",
+      "target": "4",
+      "target_rank": 33
+    },
+    {
+      "prompt": "2+2=",
+      "top_text": "uer",
+      "target": "4",
+      "target_rank": 1192
+    },
+    {
+      "prompt": "Question: What is 2 + 2?\\nAnswer:",
+      "top_text": " ",
+      "target": "4",
+      "target_rank": 1882
+    },
+    {
+      "prompt": "The capital of France is",
+      "top_text": "ien",
+      "target": " Paris",
+      "target_rank": 22836
+    },
+    {
+      "prompt": "Q: What is the capital of France?\\nA:",
+      "top_text": " (",
+      "target": " Paris",
+      "target_rank": 12506,
+      "note": "Q/A improves Paris rank but still does not put it near the top"
+    }
+  ],
+  "conclusion": "Simple spacing and Q/A prompt variants do not explain the source-top8 quality failure."
+}

@@ -1,0 +1,267 @@
+{
+  "kind": "qwen_cache_priority_slot_use_summary",
+  "date": "2026-07-02",
+  "scope": "Partial route-use readout from generated-step last_token_routes in three 3-token priority runs. This does not include every prompt-prefill token route.",
+  "inputs": {
+    "priority_plan": "docs/plans/qwen3.6-current-cache-priority-plan.json",
+    "priority_runs": [
+      "docs/plans/qwen3.6-cache-priority-plan-priority-3tok-cache256-32.json",
+      "docs/plans/qwen3.6-cache-priority-plan-raw-fox-priority-3tok-cache256-32.json",
+      "docs/plans/qwen3.6-cache-priority-plan-raw-arithmetic-priority-3tok-cache256-32.json"
+    ]
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "logged_cases": 3,
+  "logged_steps_total": 9,
+  "priority_slot_count": 10,
+  "priority_slots_seen_count": 5,
+  "priority_slots_unseen_count": 5,
+  "seen_slots": [
+    "20:183",
+    "14:104",
+    "31:8",
+    "22:181",
+    "5:102"
+  ],
+  "unseen_slots": [
+    "7:125",
+    "21:171",
+    "26:61",
+    "30:223",
+    "39:110"
+  ],
+  "cases": [
+    {
+      "case": "raw_france",
+      "artifact": "docs/plans/qwen3.6-cache-priority-plan-priority-3tok-cache256-32.json",
+      "prompt": "The capital of France is",
+      "text": "The capital of France is Paris, a",
+      "logged_steps": 3,
+      "priority_slots_seen": [
+        "14:104",
+        "20:183",
+        "22:181",
+        "31:8",
+        "5:102"
+      ],
+      "priority_slots_seen_count": 5
+    },
+    {
+      "case": "raw_fox",
+      "artifact": "docs/plans/qwen3.6-cache-priority-plan-raw-fox-priority-3tok-cache256-32.json",
+      "prompt": "The quick brown fox",
+      "text": "The quick brown fox jumps over the",
+      "logged_steps": 3,
+      "priority_slots_seen": [],
+      "priority_slots_seen_count": 0
+    },
+    {
+      "case": "raw_arithmetic",
+      "artifact": "docs/plans/qwen3.6-cache-priority-plan-raw-arithmetic-priority-3tok-cache256-32.json",
+      "prompt": "2 + 2 =",
+      "text": "2 + 2 = 5 is",
+      "logged_steps": 3,
+      "priority_slots_seen": [],
+      "priority_slots_seen_count": 0
+    }
+  ],
+  "rows": [
+    {
+      "slot": "20:183",
+      "layer": 20,
+      "expert": 183,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "selected_in_logged_routes": 3,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.42414301,
+      "cases_seen": [
+        "raw_france"
+      ],
+      "case_rows": [
+        {
+          "case": "raw_france",
+          "step": 1,
+          "rank": 3,
+          "weight": 0.14691860973834991
+        },
+        {
+          "case": "raw_france",
+          "step": 2,
+          "rank": 2,
+          "weight": 0.17016907036304474
+        },
+        {
+          "case": "raw_france",
+          "step": 3,
+          "rank": 6,
+          "weight": 0.10705532878637314
+        }
+      ]
+    },
+    {
+      "slot": "14:104",
+      "layer": 14,
+      "expert": 104,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "selected_in_logged_routes": 2,
+      "top1_in_logged_routes": 1,
+      "summed_logged_weight": 0.73843035,
+      "cases_seen": [
+        "raw_france"
+      ],
+      "case_rows": [
+        {
+          "case": "raw_france",
+          "step": 1,
+          "rank": 3,
+          "weight": 0.14454975724220276
+        },
+        {
+          "case": "raw_france",
+          "step": 2,
+          "rank": 1,
+          "weight": 0.5938805937767029
+        }
+      ]
+    },
+    {
+      "slot": "31:8",
+      "layer": 31,
+      "expert": 8,
+      "cache_priority_tier": "tier0_protected_exact_when_selected",
+      "runtime_role": "exact when selected; prompt-local causal diagnostic",
+      "selected_in_logged_routes": 2,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.20371531,
+      "cases_seen": [
+        "raw_france"
+      ],
+      "case_rows": [
+        {
+          "case": "raw_france",
+          "step": 2,
+          "rank": 8,
+          "weight": 0.0761343240737915
+        },
+        {
+          "case": "raw_france",
+          "step": 3,
+          "rank": 3,
+          "weight": 0.12758098542690277
+        }
+      ]
+    },
+    {
+      "slot": "22:181",
+      "layer": 22,
+      "expert": 181,
+      "cache_priority_tier": "tier0_protected_exact_when_selected",
+      "runtime_role": "protected exact route when selected",
+      "selected_in_logged_routes": 2,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.19746292,
+      "cases_seen": [
+        "raw_france"
+      ],
+      "case_rows": [
+        {
+          "case": "raw_france",
+          "step": 2,
+          "rank": 4,
+          "weight": 0.11261500418186188
+        },
+        {
+          "case": "raw_france",
+          "step": 3,
+          "rank": 8,
+          "weight": 0.08484791219234467
+        }
+      ]
+    },
+    {
+      "slot": "5:102",
+      "layer": 5,
+      "expert": 102,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "selected_in_logged_routes": 1,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.08289111,
+      "cases_seen": [
+        "raw_france"
+      ],
+      "case_rows": [
+        {
+          "case": "raw_france",
+          "step": 3,
+          "rank": 7,
+          "weight": 0.08289111405611038
+        }
+      ]
+    },
+    {
+      "slot": "7:125",
+      "layer": 7,
+      "expert": 125,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "selected_in_logged_routes": 0,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.0,
+      "cases_seen": [],
+      "case_rows": []
+    },
+    {
+      "slot": "21:171",
+      "layer": 21,
+      "expert": 171,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "selected_in_logged_routes": 0,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.0,
+      "cases_seen": [],
+      "case_rows": []
+    },
+    {
+      "slot": "26:61",
+      "layer": 26,
+      "expert": 61,
+      "cache_priority_tier": "tier2_exact_packed_schedule_resident",
+      "runtime_role": "post-use cache eviction hint, exact before selected use",
+      "selected_in_logged_routes": 0,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.0,
+      "cases_seen": [],
+      "case_rows": []
+    },
+    {
+      "slot": "30:223",
+      "layer": 30,
+      "expert": 223,
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "runtime_role": "exact cache residency lead",
+      "selected_in_logged_routes": 0,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.0,
+      "cases_seen": [],
+      "case_rows": []
+    },
+    {
+      "slot": "39:110",
+      "layer": 39,
+      "expert": 110,
+      "cache_priority_tier": "tier2_exact_packed_schedule_resident",
+      "runtime_role": "first local low-rank experiment target, exact in accepted runtime",
+      "selected_in_logged_routes": 0,
+      "top1_in_logged_routes": 0,
+      "summed_logged_weight": 0.0,
+      "cases_seen": [],
+      "case_rows": []
+    }
+  ],
+  "decision": "Use this as a partial circuit/cache readout only. Several priority slots fire in logged decode states, but unseen slots may still matter during prefill or other prompts. Do not prune or auto-pin from this summary alone."
+}

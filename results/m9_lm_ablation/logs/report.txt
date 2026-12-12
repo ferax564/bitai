@@ -1,0 +1,110 @@
+| arm | params | lr | s/step | val PPL | test BPB | test PPL | vs FPGDN 45.87 | vs BITNET 52.72 | vs DN4 62.08 | extrap all16 | extrap spec4 |
+| A1_fdn4_conv4 | 4,217,120 | 0.004 | 0.871 | 39.78 | 1.5794 | 40.983 | -10.65 % | -22.26 % | -33.98 % | -5.01 % | +4.58 % |
+| A2_dn4_conv4_fphead | 4,217,120 | 0.004 | 0.995 | 59.068 | 1.7616 | 62.885 | +37.09 % | +19.28 % | +1.3 % | +1.88 % | -1.56 % |
+| A3_dn4_conv4_ternhead | 4,217,120 | 0.003 | 1.003 | 63.742 | 1.7903 | 67.277 | +46.67 % | +27.61 % | +8.37 % | +3.3 % | -1.61 % |
+| A4_bitnet_gdn | 4,207,120 | 0.004 | 0.925 | 49.967 | 1.688 | 52.902 | +15.33 % | +0.35 % | -14.78 % | -1.1 % | -9.83 % |
+
+| tokens | A1_fdn4_conv4 | A2_dn4_conv4_fphead | A3_dn4_conv4_ternhead | A4_bitnet_gdn | M8A FPTF | M8A FPGDN | M8A BITNET | M8A DN4 |
+| 1,500,000 | 134.996 | 164.453 | 172.933 | 168.414 | 198.246 | 199.834 | 228.614 | 166.427 |
+| 3,000,000 | 100.433 | 132.122 | 134.831 | 114.822 | 127.456 | 116.795 | 137.912 | 126.365 |
+| 6,000,000 | 76.424 | 101.796 | 117.749 | 87.141 | 90.574 | 82.484 | 99.855 | 100.325 |
+| 12,000,000 | 56.55 | 88.115 | 102.254 | 69.358 | 67.572 | 61.974 | 75.523 | 82.384 |
+| 18,000,000 | 47.483 | 71.753 | 77.665 | 59.708 | 53.263 | 52.12 | 63.543 | 72.881 |
+| 24,000,000 | 42.087 | 64.502 | 68.557 | 54.068 | 47.107 | 46.609 | 55.047 | 66.546 |
+| 32,768,000 | 39.78 | 59.068 | 63.742 | 49.967 | 44.418 | 43.907 | 50.362 | 59.614 |
+
+{
+ "G1": {
+  "A2_test_ppl": 62.885,
+  "vs_FPGDN_pct": 37.09,
+  "vs_BITNET_pct": 19.28,
+  "verdict": "KILL"
+ },
+ "G2": {
+  "chain": [
+   [
+    "FPGDN (M8A)",
+    45.87
+   ],
+   [
+    "A1 Float-DN4+conv4",
+    40.983
+   ],
+   [
+    "A2 0-mul body + FP head",
+    62.885
+   ],
+   [
+    "A3 0-mul body + ternary head",
+    67.277
+   ],
+   [
+    "DN4 (M8A, shift, ternary head)",
+    62.08
+   ]
+  ],
+  "steps": [
+   {
+    "step": "architecture/FFN (FPGDN->A1)",
+    "d_ppl": -4.89,
+    "pct_of_prev": -10.65,
+    "share_of_total_gap_pct": -30.1
+   },
+   {
+    "step": "0-mul body quantization (A1->A2)",
+    "d_ppl": 21.9,
+    "pct_of_prev": 53.44,
+    "share_of_total_gap_pct": 135.1
+   },
+   {
+    "step": "ternary lm_head (A2->A3)",
+    "d_ppl": 4.39,
+    "pct_of_prev": 6.98,
+    "share_of_total_gap_pct": 27.1
+   },
+   {
+    "step": "missing 0-mul conv4 (A3->DN4)",
+    "d_ppl": -5.2,
+    "pct_of_prev": -7.72,
+    "share_of_total_gap_pct": -32.1
+   }
+  ],
+  "A2_int8_head_minus_fp_test_bpb": 0.0,
+  "A2_int8_head_test_ppl": 62.892
+ },
+ "G3": {
+  "A4_test_ppl": 52.902,
+  "vs_BITNET_pct": 0.35,
+  "extrap_all16_pct": -1.1,
+  "extrap_spec4_pct": -9.83,
+  "verdict": "FAIL"
+ },
+ "G4": {
+  "A2_dn4_conv4_fphead": {
+   "head": "fp",
+   "i16pre_clips": 0,
+   "i16pre_minus_i32_bpb_T256": -0.00039,
+   "i16pre_minus_i32_bpb_T2048": -0.00027,
+   "i16post_clips_T256": 1620083,
+   "i16post_clips_T2048": 35479,
+   "i16post_minus_i32_bpb_T256": -0.0001,
+   "i16post_minus_i32_bpb_T2048": -0.00081,
+   "i32_minus_sim_bpb_T256": 0.00015,
+   "i32_minus_sim_bpb_T2048": 0.00154,
+   "verdict": "PASS"
+  },
+  "A3_dn4_conv4_ternhead": {
+   "head": "tern",
+   "i16pre_clips": 0,
+   "i16pre_minus_i32_bpb_T256": 0.00014,
+   "i16pre_minus_i32_bpb_T2048": 0.00053,
+   "i16post_clips_T256": 1619647,
+   "i16post_clips_T2048": 36250,
+   "i16post_minus_i32_bpb_T256": 0.00013,
+   "i16post_minus_i32_bpb_T2048": 0.00099,
+   "i32_minus_sim_bpb_T256": 0.00039,
+   "i32_minus_sim_bpb_T2048": -0.00123,
+   "verdict": "PASS"
+  }
+ }
+}

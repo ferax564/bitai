@@ -1,0 +1,379 @@
+{
+  "kind": "qwen_expert_matrix_card",
+  "ledger": "docs/plans/qwen3.6-current-expert-policy-ledger.json",
+  "local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "max_rss_bytes": 258064384,
+  "policy_check": {
+    "candidate_count": 1,
+    "compression_gate": "closed_until_official_teacher_parity",
+    "kind": "qwen_policy_check",
+    "ledger_kind": "qwen_current_expert_policy_ledger",
+    "pruning_allowed": false,
+    "rows": [
+      {
+        "decision": "unknown_requires_fidelity_gate",
+        "policy": "unknown",
+        "pruning_allowed": false,
+        "reason": "No slot-specific evidence in the current ledger.",
+        "slot": "16:130"
+      }
+    ]
+  },
+  "slots": [
+    {
+      "expert": 130,
+      "layer": 16,
+      "projections": {
+        "down_proj": {
+          "biases": {
+            "abs_max": 0.11865234375,
+            "abs_mean": 0.028026927262544632,
+            "mean": -0.0002132505178451538,
+            "near_zero_1e_2_fraction": 0.00347900390625,
+            "near_zero_1e_3_fraction": 0.0,
+            "shape": [
+              2048,
+              8
+            ],
+            "std": 0.029023023322224617
+          },
+          "block16x64": {
+            "block_cols": 64,
+            "block_rows": 16,
+            "blocks": 1024,
+            "low_rms_lt_1e_2_fraction": 0.12109375,
+            "low_rms_lt_1e_3_fraction": 0.0,
+            "rms_p10": 0.009941124357283115,
+            "rms_p50": 0.010593005456030369,
+            "rms_p90": 0.011282685212790966
+          },
+          "block32x64": {
+            "block_cols": 64,
+            "block_rows": 32,
+            "blocks": 512,
+            "low_rms_lt_1e_2_fraction": 0.056640625,
+            "low_rms_lt_1e_3_fraction": 0.0,
+            "rms_p10": 0.010136502794921398,
+            "rms_p50": 0.010610450059175491,
+            "rms_p90": 0.011068403720855713
+          },
+          "dequant_weight": {
+            "abs_max": 0.11865234375,
+            "abs_mean": 0.00822448544204235,
+            "mean": -1.55717134475708e-05,
+            "near_zero_1e_2_fraction": 0.6720218658447266,
+            "near_zero_1e_3_fraction": 0.1285552978515625,
+            "shape": [
+              2048,
+              512
+            ],
+            "std": 0.010619329288601875
+          },
+          "lowrank": [
+            {
+              "energy_fraction": 0.36338862776756287,
+              "rank": 64,
+              "relative_fro_error": 0.797879296781435
+            },
+            {
+              "energy_fraction": 0.5604156255722046,
+              "rank": 128,
+              "relative_fro_error": 0.6630115944897158
+            },
+            {
+              "energy_fraction": 0.805095911026001,
+              "rank": 256,
+              "relative_fro_error": 0.4414794321075434
+            },
+            {
+              "singular_values": 512,
+              "svd_seconds": 0.021539875073358417
+            }
+          ],
+          "packed_q_shape": [
+            2048,
+            64
+          ],
+          "q_code": {
+            "entropy_bits": 3.6989760398864746,
+            "hist": [
+              19542,
+              10119,
+              18155,
+              30634,
+              48319,
+              71271,
+              95831,
+              116780,
+              130235,
+              128949,
+              115049,
+              92930,
+              68145,
+              45616,
+              31062,
+              25939
+            ],
+            "max_code_fraction": 0.12420177459716797,
+            "zero_code_fraction": 0.018636703491210938
+          },
+          "scales": {
+            "abs_max": 0.0118408203125,
+            "abs_mean": 0.003319410141557455,
+            "mean": 2.44826078414917e-05,
+            "near_zero_1e_2_fraction": 0.99981689453125,
+            "near_zero_1e_3_fraction": 0.0001220703125,
+            "shape": [
+              2048,
+              8
+            ],
+            "std": 0.0034169743303209543
+          }
+        },
+        "gate_proj": {
+          "biases": {
+            "abs_max": 0.1357421875,
+            "abs_mean": 0.027646102011203766,
+            "mean": 0.0005681738257408142,
+            "near_zero_1e_2_fraction": 0.0,
+            "near_zero_1e_3_fraction": 0.0,
+            "shape": [
+              512,
+              32
+            ],
+            "std": 0.028618041425943375
+          },
+          "block16x64": {
+            "block_cols": 64,
+            "block_rows": 16,
+            "blocks": 1024,
+            "low_rms_lt_1e_2_fraction": 0.2900390625,
+            "low_rms_lt_1e_3_fraction": 0.0,
+            "rms_p10": 0.009664931334555149,
+            "rms_p50": 0.010266877710819244,
+            "rms_p90": 0.011093145236372948
+          },
+          "block32x64": {
+            "block_cols": 64,
+            "block_rows": 32,
+            "blocks": 512,
+            "low_rms_lt_1e_2_fraction": 0.208984375,
+            "low_rms_lt_1e_3_fraction": 0.0,
+            "rms_p10": 0.009802754037082195,
+            "rms_p50": 0.010325067676603794,
+            "rms_p90": 0.010848881676793098
+          },
+          "dequant_weight": {
+            "abs_max": 0.1357421875,
+            "abs_mean": 0.008020216599106789,
+            "mean": 2.6187488401774317e-05,
+            "near_zero_1e_2_fraction": 0.6830530166625977,
+            "near_zero_1e_3_fraction": 0.13023853302001953,
+            "shape": [
+              512,
+              2048
+            ],
+            "std": 0.0103446114808321
+          },
+          "lowrank": [
+            {
+              "energy_fraction": 0.4035186469554901,
+              "rank": 64,
+              "relative_fro_error": 0.7723220526726593
+            },
+            {
+              "energy_fraction": 0.5821664929389954,
+              "rank": 128,
+              "relative_fro_error": 0.6464004231596733
+            },
+            {
+              "energy_fraction": 0.803221583366394,
+              "rank": 256,
+              "relative_fro_error": 0.44359713325674904
+            },
+            {
+              "singular_values": 512,
+              "svd_seconds": 0.028338999953120947
+            }
+          ],
+          "packed_q_shape": [
+            512,
+            256
+          ],
+          "q_code": {
+            "entropy_bits": 3.6951284408569336,
+            "hist": [
+              19523,
+              10102,
+              18068,
+              30364,
+              47335,
+              70215,
+              94868,
+              117640,
+              130350,
+              130053,
+              116304,
+              93464,
+              68130,
+              45552,
+              30696,
+              25912
+            ],
+            "max_code_fraction": 0.12431144714355469,
+            "zero_code_fraction": 0.01861858367919922
+          },
+          "scales": {
+            "abs_max": 0.01129150390625,
+            "abs_mean": 0.0032642828300595284,
+            "mean": -6.372295320034027e-05,
+            "near_zero_1e_2_fraction": 0.99969482421875,
+            "near_zero_1e_3_fraction": 0.0,
+            "shape": [
+              512,
+              32
+            ],
+            "std": 0.003350082552060485
+          }
+        },
+        "up_proj": {
+          "biases": {
+            "abs_max": 0.08154296875,
+            "abs_mean": 0.028885364532470703,
+            "mean": -0.0001522749662399292,
+            "near_zero_1e_2_fraction": 0.0,
+            "near_zero_1e_3_fraction": 0.0,
+            "shape": [
+              512,
+              32
+            ],
+            "std": 0.02956819348037243
+          },
+          "block16x64": {
+            "block_cols": 64,
+            "block_rows": 16,
+            "blocks": 1024,
+            "low_rms_lt_1e_2_fraction": 0.044921875,
+            "low_rms_lt_1e_3_fraction": 0.0,
+            "rms_p10": 0.01017035637050867,
+            "rms_p50": 0.010670769028365612,
+            "rms_p90": 0.011223052628338337
+          },
+          "block32x64": {
+            "block_cols": 64,
+            "block_rows": 32,
+            "blocks": 512,
+            "low_rms_lt_1e_2_fraction": 0.013671875,
+            "low_rms_lt_1e_3_fraction": 0.0,
+            "rms_p10": 0.010298240929841995,
+            "rms_p50": 0.010675555095076561,
+            "rms_p90": 0.011091378517448902
+          },
+          "dequant_weight": {
+            "abs_max": 0.08154296875,
+            "abs_mean": 0.008337345905601978,
+            "mean": -2.674303686944768e-05,
+            "near_zero_1e_2_fraction": 0.6634454727172852,
+            "near_zero_1e_3_fraction": 0.13168621063232422,
+            "shape": [
+              512,
+              2048
+            ],
+            "std": 0.01069885678589344
+          },
+          "lowrank": [
+            {
+              "energy_fraction": 0.3328169286251068,
+              "rank": 64,
+              "relative_fro_error": 0.8168127517215271
+            },
+            {
+              "energy_fraction": 0.5336695909500122,
+              "rank": 128,
+              "relative_fro_error": 0.6828838913387749
+            },
+            {
+              "energy_fraction": 0.7866287231445312,
+              "rank": 256,
+              "relative_fro_error": 0.46192128859305537
+            },
+            {
+              "singular_values": 512,
+              "svd_seconds": 0.029659666935913265
+            }
+          ],
+          "packed_q_shape": [
+            512,
+            256
+          ],
+          "q_code": {
+            "entropy_bits": 3.6869943141937256,
+            "hist": [
+              19388,
+              10035,
+              17529,
+              29398,
+              46771,
+              69625,
+              95293,
+              118085,
+              132121,
+              131713,
+              117139,
+              93162,
+              67496,
+              44984,
+              30288,
+              25549
+            ],
+            "max_code_fraction": 0.12600040435791016,
+            "zero_code_fraction": 0.018489837646484375
+          },
+          "scales": {
+            "abs_max": 0.0074462890625,
+            "abs_mean": 0.0034140395000576973,
+            "mean": 1.3954006135463715e-05,
+            "near_zero_1e_2_fraction": 1.0,
+            "near_zero_1e_3_fraction": 0.0,
+            "shape": [
+              512,
+              32
+            ],
+            "std": 0.0034763463772833347
+          }
+        }
+      },
+      "q4_payload_bytes": 1769472,
+      "router": {
+        "nearest_router_rows_by_cosine": [
+          {
+            "cosine": 0.6879587769508362,
+            "expert": 233
+          },
+          {
+            "cosine": 0.660844087600708,
+            "expert": 229
+          },
+          {
+            "cosine": 0.6460846662521362,
+            "expert": 165
+          },
+          {
+            "cosine": 0.6255922317504883,
+            "expert": 90
+          },
+          {
+            "cosine": 0.6239622831344604,
+            "expert": 59
+          }
+        ],
+        "row_norm": 0.7011266946792603,
+        "row_norm_percentile": 0.20703125,
+        "row_norm_rank_desc": 204
+      },
+      "slot": "16:130"
+    }
+  ],
+  "wall_s": 0.12054512498434633,
+  "warning": "Matrix compression stats are descriptive only; policy_check and fidelity gates decide whether a slot can be approximated."
+}

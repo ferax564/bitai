@@ -1,0 +1,25 @@
+OpenROAD 26Q4-2853-g93e80ffb10 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 6 thread(s).
+[INFO ODB-0227] LEF file: ~/pdk/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: ~/pdk/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO IFP-0107] Defining die area using utilization: 25.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 535 rows of 3168 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 1477.440 1477.440 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 1467.400 1466.080 ) um
+[INFO IFP-0102] Core area:                      2120633.856 um^2
+[INFO IFP-0103] Total instances area:            531031.802 um^2
+[INFO IFP-0104] Effective utilization:                0.250
+[INFO IFP-0105] Number of instances:                  67048
+Found 0 macro blocks.
+[ERROR PPL-0024] Number of IO pins (3559) exceeds maximum number of available positions (1438). Increase the die perimeter from 5909.76um to 14734.26um.
+PPL-0024
+    while executing
+"ppl::run_hungarian_matching $minimize_displacement"
+    (procedure "place_pins" line 113)
+    invoked from within
+"place_pins -hor_layers met3 -ver_layers met2 -min_distance [expr {[info exists env(PIN_MIN_DIST)] ? $env(PIN_MIN_DIST) : 4.0}]"
+    (file "route_sky130.tcl" line 24)

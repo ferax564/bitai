@@ -1,0 +1,165 @@
+{
+  "kind": "qwen_cache_priority_plan_3tok_runtime_compare",
+  "date": "2026-07-02",
+  "scope": "Three-token raw France exact sparse MLX q4 smoke, 256 MiB source q4 cache and 32 MiB packed q4 cache, with and without exact cache-priority preload.",
+  "inputs": {
+    "baseline": "docs/plans/qwen3.6-cache-priority-plan-baseline-3tok-cache256-32.json",
+    "priority": "docs/plans/qwen3.6-cache-priority-plan-priority-3tok-cache256-32.json",
+    "priority_plan": "docs/plans/qwen3.6-current-cache-priority-plan.json"
+  },
+  "cache_budget": {
+    "source_q4_mib": 256,
+    "packed_q4_mib": 32,
+    "priority_budget_mib": 32
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "baseline": {
+    "text": "The capital of France is Paris, a",
+    "generated_token_ids": [
+      11751,
+      11,
+      264
+    ],
+    "generated_texts": [
+      " Paris",
+      ",",
+      " a"
+    ],
+    "max_rss_bytes": 1638645760,
+    "max_rss_within_limit": true,
+    "wall_s": 41.544804500066675,
+    "source_q4": {
+      "hits": 232,
+      "misses": 240,
+      "evictions": 89,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 240,
+      "loaded_bytes": 424673280
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2088,
+      "evictions": 2070,
+      "resident_bytes": 31850496,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 2088,
+      "loaded_bytes": 3694657536
+    },
+    "cache_priority": {
+      "available_rows": 0,
+      "budget_mib": 0,
+      "enabled": false,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 0,
+      "load_requests": 0,
+      "load_skipped": 0,
+      "path": "",
+      "selected_packed_slots": 0,
+      "selected_slots": 0,
+      "selected_source_slots": 0,
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "compression_candidate": false,
+    "compression_allowed": false
+  },
+  "priority": {
+    "text": "The capital of France is Paris, a",
+    "generated_token_ids": [
+      11751,
+      11,
+      264
+    ],
+    "generated_texts": [
+      " Paris",
+      ",",
+      " a"
+    ],
+    "max_rss_bytes": 1734590464,
+    "max_rss_within_limit": true,
+    "wall_s": 36.83356674993411,
+    "source_q4": {
+      "hits": 237,
+      "misses": 243,
+      "evictions": 92,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 243,
+      "loaded_bytes": 429981696
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2090,
+      "evictions": 2072,
+      "resident_bytes": 31850496,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 2090,
+      "loaded_bytes": 3698196480
+    },
+    "cache_priority": {
+      "available_rows": 10,
+      "budget_mib": 32,
+      "enabled": true,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 10,
+      "load_requests": 10,
+      "load_skipped": 0,
+      "packed_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 2,
+        "requests": 2,
+        "skipped": 0
+      },
+      "path": "docs/plans/qwen3.6-current-cache-priority-plan.json",
+      "selected_packed_slots": 2,
+      "selected_slots": 10,
+      "selected_source_slots": 8,
+      "source_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 8,
+        "requests": 8,
+        "skipped": 0
+      },
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "compression_candidate": false,
+    "compression_allowed": false
+  },
+  "delta_priority_minus_baseline": {
+    "same_generated_token_ids": true,
+    "same_generated_texts": true,
+    "same_text": true,
+    "max_rss_bytes": 95944704,
+    "wall_s": -4.711237750132568,
+    "source_q4": {
+      "hits": 5,
+      "misses": 3,
+      "evictions": 3,
+      "resident_bytes": 0,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 3,
+      "loaded_bytes": 5308416
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2,
+      "evictions": 2,
+      "resident_bytes": 0,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 2,
+      "loaded_bytes": 3538944
+    }
+  },
+  "decision": "At 256 MiB source / 32 MiB packed cache, the exact cache-priority preload still preserves output and stays under 8 GiB. It remains a protected-slot pinning tool, not a compression result; promote it as a default speed policy only after broader prompt/token timing shows a repeatable win."
+}

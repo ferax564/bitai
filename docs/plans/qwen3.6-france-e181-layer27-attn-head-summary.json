@@ -1,0 +1,2485 @@
+{
+  "artifacts": {
+    "baseline": "docs/plans/qwen3.6-france-e181-layer27-attn-head-baseline.json",
+    "drop": "docs/plans/qwen3.6-france-e181-layer27-attn-head-drop.json"
+  },
+  "attention_input": {
+    "baseline_hidden_iconic_minus_rich": 2.341243267059326,
+    "baseline_hidden_norm": 5.152177333831787,
+    "drop_hidden_iconic_minus_rich": 1.5568571090698242,
+    "drop_hidden_norm": 5.011185646057129,
+    "hidden_margin_delta_drop_minus_baseline": -0.784386157989502
+  },
+  "attention_sum": {
+    "baseline_contrib_norm": 1.4669761657714844,
+    "baseline_direct_iconic_minus_rich": 0.02808119379915297,
+    "baseline_hidden_iconic_minus_rich": 2.9793896675109863,
+    "direct_margin_delta_drop_minus_baseline": 0.002927646739408374,
+    "drop_contrib_norm": 1.4547994136810303,
+    "drop_direct_iconic_minus_rich": 0.031008840538561344,
+    "drop_hidden_iconic_minus_rich": 2.1779727935791016,
+    "hidden_margin_delta_drop_minus_baseline": -0.8014168739318848
+  },
+  "checks": {
+    "baseline_attention_reconstruction_max_abs": 3.5762786865234375e-07,
+    "baseline_layer27_route": [
+      27,
+      237,
+      209,
+      26,
+      203,
+      17,
+      148,
+      190
+    ],
+    "baseline_logit_lens_rows": 18,
+    "baseline_rmsnorm_mode": "plain",
+    "drop_attention_reconstruction_max_abs": 2.384185791015625e-07,
+    "drop_layer22_requested_expert_present": true,
+    "drop_layer27_route": [
+      27,
+      237,
+      209,
+      26,
+      203,
+      17,
+      148,
+      190
+    ],
+    "drop_logit_lens_rows": 18,
+    "drop_rmsnorm_mode": "plain",
+    "layer27_route_overlap": 8
+  },
+  "context_tokens": [
+    {
+      "id": 760,
+      "token": "The"
+    },
+    {
+      "id": 6511,
+      "token": "\u0120capital"
+    },
+    {
+      "id": 314,
+      "token": "\u0120of"
+    },
+    {
+      "id": 9338,
+      "token": "\u0120France"
+    },
+    {
+      "id": 369,
+      "token": "\u0120is"
+    },
+    {
+      "id": 11751,
+      "token": "\u0120Paris"
+    },
+    {
+      "id": 11,
+      "token": ","
+    },
+    {
+      "id": 264,
+      "token": "\u0120a"
+    },
+    {
+      "id": 3177,
+      "token": "\u0120city"
+    },
+    {
+      "id": 34756,
+      "token": "\u0120renowned"
+    },
+    {
+      "id": 364,
+      "token": "\u0120for"
+    },
+    {
+      "id": 1141,
+      "token": "\u0120its"
+    }
+  ],
+  "heads_by_most_negative_direct_margin_delta": [
+    {
+      "baseline_attention_entropy": 2.1551685333251953,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.2393733412027359
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.17151986062526703
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.11524450033903122
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.1079946979880333
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.09095210582017899
+        }
+      ],
+      "baseline_contrib_norm": 0.21371494233608246,
+      "baseline_direct_iconic_minus_rich": 0.016478312201797962,
+      "baseline_gate_mean": 0.055372726172208786,
+      "baseline_hidden_iconic_minus_rich": 2.7015810012817383,
+      "contrib_norm_delta": -0.00705331563949585,
+      "direct_margin_delta_drop_minus_baseline": -0.0015716878697276115,
+      "drop_attention_entropy": 2.181718111038208,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.22981494665145874
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1515699177980423
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.12242987751960754
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.12032654136419296
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.09136700630187988
+        }
+      ],
+      "drop_contrib_norm": 0.2066616266965866,
+      "drop_direct_iconic_minus_rich": 0.01490662433207035,
+      "drop_gate_mean": 0.05488525703549385,
+      "drop_hidden_iconic_minus_rich": 1.8929486274719238,
+      "head": 6,
+      "hidden_margin_delta_drop_minus_baseline": -0.8086323738098145,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 2.199586868286133,
+      "baseline_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.19278767704963684
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.17745043337345123
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.14096808433532715
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.11053447425365448
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.09070345759391785
+        }
+      ],
+      "baseline_contrib_norm": 0.45169782638549805,
+      "baseline_direct_iconic_minus_rich": 0.01789925154298544,
+      "baseline_gate_mean": 0.07561667263507843,
+      "baseline_hidden_iconic_minus_rich": 2.7744827270507812,
+      "contrib_norm_delta": 0.0019890666007995605,
+      "direct_margin_delta_drop_minus_baseline": -0.0012699984945356846,
+      "drop_attention_entropy": 2.1844840049743652,
+      "drop_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.20320256054401398
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.19142401218414307
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1310962587594986
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.09988001734018326
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.08647959679365158
+        }
+      ],
+      "drop_contrib_norm": 0.4536868929862976,
+      "drop_direct_iconic_minus_rich": 0.016629253048449755,
+      "drop_gate_mean": 0.07629615068435669,
+      "drop_hidden_iconic_minus_rich": 1.9639225006103516,
+      "head": 9,
+      "hidden_margin_delta_drop_minus_baseline": -0.8105602264404297,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.9863373041152954,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.24021382629871368
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.23367227613925934
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.15749897062778473
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1200181245803833
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.07640334218740463
+        }
+      ],
+      "baseline_contrib_norm": 0.11583971232175827,
+      "baseline_direct_iconic_minus_rich": 0.006277293432503939,
+      "baseline_gate_mean": 0.037577155977487564,
+      "baseline_hidden_iconic_minus_rich": 2.4847259521484375,
+      "contrib_norm_delta": -0.0025347620248794556,
+      "direct_margin_delta_drop_minus_baseline": -0.0008861892856657505,
+      "drop_attention_entropy": 1.9358601570129395,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.2591477036476135
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.25336000323295593
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.15500234067440033
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.09861036390066147
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.07618965208530426
+        }
+      ],
+      "drop_contrib_norm": 0.11330495029687881,
+      "drop_direct_iconic_minus_rich": 0.005391104146838188,
+      "drop_gate_mean": 0.03784722834825516,
+      "drop_hidden_iconic_minus_rich": 1.6847362518310547,
+      "head": 1,
+      "hidden_margin_delta_drop_minus_baseline": -0.7999897003173828,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 2.2339088916778564,
+      "baseline_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.20171064138412476
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.1585587114095688
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.14204560220241547
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.11268163472414017
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.11021831631660461
+        }
+      ],
+      "baseline_contrib_norm": 0.18468430638313293,
+      "baseline_direct_iconic_minus_rich": 0.011999678798019886,
+      "baseline_gate_mean": 0.05591456592082977,
+      "baseline_hidden_iconic_minus_rich": 2.596315383911133,
+      "contrib_norm_delta": -0.00805199146270752,
+      "direct_margin_delta_drop_minus_baseline": -0.0007613215129822493,
+      "drop_attention_entropy": 2.2298192977905273,
+      "drop_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.20855052769184113
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.14710785448551178
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.14426076412200928
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.11545087397098541
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.11465495079755783
+        }
+      ],
+      "drop_contrib_norm": 0.17663231492042542,
+      "drop_direct_iconic_minus_rich": 0.011238357285037637,
+      "drop_gate_mean": 0.05410198122262955,
+      "drop_hidden_iconic_minus_rich": 1.8030638694763184,
+      "head": 0,
+      "hidden_margin_delta_drop_minus_baseline": -0.7932515144348145,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 1.4715129137039185,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.3803304135799408
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.3288812041282654
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.14872974157333374
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.08564002811908722
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.027872536331415176
+        }
+      ],
+      "baseline_contrib_norm": 0.460972398519516,
+      "baseline_direct_iconic_minus_rich": -0.0018664076924324036,
+      "baseline_gate_mean": 0.0387590229511261,
+      "baseline_hidden_iconic_minus_rich": 2.327939033508301,
+      "contrib_norm_delta": -0.007775366306304932,
+      "direct_margin_delta_drop_minus_baseline": -0.0006022825837135315,
+      "drop_attention_entropy": 1.4290575981140137,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.4578544497489929
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.2567593455314636
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1431145817041397
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.0894334465265274
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.02833094634115696
+        }
+      ],
+      "drop_contrib_norm": 0.45319703221321106,
+      "drop_direct_iconic_minus_rich": -0.002468690276145935,
+      "drop_gate_mean": 0.03817975893616676,
+      "drop_hidden_iconic_minus_rich": 1.511026382446289,
+      "head": 13,
+      "hidden_margin_delta_drop_minus_baseline": -0.8169126510620117,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.5477817058563232,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.3247610628604889
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.3183317482471466
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.1775861531496048
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.12251977622509003
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.024152830243110657
+        }
+      ],
+      "baseline_contrib_norm": 0.12223565578460693,
+      "baseline_direct_iconic_minus_rich": 0.0063724894425831735,
+      "baseline_gate_mean": 0.03314954414963722,
+      "baseline_hidden_iconic_minus_rich": 2.4850149154663086,
+      "contrib_norm_delta": 0.0004127994179725647,
+      "direct_margin_delta_drop_minus_baseline": -0.0001287017366848886,
+      "drop_attention_entropy": 1.5075596570968628,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.364533007144928
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.29902881383895874
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.1761522889137268
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.108317069709301
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.024127904325723648
+        }
+      ],
+      "drop_contrib_norm": 0.1226484552025795,
+      "drop_direct_iconic_minus_rich": 0.006243787705898285,
+      "drop_gate_mean": 0.032858721911907196,
+      "drop_hidden_iconic_minus_rich": 1.701909065246582,
+      "head": 12,
+      "hidden_margin_delta_drop_minus_baseline": -0.7831058502197266,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.3668594360351562,
+      "baseline_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.6552733778953552
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.09035827964544296
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.06115521490573883
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.041455332189798355
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.03529617190361023
+        }
+      ],
+      "baseline_contrib_norm": 0.08866985887289047,
+      "baseline_direct_iconic_minus_rich": -0.004493549349717796,
+      "baseline_gate_mean": 0.039258453994989395,
+      "baseline_hidden_iconic_minus_rich": 2.2308592796325684,
+      "contrib_norm_delta": -0.0008098334074020386,
+      "direct_margin_delta_drop_minus_baseline": -0.00012108392547816038,
+      "drop_attention_entropy": 1.3848642110824585,
+      "drop_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.641520619392395
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.10279954224824905
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.06541531533002853
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.04620595648884773
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.034043312072753906
+        }
+      ],
+      "drop_contrib_norm": 0.08786002546548843,
+      "drop_direct_iconic_minus_rich": -0.004614633275195956,
+      "drop_gate_mean": 0.03885015472769737,
+      "drop_hidden_iconic_minus_rich": 1.4415512084960938,
+      "head": 11,
+      "hidden_margin_delta_drop_minus_baseline": -0.7893080711364746,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.9196456670761108,
+      "baseline_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.3051663339138031
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.18504579365253448
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.15018843114376068
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.12676090002059937
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.0852983295917511
+        }
+      ],
+      "baseline_contrib_norm": 0.11481201648712158,
+      "baseline_direct_iconic_minus_rich": 0.0008204819168895483,
+      "baseline_gate_mean": 0.03475996106863022,
+      "baseline_hidden_iconic_minus_rich": 2.366273880004883,
+      "contrib_norm_delta": -0.0004310980439186096,
+      "direct_margin_delta_drop_minus_baseline": -7.084500975906849e-05,
+      "drop_attention_entropy": 1.903454303741455,
+      "drop_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.30821797251701355
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.1866755187511444
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.1452670395374298
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.13952180743217468
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.0812460258603096
+        }
+      ],
+      "drop_contrib_norm": 0.11438091844320297,
+      "drop_direct_iconic_minus_rich": 0.0007496369071304798,
+      "drop_gate_mean": 0.034932855516672134,
+      "drop_hidden_iconic_minus_rich": 1.5813488960266113,
+      "head": 8,
+      "hidden_margin_delta_drop_minus_baseline": -0.7849249839782715,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.8689686059951782,
+      "baseline_attention_top": [
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.4469260573387146
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.12616664171218872
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.11212731152772903
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.07797951996326447
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.07143469154834747
+        }
+      ],
+      "baseline_contrib_norm": 0.2655912935733795,
+      "baseline_direct_iconic_minus_rich": 0.014540304662659764,
+      "baseline_gate_mean": 0.06999572366476059,
+      "baseline_hidden_iconic_minus_rich": 2.6613001823425293,
+      "contrib_norm_delta": -0.009953886270523071,
+      "direct_margin_delta_drop_minus_baseline": -4.899315536022186e-05,
+      "drop_attention_entropy": 1.9532959461212158,
+      "drop_attention_top": [
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.4013235569000244
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.13669238984584808
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.12561602890491486
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.0774456039071083
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.07738993316888809
+        }
+      ],
+      "drop_contrib_norm": 0.25563740730285645,
+      "drop_direct_iconic_minus_rich": 0.014491311507299542,
+      "drop_gate_mean": 0.06778492033481598,
+      "drop_hidden_iconic_minus_rich": 1.8887004852294922,
+      "head": 7,
+      "hidden_margin_delta_drop_minus_baseline": -0.7725996971130371,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 1.766045331954956,
+      "baseline_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.3380664587020874
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.29530975222587585
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.10269445180892944
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.08007712662220001
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.06706959009170532
+        }
+      ],
+      "baseline_contrib_norm": 0.12545600533485413,
+      "baseline_direct_iconic_minus_rich": -0.0009182244539260864,
+      "baseline_gate_mean": 0.033685628324747086,
+      "baseline_hidden_iconic_minus_rich": 2.3180809020996094,
+      "contrib_norm_delta": -0.0024368464946746826,
+      "direct_margin_delta_drop_minus_baseline": -3.3581629395484924e-05,
+      "drop_attention_entropy": 1.7855956554412842,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.3170262575149536
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.3022213578224182
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.11348897218704224
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.07509974390268326
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.06949632614850998
+        }
+      ],
+      "drop_contrib_norm": 0.12301915884017944,
+      "drop_direct_iconic_minus_rich": -0.0009518060833215714,
+      "drop_gate_mean": 0.033414192497730255,
+      "drop_hidden_iconic_minus_rich": 1.530665397644043,
+      "head": 2,
+      "hidden_margin_delta_drop_minus_baseline": -0.7874155044555664,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 2.2629079818725586,
+      "baseline_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.252462238073349
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.1526348888874054
+        },
+        {
+          "position": 1,
+          "token": "\u0120capital",
+          "token_id": 6511,
+          "token_index": 1,
+          "weight": 0.10844222456216812
+        },
+        {
+          "position": 4,
+          "token": "\u0120is",
+          "token_id": 369,
+          "token_index": 4,
+          "weight": 0.07690002024173737
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.0761086642742157
+        }
+      ],
+      "baseline_contrib_norm": 0.1944229155778885,
+      "baseline_direct_iconic_minus_rich": -0.0025482908822596073,
+      "baseline_gate_mean": 0.04982687532901764,
+      "baseline_hidden_iconic_minus_rich": 2.299862861633301,
+      "contrib_norm_delta": -0.007178992033004761,
+      "direct_margin_delta_drop_minus_baseline": 1.7847400158643723e-05,
+      "drop_attention_entropy": 2.2830493450164795,
+      "drop_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.2441064566373825
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.14786338806152344
+        },
+        {
+          "position": 1,
+          "token": "\u0120capital",
+          "token_id": 6511,
+          "token_index": 1,
+          "weight": 0.10290838778018951
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.08072732388973236
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.07502719759941101
+        }
+      ],
+      "drop_contrib_norm": 0.18724392354488373,
+      "drop_direct_iconic_minus_rich": -0.0025304434821009636,
+      "drop_gate_mean": 0.048914410173892975,
+      "drop_hidden_iconic_minus_rich": 1.5108871459960938,
+      "head": 4,
+      "hidden_margin_delta_drop_minus_baseline": -0.788975715637207,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 1.2293888330459595,
+      "baseline_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.6850535273551941
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.0905051901936531
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.08462157845497131
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.04057629033923149
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.028921181336045265
+        }
+      ],
+      "baseline_contrib_norm": 0.10105051100254059,
+      "baseline_direct_iconic_minus_rich": -0.000976747542154044,
+      "baseline_gate_mean": 0.04498817399144173,
+      "baseline_hidden_iconic_minus_rich": 2.319356918334961,
+      "contrib_norm_delta": -0.0019112825393676758,
+      "direct_margin_delta_drop_minus_baseline": 6.114155985414982e-05,
+      "drop_attention_entropy": 1.3042612075805664,
+      "drop_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.6452168822288513
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.11358611285686493
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.09877496212720871
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.04254591464996338
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.03117808885872364
+        }
+      ],
+      "drop_contrib_norm": 0.09913922846317291,
+      "drop_direct_iconic_minus_rich": -0.0009156059822998941,
+      "drop_gate_mean": 0.044710639864206314,
+      "drop_hidden_iconic_minus_rich": 1.5328340530395508,
+      "head": 14,
+      "hidden_margin_delta_drop_minus_baseline": -0.7865228652954102,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 2.104670524597168,
+      "baseline_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.35543718934059143
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.13847821950912476
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.07953788340091705
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.0706787258386612
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.0677814707159996
+        }
+      ],
+      "baseline_contrib_norm": 0.146900475025177,
+      "baseline_direct_iconic_minus_rich": -0.003581541415769607,
+      "baseline_gate_mean": 0.048437803983688354,
+      "baseline_hidden_iconic_minus_rich": 2.2593932151794434,
+      "contrib_norm_delta": -0.003925517201423645,
+      "direct_margin_delta_drop_minus_baseline": 0.0006850157806184143,
+      "drop_attention_entropy": 2.0636394023895264,
+      "drop_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.36436641216278076
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.1578759402036667
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.07325295358896255
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.06636522710323334
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.06280254572629929
+        }
+      ],
+      "drop_contrib_norm": 0.14297495782375336,
+      "drop_direct_iconic_minus_rich": -0.0028965256351511925,
+      "drop_gate_mean": 0.04801047220826149,
+      "drop_hidden_iconic_minus_rich": 1.4904546737670898,
+      "head": 10,
+      "hidden_margin_delta_drop_minus_baseline": -0.7689385414123535,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.4402679204940796,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.5964028835296631
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.14094874262809753
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.0709649845957756
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.05607195198535919
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.04305286705493927
+        }
+      ],
+      "baseline_contrib_norm": 0.25510865449905396,
+      "baseline_direct_iconic_minus_rich": -0.0010154163464903831,
+      "baseline_gate_mean": 0.08124284446239471,
+      "baseline_hidden_iconic_minus_rich": 2.3147902488708496,
+      "contrib_norm_delta": -0.009174838662147522,
+      "direct_margin_delta_drop_minus_baseline": 0.0019134962931275368,
+      "drop_attention_entropy": 1.3128961324691772,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.6414079666137695
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.14170393347740173
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.05542494356632233
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.047845035791397095
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.03491026535630226
+        }
+      ],
+      "drop_contrib_norm": 0.24593381583690643,
+      "drop_direct_iconic_minus_rich": 0.0008980799466371536,
+      "drop_gate_mean": 0.07866331189870834,
+      "drop_hidden_iconic_minus_rich": 1.5719099044799805,
+      "head": 15,
+      "hidden_margin_delta_drop_minus_baseline": -0.7428803443908691,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.767516851425171,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.34703272581100464
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.1921514868736267
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.18757325410842896
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.11931446939706802
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.06717599183320999
+        }
+      ],
+      "baseline_contrib_norm": 0.3085504472255707,
+      "baseline_direct_iconic_minus_rich": -0.029293711530044675,
+      "baseline_gate_mean": 0.06281788647174835,
+      "baseline_hidden_iconic_minus_rich": 1.6549477577209473,
+      "contrib_norm_delta": 0.0002758502960205078,
+      "direct_margin_delta_drop_minus_baseline": 0.0021536871790885925,
+      "drop_attention_entropy": 1.6621720790863037,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.434624582529068
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.16576002538204193
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.16039787232875824
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.09475855529308319
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.06728404015302658
+        }
+      ],
+      "drop_contrib_norm": 0.3088262975215912,
+      "drop_direct_iconic_minus_rich": -0.027140024350956082,
+      "drop_gate_mean": 0.06175520271062851,
+      "drop_hidden_iconic_minus_rich": 0.8979835510253906,
+      "head": 5,
+      "hidden_margin_delta_drop_minus_baseline": -0.7569642066955566,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 0.983624279499054,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.7410561442375183
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.09594181925058365
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.05745997652411461
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.041532646864652634
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.04063668102025986
+        }
+      ],
+      "baseline_contrib_norm": 0.8880373239517212,
+      "baseline_direct_iconic_minus_rich": -0.001612724270671606,
+      "baseline_gate_mean": 0.08708205074071884,
+      "baseline_hidden_iconic_minus_rich": 2.2301278114318848,
+      "contrib_norm_delta": -0.0016021728515625,
+      "direct_margin_delta_drop_minus_baseline": 0.0035911411978304386,
+      "drop_attention_entropy": 0.9279362559318542,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.7622565627098083
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.08482474833726883
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.052134666591882706
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.04103202372789383
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.03927558660507202
+        }
+      ],
+      "drop_contrib_norm": 0.8864351511001587,
+      "drop_direct_iconic_minus_rich": 0.0019784169271588326,
+      "drop_gate_mean": 0.08364404737949371,
+      "drop_hidden_iconic_minus_rich": 1.4529657363891602,
+      "head": 3,
+      "hidden_margin_delta_drop_minus_baseline": -0.7771620750427246,
+      "key_value_head": 0
+    }
+  ],
+  "interpretation": "The layer-27 post-mixer margin loss is already present in the residual state entering attention; the summed attention output is small and slightly compensatory on direct iconic-minus-rich projection.",
+  "mode": "plain RMSNorm local source-top8, layer-27 full-attention last-token head decomposition",
+  "prompt": "The capital of France is Paris, a city renowned for its",
+  "rss": {
+    "baseline_max_rss_bytes": 1680408576,
+    "baseline_within_8gb": true,
+    "drop_max_rss_bytes": 1696841728,
+    "drop_within_8gb": true
+  },
+  "source_drop": "22:181 on last token only",
+  "top_negative_heads": [
+    {
+      "baseline_attention_entropy": 2.1551685333251953,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.2393733412027359
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.17151986062526703
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.11524450033903122
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.1079946979880333
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.09095210582017899
+        }
+      ],
+      "baseline_contrib_norm": 0.21371494233608246,
+      "baseline_direct_iconic_minus_rich": 0.016478312201797962,
+      "baseline_gate_mean": 0.055372726172208786,
+      "baseline_hidden_iconic_minus_rich": 2.7015810012817383,
+      "contrib_norm_delta": -0.00705331563949585,
+      "direct_margin_delta_drop_minus_baseline": -0.0015716878697276115,
+      "drop_attention_entropy": 2.181718111038208,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.22981494665145874
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1515699177980423
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.12242987751960754
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.12032654136419296
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.09136700630187988
+        }
+      ],
+      "drop_contrib_norm": 0.2066616266965866,
+      "drop_direct_iconic_minus_rich": 0.01490662433207035,
+      "drop_gate_mean": 0.05488525703549385,
+      "drop_hidden_iconic_minus_rich": 1.8929486274719238,
+      "head": 6,
+      "hidden_margin_delta_drop_minus_baseline": -0.8086323738098145,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 2.199586868286133,
+      "baseline_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.19278767704963684
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.17745043337345123
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.14096808433532715
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.11053447425365448
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.09070345759391785
+        }
+      ],
+      "baseline_contrib_norm": 0.45169782638549805,
+      "baseline_direct_iconic_minus_rich": 0.01789925154298544,
+      "baseline_gate_mean": 0.07561667263507843,
+      "baseline_hidden_iconic_minus_rich": 2.7744827270507812,
+      "contrib_norm_delta": 0.0019890666007995605,
+      "direct_margin_delta_drop_minus_baseline": -0.0012699984945356846,
+      "drop_attention_entropy": 2.1844840049743652,
+      "drop_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.20320256054401398
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.19142401218414307
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1310962587594986
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.09988001734018326
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.08647959679365158
+        }
+      ],
+      "drop_contrib_norm": 0.4536868929862976,
+      "drop_direct_iconic_minus_rich": 0.016629253048449755,
+      "drop_gate_mean": 0.07629615068435669,
+      "drop_hidden_iconic_minus_rich": 1.9639225006103516,
+      "head": 9,
+      "hidden_margin_delta_drop_minus_baseline": -0.8105602264404297,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.9863373041152954,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.24021382629871368
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.23367227613925934
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.15749897062778473
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1200181245803833
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.07640334218740463
+        }
+      ],
+      "baseline_contrib_norm": 0.11583971232175827,
+      "baseline_direct_iconic_minus_rich": 0.006277293432503939,
+      "baseline_gate_mean": 0.037577155977487564,
+      "baseline_hidden_iconic_minus_rich": 2.4847259521484375,
+      "contrib_norm_delta": -0.0025347620248794556,
+      "direct_margin_delta_drop_minus_baseline": -0.0008861892856657505,
+      "drop_attention_entropy": 1.9358601570129395,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.2591477036476135
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.25336000323295593
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.15500234067440033
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.09861036390066147
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.07618965208530426
+        }
+      ],
+      "drop_contrib_norm": 0.11330495029687881,
+      "drop_direct_iconic_minus_rich": 0.005391104146838188,
+      "drop_gate_mean": 0.03784722834825516,
+      "drop_hidden_iconic_minus_rich": 1.6847362518310547,
+      "head": 1,
+      "hidden_margin_delta_drop_minus_baseline": -0.7999897003173828,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 2.2339088916778564,
+      "baseline_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.20171064138412476
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.1585587114095688
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.14204560220241547
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.11268163472414017
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.11021831631660461
+        }
+      ],
+      "baseline_contrib_norm": 0.18468430638313293,
+      "baseline_direct_iconic_minus_rich": 0.011999678798019886,
+      "baseline_gate_mean": 0.05591456592082977,
+      "baseline_hidden_iconic_minus_rich": 2.596315383911133,
+      "contrib_norm_delta": -0.00805199146270752,
+      "direct_margin_delta_drop_minus_baseline": -0.0007613215129822493,
+      "drop_attention_entropy": 2.2298192977905273,
+      "drop_attention_top": [
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.20855052769184113
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.14710785448551178
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.14426076412200928
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.11545087397098541
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.11465495079755783
+        }
+      ],
+      "drop_contrib_norm": 0.17663231492042542,
+      "drop_direct_iconic_minus_rich": 0.011238357285037637,
+      "drop_gate_mean": 0.05410198122262955,
+      "drop_hidden_iconic_minus_rich": 1.8030638694763184,
+      "head": 0,
+      "hidden_margin_delta_drop_minus_baseline": -0.7932515144348145,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 1.4715129137039185,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.3803304135799408
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.3288812041282654
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.14872974157333374
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.08564002811908722
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.027872536331415176
+        }
+      ],
+      "baseline_contrib_norm": 0.460972398519516,
+      "baseline_direct_iconic_minus_rich": -0.0018664076924324036,
+      "baseline_gate_mean": 0.0387590229511261,
+      "baseline_hidden_iconic_minus_rich": 2.327939033508301,
+      "contrib_norm_delta": -0.007775366306304932,
+      "direct_margin_delta_drop_minus_baseline": -0.0006022825837135315,
+      "drop_attention_entropy": 1.4290575981140137,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.4578544497489929
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.2567593455314636
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.1431145817041397
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.0894334465265274
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.02833094634115696
+        }
+      ],
+      "drop_contrib_norm": 0.45319703221321106,
+      "drop_direct_iconic_minus_rich": -0.002468690276145935,
+      "drop_gate_mean": 0.03817975893616676,
+      "drop_hidden_iconic_minus_rich": 1.511026382446289,
+      "head": 13,
+      "hidden_margin_delta_drop_minus_baseline": -0.8169126510620117,
+      "key_value_head": 1
+    }
+  ],
+  "top_positive_heads": [
+    {
+      "baseline_attention_entropy": 0.983624279499054,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.7410561442375183
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.09594181925058365
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.05745997652411461
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.041532646864652634
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.04063668102025986
+        }
+      ],
+      "baseline_contrib_norm": 0.8880373239517212,
+      "baseline_direct_iconic_minus_rich": -0.001612724270671606,
+      "baseline_gate_mean": 0.08708205074071884,
+      "baseline_hidden_iconic_minus_rich": 2.2301278114318848,
+      "contrib_norm_delta": -0.0016021728515625,
+      "direct_margin_delta_drop_minus_baseline": 0.0035911411978304386,
+      "drop_attention_entropy": 0.9279362559318542,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.7622565627098083
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.08482474833726883
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.052134666591882706
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.04103202372789383
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.03927558660507202
+        }
+      ],
+      "drop_contrib_norm": 0.8864351511001587,
+      "drop_direct_iconic_minus_rich": 0.0019784169271588326,
+      "drop_gate_mean": 0.08364404737949371,
+      "drop_hidden_iconic_minus_rich": 1.4529657363891602,
+      "head": 3,
+      "hidden_margin_delta_drop_minus_baseline": -0.7771620750427246,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 1.767516851425171,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.34703272581100464
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.1921514868736267
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.18757325410842896
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.11931446939706802
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.06717599183320999
+        }
+      ],
+      "baseline_contrib_norm": 0.3085504472255707,
+      "baseline_direct_iconic_minus_rich": -0.029293711530044675,
+      "baseline_gate_mean": 0.06281788647174835,
+      "baseline_hidden_iconic_minus_rich": 1.6549477577209473,
+      "contrib_norm_delta": 0.0002758502960205078,
+      "direct_margin_delta_drop_minus_baseline": 0.0021536871790885925,
+      "drop_attention_entropy": 1.6621720790863037,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.434624582529068
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.16576002538204193
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.16039787232875824
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.09475855529308319
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.06728404015302658
+        }
+      ],
+      "drop_contrib_norm": 0.3088262975215912,
+      "drop_direct_iconic_minus_rich": -0.027140024350956082,
+      "drop_gate_mean": 0.06175520271062851,
+      "drop_hidden_iconic_minus_rich": 0.8979835510253906,
+      "head": 5,
+      "hidden_margin_delta_drop_minus_baseline": -0.7569642066955566,
+      "key_value_head": 0
+    },
+    {
+      "baseline_attention_entropy": 1.4402679204940796,
+      "baseline_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.5964028835296631
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.14094874262809753
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.0709649845957756
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.05607195198535919
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.04305286705493927
+        }
+      ],
+      "baseline_contrib_norm": 0.25510865449905396,
+      "baseline_direct_iconic_minus_rich": -0.0010154163464903831,
+      "baseline_gate_mean": 0.08124284446239471,
+      "baseline_hidden_iconic_minus_rich": 2.3147902488708496,
+      "contrib_norm_delta": -0.009174838662147522,
+      "direct_margin_delta_drop_minus_baseline": 0.0019134962931275368,
+      "drop_attention_entropy": 1.3128961324691772,
+      "drop_attention_top": [
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.6414079666137695
+        },
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.14170393347740173
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.05542494356632233
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.047845035791397095
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.03491026535630226
+        }
+      ],
+      "drop_contrib_norm": 0.24593381583690643,
+      "drop_direct_iconic_minus_rich": 0.0008980799466371536,
+      "drop_gate_mean": 0.07866331189870834,
+      "drop_hidden_iconic_minus_rich": 1.5719099044799805,
+      "head": 15,
+      "hidden_margin_delta_drop_minus_baseline": -0.7428803443908691,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 2.104670524597168,
+      "baseline_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.35543718934059143
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.13847821950912476
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.07953788340091705
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.0706787258386612
+        },
+        {
+          "position": 5,
+          "token": "\u0120Paris",
+          "token_id": 11751,
+          "token_index": 5,
+          "weight": 0.0677814707159996
+        }
+      ],
+      "baseline_contrib_norm": 0.146900475025177,
+      "baseline_direct_iconic_minus_rich": -0.003581541415769607,
+      "baseline_gate_mean": 0.048437803983688354,
+      "baseline_hidden_iconic_minus_rich": 2.2593932151794434,
+      "contrib_norm_delta": -0.003925517201423645,
+      "direct_margin_delta_drop_minus_baseline": 0.0006850157806184143,
+      "drop_attention_entropy": 2.0636394023895264,
+      "drop_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.36436641216278076
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.1578759402036667
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.07325295358896255
+        },
+        {
+          "position": 3,
+          "token": "\u0120France",
+          "token_id": 9338,
+          "token_index": 3,
+          "weight": 0.06636522710323334
+        },
+        {
+          "position": 8,
+          "token": "\u0120city",
+          "token_id": 3177,
+          "token_index": 8,
+          "weight": 0.06280254572629929
+        }
+      ],
+      "drop_contrib_norm": 0.14297495782375336,
+      "drop_direct_iconic_minus_rich": -0.0028965256351511925,
+      "drop_gate_mean": 0.04801047220826149,
+      "drop_hidden_iconic_minus_rich": 1.4904546737670898,
+      "head": 10,
+      "hidden_margin_delta_drop_minus_baseline": -0.7689385414123535,
+      "key_value_head": 1
+    },
+    {
+      "baseline_attention_entropy": 1.2293888330459595,
+      "baseline_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.6850535273551941
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.0905051901936531
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.08462157845497131
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.04057629033923149
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.028921181336045265
+        }
+      ],
+      "baseline_contrib_norm": 0.10105051100254059,
+      "baseline_direct_iconic_minus_rich": -0.000976747542154044,
+      "baseline_gate_mean": 0.04498817399144173,
+      "baseline_hidden_iconic_minus_rich": 2.319356918334961,
+      "contrib_norm_delta": -0.0019112825393676758,
+      "direct_margin_delta_drop_minus_baseline": 6.114155985414982e-05,
+      "drop_attention_entropy": 1.3042612075805664,
+      "drop_attention_top": [
+        {
+          "position": 0,
+          "token": "The",
+          "token_id": 760,
+          "token_index": 0,
+          "weight": 0.6452168822288513
+        },
+        {
+          "position": 11,
+          "token": "\u0120its",
+          "token_id": 1141,
+          "token_index": 11,
+          "weight": 0.11358611285686493
+        },
+        {
+          "position": 9,
+          "token": "\u0120renowned",
+          "token_id": 34756,
+          "token_index": 9,
+          "weight": 0.09877496212720871
+        },
+        {
+          "position": 10,
+          "token": "\u0120for",
+          "token_id": 364,
+          "token_index": 10,
+          "weight": 0.04254591464996338
+        },
+        {
+          "position": 7,
+          "token": "\u0120a",
+          "token_id": 264,
+          "token_index": 7,
+          "weight": 0.03117808885872364
+        }
+      ],
+      "drop_contrib_norm": 0.09913922846317291,
+      "drop_direct_iconic_minus_rich": -0.0009156059822998941,
+      "drop_gate_mean": 0.044710639864206314,
+      "drop_hidden_iconic_minus_rich": 1.5328340530395508,
+      "head": 14,
+      "hidden_margin_delta_drop_minus_baseline": -0.7865228652954102,
+      "key_value_head": 1
+    }
+  ]
+}

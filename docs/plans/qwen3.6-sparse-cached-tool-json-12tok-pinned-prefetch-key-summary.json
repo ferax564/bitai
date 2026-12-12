@@ -1,0 +1,122 @@
+{
+  "interpretation": "Pinned top-10 slots are mechanically protected and all get reuse, but the total 81 hits do not offset the much larger packed/source working-set churn. This supports a just-in-time or better-scoped protected tier rather than static shared-hotspot pinning.",
+  "kind": "qwen3.6-tool-json-pinned-prefetch-key-summary",
+  "pinned_hit_total": 81,
+  "pinned_slots": [
+    {
+      "evictions": 7,
+      "expert": 171,
+      "hits": 11,
+      "layer": 21,
+      "misses": 8,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 9,
+      "expert": 1,
+      "hits": 10,
+      "layer": 18,
+      "misses": 10,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 9,
+      "expert": 183,
+      "hits": 10,
+      "layer": 20,
+      "misses": 10,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 6,
+      "expert": 138,
+      "hits": 10,
+      "layer": 27,
+      "misses": 7,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 7,
+      "expert": 102,
+      "hits": 9,
+      "layer": 5,
+      "misses": 8,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 4,
+      "expert": 180,
+      "hits": 9,
+      "layer": 29,
+      "misses": 5,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 4,
+      "expert": 196,
+      "hits": 8,
+      "layer": 10,
+      "misses": 5,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 1,
+      "expert": 235,
+      "hits": 7,
+      "layer": 30,
+      "misses": 2,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 3,
+      "expert": 152,
+      "hits": 4,
+      "layer": 35,
+      "misses": 4,
+      "pinned": true,
+      "resident": true
+    },
+    {
+      "evictions": 2,
+      "expert": 104,
+      "hits": 3,
+      "layer": 14,
+      "misses": 3,
+      "pinned": true,
+      "resident": true
+    }
+  ],
+  "q4_cache": {
+    "budget_bytes": 268435456,
+    "enabled": true,
+    "entries": 151,
+    "evictions": 15458,
+    "hits": 81,
+    "misses": 15609,
+    "pinned_bytes": 17694720,
+    "pinned_entries": 10,
+    "resident_bytes": 267190272,
+    "skipped_insertions": 0
+  },
+  "q4_prefetch": {
+    "enabled": true,
+    "entries": 151,
+    "inserted_slots": 10,
+    "pinned": true,
+    "pinned_entries": 10,
+    "profile": "docs/plans/qwen3.6-cross-trace-decode-route-hotspots-k192-coverage.json",
+    "requested_slots": 10,
+    "resident_bytes": 267190272,
+    "timing": "after_prefill"
+  },
+  "run": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-q4cache256-prefetch-afterprefill-pinned-shared10.json",
+  "zero_hit_pinned_slots": []
+}

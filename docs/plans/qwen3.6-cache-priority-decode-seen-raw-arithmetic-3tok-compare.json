@@ -1,0 +1,273 @@
+{
+  "kind": "qwen_cache_priority_decode_seen_raw_arithmetic_compare",
+  "date": "2026-07-02",
+  "scope": "raw_arithmetic 3-token exact sparse MLX q4 comparison: no priority vs full 10-slot priority vs reduced 5-slot decode-seen priority at 256 MiB source / 32 MiB packed q4 cache.",
+  "inputs": {
+    "baseline": "docs/plans/qwen3.6-cache-priority-plan-raw-arithmetic-baseline-3tok-cache256-32.json",
+    "full_priority": "docs/plans/qwen3.6-cache-priority-plan-raw-arithmetic-priority-3tok-cache256-32.json",
+    "decode_seen_priority": "docs/plans/qwen3.6-cache-priority-decode-seen-raw-arithmetic-3tok-cache256-32.json",
+    "decode_seen_plan": "docs/plans/qwen3.6-cache-priority-decode-seen-plan.json"
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "baseline": {
+    "text": "2 + 2 = 5 is",
+    "generated_token_ids": [
+      220,
+      20,
+      369
+    ],
+    "generated_texts": [
+      " ",
+      "5",
+      " is"
+    ],
+    "max_rss_bytes": 1667284992,
+    "max_rss_within_limit": true,
+    "wall_s": 38.912011459004134,
+    "cache_priority": {
+      "available_rows": 0,
+      "budget_mib": 0,
+      "enabled": false,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 0,
+      "load_requests": 0,
+      "load_skipped": 0,
+      "path": "",
+      "selected_packed_slots": 0,
+      "selected_slots": 0,
+      "selected_source_slots": 0,
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "source_q4": {
+      "hits": 121,
+      "misses": 196,
+      "evictions": 45,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 196,
+      "loaded_bytes": 346816512
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2243,
+      "evictions": 2225,
+      "resident_bytes": 31850496,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 2243,
+      "loaded_bytes": 3968925696
+    }
+  },
+  "full_priority": {
+    "text": "2 + 2 = 5 is",
+    "generated_token_ids": [
+      220,
+      20,
+      369
+    ],
+    "generated_texts": [
+      " ",
+      "5",
+      " is"
+    ],
+    "max_rss_bytes": 1754120192,
+    "max_rss_within_limit": true,
+    "wall_s": 40.05326954193879,
+    "cache_priority": {
+      "available_rows": 10,
+      "budget_mib": 32,
+      "enabled": true,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 10,
+      "load_requests": 10,
+      "load_skipped": 0,
+      "packed_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 2,
+        "requests": 2,
+        "skipped": 0
+      },
+      "path": "docs/plans/qwen3.6-current-cache-priority-plan.json",
+      "selected_packed_slots": 2,
+      "selected_slots": 10,
+      "selected_source_slots": 8,
+      "source_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 8,
+        "requests": 8,
+        "skipped": 0
+      },
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "source_q4": {
+      "hits": 119,
+      "misses": 206,
+      "evictions": 55,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 206,
+      "loaded_bytes": 364511232
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2245,
+      "evictions": 2227,
+      "resident_bytes": 31850496,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 2245,
+      "loaded_bytes": 3972464640
+    }
+  },
+  "decode_seen_priority": {
+    "text": "2 + 2 = 5 is",
+    "generated_token_ids": [
+      220,
+      20,
+      369
+    ],
+    "generated_texts": [
+      " ",
+      "5",
+      " is"
+    ],
+    "max_rss_bytes": 1644199936,
+    "max_rss_within_limit": true,
+    "wall_s": 33.89553633297328,
+    "cache_priority": {
+      "available_rows": 5,
+      "budget_mib": 16,
+      "enabled": true,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 5,
+      "load_requests": 5,
+      "load_skipped": 0,
+      "packed_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 0,
+        "requests": 0,
+        "skipped": 0
+      },
+      "path": "docs/plans/qwen3.6-cache-priority-decode-seen-plan.json",
+      "selected_packed_slots": 0,
+      "selected_slots": 5,
+      "selected_source_slots": 5,
+      "source_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 5,
+        "requests": 5,
+        "skipped": 0
+      },
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "source_q4": {
+      "hits": 119,
+      "misses": 203,
+      "evictions": 52,
+      "resident_bytes": 267190272,
+      "pinned_bytes": 8847360,
+      "pinned_entries": 5,
+      "loaded_entries": 203,
+      "loaded_bytes": 359202816
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2243,
+      "evictions": 2225,
+      "resident_bytes": 31850496,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 2243,
+      "loaded_bytes": 3968925696
+    }
+  },
+  "delta_full_minus_baseline": {
+    "same_generated_token_ids": true,
+    "same_text": true,
+    "max_rss_bytes": 86835200,
+    "wall_s": 1.1412580829346552,
+    "source_q4": {
+      "hits": -2,
+      "misses": 10,
+      "evictions": 10,
+      "resident_bytes": 0,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 10,
+      "loaded_bytes": 17694720
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2,
+      "evictions": 2,
+      "resident_bytes": 0,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 2,
+      "loaded_bytes": 3538944
+    }
+  },
+  "delta_decode_seen_minus_baseline": {
+    "same_generated_token_ids": true,
+    "same_text": true,
+    "max_rss_bytes": -23085056,
+    "wall_s": -5.016475126030855,
+    "source_q4": {
+      "hits": -2,
+      "misses": 7,
+      "evictions": 7,
+      "resident_bytes": 0,
+      "pinned_bytes": 8847360,
+      "pinned_entries": 5,
+      "loaded_entries": 7,
+      "loaded_bytes": 12386304
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 0,
+      "evictions": 0,
+      "resident_bytes": 0,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 0,
+      "loaded_bytes": 0
+    }
+  },
+  "delta_decode_seen_minus_full": {
+    "same_generated_token_ids": true,
+    "same_text": true,
+    "max_rss_bytes": -109920256,
+    "wall_s": -6.15773320896551,
+    "source_q4": {
+      "hits": 0,
+      "misses": -3,
+      "evictions": -3,
+      "resident_bytes": 0,
+      "pinned_bytes": -5308416,
+      "pinned_entries": -3,
+      "loaded_entries": -3,
+      "loaded_bytes": -5308416
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": -2,
+      "evictions": -2,
+      "resident_bytes": 0,
+      "pinned_bytes": -3538944,
+      "pinned_entries": -2,
+      "loaded_entries": -2,
+      "loaded_bytes": -3538944
+    }
+  },
+  "decision": "The reduced decode-seen exact pinning plan preserves output under 8 GiB. For this prompt it should remain measurement evidence only; use the aggregate summary before promoting any cache policy."
+}

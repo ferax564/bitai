@@ -1,0 +1,19 @@
+{
+  "baseline": "docs/plans/qwen3.6-runtime-smoke-native-moe-layer-current-profile.json",
+  "baseline_kernel_s": 7.840648202574812,
+  "baseline_wall_s": 12.594479124993086,
+  "candidate": "docs/plans/qwen3.6-runtime-smoke-native-moe-layer-accumdown-profile.json",
+  "candidate_kernel_s": 6.079559030244127,
+  "candidate_max_rss_bytes": 2999877632,
+  "candidate_prepare_s": 0.009874627343378961,
+  "candidate_wall_s": 10.306857542018406,
+  "decision": "keep_accumdown_kernel_change_if_self_tests_and_exact_smoke_pass",
+  "exact_top8_invariant_passed": true,
+  "interpretation": "Direct weighted accumulation removes a temp down-output buffer and output accumulation pass. Single-run timing is noisy; keep only as a small exact data-path cleanup.",
+  "kernel_speedup": 1.289673833837249,
+  "kind": "qwen_native_moe_layer_accumdown_compare",
+  "same_text": true,
+  "selected_expert_slots": 1920,
+  "text": "The capital of France is Paris",
+  "wall_speedup": 1.221951411829322
+}

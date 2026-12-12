@@ -1,0 +1,326 @@
+{
+ "arm": "C128",
+ "seed": 0,
+ "steps": 1500,
+ "lr": 0.002,
+ "train_s": 3210.2,
+ "params": 2509584,
+ "torch": "2.15.0+cpu",
+ "threads": 2,
+ "ckpt_sha256": "72881f8c04ab4b25adc290a3f4079b93410b0fb08e6cf9b3d2f24a5f34d076ee",
+ "family": "DN4_conv4",
+ "eval_seed": "9001+P",
+ "n_float": 256,
+ "n_int": 128,
+ "n_rtl": 4,
+ "eval": {
+  "64": {
+   "draw_sha256": "a8769ecc4e1251ddde4137a6ad335495683b0239c77b6e9e95fad35759a5aeec",
+   "float256": [
+    16383,
+    16384
+   ],
+   "float128": [
+    8192,
+    8192
+   ],
+   "t_i32": 112.8,
+   "t_b16": 65.2,
+   "i32": [
+    8192,
+    8192
+   ],
+   "b16": [
+    8192,
+    8192
+   ],
+   "b16_i32_argmax_agree": [
+    8192,
+    8192
+   ],
+   "st_b16": {
+    "L0": {
+     "N": 65536,
+     "nact": 53552,
+     "resc": 256,
+     "deaths": 0,
+     "dead_drop_nz": 0,
+     "uflow_nz": 79536,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 256
+     },
+     "max_abs_dlp": 13009,
+     "emin": 4,
+     "emax": 11,
+     "lam_min": 262144,
+     "lam_max": 720896
+    },
+    "L1": {
+     "N": 65536,
+     "nact": 61721,
+     "resc": 8842,
+     "deaths": 2,
+     "dead_drop_nz": 8881,
+     "uflow_nz": 13415052,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 5567,
+      "9": 606,
+      "8": 2390,
+      "11": 54,
+      "10": 172,
+      "13": 16,
+      "12": 26,
+      "15": 5,
+      "14": 2,
+      "16": 2,
+      "19": 1,
+      "18": 1
+     },
+     "max_abs_dlp": 83361792,
+     "emin": -15,
+     "emax": 10,
+     "lam_min": -949057,
+     "lam_max": 705675
+    },
+    "L2": {
+     "N": 65536,
+     "nact": 54789,
+     "resc": 6237,
+     "deaths": 9,
+     "dead_drop_nz": 16634,
+     "uflow_nz": 7791425,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 4732,
+      "8": 1090,
+      "9": 198,
+      "10": 81,
+      "12": 42,
+      "14": 9,
+      "13": 18,
+      "11": 55,
+      "15": 5,
+      "16": 4,
+      "19": 1,
+      "18": 1,
+      "17": 1
+     },
+     "max_abs_dlp": 92274688,
+     "emin": -13,
+     "emax": 10,
+     "lam_min": -849176,
+     "lam_max": 712552
+    },
+    "L3": {
+     "N": 65536,
+     "nact": 64105,
+     "resc": 5433,
+     "deaths": 0,
+     "dead_drop_nz": 0,
+     "uflow_nz": 2996419,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 4312,
+      "9": 72,
+      "8": 1048,
+      "10": 1
+     },
+     "max_abs_dlp": 146413,
+     "emin": 0,
+     "emax": 10,
+     "lam_min": 26402,
+     "lam_max": 716199
+    }
+   },
+   "maxS_i32": 868101,
+   "g2": {
+    "head_steps": 8192,
+    "y_mismatch_dense_vs_unbuf": 0,
+    "state_mismatch_dense_vs_unbuf": 0,
+    "y_mismatch_unbuf_vs_vectorised": 0,
+    "bank_ledger_mismatch_steps": 0,
+    "rescales": 644,
+    "deaths": 0,
+    "R_beats": 2827552,
+    "W_beats": 1433536,
+    "drain_beats": 0,
+    "bank_enables": 17044352,
+    "multiplies": 0,
+    "uflow_nz": 768338,
+    "drop_nz": 0,
+    "sat": 0,
+    "total_bytes": 68177408,
+    "cycles_model": 4261088,
+    "bytes_per_head_step": 8322.4375
+   },
+   "t_g2": 6.0,
+   "rtl_vectors": {
+    "path": "results/m10b_preroute/rtl_vectors/C128_s0_P64.npz",
+    "replay_mismatches": 0
+   }
+  },
+  "128": {
+   "draw_sha256": "644ccc6742050f3f6a1cac0b66556098103a9c15727e763370900c4956cd8ebf",
+   "float256": [
+    31382,
+    32768
+   ],
+   "float128": [
+    15704,
+    16384
+   ],
+   "t_i32": 173.0,
+   "t_b16": 89.5,
+   "i32": [
+    15694,
+    16384
+   ],
+   "b16": [
+    15692,
+    16384
+   ],
+   "b16_i32_argmax_agree": [
+    16359,
+    16384
+   ],
+   "st_b16": {
+    "L0": {
+     "N": 98304,
+     "nact": 74240,
+     "resc": 256,
+     "deaths": 0,
+     "dead_drop_nz": 0,
+     "uflow_nz": 78163,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 256
+     },
+     "max_abs_dlp": 12491,
+     "emin": 4,
+     "emax": 11,
+     "lam_min": 262144,
+     "lam_max": 720896
+    },
+    "L1": {
+     "N": 98304,
+     "nact": 94057,
+     "resc": 11468,
+     "deaths": 0,
+     "dead_drop_nz": 0,
+     "uflow_nz": 22904313,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 7766,
+      "9": 693,
+      "8": 2747,
+      "10": 182,
+      "11": 47,
+      "13": 9,
+      "12": 21,
+      "14": 3
+     },
+     "max_abs_dlp": 3408912,
+     "emin": -7,
+     "emax": 10,
+     "lam_min": -426518,
+     "lam_max": 707263
+    },
+    "L2": {
+     "N": 98304,
+     "nact": 84964,
+     "resc": 8520,
+     "deaths": 10,
+     "dead_drop_nz": 14582,
+     "uflow_nz": 13165880,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 6700,
+      "9": 226,
+      "8": 1403,
+      "12": 23,
+      "10": 85,
+      "13": 26,
+      "15": 4,
+      "11": 35,
+      "17": 2,
+      "14": 11,
+      "16": 4,
+      "18": 1
+     },
+     "max_abs_dlp": 62210304,
+     "emin": -15,
+     "emax": 11,
+     "lam_min": -979745,
+     "lam_max": 722903
+    },
+    "L3": {
+     "N": 98304,
+     "nact": 97024,
+     "resc": 7660,
+     "deaths": 0,
+     "dead_drop_nz": 0,
+     "uflow_nz": 5239613,
+     "sat": 0,
+     "maxM": 16384,
+     "s_hist": {
+      "7": 6280,
+      "9": 93,
+      "8": 1286,
+      "10": 1
+     },
+     "max_abs_dlp": 124505,
+     "emin": 1,
+     "emax": 11,
+     "lam_min": 85175,
+     "lam_max": 729631
+    }
+   },
+   "maxS_i32": 944419,
+   "g2": {
+    "head_steps": 12288,
+    "y_mismatch_dense_vs_unbuf": 0,
+    "state_mismatch_dense_vs_unbuf": 0,
+    "y_mismatch_unbuf_vs_vectorised": 0,
+    "bank_ledger_mismatch_steps": 0,
+    "rescales": 859,
+    "deaths": 0,
+    "R_beats": 4407968,
+    "W_beats": 2178784,
+    "drain_beats": 0,
+    "bank_enables": 26347008,
+    "multiplies": 0,
+    "uflow_nz": 1288739,
+    "drop_nz": 0,
+    "sat": 0,
+    "total_bytes": 105388032,
+    "cycles_model": 6586752,
+    "bytes_per_head_step": 8576.5
+   },
+   "t_g2": 7.8,
+   "rtl_vectors": {
+    "path": "results/m10b_preroute/rtl_vectors/C128_s0_P128.npz",
+    "replay_mismatches": 0
+   }
+  }
+ },
+ "m10a_repro_float_7777": {
+  "64": [
+   16383,
+   16384
+  ],
+  "128": [
+   31361,
+   32768
+  ]
+ },
+ "eval_s": 593.4
+}

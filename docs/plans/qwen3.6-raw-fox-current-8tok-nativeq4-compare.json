@@ -1,0 +1,107 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-q4cache256-prefetch192-pin-current.json",
+  "generated_count": 8,
+  "interpretation": "Native q4 preserves the exact 8-token fox trajectory and compares local sparse runtime mechanics only.",
+  "kind": "qwen_cached_generate_compare",
+  "prompt": "The quick brown fox",
+  "rows": [
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-q4cache256-prefetch192-pin-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": " jumps over the lazy dog.\nThe",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1779073024,
+      "max_rss_gib": 1.657,
+      "miss_delta_vs_baseline": 0,
+      "name": "fox_pinned192",
+      "native_q4_experts": null,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 33,
+        "hits": 252,
+        "loaded_bytes": null,
+        "misses": 184,
+        "native_q4": null,
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "budget_mib": 192,
+        "enabled": true,
+        "entries": 150,
+        "inserted_slots": 69,
+        "pinned": true,
+        "pinned_entries": 113,
+        "profile": "docs/plans/qwen3.6-raw-fox-current-8tok-route-hotspots.json",
+        "requested_slots": 113,
+        "resident_bytes": 265420800,
+        "timing": "after_prefill"
+      },
+      "rss_delta_vs_baseline_bytes": 0,
+      "token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 0.0,
+      "wall_s": 45.599084125016816
+    },
+    {
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-nativeq4-q4cache256-prefetch192-pin-current.json",
+      "eviction_delta_vs_baseline": 0,
+      "generated_suffix": " jumps over the lazy dog.\nThe",
+      "hit_delta_vs_baseline": 0,
+      "max_rss_bytes": 1748238336,
+      "max_rss_gib": 1.628,
+      "miss_delta_vs_baseline": 0,
+      "name": "fox_nativeq4_pinned192",
+      "native_q4_experts": true,
+      "q4_cache": {
+        "budget_bytes": 268435456,
+        "entries": 151,
+        "evictions": 33,
+        "hits": 252,
+        "loaded_bytes": 325582848,
+        "misses": 184,
+        "native_q4": {
+          "compiled": true,
+          "enabled": true
+        },
+        "resident_bytes": 267190272
+      },
+      "q4_prefetch": {
+        "budget_mib": 192,
+        "enabled": true,
+        "entries": 150,
+        "inserted_slots": 69,
+        "pinned": true,
+        "pinned_entries": 113,
+        "profile": "docs/plans/qwen3.6-raw-fox-current-8tok-route-hotspots.json",
+        "requested_slots": 113,
+        "resident_bytes": 265420800,
+        "timing": "after_prefill"
+      },
+      "rss_delta_vs_baseline_bytes": -30834688,
+      "token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "tokens_match_baseline": true,
+      "wall_delta_vs_baseline_s": 0.8049120419891551,
+      "wall_s": 46.40399616700597
+    }
+  ],
+  "warning": "Compression and teacher gates remain closed."
+}

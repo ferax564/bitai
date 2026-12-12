@@ -1,0 +1,80 @@
+{
+ "tool_sha256": "db574ba9e166963e8d3611550ad9c5d9da7808b68db3f06cc624a333db48d347",
+ "label": "POST-HOC robustness checks, added after seeing the matched-budget GRU plateau (~41-43% test). NOT pre-registered; they can only weaken the DN4 case, never strengthen it.",
+ "steps_main": 650,
+ "steps_long": 5200,
+ "gru_float_vs_w8a8_main": {
+  "GRU_ED32_s0": {
+   "float_test_acc": 0.40705128205128205,
+   "w8a8_test_acc": 0.40796395308727146
+  },
+  "GRU_ED32_s1": {
+   "float_test_acc": 0.411700873864551,
+   "w8a8_test_acc": 0.41343279291709784
+  },
+  "GRU_ED64_s0": {
+   "float_test_acc": 0.4259802230654249,
+   "w8a8_test_acc": 0.424765723812809
+  },
+  "GRU_ED64_s1": {
+   "float_test_acc": 0.4294512475566287,
+   "w8a8_test_acc": 0.43011958146487295
+  },
+  "GRU_ED128_s0": {
+   "float_test_acc": 0.4183051626997815,
+   "w8a8_test_acc": 0.4174140508221226
+  },
+  "GRU_ED128_s1": {
+   "float_test_acc": 0.4309028975508796,
+   "w8a8_test_acc": 0.4250747384155456
+  },
+  "GRU_ED256_s0": {
+   "float_test_acc": 0.4347835460503622,
+   "w8a8_test_acc": 0.41870041393583995
+  },
+  "GRU_ED256_s1": {
+   "float_test_acc": 0.42512504311831667,
+   "w8a8_test_acc": 0.39767304817753246
+  },
+  "GRU_ED512_s0": {
+   "float_test_acc": 0.35714901690238016,
+   "w8a8_test_acc": 0.30676526388409797
+  },
+  "GRU_ED512_s1": {
+   "float_test_acc": 0.43144906289525126,
+   "w8a8_test_acc": 0.4279277337012763
+  }
+ },
+ "long_budget": {
+  "GRU_ED64": {
+   "steps": 5200,
+   "best_step": 3750,
+   "best_val_acc": 0.6044671122054168,
+   "train_s": 121.6,
+   "final_train_loss": 0.41156586349010466,
+   "w8a8_test_acc": 0.4669785558238473,
+   "float_test_acc": 0.47389904564792457,
+   "matched_budget_w8a8_test_acc_s0": 0.424765723812809
+  },
+  "GRU_ED128": {
+   "steps": 5200,
+   "best_step": 3500,
+   "best_val_acc": 0.5830109039746746,
+   "train_s": 200.6,
+   "final_train_loss": 0.39504086136817934,
+   "w8a8_test_acc": 0.4576362538806485,
+   "float_test_acc": 0.46293980682994135,
+   "matched_budget_w8a8_test_acc_s0": 0.4174140508221226
+  },
+  "GRU_ED256": {
+   "steps": 5200,
+   "best_step": 3350,
+   "best_val_acc": 0.5488920154766093,
+   "train_s": 313.5,
+   "final_train_loss": 0.4371124577522278,
+   "w8a8_test_acc": 0.3881295274232494,
+   "float_test_acc": 0.40309876969069797,
+   "matched_budget_w8a8_test_acc_s0": 0.41870041393583995
+  }
+ }
+}

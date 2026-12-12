@@ -1,0 +1,50 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "compression_status": "not accepted; local-source interpretability evidence only, golden teacher gate still closed",
+  "date": "2026-07-02",
+  "finding": "All three single-slot ablations preserved the 12-token greedy prefix. The low-weight single-use slot had tiny score impact; the high-mass and high-reuse slots had larger score movement but still no token change.",
+  "kind": "qwen_tool_json_route_signal_ablation_summary",
+  "policy": "Use route mass and reuse for exact-cache/prefetch decisions. Use low-weight single-use slots as post-use eviction hints. Do not use any of these alone as pre-use pruning/compression gates.",
+  "rows": [
+    {
+      "ablation_max_rss_bytes": 2057732096,
+      "artifact": "docs/plans/qwen3.6-tool-json-layer21-expert171-decode-ablation-compare.json",
+      "expert": 171,
+      "first_diff_step": null,
+      "layer": 21,
+      "max_abs_selected_token_score_delta": 0.8604373931884766,
+      "name": "layer21_expert171",
+      "signal": "highest_route_mass",
+      "skipped_count": 11,
+      "skipped_weight_sum": 4.755703650414944,
+      "token_ids_match": true
+    },
+    {
+      "ablation_max_rss_bytes": 1969913856,
+      "artifact": "docs/plans/qwen3.6-tool-json-layer30-expert223-decode-ablation-compare.json",
+      "expert": 223,
+      "first_diff_step": null,
+      "layer": 30,
+      "max_abs_selected_token_score_delta": 0.6961193084716797,
+      "name": "layer30_expert223",
+      "signal": "highest_reuse_count",
+      "skipped_count": 12,
+      "skipped_weight_sum": 2.186353139579296,
+      "token_ids_match": true
+    },
+    {
+      "ablation_max_rss_bytes": 1991245824,
+      "artifact": "docs/plans/qwen3.6-tool-json-layer26-expert61-lowweight-decode-ablation-compare.json",
+      "expert": 61,
+      "first_diff_step": null,
+      "layer": 26,
+      "max_abs_selected_token_score_delta": 0.017526626586914062,
+      "name": "layer26_expert61",
+      "signal": "late_low_weight_single_use",
+      "skipped_count": 1,
+      "skipped_weight_sum": 0.047783542424440384,
+      "token_ids_match": true
+    }
+  ],
+  "trace_family": "structured no-thinking tool JSON, native q4, 512 MiB exact q4 cache, exact missing-expert fallback"
+}

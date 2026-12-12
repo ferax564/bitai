@@ -1,0 +1,70 @@
+{
+ "note": "llama-batched-bench -npp P -ntg 32 -npl N, -c N*(P+32), -fa on, Q8_0 weights (mmap), 4T; peak RSS via /usr/bin/time -v. Recurrent state memory is allocated per sequence slot (n_seq_max=N).",
+ "runs": [
+  {
+   "P": 2048,
+   "N": 1,
+   "ctx": 2080,
+   "rc": 0,
+   "peak_rss_bytes": 2219991040,
+   "kv_MiB": [],
+   "recurrent_MiB": [],
+   "compute_buf_MiB": [],
+   "output_buf_MiB": [],
+   "memory_log_lines": [],
+   "tail": null
+  },
+  {
+   "P": 2048,
+   "N": 4,
+   "ctx": 8320,
+   "rc": 0,
+   "peak_rss_bytes": 2361090048,
+   "kv_MiB": [],
+   "recurrent_MiB": [],
+   "compute_buf_MiB": [],
+   "output_buf_MiB": [],
+   "memory_log_lines": [],
+   "tail": null
+  },
+  {
+   "P": 2048,
+   "N": 16,
+   "ctx": 33280,
+   "rc": 0,
+   "peak_rss_bytes": 2949017600,
+   "kv_MiB": [],
+   "recurrent_MiB": [],
+   "compute_buf_MiB": [],
+   "output_buf_MiB": [],
+   "memory_log_lines": [],
+   "tail": null
+  },
+  {
+   "P": 8192,
+   "N": 1,
+   "ctx": 8224,
+   "rc": 0,
+   "peak_rss_bytes": 2303741952,
+   "kv_MiB": [],
+   "recurrent_MiB": [],
+   "compute_buf_MiB": [],
+   "output_buf_MiB": [],
+   "memory_log_lines": [],
+   "tail": null
+  },
+  {
+   "P": 8192,
+   "N": 4,
+   "ctx": 32896,
+   "rc": 0,
+   "peak_rss_bytes": 2679136256,
+   "kv_MiB": [],
+   "recurrent_MiB": [],
+   "compute_buf_MiB": [],
+   "output_buf_MiB": [],
+   "memory_log_lines": [],
+   "tail": null
+  }
+ ]
+}

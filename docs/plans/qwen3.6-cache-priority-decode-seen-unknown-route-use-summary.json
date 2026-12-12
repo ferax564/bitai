@@ -1,0 +1,95 @@
+{
+  "kind": "qwen_cache_priority_decode_seen_unknown_route_use_summary",
+  "date": "2026-07-02",
+  "scope": "Generated-step route-use readout for the reduced 5-slot exact priority plan on the unknown prompt. This excludes full prompt prefill routes.",
+  "inputs": {
+    "priority_plan": "docs/plans/qwen3.6-cache-priority-decode-seen-plan.json",
+    "priority_run": "docs/plans/qwen3.6-cache-priority-decode-seen-unknown-once-priority-3tok-cache256-32.json",
+    "compare": "docs/plans/qwen3.6-cache-priority-decode-seen-unknown-once-3tok-compare.json"
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "prompt": "Once upon a time",
+  "text": "Once upon a time, there was",
+  "generated_steps": 3,
+  "priority_slot_count": 5,
+  "priority_slots_seen_count": 0,
+  "priority_slots_unseen_count": 5,
+  "seen_slots": [],
+  "unseen_slots": [
+    "22:181",
+    "31:8",
+    "20:183",
+    "5:102",
+    "14:104"
+  ],
+  "runtime_delta_vs_baseline": {
+    "tokens_match_baseline": true,
+    "wall_delta_vs_baseline_s": -2.2607294159242883,
+    "rss_delta_vs_baseline_bytes": -82411520,
+    "miss_delta_vs_baseline": 5,
+    "eviction_delta_vs_baseline": 0,
+    "baseline_misses": 124,
+    "priority_misses": 129,
+    "baseline_evictions": 0,
+    "priority_evictions": 0
+  },
+  "rows": [
+    {
+      "slot": "22:181",
+      "layer": 22,
+      "expert": 181,
+      "runtime_role": "protected exact route when selected",
+      "cache_priority_tier": "tier0_protected_exact_when_selected",
+      "selected_in_generated_routes": 0,
+      "top1_in_generated_routes": 0,
+      "summed_generated_weight": 0.0,
+      "case_rows": []
+    },
+    {
+      "slot": "31:8",
+      "layer": 31,
+      "expert": 8,
+      "runtime_role": "exact when selected; prompt-local causal diagnostic",
+      "cache_priority_tier": "tier0_protected_exact_when_selected",
+      "selected_in_generated_routes": 0,
+      "top1_in_generated_routes": 0,
+      "summed_generated_weight": 0.0,
+      "case_rows": []
+    },
+    {
+      "slot": "20:183",
+      "layer": 20,
+      "expert": 183,
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "selected_in_generated_routes": 0,
+      "top1_in_generated_routes": 0,
+      "summed_generated_weight": 0.0,
+      "case_rows": []
+    },
+    {
+      "slot": "5:102",
+      "layer": 5,
+      "expert": 102,
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "selected_in_generated_routes": 0,
+      "top1_in_generated_routes": 0,
+      "summed_generated_weight": 0.0,
+      "case_rows": []
+    },
+    {
+      "slot": "14:104",
+      "layer": 14,
+      "expert": 104,
+      "runtime_role": "exact fallback/cache-prefetch lead",
+      "cache_priority_tier": "tier1_exact_source_fallback_prefetch",
+      "selected_in_generated_routes": 0,
+      "top1_in_generated_routes": 0,
+      "summed_generated_weight": 0.0,
+      "case_rows": []
+    }
+  ],
+  "decision": "None of the five raw-France decode-seen priority slots fired in the unknown prompt generated-step routes. The plan still preserves output because it is exact, but the extra loaded slots are not a universal resident core signal."
+}

@@ -1,0 +1,108 @@
+{
+ "d": 76,
+ "layers": 3,
+ "params": 124920,
+ "train_s": 354.2,
+ "steps": 3000,
+ "B": 64,
+ "lr": 0.001,
+ "qat_fakequant_all": {
+  "n": 500,
+  "valid_json": 1.0,
+  "exact": 0.118,
+  "acc_room": 0.994,
+  "acc_dev": 0.778,
+  "acc_op": 0.406,
+  "acc_val": 0.566,
+  "acc_at": 0.644
+ },
+ "qat_fakequant_held_pairs": {
+  "n": 125,
+  "valid_json": 1.0,
+  "exact": 0.056,
+  "acc_room": 0.984,
+  "acc_dev": 0.256,
+  "acc_op": 0.28,
+  "acc_val": 0.472,
+  "acc_at": 0.64
+ },
+ "int_all": {
+  "n": 500,
+  "valid_json": 1.0,
+  "exact": 0.12,
+  "acc_room": 0.994,
+  "acc_dev": 0.776,
+  "acc_op": 0.408,
+  "acc_val": 0.562,
+  "acc_at": 0.646
+ },
+ "int_held_pairs": {
+  "n": 125,
+  "valid_json": 1.0,
+  "exact": 0.056,
+  "acc_room": 0.984,
+  "acc_dev": 0.248,
+  "acc_op": 0.28,
+  "acc_val": 0.456,
+  "acc_at": 0.648
+ },
+ "int_seen_pairs": {
+  "n": 375,
+  "valid_json": 1.0,
+  "exact": 0.1413,
+  "acc_room": 0.9973,
+  "acc_dev": 0.952,
+  "acc_op": 0.4507,
+  "acc_val": 0.5973,
+  "acc_at": 0.6453
+ },
+ "int_eval_s": 2.8,
+ "demo": [
+  {
+   "prompt": "please dim the bedroom lights to 30 percent",
+   "int_json": "{\"room\":\"bedroom\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":30}"
+  },
+  {
+   "prompt": "turn off kitchen ac",
+   "int_json": "{\"room\":\"kitchen\",\"dev\":\"ac\",\"op\":\"on\"}"
+  },
+  {
+   "prompt": "hey can you lock the garage door",
+   "int_json": "{\"room\":\"garage\",\"dev\":\"lock\",\"op\":\"lock\",\"at\":\"16:30\"}"
+  },
+  {
+   "prompt": "set the living room ac to 21 degrees",
+   "int_json": "{\"room\":\"living\",\"dev\":\"ac\",\"op\":\"off\"}"
+  },
+  {
+   "prompt": "open the patio blinds",
+   "int_json": "{\"room\":\"patio\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":28}"
+  },
+  {
+   "prompt": "office tv volume 15",
+   "int_json": "{\"room\":\"office\",\"dev\":\"tv\",\"op\":\"on\"}"
+  },
+  {
+   "prompt": "turn on the hallway lamps at 07:30",
+   "int_json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"off\"}"
+  },
+  {
+   "prompt": "kill the bathroom fan",
+   "int_json": "{\"room\":\"bath\",\"dev\":\"fan\",\"op\":\"on\"}"
+  },
+  {
+   "prompt": "unlock the hall door lock now",
+   "int_json": "{\"room\":\"hall\",\"dev\":\"lock\",\"op\":\"lock\",\"at\":\"10:30\"}"
+  },
+  {
+   "prompt": "set lounge blinds to 65%",
+   "int_json": "{\"room\":\"living\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":23}"
+  }
+ ],
+ "bytes": {
+  "int8_weights": 113696,
+  "emb": 3268,
+  "int32_m_b": 11968,
+  "emb_off": 512
+ }
+}

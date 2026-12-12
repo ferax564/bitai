@@ -1,0 +1,833 @@
+{
+  "all_token_ids_match_baseline": false,
+  "all_within_8gb": true,
+  "baseline_artifact": "docs/plans/qwen3.6-suite-known4-schedule-only-generate8.json",
+  "changed_token_probes": [
+    "bundle_exclusive_top4"
+  ],
+  "interpretation": "These high-firing feedback experts can be removed during generated-token feedback for 8 greedy tokens without changing the greedy token path. This is negative causal evidence only; it does not license pruning because logits/hidden drift may still exist and prefill was not ablated.",
+  "kind": "qwen_feedback_expert_ablation_summary",
+  "rows": [
+    {
+      "ablated_text": "The capital of France is Paris, a city renowned for its iconic",
+      "ablated_token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-raw-france-shared-l7-e245-generate8.json",
+      "baseline_text": "The capital of France is Paris, a city renowned for its iconic",
+      "baseline_token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "dropped_layer_experts": [
+        [
+          7,
+          245
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 3823779840,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "7:245": {
+          "mass": 0.27355097234249115,
+          "present_steps": [
+            1,
+            2,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            8
+          ]
+        }
+      },
+      "probe": "single_shared_l7_e245",
+      "prompt_name": "raw_france_8tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 3,
+      "total_skipped_weight_mass": 0.27355097234249115,
+      "wall_s": 19.924470250029117
+    },
+    {
+      "ablated_text": "The capital of France is Paris, a city renowned for its iconic",
+      "ablated_token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-raw-france-exclusive-l6-e100-generate8.json",
+      "baseline_text": "The capital of France is Paris, a city renowned for its iconic",
+      "baseline_token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "dropped_layer_experts": [
+        [
+          6,
+          100
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 3835723776,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "6:100": {
+          "mass": 1.1822873875498772,
+          "present_steps": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "probe": "single_exclusive_l6_e100",
+      "prompt_name": "raw_france_8tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 7,
+      "total_skipped_weight_mass": 1.1822873875498772,
+      "wall_s": 17.141231707995757
+    },
+    {
+      "ablated_text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "ablated_token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-raw-fox-exclusive-l17-e71-generate8.json",
+      "baseline_text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "baseline_token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "dropped_layer_experts": [
+        [
+          17,
+          71
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 3885056000,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "17:71": {
+          "mass": 1.2222929373383522,
+          "present_steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        }
+      },
+      "probe": "single_exclusive_l17_e71",
+      "prompt_name": "raw_fox_8tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 7,
+      "total_skipped_weight_mass": 1.2222929373383522,
+      "wall_s": 16.725387166952714
+    },
+    {
+      "ablated_text": "def add(a, b):\n    return a + b\n\ndef subtract(a,",
+      "ablated_token_ids": [
+        264,
+        478,
+        292,
+        271,
+        727,
+        31192,
+        2784,
+        11
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-raw-code-exclusive-l16-e172-generate8.json",
+      "baseline_text": "def add(a, b):\n    return a + b\n\ndef subtract(a,",
+      "baseline_token_ids": [
+        264,
+        478,
+        292,
+        271,
+        727,
+        31192,
+        2784,
+        11
+      ],
+      "dropped_layer_experts": [
+        [
+          16,
+          172
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 4452876288,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "16:172": {
+          "mass": 1.0729987174272537,
+          "present_steps": [
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "steps": [
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        }
+      },
+      "probe": "single_exclusive_l16_e172",
+      "prompt_name": "raw_code_add_8tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 5,
+      "total_skipped_weight_mass": 1.0729987174272537,
+      "wall_s": 21.70856179203838
+    },
+    {
+      "ablated_text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris",
+      "ablated_token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-tool-json-exclusive-l21-e20-generate8.json",
+      "baseline_text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris",
+      "baseline_token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590
+      ],
+      "dropped_layer_experts": [
+        [
+          21,
+          20
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 5176803328,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "21:20": {
+          "mass": 1.0895816683769226,
+          "present_steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "probe": "single_exclusive_l21_e20",
+      "prompt_name": "tool_json_no_thinking_12tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 8,
+      "total_skipped_weight_mass": 1.0895816683769226,
+      "wall_s": 43.166349833947606
+    },
+    {
+      "ablated_text": "The capital of France is Paris, a city renowned for its rich",
+      "ablated_token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        8807
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-raw-france-exclusive-top4-generate8.json",
+      "baseline_text": "The capital of France is Paris, a city renowned for its iconic",
+      "baseline_token_ids": [
+        11751,
+        11,
+        264,
+        3177,
+        34756,
+        364,
+        1141,
+        25438
+      ],
+      "dropped_layer_experts": [
+        [
+          6,
+          100
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          22,
+          181
+        ],
+        [
+          21,
+          0
+        ]
+      ],
+      "first_token_diff_step": 8,
+      "max_rss_bytes": 3765600256,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "12:3": {
+          "mass": 1.4004490375518799,
+          "present_steps": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "21:0": {
+          "mass": 1.4822985529899597,
+          "present_steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "22:181": {
+          "mass": 1.2395543158054352,
+          "present_steps": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "6:100": {
+          "mass": 0.9595539942383766,
+          "present_steps": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "steps": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "probe": "bundle_exclusive_top4",
+      "prompt_name": "raw_france_8tok",
+      "same_text": false,
+      "same_token_ids": false,
+      "total_skipped_feedback_count": 28,
+      "total_skipped_weight_mass": 5.081855900585651,
+      "wall_s": 18.266922916984186
+    },
+    {
+      "ablated_text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "ablated_token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-raw-fox-exclusive-top4-generate8.json",
+      "baseline_text": "The quick brown fox jumps over the lazy dog.\nThe",
+      "baseline_token_ids": [
+        33075,
+        888,
+        279,
+        15217,
+        5388,
+        13,
+        198,
+        760
+      ],
+      "dropped_layer_experts": [
+        [
+          17,
+          71
+        ],
+        [
+          7,
+          95
+        ],
+        [
+          24,
+          173
+        ],
+        [
+          22,
+          194
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 3946512384,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "17:71": {
+          "mass": 1.25650005787611,
+          "present_steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        "22:194": {
+          "mass": 0.6145862117409706,
+          "present_steps": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ]
+        },
+        "24:173": {
+          "mass": 0.9389355927705765,
+          "present_steps": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "steps": [
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        "7:95": {
+          "mass": 1.2116354256868362,
+          "present_steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "probe": "bundle_exclusive_top4",
+      "prompt_name": "raw_fox_8tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 24,
+      "total_skipped_weight_mass": 4.021657288074493,
+      "wall_s": 17.670532707939856
+    },
+    {
+      "ablated_text": "def add(a, b):\n    return a + b\n\ndef subtract(a,",
+      "ablated_token_ids": [
+        264,
+        478,
+        292,
+        271,
+        727,
+        31192,
+        2784,
+        11
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-raw-code-exclusive-top4-generate8.json",
+      "baseline_text": "def add(a, b):\n    return a + b\n\ndef subtract(a,",
+      "baseline_token_ids": [
+        264,
+        478,
+        292,
+        271,
+        727,
+        31192,
+        2784,
+        11
+      ],
+      "dropped_layer_experts": [
+        [
+          16,
+          172
+        ],
+        [
+          28,
+          172
+        ],
+        [
+          38,
+          175
+        ],
+        [
+          5,
+          108
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 4466130944,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "16:172": {
+          "mass": 1.0736676305532455,
+          "present_steps": [
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "steps": [
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        "28:172": {
+          "mass": 1.0659818649291992,
+          "present_steps": [
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "steps": [
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        "38:175": {
+          "mass": 0.8876178711652756,
+          "present_steps": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "steps": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        "5:108": {
+          "mass": 0.6883724965155125,
+          "present_steps": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "probe": "bundle_exclusive_top4",
+      "prompt_name": "raw_code_add_8tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 20,
+      "total_skipped_weight_mass": 3.715639863163233,
+      "wall_s": 21.271173082990572
+    },
+    {
+      "ablated_text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris",
+      "ablated_token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590
+      ],
+      "artifact": "docs/plans/qwen3.6-ablate-tool-json-exclusive-top4-generate8.json",
+      "baseline_text": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Paris. Return only JSON.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"location\": \"Paris",
+      "baseline_token_ids": [
+        90,
+        198,
+        220,
+        328,
+        2447,
+        763,
+        328,
+        57590
+      ],
+      "dropped_layer_experts": [
+        [
+          7,
+          229
+        ],
+        [
+          39,
+          162
+        ],
+        [
+          7,
+          111
+        ],
+        [
+          21,
+          20
+        ]
+      ],
+      "first_token_diff_step": null,
+      "max_rss_bytes": 5178327040,
+      "max_rss_within_limit": true,
+      "per_expert_feedback_skips": {
+        "21:20": {
+          "mass": 1.106893789023161,
+          "present_steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "39:162": {
+          "mass": 0.3106929361820221,
+          "present_steps": [
+            1
+          ],
+          "steps": [
+            1
+          ]
+        },
+        "7:111": {
+          "mass": 0.4817931652069092,
+          "present_steps": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "steps": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        "7:229": {
+          "mass": 0.48590339347720146,
+          "present_steps": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "steps": [
+            1,
+            2,
+            3,
+            5
+          ]
+        }
+      },
+      "probe": "bundle_exclusive_top4",
+      "prompt_name": "tool_json_no_thinking_12tok",
+      "same_text": true,
+      "same_token_ids": true,
+      "total_skipped_feedback_count": 17,
+      "total_skipped_weight_mass": 2.3852832838892937,
+      "wall_s": 42.89545170904603
+    }
+  ],
+  "warning": "Feedback-only routed-expert ablation under exact local-source sparse path; not compression, not official-teacher evidence, and not prefill causality."
+}

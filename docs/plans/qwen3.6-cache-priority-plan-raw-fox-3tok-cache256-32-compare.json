@@ -1,0 +1,165 @@
+{
+  "kind": "qwen_cache_priority_plan_raw_fox_3tok_runtime_compare",
+  "date": "2026-07-02",
+  "scope": "Three-token raw fox exact sparse MLX q4 smoke, 256 MiB source q4 cache and 32 MiB packed q4 cache, with and without the current exact cache-priority preload.",
+  "inputs": {
+    "baseline": "docs/plans/qwen3.6-cache-priority-plan-raw-fox-baseline-3tok-cache256-32.json",
+    "priority": "docs/plans/qwen3.6-cache-priority-plan-raw-fox-priority-3tok-cache256-32.json",
+    "priority_plan": "docs/plans/qwen3.6-current-cache-priority-plan.json"
+  },
+  "cache_budget": {
+    "source_q4_mib": 256,
+    "packed_q4_mib": 32,
+    "priority_budget_mib": 32
+  },
+  "compression_candidate": false,
+  "compression_allowed": false,
+  "baseline": {
+    "text": "The quick brown fox jumps over the",
+    "generated_token_ids": [
+      33075,
+      888,
+      279
+    ],
+    "generated_texts": [
+      " jumps",
+      " over",
+      " the"
+    ],
+    "max_rss_bytes": 1618509824,
+    "max_rss_within_limit": true,
+    "wall_s": 37.860156790935434,
+    "source_q4": {
+      "hits": 63,
+      "misses": 137,
+      "evictions": 0,
+      "resident_bytes": 242417664,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 137,
+      "loaded_bytes": 242417664
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2040,
+      "evictions": 2022,
+      "resident_bytes": 31850496,
+      "pinned_bytes": 0,
+      "pinned_entries": 0,
+      "loaded_entries": 2040,
+      "loaded_bytes": 3609722880
+    },
+    "cache_priority": {
+      "available_rows": 0,
+      "budget_mib": 0,
+      "enabled": false,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 0,
+      "load_requests": 0,
+      "load_skipped": 0,
+      "path": "",
+      "selected_packed_slots": 0,
+      "selected_slots": 0,
+      "selected_source_slots": 0,
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "compression_candidate": false,
+    "compression_allowed": false
+  },
+  "priority": {
+    "text": "The quick brown fox jumps over the",
+    "generated_token_ids": [
+      33075,
+      888,
+      279
+    ],
+    "generated_texts": [
+      " jumps",
+      " over",
+      " the"
+    ],
+    "max_rss_bytes": 1648508928,
+    "max_rss_within_limit": true,
+    "wall_s": 34.207120749983005,
+    "source_q4": {
+      "hits": 63,
+      "misses": 145,
+      "evictions": 0,
+      "resident_bytes": 256573440,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 145,
+      "loaded_bytes": 256573440
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2042,
+      "evictions": 2024,
+      "resident_bytes": 31850496,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 2042,
+      "loaded_bytes": 3613261824
+    },
+    "cache_priority": {
+      "available_rows": 10,
+      "budget_mib": 32,
+      "enabled": true,
+      "load_disabled": 0,
+      "load_hits": 0,
+      "load_inserted": 10,
+      "load_requests": 10,
+      "load_skipped": 0,
+      "packed_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 2,
+        "requests": 2,
+        "skipped": 0
+      },
+      "path": "docs/plans/qwen3.6-current-cache-priority-plan.json",
+      "selected_packed_slots": 2,
+      "selected_slots": 10,
+      "selected_source_slots": 8,
+      "source_load": {
+        "disabled": 0,
+        "hit": 0,
+        "inserted": 8,
+        "requests": 8,
+        "skipped": 0
+      },
+      "warning": "Exact cache-priority preload only; selected experts remain exact when routed and this is not compression approval."
+    },
+    "compression_candidate": false,
+    "compression_allowed": false
+  },
+  "delta_priority_minus_baseline": {
+    "same_generated_token_ids": true,
+    "same_generated_texts": true,
+    "same_text": true,
+    "max_rss_bytes": 29999104,
+    "wall_s": -3.653036040952429,
+    "source_q4": {
+      "hits": 0,
+      "misses": 8,
+      "evictions": 0,
+      "resident_bytes": 14155776,
+      "pinned_bytes": 14155776,
+      "pinned_entries": 8,
+      "loaded_entries": 8,
+      "loaded_bytes": 14155776
+    },
+    "packed_q4": {
+      "hits": 0,
+      "misses": 2,
+      "evictions": 2,
+      "resident_bytes": 0,
+      "pinned_bytes": 3538944,
+      "pinned_entries": 2,
+      "loaded_entries": 2,
+      "loaded_bytes": 3538944
+    }
+  },
+  "decision": "The current action-gate cache-priority plan preserves raw-fox output under 8 GiB and is faster in this single run, but it adds pinned resident bytes and extra source/packed loads. Keep priority loading prompt/profile-gated until repeated multi-prompt timing proves it is a default win."
+}

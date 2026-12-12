@@ -1,0 +1,1146 @@
+{
+  "kind": "qwen_nativeq4_mixed_prompt_route_working_set_summary",
+  "date": "2026-07-02",
+  "scope": "Four existing native-q4 exact sparse traces: three raw prompts plus one structured no-thinking tool JSON prompt. No new model execution.",
+  "slot_unit": {
+    "bytes": 1769472,
+    "mib": 1.6875
+  },
+  "compression_gate": "WAITING_FOR_GOLDEN_TEACHER",
+  "resident_pack": "generated_packs/qwen3.6-k192-rolling-routed",
+  "interpretation": "The mixed raw+structured prompt working set still fits under an 8 GiB exact q4 cache budget, but the shared core is small and K192 leaves a large exact fallback set. This supports prompt/local exact caching and on-demand loading, not static pruning.",
+  "aggregate": {
+    "case_count": 4,
+    "total_generated_tokens": 36,
+    "total_route_calls": 1440,
+    "total_selected_top8_slots": 11520,
+    "union_unique_slots": 3788,
+    "union_cost": {
+      "slots": 3788,
+      "bytes": 6702759936,
+      "mib": 6392.25,
+      "gib": 6.242432
+    },
+    "intersection_all_cases_slots": 62,
+    "intersection_all_cases_cost": {
+      "slots": 62,
+      "bytes": 109707264,
+      "mib": 104.625,
+      "gib": 0.102173
+    },
+    "slots_by_case_presence_count": {
+      "1": 2558,
+      "2": 918,
+      "3": 250,
+      "4": 62
+    },
+    "one_case_only_slots": 2558,
+    "k192_union_coverage": {
+      "resident_slots": 3080,
+      "missing_slots": 708,
+      "resident_slot_fraction": 0.81309398,
+      "missing_cost": {
+        "slots": 708,
+        "bytes": 1252786176,
+        "mib": 1194.75,
+        "gib": 1.166748
+      },
+      "resident_route_mass": 1174.39061712,
+      "missing_route_mass": 265.60938311,
+      "missing_route_mass_fraction": 0.18445096
+    },
+    "route_mass_ladder_global": {
+      "0.50": {
+        "slots": 554,
+        "bytes": 980287488,
+        "mib": 934.875,
+        "gib": 0.912964,
+        "route_mass": 720.19689715,
+        "target_route_mass": 720.00000011
+      },
+      "0.75": {
+        "slots": 1328,
+        "bytes": 2349858816,
+        "mib": 2241.0,
+        "gib": 2.188477,
+        "route_mass": 1080.01612955,
+        "target_route_mass": 1080.00000017
+      },
+      "0.90": {
+        "slots": 2280,
+        "bytes": 4034396160,
+        "mib": 3847.5,
+        "gib": 3.757324,
+        "route_mass": 1296.13111927,
+        "target_route_mass": 1296.0000002
+      },
+      "0.95": {
+        "slots": 2865,
+        "bytes": 5069537280,
+        "mib": 4834.6875,
+        "gib": 4.721375,
+        "route_mass": 1368.03305831,
+        "target_route_mass": 1368.00000022
+      }
+    }
+  },
+  "cases": [
+    {
+      "name": "raw_france_pinned192",
+      "prompt_kind": "raw",
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-france-8tok-nativeq4-q4cache256-prefetch192-pin-current.json",
+      "prompt_prefix": "The capital of France is",
+      "generated_suffix": " Paris, a city renowned for its iconic",
+      "generated_count": 8,
+      "route_calls": 320,
+      "selected_top8_slots_total": 2560,
+      "unique_slots": 1264,
+      "unique_active_set_cost": {
+        "slots": 1264,
+        "bytes": 2236612608,
+        "mib": 2133.0,
+        "gib": 2.083008
+      },
+      "route_mass_ladder": {
+        "0.50": {
+          "slots": 206,
+          "bytes": 364511232,
+          "mib": 347.625,
+          "gib": 0.339478,
+          "route_mass": 160.1187147,
+          "target_route_mass": 160.00000021
+        },
+        "0.75": {
+          "slots": 513,
+          "bytes": 907739136,
+          "mib": 865.6875,
+          "gib": 0.845398,
+          "route_mass": 240.05041765,
+          "target_route_mass": 240.00000032
+        },
+        "0.90": {
+          "slots": 861,
+          "bytes": 1523515392,
+          "mib": 1452.9375,
+          "gib": 1.418884,
+          "route_mass": 288.00922765,
+          "target_route_mass": 288.00000039
+        },
+        "0.95": {
+          "slots": 1031,
+          "bytes": 1824325632,
+          "mib": 1739.8125,
+          "gib": 1.699036,
+          "route_mass": 304.01421683,
+          "target_route_mass": 304.00000041
+        }
+      },
+      "k192_coverage": {
+        "resident_slots": 1023,
+        "missing_slots": 241,
+        "resident_slot_fraction": 0.80933544,
+        "missing_cost": {
+          "slots": 241,
+          "bytes": 426442752,
+          "mib": 406.6875,
+          "gib": 0.397156
+        },
+        "resident_route_mass": 241.47791841,
+        "missing_route_mass": 78.52208202,
+        "missing_route_mass_fraction": 0.24538151
+      },
+      "top_slots_by_mass": [
+        {
+          "layer": 14,
+          "expert": 104,
+          "calls": 7,
+          "top1_calls": 4,
+          "route_mass": 2.26587427
+        },
+        {
+          "layer": 27,
+          "expert": 27,
+          "calls": 7,
+          "top1_calls": 4,
+          "route_mass": 1.98224625
+        },
+        {
+          "layer": 28,
+          "expert": 30,
+          "calls": 8,
+          "top1_calls": 6,
+          "route_mass": 1.92427294
+        },
+        {
+          "layer": 30,
+          "expert": 235,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 1.77262664
+        },
+        {
+          "layer": 19,
+          "expert": 197,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 1.69333622
+        },
+        {
+          "layer": 35,
+          "expert": 152,
+          "calls": 7,
+          "top1_calls": 4,
+          "route_mass": 1.44639485
+        },
+        {
+          "layer": 12,
+          "expert": 3,
+          "calls": 7,
+          "top1_calls": 5,
+          "route_mass": 1.43220605
+        },
+        {
+          "layer": 24,
+          "expert": 1,
+          "calls": 7,
+          "top1_calls": 4,
+          "route_mass": 1.42262211
+        },
+        {
+          "layer": 32,
+          "expert": 171,
+          "calls": 8,
+          "top1_calls": 3,
+          "route_mass": 1.41732371
+        },
+        {
+          "layer": 9,
+          "expert": 84,
+          "calls": 7,
+          "top1_calls": 3,
+          "route_mass": 1.40557021
+        }
+      ]
+    },
+    {
+      "name": "raw_fox_pinned192",
+      "prompt_kind": "raw",
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-fox-8tok-nativeq4-q4cache256-prefetch192-pin-current.json",
+      "prompt_prefix": "The quick brown fox",
+      "generated_suffix": " jumps over the lazy dog.\nThe",
+      "generated_count": 8,
+      "route_calls": 320,
+      "selected_top8_slots_total": 2560,
+      "unique_slots": 1261,
+      "unique_active_set_cost": {
+        "slots": 1261,
+        "bytes": 2231304192,
+        "mib": 2127.9375,
+        "gib": 2.078064
+      },
+      "route_mass_ladder": {
+        "0.50": {
+          "slots": 203,
+          "bytes": 359202816,
+          "mib": 342.5625,
+          "gib": 0.334534,
+          "route_mass": 160.39295892,
+          "target_route_mass": 159.99999972
+        },
+        "0.75": {
+          "slots": 496,
+          "bytes": 877658112,
+          "mib": 837.0,
+          "gib": 0.817383,
+          "route_mass": 240.10661229,
+          "target_route_mass": 239.99999958
+        },
+        "0.90": {
+          "slots": 853,
+          "bytes": 1509359616,
+          "mib": 1439.4375,
+          "gib": 1.405701,
+          "route_mass": 288.03773031,
+          "target_route_mass": 287.99999949
+        },
+        "0.95": {
+          "slots": 1028,
+          "bytes": 1819017216,
+          "mib": 1734.75,
+          "gib": 1.694092,
+          "route_mass": 304.06649191,
+          "target_route_mass": 303.99999947
+        }
+      },
+      "k192_coverage": {
+        "resident_slots": 1109,
+        "missing_slots": 152,
+        "resident_slot_fraction": 0.87946075,
+        "missing_cost": {
+          "slots": 152,
+          "bytes": 268959744,
+          "mib": 256.5,
+          "gib": 0.250488
+        },
+        "resident_route_mass": 292.36397379,
+        "missing_route_mass": 27.63602565,
+        "missing_route_mass_fraction": 0.08636258
+      },
+      "top_slots_by_mass": [
+        {
+          "layer": 13,
+          "expert": 70,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 3.16862995
+        },
+        {
+          "layer": 21,
+          "expert": 95,
+          "calls": 8,
+          "top1_calls": 7,
+          "route_mass": 2.68431349
+        },
+        {
+          "layer": 25,
+          "expert": 70,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 2.48274371
+        },
+        {
+          "layer": 14,
+          "expert": 225,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 2.0628784
+        },
+        {
+          "layer": 38,
+          "expert": 209,
+          "calls": 8,
+          "top1_calls": 6,
+          "route_mass": 1.99779332
+        },
+        {
+          "layer": 28,
+          "expert": 14,
+          "calls": 6,
+          "top1_calls": 5,
+          "route_mass": 1.97802125
+        },
+        {
+          "layer": 7,
+          "expert": 245,
+          "calls": 8,
+          "top1_calls": 6,
+          "route_mass": 1.92577364
+        },
+        {
+          "layer": 19,
+          "expert": 215,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 1.88066228
+        },
+        {
+          "layer": 30,
+          "expert": 30,
+          "calls": 7,
+          "top1_calls": 4,
+          "route_mass": 1.6348132
+        },
+        {
+          "layer": 31,
+          "expert": 215,
+          "calls": 8,
+          "top1_calls": 4,
+          "route_mass": 1.58743844
+        }
+      ]
+    },
+    {
+      "name": "raw_arithmetic_no_prefetch",
+      "prompt_kind": "raw",
+      "artifact": "docs/plans/qwen3.6-sparse-cached-greedy-raw-arithmetic-8tok-nativeq4-q4cache256-current.json",
+      "prompt_prefix": "2 + 2 = ",
+      "generated_suffix": "5 is a famous example of a mathematical",
+      "generated_count": 8,
+      "route_calls": 320,
+      "selected_top8_slots_total": 2560,
+      "unique_slots": 1260,
+      "unique_active_set_cost": {
+        "slots": 1260,
+        "bytes": 2229534720,
+        "mib": 2126.25,
+        "gib": 2.076416
+      },
+      "route_mass_ladder": {
+        "0.50": {
+          "slots": 208,
+          "bytes": 368050176,
+          "mib": 351.0,
+          "gib": 0.342773,
+          "route_mass": 160.37166091,
+          "target_route_mass": 159.99999986
+        },
+        "0.75": {
+          "slots": 500,
+          "bytes": 884736000,
+          "mib": 843.75,
+          "gib": 0.823975,
+          "route_mass": 240.08036637,
+          "target_route_mass": 239.99999979
+        },
+        "0.90": {
+          "slots": 853,
+          "bytes": 1509359616,
+          "mib": 1439.4375,
+          "gib": 1.405701,
+          "route_mass": 288.05026563,
+          "target_route_mass": 287.99999975
+        },
+        "0.95": {
+          "slots": 1028,
+          "bytes": 1819017216,
+          "mib": 1734.75,
+          "gib": 1.694092,
+          "route_mass": 304.05065591,
+          "target_route_mass": 303.99999973
+        }
+      },
+      "k192_coverage": {
+        "resident_slots": 1072,
+        "missing_slots": 188,
+        "resident_slot_fraction": 0.85079365,
+        "missing_cost": {
+          "slots": 188,
+          "bytes": 332660736,
+          "mib": 317.25,
+          "gib": 0.309814
+        },
+        "resident_route_mass": 276.20021733,
+        "missing_route_mass": 43.7997824,
+        "missing_route_mass_fraction": 0.13687432
+      },
+      "top_slots_by_mass": [
+        {
+          "layer": 18,
+          "expert": 30,
+          "calls": 8,
+          "top1_calls": 7,
+          "route_mass": 2.90173884
+        },
+        {
+          "layer": 6,
+          "expert": 233,
+          "calls": 5,
+          "top1_calls": 4,
+          "route_mass": 2.12601969
+        },
+        {
+          "layer": 26,
+          "expert": 105,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 2.0913504
+        },
+        {
+          "layer": 15,
+          "expert": 45,
+          "calls": 8,
+          "top1_calls": 2,
+          "route_mass": 1.97253356
+        },
+        {
+          "layer": 23,
+          "expert": 56,
+          "calls": 8,
+          "top1_calls": 7,
+          "route_mass": 1.89157744
+        },
+        {
+          "layer": 12,
+          "expert": 139,
+          "calls": 8,
+          "top1_calls": 4,
+          "route_mass": 1.88001417
+        },
+        {
+          "layer": 38,
+          "expert": 209,
+          "calls": 8,
+          "top1_calls": 7,
+          "route_mass": 1.79950911
+        },
+        {
+          "layer": 27,
+          "expert": 100,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 1.74784409
+        },
+        {
+          "layer": 20,
+          "expert": 110,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 1.72965318
+        },
+        {
+          "layer": 15,
+          "expert": 100,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 1.69734171
+        }
+      ]
+    },
+    {
+      "name": "tool_json_no_thinking",
+      "prompt_kind": "structured",
+      "artifact": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache0-rssguard.json",
+      "prompt_prefix": "<|im_start|>system\nYou can call tools by returning compact JSON only.<|im_end|>\n<|im_start|>user\nGet the weather for Par",
+      "generated_suffix": "{\n  \"location\": \"Paris\",\n  \"",
+      "generated_count": 12,
+      "route_calls": 480,
+      "selected_top8_slots_total": 3840,
+      "unique_slots": 1607,
+      "unique_active_set_cost": {
+        "slots": 1607,
+        "bytes": 2843541504,
+        "mib": 2711.8125,
+        "gib": 2.648254
+      },
+      "route_mass_ladder": {
+        "0.50": {
+          "slots": 244,
+          "bytes": 431751168,
+          "mib": 411.75,
+          "gib": 0.4021,
+          "route_mass": 240.31317551,
+          "target_route_mass": 240.00000032
+        },
+        "0.75": {
+          "slots": 587,
+          "bytes": 1038680064,
+          "mib": 990.5625,
+          "gib": 0.967346,
+          "route_mass": 360.14452843,
+          "target_route_mass": 360.00000048
+        },
+        "0.90": {
+          "slots": 1038,
+          "bytes": 1836711936,
+          "mib": 1751.625,
+          "gib": 1.710571,
+          "route_mass": 432.10359465,
+          "target_route_mass": 432.00000058
+        },
+        "0.95": {
+          "slots": 1278,
+          "bytes": 2261385216,
+          "mib": 2156.625,
+          "gib": 2.106079,
+          "route_mass": 456.07860819,
+          "target_route_mass": 456.00000061
+        }
+      },
+      "k192_coverage": {
+        "resident_slots": 1278,
+        "missing_slots": 329,
+        "resident_slot_fraction": 0.79527069,
+        "missing_cost": {
+          "slots": 329,
+          "bytes": 582156288,
+          "mib": 555.1875,
+          "gib": 0.542175
+        },
+        "resident_route_mass": 364.3485076,
+        "missing_route_mass": 115.65149304,
+        "missing_route_mass_fraction": 0.24094061
+      },
+      "top_slots_by_mass": [
+        {
+          "layer": 21,
+          "expert": 171,
+          "calls": 10,
+          "top1_calls": 9,
+          "route_mass": 4.10985883
+        },
+        {
+          "layer": 7,
+          "expert": 125,
+          "calls": 11,
+          "top1_calls": 9,
+          "route_mass": 3.70338579
+        },
+        {
+          "layer": 36,
+          "expert": 201,
+          "calls": 10,
+          "top1_calls": 5,
+          "route_mass": 2.47223397
+        },
+        {
+          "layer": 20,
+          "expert": 183,
+          "calls": 9,
+          "top1_calls": 8,
+          "route_mass": 2.4602825
+        },
+        {
+          "layer": 5,
+          "expert": 102,
+          "calls": 8,
+          "top1_calls": 5,
+          "route_mass": 2.29233356
+        },
+        {
+          "layer": 8,
+          "expert": 183,
+          "calls": 8,
+          "top1_calls": 7,
+          "route_mass": 2.20022075
+        },
+        {
+          "layer": 35,
+          "expert": 40,
+          "calls": 11,
+          "top1_calls": 6,
+          "route_mass": 2.16769437
+        },
+        {
+          "layer": 30,
+          "expert": 223,
+          "calls": 12,
+          "top1_calls": 4,
+          "route_mass": 2.13569786
+        },
+        {
+          "layer": 33,
+          "expert": 51,
+          "calls": 9,
+          "top1_calls": 6,
+          "route_mass": 2.05547845
+        },
+        {
+          "layer": 34,
+          "expert": 150,
+          "calls": 10,
+          "top1_calls": 5,
+          "route_mass": 1.9664639
+        }
+      ]
+    }
+  ],
+  "pairwise_overlap": [
+    {
+      "a": "raw_arithmetic_no_prefetch",
+      "b": "tool_json_no_thinking",
+      "shared_slots": 172,
+      "union_slots": 2695,
+      "jaccard": 0.06382189,
+      "shared_cost": {
+        "slots": 172,
+        "bytes": 304349184,
+        "mib": 290.25,
+        "gib": 0.283447
+      },
+      "union_cost": {
+        "slots": 2695,
+        "bytes": 4768727040,
+        "mib": 4547.8125,
+        "gib": 4.441223
+      }
+    },
+    {
+      "a": "raw_fox_pinned192",
+      "b": "tool_json_no_thinking",
+      "shared_slots": 352,
+      "union_slots": 2516,
+      "jaccard": 0.13990461,
+      "shared_cost": {
+        "slots": 352,
+        "bytes": 622854144,
+        "mib": 594.0,
+        "gib": 0.580078
+      },
+      "union_cost": {
+        "slots": 2516,
+        "bytes": 4451991552,
+        "mib": 4245.75,
+        "gib": 4.14624
+      }
+    },
+    {
+      "a": "raw_fox_pinned192",
+      "b": "raw_arithmetic_no_prefetch",
+      "shared_slots": 323,
+      "union_slots": 2198,
+      "jaccard": 0.14695177,
+      "shared_cost": {
+        "slots": 323,
+        "bytes": 571539456,
+        "mib": 545.0625,
+        "gib": 0.532288
+      },
+      "union_cost": {
+        "slots": 2198,
+        "bytes": 3889299456,
+        "mib": 3709.125,
+        "gib": 3.622192
+      }
+    },
+    {
+      "a": "raw_france_pinned192",
+      "b": "raw_fox_pinned192",
+      "shared_slots": 338,
+      "union_slots": 2187,
+      "jaccard": 0.15454961,
+      "shared_cost": {
+        "slots": 338,
+        "bytes": 598081536,
+        "mib": 570.375,
+        "gib": 0.557007
+      },
+      "union_cost": {
+        "slots": 2187,
+        "bytes": 3869835264,
+        "mib": 3690.5625,
+        "gib": 3.604065
+      }
+    },
+    {
+      "a": "raw_france_pinned192",
+      "b": "tool_json_no_thinking",
+      "shared_slots": 395,
+      "union_slots": 2476,
+      "jaccard": 0.1595315,
+      "shared_cost": {
+        "slots": 395,
+        "bytes": 698941440,
+        "mib": 666.5625,
+        "gib": 0.65094
+      },
+      "union_cost": {
+        "slots": 2476,
+        "bytes": 4381212672,
+        "mib": 4178.25,
+        "gib": 4.080322
+      }
+    },
+    {
+      "a": "raw_france_pinned192",
+      "b": "raw_arithmetic_no_prefetch",
+      "shared_slots": 460,
+      "union_slots": 2064,
+      "jaccard": 0.22286822,
+      "shared_cost": {
+        "slots": 460,
+        "bytes": 813957120,
+        "mib": 776.25,
+        "gib": 0.758057
+      },
+      "union_cost": {
+        "slots": 2064,
+        "bytes": 3652190208,
+        "mib": 3483.0,
+        "gib": 3.401367
+      }
+    }
+  ],
+  "top_global_slots_by_route_mass": [
+    {
+      "layer": 21,
+      "expert": 95,
+      "calls": 24,
+      "top1_calls": 14,
+      "route_mass": 5.58097808,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 38,
+      "expert": 209,
+      "calls": 25,
+      "top1_calls": 16,
+      "route_mass": 5.28503802,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 24,
+      "expert": 1,
+      "calls": 27,
+      "top1_calls": 13,
+      "route_mass": 4.90183142,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 18,
+      "expert": 30,
+      "calls": 18,
+      "top1_calls": 10,
+      "route_mass": 4.38903413,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 7,
+      "expert": 245,
+      "calls": 27,
+      "top1_calls": 9,
+      "route_mass": 4.33321954,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 16,
+      "expert": 130,
+      "calls": 23,
+      "top1_calls": 10,
+      "route_mass": 4.26811209,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 26,
+      "expert": 105,
+      "calls": 23,
+      "top1_calls": 8,
+      "route_mass": 4.26781324,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 9,
+      "expert": 95,
+      "calls": 23,
+      "top1_calls": 7,
+      "route_mass": 4.21519592,
+      "case_count": 3,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192"
+      ]
+    },
+    {
+      "layer": 21,
+      "expert": 171,
+      "calls": 10,
+      "top1_calls": 9,
+      "route_mass": 4.10985883,
+      "case_count": 1,
+      "cases": [
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 13,
+      "expert": 70,
+      "calls": 16,
+      "top1_calls": 6,
+      "route_mass": 4.07870571,
+      "case_count": 3,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 8,
+      "expert": 72,
+      "calls": 27,
+      "top1_calls": 8,
+      "route_mass": 4.02569001,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 7,
+      "expert": 125,
+      "calls": 13,
+      "top1_calls": 9,
+      "route_mass": 3.90189373,
+      "case_count": 2,
+      "cases": [
+        "raw_fox_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 14,
+      "expert": 225,
+      "calls": 21,
+      "top1_calls": 8,
+      "route_mass": 3.89805859,
+      "case_count": 3,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 19,
+      "expert": 215,
+      "calls": 20,
+      "top1_calls": 9,
+      "route_mass": 3.81003888,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 20,
+      "expert": 183,
+      "calls": 17,
+      "top1_calls": 12,
+      "route_mass": 3.78143338,
+      "case_count": 2,
+      "cases": [
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 8,
+      "expert": 183,
+      "calls": 16,
+      "top1_calls": 8,
+      "route_mass": 3.42223156,
+      "case_count": 2,
+      "cases": [
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 30,
+      "expert": 30,
+      "calls": 16,
+      "top1_calls": 7,
+      "route_mass": 3.40210265,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 30,
+      "expert": 1,
+      "calls": 18,
+      "top1_calls": 6,
+      "route_mass": 3.33933231,
+      "case_count": 2,
+      "cases": [
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 32,
+      "expert": 232,
+      "calls": 17,
+      "top1_calls": 6,
+      "route_mass": 3.16393247,
+      "case_count": 2,
+      "cases": [
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 25,
+      "expert": 70,
+      "calls": 14,
+      "top1_calls": 5,
+      "route_mass": 3.10949402,
+      "case_count": 3,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 16,
+      "expert": 233,
+      "calls": 27,
+      "top1_calls": 0,
+      "route_mass": 3.0527274,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 33,
+      "expert": 127,
+      "calls": 19,
+      "top1_calls": 5,
+      "route_mass": 3.01647303,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 35,
+      "expert": 152,
+      "calls": 13,
+      "top1_calls": 7,
+      "route_mass": 2.76312345,
+      "case_count": 4,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 14,
+      "expert": 104,
+      "calls": 10,
+      "top1_calls": 5,
+      "route_mass": 2.75098675,
+      "case_count": 2,
+      "cases": [
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 30,
+      "expert": 235,
+      "calls": 15,
+      "top1_calls": 5,
+      "route_mass": 2.60416126,
+      "case_count": 2,
+      "cases": [
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 28,
+      "expert": 130,
+      "calls": 20,
+      "top1_calls": 3,
+      "route_mass": 2.59864528,
+      "case_count": 3,
+      "cases": [
+        "raw_arithmetic_no_prefetch",
+        "raw_fox_pinned192",
+        "raw_france_pinned192"
+      ]
+    },
+    {
+      "layer": 18,
+      "expert": 1,
+      "calls": 15,
+      "top1_calls": 7,
+      "route_mass": 2.54568293,
+      "case_count": 2,
+      "cases": [
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 35,
+      "expert": 40,
+      "calls": 14,
+      "top1_calls": 6,
+      "route_mass": 2.49609337,
+      "case_count": 2,
+      "cases": [
+        "raw_fox_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 31,
+      "expert": 215,
+      "calls": 16,
+      "top1_calls": 4,
+      "route_mass": 2.47859619,
+      "case_count": 3,
+      "cases": [
+        "raw_fox_pinned192",
+        "raw_france_pinned192",
+        "tool_json_no_thinking"
+      ]
+    },
+    {
+      "layer": 36,
+      "expert": 201,
+      "calls": 10,
+      "top1_calls": 5,
+      "route_mass": 2.47223397,
+      "case_count": 1,
+      "cases": [
+        "tool_json_no_thinking"
+      ]
+    }
+  ],
+  "caveat": "Retained route mass is not a fidelity gate. Source remains untrusted until golden teacher comparison passes."
+}

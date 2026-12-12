@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "parse_command": "python3 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 256 --q4-prefetch-profile docs/plans/qwen3.6-raw-france-current-8tok-route-hotspots.json --q4-prefetch-budget-mb 192 --q4-prefetch-pin",
+      "pass": true,
+      "prompt": "The capital of France is",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 256 --q4-prefetch-profile docs/plans/qwen3.6-raw-france-current-8tok-route-hotspots.json --q4-prefetch-budget-mb 192 --q4-prefetch-pin",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "parse_command": "python3 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 256 --q4-prefetch-profile docs/plans/qwen3.6-raw-fox-current-8tok-route-hotspots.json --q4-prefetch-budget-mb 192 --q4-prefetch-pin",
+      "pass": true,
+      "prompt": "The quick brown fox",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 256 --q4-prefetch-profile docs/plans/qwen3.6-raw-fox-current-8tok-route-hotspots.json --q4-prefetch-budget-mb 192 --q4-prefetch-pin",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "parse_command": "python3 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 256",
+      "pass": true,
+      "prompt": "2 + 2 = ",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 256",
+      "stderr": "",
+      "stdout": "self-test passed"
+    },
+    {
+      "parse_command": "python3 tools/qwen_sparse_cached_generate.py --self-test --q4-cache-mb 256",
+      "pass": true,
+      "prompt": "unknown prompt",
+      "returncode": 0,
+      "selector_args": "--q4-cache-mb 256",
+      "stderr": "",
+      "stdout": "self-test passed"
+    }
+  ],
+  "generator": "tools/qwen_sparse_cached_generate.py",
+  "kind": "qwen_cache_policy_selector_parser_smoke",
+  "pass": true,
+  "selector": "tools/qwen_cache_policy_select.py"
+}

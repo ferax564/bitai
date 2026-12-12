@@ -1,0 +1,324 @@
+{
+ "gdn40_cg": {
+  "by_archive": {
+   "H128_s0_P64": {
+    "anchors_used": [
+     0
+    ],
+    "phase_W_mean": {
+     "clear": 0.04707271978,
+     "t0": 0.091529347,
+     "steady": 0.08838035166,
+     "drain": 0.08838035166
+    },
+    "rtl_phase_cycles": {
+     "clear": 65576,
+     "t0": 134144,
+     "steady": 50942880,
+     "drain": 131264,
+     "total": 51273864,
+     "reset_and_trailing_cycles_in_clear": 8
+    },
+    "P_unbiased_W": 0.08833576031737612,
+    "anchor_kind": "partial-trace (clear+t0+s1 simulated; steady = s1, the first third of the trace's steady state; drain not simulated, charged at steady W)"
+   },
+   "H128_s0_P128": {
+    "anchors_used": [
+     9
+    ],
+    "phase_W_mean": {
+     "clear": 0.04707271978,
+     "t0": 0.09219449013,
+     "steady": 0.08872850239,
+     "drain": 0.08872850239
+    },
+    "rtl_phase_cycles": {
+     "clear": 65576,
+     "t0": 134144,
+     "steady": 76514208,
+     "drain": 131264,
+     "total": 76845192,
+     "reset_and_trailing_cycles_in_clear": 8
+    },
+    "P_unbiased_W": 0.08869900570865866,
+    "anchor_kind": "partial-trace (clear+t0+s1 simulated; steady = s1, the first third of the trace's steady state; drain not simulated, charged at steady W)"
+   }
+  },
+  "anchors": [
+   {
+    "archive": "H128_s0_P64",
+    "j": 0,
+    "phases": {
+     "clear": {
+      "cycles": 2052,
+      "W_total": 0.04707271978,
+      "W_dyn": 0.04707159102,
+      "W_leak": 1.128721806e-06,
+      "groups": {
+       "Sequential": {
+        "internal": 0.0008377914201,
+        "switching": 5.870539553e-06,
+        "leakage": 2.819272709e-07,
+        "total": 0.0008439438534
+       },
+       "Combinational": {
+        "internal": 2.022073932e-05,
+        "switching": 6.933887198e-05,
+        "leakage": 5.458562669e-07,
+        "total": 9.010546637e-05
+       },
+       "Clock": {
+        "internal": 0.02713160031,
+        "switching": 0.01900573075,
+        "leakage": 3.01940446e-07,
+        "total": 0.04613763466
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "coverage_pct": 99.80423678846752
+     },
+     "t0": {
+      "cycles": 4192,
+      "W_total": 0.091529347,
+      "W_dyn": 0.09152824804,
+      "W_leak": 1.093134074e-06,
+      "groups": {
+       "Sequential": {
+        "internal": 0.004434988368,
+        "switching": 0.0004039191699,
+        "leakage": 2.849725718e-07,
+        "total": 0.00483919261
+       },
+       "Combinational": {
+        "internal": 0.01066934317,
+        "switching": 0.02788545564,
+        "leakage": 5.111708106e-07,
+        "total": 0.03855530918
+       },
+       "Clock": {
+        "internal": 0.02837282419,
+        "switching": 0.01977418177,
+        "leakage": 2.97392063e-07,
+        "total": 0.04814730585
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "coverage_pct": 99.80423678846752
+     },
+     "s1": {
+      "cycles": 530655,
+      "W_total": 0.08838035166,
+      "W_dyn": 0.08837921544999999,
+      "W_leak": 1.131033059e-06,
+      "groups": {
+       "Sequential": {
+        "internal": 0.00434836233,
+        "switching": 0.0006671900628,
+        "leakage": 2.822235103e-07,
+        "total": 0.0050158347
+       },
+       "Combinational": {
+        "internal": 0.009971579537,
+        "switching": 0.02539857477,
+        "leakage": 5.512532084e-07,
+        "total": 0.03537070751
+       },
+       "Clock": {
+        "internal": 0.02825877257,
+        "switching": 0.01973874308,
+        "leakage": 2.977936902e-07,
+        "total": 0.04799781367
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "coverage_pct": 99.80423678846752
+     }
+    },
+    "mismatches": null,
+    "steady": {
+     "cycles": 530655,
+     "W_total": 0.08838035166
+    },
+    "M10B_OVF_lines": 0,
+    "head_steps": null,
+    "total_cycles": null,
+    "complete_trace": false,
+    "simulated_phases": [
+     "clear",
+     "t0",
+     "s1"
+    ]
+   },
+   {
+    "archive": "H128_s0_P128",
+    "j": 9,
+    "phases": {
+     "clear": {
+      "cycles": 2052,
+      "W_total": 0.04707271978,
+      "W_dyn": 0.04707159102,
+      "W_leak": 1.128721806e-06,
+      "groups": {
+       "Sequential": {
+        "internal": 0.0008377914201,
+        "switching": 5.870539553e-06,
+        "leakage": 2.819272709e-07,
+        "total": 0.0008439438534
+       },
+       "Combinational": {
+        "internal": 2.022073932e-05,
+        "switching": 6.933887198e-05,
+        "leakage": 5.458562669e-07,
+        "total": 9.010546637e-05
+       },
+       "Clock": {
+        "internal": 0.02713160031,
+        "switching": 0.01900573075,
+        "leakage": 3.01940446e-07,
+        "total": 0.04613763466
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "coverage_pct": 99.80423678846752
+     },
+     "t0": {
+      "cycles": 4192,
+      "W_total": 0.09219449013,
+      "W_dyn": 0.09219339863,
+      "W_leak": 1.092873958e-06,
+      "groups": {
+       "Sequential": {
+        "internal": 0.004478308838,
+        "switching": 0.0004186029255,
+        "leakage": 2.857590857e-07,
+        "total": 0.004897197708
+       },
+       "Combinational": {
+        "internal": 0.01086092088,
+        "switching": 0.02830000035,
+        "leakage": 5.101491638e-07,
+        "total": 0.03916143253
+       },
+       "Clock": {
+        "internal": 0.02837282419,
+        "switching": 0.01977418177,
+        "leakage": 2.97392063e-07,
+        "total": 0.04814730585
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "coverage_pct": 99.80423678846752
+     },
+     "s1": {
+      "cycles": 792861,
+      "W_total": 0.08872850239,
+      "W_dyn": 0.08872736617999999,
+      "W_leak": 1.130000669e-06,
+      "groups": {
+       "Sequential": {
+        "internal": 0.004371904302,
+        "switching": 0.0006728579756,
+        "leakage": 2.843210609e-07,
+        "total": 0.005045046564
+       },
+       "Combinational": {
+        "internal": 0.01005675085,
+        "switching": 0.02563181892,
+        "leakage": 5.480951586e-07,
+        "total": 0.03568911925
+       },
+       "Clock": {
+        "internal": 0.02825877257,
+        "switching": 0.01973874308,
+        "leakage": 2.977936902e-07,
+        "total": 0.04799781367
+       },
+       "Macro": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       },
+       "Pad": {
+        "internal": 0.0,
+        "switching": 0.0,
+        "leakage": 0.0,
+        "total": 0.0
+       }
+      },
+      "coverage_pct": 99.80423678846752
+     }
+    },
+    "mismatches": null,
+    "steady": {
+     "cycles": 792861,
+     "W_total": 0.08872850239
+    },
+    "M10B_OVF_lines": 0,
+    "head_steps": null,
+    "total_cycles": null,
+    "complete_trace": false,
+    "simulated_phases": [
+     "clear",
+     "t0",
+     "s1"
+    ]
+   }
+  ]
+ }
+}

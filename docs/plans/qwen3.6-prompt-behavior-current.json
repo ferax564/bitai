@@ -1,0 +1,135 @@
+{
+  "cases": [
+    {
+      "extension_pack_enabled": true,
+      "generated_count": 32,
+      "max_rss_bytes": 3073982464,
+      "max_rss_gib": 2.8628692626953125,
+      "name": "raw_france",
+      "output_signal": "`Paris, a city renowned...`",
+      "wall_s": 50.706805250025354
+    },
+    {
+      "extension_pack_enabled": false,
+      "generated_count": 32,
+      "max_rss_bytes": 3082092544,
+      "max_rss_gib": 2.87042236328125,
+      "name": "raw_fox",
+      "output_signal": "repeats fox/dog sentence",
+      "wall_s": 47.537340292008594
+    },
+    {
+      "extension_pack_enabled": false,
+      "generated_count": 32,
+      "max_rss_bytes": 3302096896,
+      "max_rss_gib": 3.0753173828125,
+      "name": "raw_arithmetic",
+      "output_signal": "preserves weak local `5` answer",
+      "wall_s": 52.7902538330527
+    },
+    {
+      "extension_pack_enabled": true,
+      "generated_count": 32,
+      "max_rss_bytes": 3302096896,
+      "max_rss_gib": 3.0753173828125,
+      "name": "tool_json_no_thinking",
+      "output_signal": "enters `<think>` text, not valid JSON",
+      "wall_s": 67.27849387505557
+    },
+    {
+      "extension_pack_enabled": false,
+      "generated_count": 7,
+      "max_rss_bytes": 3311026176,
+      "max_rss_gib": 3.0836334228515625,
+      "name": "chat_france_no_thinking",
+      "output_signal": "reaches `Paris` then EOS",
+      "wall_s": 26.137912042089738
+    },
+    {
+      "extension_pack_enabled": false,
+      "generated_count": 32,
+      "max_rss_bytes": 3311026176,
+      "max_rss_gib": 3.0836334228515625,
+      "name": "coding_completion",
+      "output_signal": "completes add/subtract/multiply/divide pattern",
+      "wall_s": 70.28332916693762
+    },
+    {
+      "extension_pack_enabled": false,
+      "generated_count": 32,
+      "max_rss_bytes": 3311026176,
+      "max_rss_gib": 3.0836334228515625,
+      "name": "unknown_prose",
+      "output_signal": "continues story prose",
+      "wall_s": 51.59705762506928
+    }
+  ],
+  "circuit_names": [
+    "raw_france_adjective_iconic_vs_rich",
+    "tool_json_cache_hotspots",
+    "late_lowweight_batch_pruning_probe"
+  ],
+  "compression_approved": false,
+  "current_decision": "Continue exact sparse MLX q4 execution and circuit tracing under 8 GiB. Do not approve pruning, low-rank replacement, or static packs until a trusted teacher and fidelity gate pass.",
+  "inputs": {
+    "benchmark": "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+    "ledger": "docs/plans/qwen3.6-current-circuit-ledger.json",
+    "missing_matrix": "docs/plans/qwen3.6-last-token-missing-top5-matrix-summary.json",
+    "overlap": "docs/plans/qwen3.6-runtime-benchmark-7prompt-last-token-route-overlap.json",
+    "shared_matrix": "docs/plans/qwen3.6-last-token-sharedish-top5-matrix-summary.json"
+  },
+  "kind": "qwen_prompt_behavior_readout",
+  "matrix_ranges": {
+    "q_code_entropy_bits": {
+      "max": 3.7230257987976074,
+      "min": 3.6869943141937256
+    },
+    "rank128_energy_fraction": {
+      "max": 0.5821664929389954,
+      "min": 0.43581849336624146
+    },
+    "rank256_energy_fraction": {
+      "max": 0.805095911026001,
+      "min": 0.7166486382484436
+    },
+    "zero_code_fraction": {
+      "max": 0.018995285034179688,
+      "min": 0.018489837646484375
+    }
+  },
+  "route_overlap": {
+    "block_sparse_probe_leads_after_teacher": [
+      "14:104",
+      "6:187"
+    ],
+    "last_token_slots_per_case": 320,
+    "missing_q4_mib": 590.625,
+    "missing_slots": 350,
+    "resident_slot_fraction": 0.8177083333333334,
+    "resident_slots": 1570,
+    "shared_slots_all_cases": 0,
+    "top_missing_slots": [
+      "16:231",
+      "21:9",
+      "14:104",
+      "6:187",
+      "29:232"
+    ],
+    "top_shared_anchor": {
+      "resident": true,
+      "slot": "16:130",
+      "summed_weight": 0.733878493309021,
+      "trace_count": 6
+    },
+    "union_q4_mib": 3240.0,
+    "unique_layer_expert_slots_union": 1920
+  },
+  "runtime": {
+    "case_count": 7,
+    "generated_tokens": 199,
+    "max_rss_bytes": 3311026176,
+    "max_rss_gib": 3.0836334228515625,
+    "wall_s": 366.33119208423886
+  },
+  "scope": "local_untrusted_mlx_q4_exact_sparse"
+}

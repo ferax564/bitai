@@ -1,0 +1,21 @@
+###  perf stat -e cycles,instructions,cache-references,cache-misses,LLC-loads,LLC-load-misses,task-clock -- taskset -c 0-3 /home/user/m11a/bin_stock/llama-bench -m /home/user/m11a/models/head_q4_0.gguf -t 4 -p 0 -n 64 -d 128 -r 3 -o jsonl
+{"build_commit": "390c30775", "build_number": 9918, "cpu_info": "AMD EPYC", "gpu_info": "", "backends": "CPU", "model_filename": "/home/user/m11a/models/head_q4_0.gguf", "model_type": "bitnet-b1.58 2B Q1_0", "model_size": 707467840, "model_n_params": 2412820480, "n_batch": 2048, "n_ubatch": 512, "n_threads": 4, "cpu_mask": "0x0", "cpu_strict": false, "poll": 50, "type_k": "f16", "type_v": "f16", "n_gpu_layers": -1, "n_cpu_moe": 0, "split_mode": "layer", "main_gpu": 0, "no_kv_offload": false, "flash_attn": -1, "devices": "auto", "tensor_split": "0.00", "tensor_buft_overrides": "none", "use_mmap": true, "use_direct_io": false, "embeddings": false, "no_op_offload": 0, "no_host": false, "fit_target": 0, "fit_min_ctx": 0, "n_prompt": 0, "n_gen": 64, "n_depth": 128, "test_time": "2026-12-02T21:40:33Z", "avg_ns": 1084085696, "stddev_ns": 16853467, "avg_ts": 59.045499, "stddev_ts": 0.923959, "samples_ns": [ 1097759649, 1089240571, 1065256870 ],"samples_ts": [ 58.3006, 58.7565, 60.0794 ]}
+
+ Performance counter stats for 'taskset -c 0-3 /home/user/m11a/bin_stock/llama-bench -m /home/user/m11a/models/head_q4_0.gguf -t 4 -p 0 -n 64 -d 128 -r 3 -o jsonl':
+
+    63,639,870,575      cycles                           #    4.188 GHz                       
+   123,553,182,957      instructions                     #    1.94  insn per cycle            
+     7,554,635,136      cache-references                 #  497.112 M/sec                     
+       328,170,600      cache-misses                     #    4.34% of all cache refs         
+   <not supported>      LLC-loads                                                             
+   <not supported>      LLC-load-misses                                                       
+         15,197.05 msec task-clock                       #    3.831 CPUs utilized             
+
+       3.967070737 seconds time elapsed
+
+      15.082529000 seconds user
+       0.117978000 seconds sys
+
+
+### rc=0 wall_s=4.0
+M11A_STAGE_DONE

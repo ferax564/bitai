@@ -1,0 +1,234 @@
+{
+ "milestone": "T1-B",
+ "B1_body": "PASS",
+ "B1_heads": "PROVISIONAL (0 DRC, setup/hold and ICG checks >= 0; dn_cg 31.283 ns max_slew violated, 4 verification clauses open)",
+ "gates": {
+  "B2": {
+   "value": 3.5374812001731257,
+   "target": 3.0,
+   "floor": 2.0,
+   "verdict": "PASS",
+   "definition": "min over P64/P128 of H128(gdn40_cg+int8_tile)/C128(dn_cg+xrac_tile_i8) E/token, 10 ms, CG_RET, 1x memory"
+  },
+  "B2_robust_min_mem_macro": 3.294817009542276,
+  "B2_matched": {
+   "value": 2.0567659860020973,
+   "by_body": {
+    "matched_int8": 2.0567659860020973,
+    "matched_xrac": 2.8178016683490665
+   },
+   "target": 2.5,
+   "floor": 2.0,
+   "verdict": "BELOW TARGET, ABOVE FLOOR (2.0x)",
+   "definition": "min over P and over the two shared bodies (int8_tile, xrac_tile_i8), 10 ms CG_RET, 1x memory"
+  },
+  "B3": {
+   "value": 29.07557286182383,
+   "by_P": {
+    "P64": 29.778793258245997,
+    "P128": 29.07557286182383
+   },
+   "target": 5.0,
+   "verdict": "PASS",
+   "definition": "gated head-step energy gdn40_cg / dn_cg (tile extracted + characterized state memory + active-head leakage + upstream ICG), min over P",
+   "v2_ungated_recomputed": {
+    "P64": 23.591449185388772,
+    "P128": 23.005711121574603
+   },
+   "v2_ungated_logged": {
+    "P64": {
+     "gdn40/dn": 23.591449185388772,
+     "gdn8/dn": 47.45863900421811
+    },
+    "P128": {
+     "gdn40/dn": 23.005711121574603,
+     "gdn8/dn": 46.14872881379416
+    }
+   },
+   "v2_ideal_cg_bound_logged": {
+    "P64": 24.689187453729748,
+    "P128": 24.16696421870274
+   },
+   "head_step_saving_vs_v2_ungated": {
+    "C128": {
+     "P64": 0.3382421060224923,
+     "P128": 0.33850514822463984
+    },
+    "H128": {
+     "P64": 0.16468245096305956,
+     "P128": 0.16397534251923485
+    }
+   }
+  },
+  "ALWAYS_ON_10ms": {
+   "gated_t1b": 1.9379631404501885,
+   "ungated_v2_heads": 1.8306600372153932,
+   "gated_rescues_above_2x": false
+  }
+ },
+ "physical_25MHz": {
+  "dn_cg": {
+   "drc": 0,
+   "period_ns": 40.0,
+   "setup_wns_ns": 2.2886,
+   "hold_wns_ns": 0.1083,
+   "fmax_MHz": 26.926,
+   "icg_gating_check": {
+    "setup_wns_ns": 2.2886,
+    "hold_wns_ns": 1.8806
+   }
+  },
+  "gdn40_cg": {
+   "drc": 0,
+   "period_ns": 40.0,
+   "setup_wns_ns": 0.8906,
+   "hold_wns_ns": 0.0726,
+   "fmax_MHz": 25.569,
+   "icg_gating_check": {
+    "setup_wns_ns": 24.0444,
+    "hold_wns_ns": 0.7031
+   }
+  },
+  "xrac": {
+   "drc": 0,
+   "period_ns": 40.0,
+   "setup_wns_ns": 21.6605,
+   "hold_wns_ns": 0.0996,
+   "fmax_MHz": 62.118,
+   "icg_gating_check": null
+  },
+  "int8": {
+   "drc": 0,
+   "period_ns": 40.0,
+   "setup_wns_ns": 1.1071,
+   "hold_wns_ns": 0.0435,
+   "fmax_MHz": 25.711,
+   "icg_gating_check": null
+  }
+ },
+ "saif_vs_vcd_total_pct": {
+  "dn_cg": 0.1541915211163758,
+  "xrac": 0.0650808849365303,
+  "int8": 0.1270277973420164
+ },
+ "gate_level": {
+  "total_mismatches": 0,
+  "total_M10B_OVF_lines": 0,
+  "runs": 18
+ },
+ "posthoc_ideal_gating_sensitivity_10ms_CG_RET": {
+  "method": "head-gating sensitivities (equal-58%, gdn40-ideal, both-heads-ideal) + modeled all-blocks-ideal row (M5A gated body MAC anchors)",
+  "P64": {
+   "share_of_ideal_saving_realized": {
+    "dn": 0.5787560563813867,
+    "gdn40": 0.2915023063131331
+   },
+   "native": {
+    "measured": 3.5382312759625107,
+    "equal_58pct_head_gating": 3.173228658252266,
+    "gdn40_ideal_dn_measured": 2.637969703133848,
+    "both_heads_ideal": 2.7013530233590224,
+    "all_blocks_ideal_modeled": 6.82804814499844
+   },
+   "matched_int8": {
+    "measured": 2.0567659860020973,
+    "equal_58pct_head_gating": 1.8445907746165902,
+    "gdn40_ideal_dn_measured": 1.533445932257153,
+    "both_heads_ideal": 1.554650284849148,
+    "all_blocks_ideal_modeled": 2.884335756652452
+   },
+   "matched_xrac": {
+    "measured": 2.8178016683490665,
+    "equal_58pct_head_gating": 2.4527990506388218,
+    "gdn40_ideal_dn_measured": 1.9175400955204038,
+    "both_heads_ideal": 1.9636134290293499,
+    "all_blocks_ideal_modeled": 5.460094093659807
+   }
+  },
+  "P128": {
+   "share_of_ideal_saving_realized": {
+    "dn": 0.579084260741698,
+    "gdn40": 0.2910247507020721
+   },
+   "native": {
+    "measured": 3.5374812001731257,
+    "equal_58pct_head_gating": 3.172196537108562,
+    "gdn40_ideal_dn_measured": 2.638438550877211,
+    "both_heads_ideal": 2.703492606468553,
+    "all_blocks_ideal_modeled": 6.819007446279114
+   },
+   "matched_int8": {
+    "measured": 2.0586275617948746,
+    "equal_58pct_head_gating": 1.8460511457707096,
+    "gdn40_ideal_dn_measured": 1.5354321376102669,
+    "both_heads_ideal": 1.5572387413805795,
+    "all_blocks_ideal_modeled": 2.8899086286472304
+   },
+   "matched_xrac": {
+    "measured": 2.81897178544768,
+    "equal_58pct_head_gating": 2.453687122383117,
+    "gdn40_ideal_dn_measured": 1.9199291361517654,
+    "both_heads_ideal": 1.9672674289890681,
+    "all_blocks_ideal_modeled": 5.458750136058026
+   }
+  }
+ },
+ "gdn40_prefix_power_sensitivity_10ms_CG_RET": {
+  "P64": {
+   "gdn40_prefix_W": 0.08591899276,
+   "gdn40_partial_anchor_W": 0.08833576031737612,
+   "native": 3.489693237989108,
+   "matched_int8": 2.028550932280428,
+   "matched_xrac": 2.769263630375664
+  },
+  "P128": {
+   "gdn40_prefix_W": 0.08608782291,
+   "gdn40_partial_anchor_W": 0.08869900570865866,
+   "native": 3.4851624746045617,
+   "matched_int8": 2.0281808217674913,
+   "matched_xrac": 2.7666530598791166
+  }
+ },
+ "as_routed_no_root_gate_10ms": {
+  "P64": {
+   "C128_uJ": 139.89583699845565,
+   "H128_uJ": 593.6857392036127,
+   "ratio_H_over_C": 4.2437698786574085
+  },
+  "P128": {
+   "C128_uJ": 140.34403208991355,
+   "H128_uJ": 594.0003239116804,
+   "ratio_H_over_C": 4.232458730636476
+  }
+ },
+ "strict_extracted_active_share": {
+  "C128|P64": {
+   "strict_extracted_uJ": 94.28116991356303,
+   "E_active_uJ": 98.55125271807735,
+   "strict_extracted_pct": 95.6671450775673
+  },
+  "H128|P64": {
+   "strict_extracted_uJ": 328.23679328058205,
+   "E_active_uJ": 350.0574304796676,
+   "strict_extracted_pct": 93.76655505664151
+  },
+  "C128|P128": {
+   "strict_extracted_uJ": 94.41597090608003,
+   "E_active_uJ": 98.70298928644398,
+   "strict_extracted_pct": 95.65664787727688
+  },
+  "H128|P128": {
+   "strict_extracted_uJ": 328.7092538353736,
+   "E_active_uJ": 350.5158610238928,
+   "strict_extracted_pct": 93.77871029150583
+  }
+ },
+ "open_items": [
+  "dn_cg 31.283 ns max_slew / 3.235 pF / fanout-356 electrical violation on splitgate_icg_root_*/GATE (POST_CTS_REPAIR=1 ran only on gdn40_cg)",
+  "gdn40_cg full-trace anchors (only clear+t0+s1 of P64 j0 and P128 j9 simulated; no bit-exact record for them)",
+  "gdn40_cg SAIF-vs-VCD cross-check not run",
+  "gdn40_cg 4-state X-prop not run",
+  "dn_cg 4-state X-prop gave no result after 5 h (slow or hung: undetermined)",
+  "gdn40_cg clock gating recovers only 29.1% of the ideal saving vs 57.9% on dn_cg (CTS-0233 leaf splitting); B2/B3 depend on it"
+ ]
+}

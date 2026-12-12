@@ -1,0 +1,45 @@
+{
+  "baseline_q4_cache": {
+    "budget_bytes": 805306368,
+    "enabled": true,
+    "entries": 419,
+    "evictions": 0,
+    "hits": 336,
+    "misses": 419,
+    "resident_bytes": 741408768
+  },
+  "baseline_sparse_artifact": "docs/plans/qwen3.6-greedy-chat-after-france-is-bold-1tok-routeprefetch768.json",
+  "baseline_top_score": 35.0791015625,
+  "baseline_top_text": "Paris",
+  "conclusion": "Executable sparse skip of all layer-39 routed experts for the final token keeps Paris top. It saves 8 final-token routed expert calls but does not reduce resident q4 cache in the current full-prefix recompute trace.",
+  "kind": "qwen_answer_paris_executable_sparse_routed_skip_summary",
+  "paris_score_delta": -1.7363510131835938,
+  "q4_cache_entries_delta": 0,
+  "q4_cache_resident_bytes_delta": 0,
+  "skip_paris_rank": 1,
+  "skip_paris_score": 33.342750549316406,
+  "skip_q4_cache": {
+    "budget_bytes": 805306368,
+    "enabled": true,
+    "entries": 419,
+    "evictions": 0,
+    "hits": 336,
+    "misses": 419,
+    "resident_bytes": 741408768
+  },
+  "skip_sparse_artifact": "docs/plans/qwen3.6-answer-paris-sparse-skip-layer39-routed.json",
+  "skip_top_score": 33.342750549316406,
+  "skip_top_text": "Paris",
+  "skipped_routed_expert_calls": 8,
+  "skipped_routed_experts": [
+    146,
+    110,
+    63,
+    46,
+    12,
+    182,
+    243,
+    114
+  ],
+  "skipped_routed_weight_mass": 1.0000000596046448
+}

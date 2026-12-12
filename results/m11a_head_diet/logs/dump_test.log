@@ -1,0 +1,12 @@
+### M11A_SHORTLIST=/home/user/m11a/models/shortlist_cal_r128.gguf M11A_M=2048 M11A_DUMP=/home/user/m11a/test_h.bin taskset -c 0-7 /home/user/BitNet/build/bin/llama-perplexity --override-kv tokenizer.ggml.pre=str:llama-bpe -m /home/user/m11a/models/head_q8_0.gguf -f /home/user/data/wikitext-2-raw/wiki.test.raw -c 512 -b 512 --chunks 16 -t 8 --no-warmup
+m11a: shortlist lm_head r=128 M=2048 fill=approx sidecar=18.10 MB
+0.00.425.325 I 
+0.00.425.446 I system_info: n_threads = 8 (n_threads_batch = 8) / 8 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.425.461 I perplexity: tokenizing the input ..
+0.00.556.452 I perplexity: tokenization took 130.979 ms
+0.00.556.581 I perplexity: calculating perplexity over 16 chunks, n_ctx=512, batch_size=512, n_seq=1
+0.02.824.745 I perplexity: 2.27 seconds per pass - ETA 0.60 minutes
+[1]42.1409,[2]64.7059,[3]86.1171,[4]96.9686,[5]94.8576,[6]95.0900,[7]103.6230,[8]108.2415,[9]115.9184,[10]119.3279,[11]122.1032,[12]123.2989,[13]128.7152,[14]126.3976,[15]123.1752,[16]118.0547,
+0.25.756.548 I Final estimate: PPL = 118.0547 +/- 7.26717
+
+### rc=0 wall_s=25.9

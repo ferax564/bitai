@@ -1,0 +1,2419 @@
+OpenROAD 26Q4-2853-g93e80ffb10 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 6 thread(s).
+[INFO ODB-0227] LEF file: ~/pdk/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: ~/pdk/sky130_fd_sc_hd_merged.lef, created 441 library cells
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 119 rows of 707 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 345.655 345.655 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 335.340 334.560 ) um
+[INFO IFP-0102] Core area:                       105267.210 um^2
+[INFO IFP-0103] Total instances area:             42420.685 um^2
+[INFO IFP-0104] Effective utilization:                0.403
+[INFO IFP-0105] Number of instances:                   3367
+Found 0 macro blocks.
+[INFO PPL-0001] Number of available slots 334
+[INFO PPL-0002] Number of I/O             73
+[INFO PPL-0003] Number of I/O w/sink      73
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 18051.16 um.
+[INFO TAP-0004] Inserted 238 endcaps.
+[INFO TAP-0005] Inserted 1391 tapcells.
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 0.02s
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 335.340 334.560 ) um
+[INFO GPL-0016] Core area:                  105267.210 um^2
+[INFO GPL-0036] Movable instances area:      42420.685 um^2
+[INFO GPL-0037] Total instances area:        45352.246 um^2
+[INFO GPL-0035] Pin density area adjust:       827.181 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:              4996
+[INFO GPL-0007] Movable instances:                3367
+[INFO GPL-0008] Fixed instances:                  1629
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   3408
+[INFO GPL-0011] Number of pins:                  13149
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 345.655 345.655 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 335.340 334.560 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                105267.210 um^2
+[INFO GPL-0017] Fixed instances area:         2931.562 um^2
+[INFO GPL-0018] Movable instances area:      43247.866 um^2
+[INFO GPL-0019] Utilization:                    42.261 %
+[INFO GPL-0020] Standard cells area:         43247.866 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 3367	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000010 HPWL: 38211130
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000011 HPWL: 32232189
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000011 HPWL: 32184769
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000011 HPWL: 32231492
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000011 HPWL: 32201452
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5500
+[INFO GPL-0024] Movable insts average area:     12.845 um^2
+[INFO GPL-0025] Ideal bin area:                 23.354 um^2
+[INFO GPL-0026] Ideal bin count:                  4507
+[INFO GPL-0027] Total bin area:             105267.210 um^2
+[INFO GPL-0028] Bin count (X, Y):          64 ,     64
+[INFO GPL-0029] Bin size (W * H):       5.082 *  5.058 um
+[INFO GPL-0030] Number of bins:                   4096
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9853 |  1.173146e+04 |   +0.00% |  4.50e-16 |      
+       10 |   0.9808 |  1.231722e+04 |   +4.99% |  7.34e-16 |      
+       20 |   0.9801 |  1.259822e+04 |   +2.28% |  1.20e-15 |      
+       30 |   0.9802 |  1.252295e+04 |   -0.60% |  1.95e-15 |      
+       40 |   0.9803 |  1.250664e+04 |   -0.13% |  3.17e-15 |      
+       50 |   0.9803 |  1.251709e+04 |   +0.08% |  5.17e-15 |      
+       60 |   0.9803 |  1.252051e+04 |   +0.03% |  8.41e-15 |      
+       70 |   0.9802 |  1.250744e+04 |   -0.10% |  1.37e-14 |      
+       80 |   0.9802 |  1.250357e+04 |   -0.03% |  2.23e-14 |      
+       90 |   0.9800 |  1.250987e+04 |   +0.05% |  3.64e-14 |      
+      100 |   0.9800 |  1.251235e+04 |   +0.02% |  5.92e-14 |      
+      110 |   0.9799 |  1.252916e+04 |   +0.13% |  9.65e-14 |      
+      120 |   0.9796 |  1.258749e+04 |   +0.47% |  1.57e-13 |      
+      130 |   0.9793 |  1.269886e+04 |   +0.88% |  2.56e-13 |      
+      140 |   0.9787 |  1.292092e+04 |   +1.75% |  4.17e-13 |      
+      150 |   0.9765 |  1.334643e+04 |   +3.29% |  6.79e-13 |      
+      160 |   0.9738 |  1.410890e+04 |   +5.71% |  1.11e-12 |      
+      170 |   0.9705 |  1.535681e+04 |   +8.84% |  1.80e-12 |      
+      180 |   0.9670 |  1.726610e+04 |  +12.43% |  2.93e-12 |      
+      190 |   0.9604 |  2.000974e+04 |  +15.89% |  4.78e-12 |      
+      200 |   0.9525 |  2.311984e+04 |  +15.54% |  7.78e-12 |      
+      210 |   0.9443 |  2.634408e+04 |  +13.95% |  1.27e-11 |      
+      220 |   0.9336 |  3.027377e+04 |  +14.92% |  2.06e-11 |      
+      230 |   0.9196 |  3.452122e+04 |  +14.03% |  3.36e-11 |      
+      240 |   0.9030 |  3.963226e+04 |  +14.81% |  5.47e-11 |      
+      250 |   0.8801 |  4.393255e+04 |  +10.85% |  8.90e-11 |      
+      260 |   0.8521 |  4.840574e+04 |  +10.18% |  1.45e-10 |      
+      270 |   0.8201 |  5.163774e+04 |   +6.68% |  2.36e-10 |      
+      280 |   0.7818 |  5.528440e+04 |   +7.06% |  3.84e-10 |      
+      290 |   0.7383 |  5.896673e+04 |   +6.66% |  6.26e-10 |      
+      300 |   0.6900 |  6.246578e+04 |   +5.93% |  1.02e-09 |      
+      310 |   0.6347 |  6.722059e+04 |   +7.61% |  1.66e-09 |      
+      320 |   0.5810 |  7.386272e+04 |   +9.88% |  2.70e-09 |      
+      330 |   0.5312 |  7.823046e+04 |   +5.91% |  4.40e-09 |      
+      340 |   0.4749 |  8.150447e+04 |   +4.19% |  7.16e-09 |      
+      350 |   0.4241 |  8.465459e+04 |   +3.86% |  1.17e-08 |      
+      360 |   0.3765 |  8.684578e+04 |   +2.59% |  1.90e-08 |      
+      370 |   0.3273 |  8.843879e+04 |   +1.83% |  3.03e-08 |      
+      380 |   0.2952 |  8.917735e+04 |   +0.84% |  4.46e-08 |      
+      390 |   0.2609 |  8.980999e+04 |   +0.71% |  6.57e-08 |      
+      400 |   0.2318 |  9.029287e+04 |   +0.54% |  9.68e-08 |      
+      410 |   0.2055 |  9.079491e+04 |   +0.56% |  1.43e-07 |      
+      420 |   0.1842 |  9.120902e+04 |   +0.46% |  2.10e-07 |      
+      430 |   0.1617 |  9.146179e+04 |   +0.28% |  3.10e-07 |      
+      440 |   0.1436 |  9.182007e+04 |   +0.39% |  4.56e-07 |      
+      450 |   0.1280 |  9.216948e+04 |   +0.38% |  6.72e-07 |      
+      460 |   0.1117 |  9.257396e+04 |   +0.44% |  9.89e-07 |      
+      470 |   0.1012 |  9.288523e+04 |   +0.34% |  1.46e-06 |      
+      471 |   0.0995 |  9.296871e+04 |          |  1.57e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 471
+[INFO GPL-1002] Placed Cell Area            43247.8656
+[INFO GPL-1003] Available Free Area         102335.6480
+[INFO GPL-1004] Minimum Feasible Density        0.4300 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.4696
+[INFO GPL-1008]     - For 80% usage of free space: 0.5283
+[INFO GPL-1009]     - For 50% usage of free space: 0.8452
+[INFO GPL-1014] Final placement area: 43247.87 (+0.00%)
+[INFO GPL-1018] Final HPWL (um): 93072.73
+=== PRE-REPAIR (placed) ===
+wns max 0.00
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |      3408
+    final |     +6.7% |      99 |     151 |            96 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 99 slew violations.
+[INFO RSZ-0035] Found 32 fanout violations.
+[INFO RSZ-0036] Found 64 capacitance violations.
+[INFO RSZ-0039] Resized 99 instances.
+[INFO RSZ-0038] Inserted 151 buffers in 96 nets.
+[INFO RSZ-0504] Runtime: 0.26s
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 45448.59 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 46.0%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 5147 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       2525 |       313 |      1909
+        1 |       1635 |       145 |      1195
+        2 |       1370 |       112 |      1027
+        3 |        948 |       114 |       810
+        4 |        687 |        77 |       604
+        5 |        403 |        45 |       322
+        6 |        300 |        40 |       260
+        7 |        243 |        35 |       208
+        8 |        207 |        25 |       182
+        9 |        170 |        18 |       152
+       10 |        117 |        11 |       106
+       17 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 17.
+[INFO DPL-0500] Runtime: 0.13s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                4498
+total displacement      12249.1 u
+average displacement        2.4 u
+max displacement           32.4 u
+original HPWL          125897.5 u
+legalized HPWL         133654.3 u
+delta HPWL                    6 %
+
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0233] Split 65 clock gates into 1511 copies, one per sink cluster.
+[INFO CTS-0232] Resized 290 of 1511 clock gate sinks to drive like sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0011]  Clock net "clk" for macros has 1 sinks.
+[INFO CTS-0011]  Clock net "clk_regs" for registers has 8 sinks.
+[INFO CTS-0010]  Clock net "clk_w" has 1535 sinks.
+[INFO CTS-0008] TritonCTS found 3 clock nets.
+[INFO CTS-0097] Characterization used 2 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 1.
+[INFO CTS-0060]  Macro  sinks will be clustered in groups of up to 4 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(104231, 171568), (104231, 171568)].
+[INFO CTS-0024]  Normalized sink region: [(7.66404, 12.6153), (7.66404, 12.6153)].
+[INFO CTS-0025]     Width:  0.0000.
+[INFO CTS-0026]     Height: 0.0000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 1
+    Sub-region size: 0.0000 X 0.0000
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1790.879 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_regs.
+[INFO CTS-0028]  Total number of sinks: 8.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(14677, 40714), (15597, 286814)].
+[INFO CTS-0024]  Normalized sink region: [(1.07919, 2.99368), (1.14684, 21.0893)].
+[INFO CTS-0025]     Width:  0.0676.
+[INFO CTS-0026]     Height: 18.0956.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 4
+    Sub-region size: 0.0676 X 9.0478
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1790.879 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 8.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk_w.
+[INFO CTS-0028]  Total number of sinks: 1535.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0206] Best clustering solution was found from max clustering size of 5 and max clustering diameter of 82.
+[INFO CTS-0019]  Total number of sinks after clustering: 1511.
+[INFO CTS-0024]  Normalized sink region: [(0.898897, 0.985), (19.6335, 24.185)].
+[INFO CTS-0025]     Width:  18.7346.
+[INFO CTS-0026]     Height: 23.2000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 756
+    Sub-region size: 18.7346 X 11.6000
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 378
+    Sub-region size: 9.3673 X 11.6000
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 189
+    Sub-region size: 9.3673 X 5.8000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 95
+    Sub-region size: 4.6837 X 5.8000
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 48
+    Sub-region size: 4.6837 X 2.9000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 24
+    Sub-region size: 2.3418 X 2.9000
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 7
+    Direction: Vertical
+    Sinks per sub-region: 12
+    Sub-region size: 2.3418 X 1.4500
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1790.879 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 1511.
+[INFO CTS-0018]     Created 2 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 2 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 153 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 153 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:2, 4:4, 5:3, 7:8, 8:14, 9:10, 10:20, 11:14, 12:13, 13:12, 14:12, 15:6, 16:5, 17:3, 18:4, 19:1, 20:3, 21:2..
+[INFO CTS-0017]     Max level of the clock tree: 7.
+[INFO CTS-0124] Clock net "clk"
+[INFO CTS-0125]  Sinks 1
+[INFO CTS-0098] Clock net "clk_regs"
+[INFO CTS-0099]  Sinks 8
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 109.79 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Dummy loads inserted 0
+[INFO CTS-0098] Clock net "clk_w"
+[INFO CTS-0099]  Sinks 1646
+[INFO CTS-0100]  Leaf buffers 8
+[INFO CTS-0101]  Average sink wire length 216.72 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Dummy loads inserted 111
+[INFO CTS-0033] Balancing latency for clock clk
+[INFO CTS-0036]  inserted 8 delay buffers
+[INFO CTS-0037] Total number of delay buffers: 8
+[INFO CTS-0500] Runtime: 1.41s
+[INFO RSZ-0058] Using max wire length 1791um.
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 77145.24 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 76.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 6871 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      19404 |      2174 |     16897
+        1 |      16190 |      1736 |     13629
+        2 |      14781 |      1515 |     12344
+        3 |      12856 |      1336 |     10917
+        4 |      11407 |      1207 |      9770
+        5 |      10323 |      1089 |      8711
+        6 |       9770 |      1064 |      8240
+        7 |       8727 |      1045 |      7466
+        8 |       8449 |      1007 |      7226
+        9 |       7522 |       920 |      6545
+       10 |       6964 |       864 |      6088
+       20 |       4597 |       639 |      3958
+       30 |       3707 |       569 |      3126
+       40 |       3211 |       505 |      2700
+       50 |       2579 |       409 |      2170
+       60 |       2296 |       362 |      1925
+       70 |       1955 |       309 |      1646
+       80 |       1665 |       269 |      1396
+       90 |       1266 |       218 |      1048
+      100 |       1149 |       171 |       978
+      110 |       1038 |       166 |       872
+      120 |        983 |       165 |       818
+      130 |        912 |       162 |       750
+      140 |        903 |       141 |       762
+      150 |        834 |       146 |       688
+      160 |        695 |       115 |       580
+      170 |        540 |        86 |       454
+      180 |        489 |        83 |       406
+      190 |        398 |        74 |       324
+      200 |        435 |        69 |       366
+      210 |        432 |        62 |       370
+      220 |        339 |        63 |       276
+      230 |        315 |        51 |       264
+      240 |        390 |        74 |       316
+      250 |        333 |        57 |       276
+      260 |        369 |        63 |       306
+      270 |        315 |        49 |       266
+      280 |        233 |        43 |       190
+      290 |        214 |        44 |       170
+      300 |        210 |        38 |       172
+      310 |        228 |        34 |       194
+      320 |        225 |        35 |       190
+      330 |        219 |        39 |       180
+      340 |        229 |        47 |       182
+      350 |        209 |        31 |       178
+      360 |        196 |        36 |       160
+      370 |        216 |        34 |       182
+      380 |        262 |        38 |       224
+      390 |        202 |        30 |       172
+      399 |        194 |        32 |       162
+Negotiation phase 2: isolation point active, 1000 iterations.
+      400 |        188 |        32 |       156
+      410 |        166 |        28 |       138
+      420 |        141 |        25 |       116
+      430 |        118 |        20 |        98
+      440 |        130 |        20 |       110
+      450 |        110 |        14 |        96
+      460 |         36 |        10 |        26
+      470 |         28 |         6 |        22
+      480 |         36 |         6 |        30
+      490 |         30 |         4 |        26
+      500 |         28 |         8 |        20
+      510 |         29 |         7 |        22
+      520 |         40 |         8 |        32
+      530 |         68 |        10 |        58
+      540 |         74 |        12 |        62
+      550 |          4 |         2 |         2
+[WARNING DPL-0700] Negotiation phase 2: violations stuck at 4 for 3 consecutive iterations. Using diamond search for 2 remaining illegal cells.
+diamond recovery: recovered 2/2 stuck cells.
+[INFO DPL-0500] Runtime: 11.28s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves               91119
+total displacement      46034.1 u
+average displacement        6.7 u
+max displacement          126.0 u
+original HPWL          146512.5 u
+legalized HPWL         190681.3 u
+delta HPWL                   30 %
+
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.24s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.01s
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 77145.24 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 76.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 6871 cells
+[INFO DPL-0500] Runtime: 0.03s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          190681.3 u
+legalized HPWL         190681.3 u
+delta HPWL                    0 %
+
+=== POST-CTS (placement parasitics, propagated clock) ===
+Clock clk
+   1.50 source latency _2430_/CLK ^
+  -1.28 target latency g_w[61].g_b[20].lat/GATE v
+   0.25 clock uncertainty
+   0.00 CRPR
+--------------
+   0.47 setup skew
+
+wns max 0.00
+tns max 0.00
+worst slack min 0.29
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 21376
+[INFO GRT-0019] Found 1680 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 51
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      36249         28161          22.31%
+met2       Vertical        32191         24792          22.98%
+met3       Horizontal      23788         18657          21.57%
+met4       Vertical        15928         11460          28.05%
+met5       Horizontal       3645          2459          32.54%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove congestion.
+[INFO GRT-0102] Start extra iteration 1/100
+[INFO GRT-0102] Start extra iteration 2/100
+[INFO GRT-0102] Start extra iteration 3/100
+[INFO GRT-0102] Start extra iteration 4/100
+[INFO GRT-0197] Via related to pin nodes: 38571
+[INFO GRT-0198] Via related Steiner nodes: 1624
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 53799
+[INFO GRT-0112] Final usage 3D: 202874
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             28161         15179           53.90%             0 /  0 /  0
+met2             24792         14701           59.30%             0 /  0 /  0
+met3             18657          7139           38.26%             0 /  0 /  0
+met4             11460          4114           35.90%             0 /  0 /  0
+met5              2459           344           13.99%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            85529         41477           48.49%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 413448 um
+[INFO GRT-0014] Routed nets: 5172
+[INFO GRT-0303] Global routing runtime = 00:00:00
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0505] Runtime: 0.25s
+[INFO RSZ-0033] No hold violations found.
+[INFO RSZ-0506] Runtime: 0.03s
+[INFO DPL-0006] Core area: 105267.21 um^2
+[INFO DPL-0007] Movable instances area: 77145.24 um^2
+[INFO DPL-0008] Fixed instances area within core: 2931.56 um^2
+[INFO DPL-0009] Utilization: 76.1%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 6871 cells
+[INFO DPL-0500] Runtime: 0.02s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                   0
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL          190681.3 u
+legalized HPWL         190681.3 u
+delta HPWL                    0 %
+
+[WARNING EST-0026] Missing route to pin _2378_/D in net _0000_.
+[WARNING EST-0026] Missing route to pin _2324_/Y in net _0000_.
+[WARNING EST-0026] Missing route to pin _2388_/D in net _0001_.
+[WARNING EST-0026] Missing route to pin _1637_/Y in net _0001_.
+[WARNING EST-0026] Missing route to pin _2226_/C in net _0869_.
+[WARNING EST-0026] Missing route to pin _2222_/Y in net _0869_.
+[WARNING EST-0026] Missing route to pin _2389_/D in net _0002_.
+[WARNING EST-0026] Missing route to pin _2225_/C1 in net _0870_.
+[WARNING EST-0026] Missing route to pin _2224_/X in net _0870_.
+[WARNING EST-0026] Missing route to pin _2226_/D in net _0871_.
+[WARNING EST-0026] Missing route to pin _2225_/Y in net _0871_.
+[WARNING EST-0026] Missing route to pin _2227_/C1 in net _0872_.
+[WARNING EST-0026] Missing route to pin _2226_/Y in net _0872_.
+[WARNING EST-0026] Missing route to pin _2381_/CLK in net splitnet_icg_r_153.
+[WARNING EST-0026] Missing route to pin _2406_/CLK in net splitnet_icg_r_153.
+[WARNING EST-0026] Missing route to pin _2400_/CLK in net splitnet_icg_r_153.
+[WARNING EST-0026] Missing route to pin _2404_/CLK in net splitnet_icg_r_153.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_153/GCLK in net splitnet_icg_r_153.
+[WARNING EST-0026] Missing route to pin _1677_/Y in net _0002_.
+[WARNING EST-0026] Missing route to pin _2231_/A in net _0873_.
+[WARNING EST-0026] Missing route to pin _2390_/D in net _0003_.
+[WARNING EST-0026] Missing route to pin _1715_/Y in net _0003_.
+[WARNING EST-0026] Missing route to pin g_w\[50\].g_b\[9\].lat/Q in net q\[50\]\[9\].
+[WARNING EST-0026] Missing route to pin _1465_/C2 in net q\[50\]\[9\].
+[WARNING EST-0026] Missing route to pin _2391_/D in net _0004_.
+[WARNING EST-0026] Missing route to pin _1597_/Y in net _0004_.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[7\].lat/GATE in net splitnet_g_w\[33\].icg_990.
+[WARNING EST-0026] Missing route to pin _2392_/D in net _0005_.
+[WARNING EST-0026] Missing route to pin _1827_/Y in net _0005_.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_990/GCLK in net splitnet_g_w\[33\].icg_990.
+[WARNING EST-0026] Missing route to pin _2393_/D in net _0006_.
+[WARNING EST-0026] Missing route to pin _1862_/Y in net _0006_.
+[WARNING EST-0026] Missing route to pin _2394_/D in net _0007_.
+[WARNING EST-0026] Missing route to pin _1788_/Y in net _0007_.
+[WARNING EST-0026] Missing route to pin _2395_/D in net _0008_.
+[WARNING EST-0026] Missing route to pin _2055_/Y in net _0008_.
+[WARNING EST-0026] Missing route to pin _2396_/D in net _0009_.
+[WARNING EST-0026] Missing route to pin _2093_/Y in net _0009_.
+[WARNING EST-0026] Missing route to pin _2397_/D in net _0010_.
+[WARNING EST-0026] Missing route to pin _2016_/Y in net _0010_.
+[WARNING EST-0026] Missing route to pin _2379_/D in net _0011_.
+[WARNING EST-0026] Missing route to pin _2284_/Y in net _0011_.
+[WARNING EST-0026] Missing route to pin _2398_/D in net _0012_.
+[WARNING EST-0026] Missing route to pin _2209_/Y in net _0012_.
+[WARNING EST-0026] Missing route to pin _2399_/D in net _0013_.
+[WARNING EST-0026] Missing route to pin _2169_/Y in net _0013_.
+[WARNING EST-0026] Missing route to pin _2400_/D in net _0014_.
+[WARNING EST-0026] Missing route to pin _1248_/Y in net _0014_.
+[WARNING EST-0026] Missing route to pin _2401_/D in net _0015_.
+[WARNING EST-0026] Missing route to pin _1288_/Y in net _0015_.
+[WARNING EST-0026] Missing route to pin _2402_/D in net _0016_.
+[WARNING EST-0026] Missing route to pin _1212_/Y in net _0016_.
+[WARNING EST-0026] Missing route to pin _2403_/D in net _0017_.
+[WARNING EST-0026] Missing route to pin _1410_/Y in net _0017_.
+[WARNING EST-0026] Missing route to pin _2404_/D in net _0018_.
+[WARNING EST-0026] Missing route to pin _1975_/Y in net _0018_.
+[WARNING EST-0026] Missing route to pin _2406_/D in net _0020_.
+[WARNING EST-0026] Missing route to pin _1751_/Y in net _0020_.
+[WARNING EST-0026] Missing route to pin _2407_/D in net _0021_.
+[WARNING EST-0026] Missing route to pin _1932_/Y in net _0021_.
+[WARNING EST-0026] Missing route to pin _2380_/D in net _0022_.
+[WARNING EST-0026] Missing route to pin _1445_/Y in net _0022_.
+[WARNING EST-0026] Missing route to pin _2408_/D in net _0023_.
+[WARNING EST-0026] Missing route to pin _2359_/Y in net _0023_.
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[17\].lat/Q in net q\[24\]\[17\].
+[WARNING EST-0026] Missing route to pin _2025_/B2 in net q\[24\]\[17\].
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[17\].lat/GATE in net splitnet_g_w\[33\].icg_991.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_991/GCLK in net splitnet_g_w\[33\].icg_991.
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[18\].lat/Q in net q\[24\]\[18\].
+[WARNING EST-0026] Missing route to pin _2078_/C2 in net q\[24\]\[18\].
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[19\].lat/Q in net q\[24\]\[19\].
+[WARNING EST-0026] Missing route to pin _1977_/A in net q\[24\]\[19\].
+[WARNING EST-0026] Missing route to pin _2227_/Y in net _0873_.
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[1\].lat/Q in net q\[24\]\[1\].
+[WARNING EST-0026] Missing route to pin _2261_/C2 in net q\[24\]\[1\].
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[21\].lat/Q in net q\[24\]\[21\].
+[WARNING EST-0026] Missing route to pin _2231_/B in net _0874_.
+[WARNING EST-0026] Missing route to pin _2140_/C2 in net q\[24\]\[21\].
+[WARNING EST-0026] Missing route to pin _2409_/D in net _0024_.
+[WARNING EST-0026] Missing route to pin _1400_/Y in net _0024_.
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[0\].lat/Q in net q\[51\]\[0\].
+[WARNING EST-0026] Missing route to pin _2403_/CLK in net splitnet_icg_r_154.
+[WARNING EST-0026] Missing route to pin _2296_/A1 in net q\[51\]\[0\].
+[WARNING EST-0026] Missing route to pin _2396_/CLK in net splitnet_icg_r_154.
+[WARNING EST-0026] Missing route to pin _2398_/CLK in net splitnet_icg_r_154.
+[WARNING EST-0026] Missing route to pin _2388_/CLK in net splitnet_icg_r_154.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_154/GCLK in net splitnet_icg_r_154.
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[10\].lat/Q in net q\[51\]\[10\].
+[WARNING EST-0026] Missing route to pin _1604_/A1 in net q\[51\]\[10\].
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[22\].lat/GATE in net splitnet_g_w\[33\].icg_992.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[10\].lat/GATE in net splitnet_g_w\[33\].icg_992.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_992/GCLK in net splitnet_g_w\[33\].icg_992.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[8\].lat/GATE in net splitnet_g_w\[33\].icg_993.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[24\].lat/GATE in net splitnet_g_w\[33\].icg_993.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_993/GCLK in net splitnet_g_w\[33\].icg_993.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[26\].lat/GATE in net splitnet_g_w\[33\].icg_994.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_994/GCLK in net splitnet_g_w\[33\].icg_994.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[1\].lat/GATE in net splitnet_g_w\[33\].icg_995.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_995/GCLK in net splitnet_g_w\[33\].icg_995.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[6\].lat/GATE in net splitnet_g_w\[33\].icg_997.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_997/GCLK in net splitnet_g_w\[33\].icg_997.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[11\].lat/GATE in net splitnet_g_w\[33\].icg_998.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_998/GCLK in net splitnet_g_w\[33\].icg_998.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[30\].lat/GATE in net splitnet_g_w\[33\].icg_999.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_999/GCLK in net splitnet_g_w\[33\].icg_999.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[21\].lat/GATE in net splitnet_g_w\[33\].icg_1000.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1000/GCLK in net splitnet_g_w\[33\].icg_1000.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[15\].lat/GATE in net splitnet_g_w\[33\].icg_1002.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[31\].lat/GATE in net splitnet_g_w\[33\].icg_1002.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1002/GCLK in net splitnet_g_w\[33\].icg_1002.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[5\].lat/GATE in net splitnet_g_w\[33\].icg_1003.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1003/GCLK in net splitnet_g_w\[33\].icg_1003.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[2\].lat/GATE in net splitnet_g_w\[33\].icg_1004.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1004/GCLK in net splitnet_g_w\[33\].icg_1004.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[29\].lat/GATE in net splitnet_g_w\[33\].icg_1005.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[0\].lat/GATE in net splitnet_g_w\[33\].icg_1005.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1005/GCLK in net splitnet_g_w\[33\].icg_1005.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[27\].lat/GATE in net splitnet_g_w\[33\].icg_1006.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1006/GCLK in net splitnet_g_w\[33\].icg_1006.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[16\].lat/GATE in net splitnet_g_w\[33\].icg_1007.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1007/GCLK in net splitnet_g_w\[33\].icg_1007.
+[WARNING EST-0026] Missing route to pin _2228_/Y in net _0874_.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[9\].lat/GATE in net splitnet_g_w\[33\].icg_1008.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1008/GCLK in net splitnet_g_w\[33\].icg_1008.
+[WARNING EST-0026] Missing route to pin _2231_/C in net _0875_.
+[WARNING EST-0026] Missing route to pin g_w\[33\].g_b\[14\].lat/GATE in net splitnet_g_w\[33\].icg_1009.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[33\].icg_1009/GCLK in net splitnet_g_w\[33\].icg_1009.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[28\].lat/GATE in net splitnet_g_w\[32\].icg_1010.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1010/GCLK in net splitnet_g_w\[32\].icg_1010.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[3\].lat/GATE in net splitnet_g_w\[32\].icg_1011.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1011/GCLK in net splitnet_g_w\[32\].icg_1011.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[7\].lat/GATE in net splitnet_g_w\[32\].icg_1012.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[4\].lat/GATE in net splitnet_g_w\[32\].icg_1012.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1012/GCLK in net splitnet_g_w\[32\].icg_1012.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[25\].lat/GATE in net splitnet_g_w\[32\].icg_1013.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1013/GCLK in net splitnet_g_w\[32\].icg_1013.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[18\].lat/GATE in net splitnet_g_w\[32\].icg_1014.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1014/GCLK in net splitnet_g_w\[32\].icg_1014.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[20\].lat/GATE in net splitnet_g_w\[32\].icg_1015.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1015/GCLK in net splitnet_g_w\[32\].icg_1015.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[12\].lat/GATE in net splitnet_g_w\[32\].icg_1016.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1016/GCLK in net splitnet_g_w\[32\].icg_1016.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[22\].lat/GATE in net splitnet_g_w\[32\].icg_1017.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1017/GCLK in net splitnet_g_w\[32\].icg_1017.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[26\].lat/GATE in net splitnet_g_w\[32\].icg_1018.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1018/GCLK in net splitnet_g_w\[32\].icg_1018.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[8\].lat/GATE in net splitnet_g_w\[32\].icg_1019.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[24\].lat/GATE in net splitnet_g_w\[32\].icg_1019.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1019/GCLK in net splitnet_g_w\[32\].icg_1019.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[13\].lat/GATE in net splitnet_g_w\[32\].icg_1020.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[17\].lat/GATE in net splitnet_g_w\[32\].icg_1020.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1020/GCLK in net splitnet_g_w\[32\].icg_1020.
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[11\].lat/Q in net q\[51\]\[11\].
+[WARNING EST-0026] Missing route to pin _1644_/B2 in net q\[51\]\[11\].
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[10\].lat/GATE in net splitnet_g_w\[32\].icg_1021.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[1\].lat/GATE in net splitnet_g_w\[32\].icg_1021.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1021/GCLK in net splitnet_g_w\[32\].icg_1021.
+[WARNING EST-0026] Missing route to pin _2229_/Y in net _0875_.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[6\].lat/GATE in net splitnet_g_w\[32\].icg_1022.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[11\].lat/GATE in net splitnet_g_w\[32\].icg_1022.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1022/GCLK in net splitnet_g_w\[32\].icg_1022.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[30\].lat/GATE in net splitnet_g_w\[32\].icg_1023.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1023/GCLK in net splitnet_g_w\[32\].icg_1023.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[21\].lat/GATE in net splitnet_g_w\[32\].icg_1024.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1024/GCLK in net splitnet_g_w\[32\].icg_1024.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[23\].lat/GATE in net splitnet_g_w\[32\].icg_1025.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1025/GCLK in net splitnet_g_w\[32\].icg_1025.
+[WARNING EST-0026] Missing route to pin _2231_/D in net _0876_.
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[22\].lat/Q in net q\[24\]\[22\].
+[WARNING EST-0026] Missing route to pin _1224_/A1 in net q\[24\]\[22\].
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[23\].lat/Q in net q\[24\]\[23\].
+[WARNING EST-0026] Missing route to pin _1254_/B2 in net q\[24\]\[23\].
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[24\].lat/Q in net q\[24\]\[24\].
+[WARNING EST-0026] Missing route to pin _2372_/A1 in net q\[24\]\[24\].
+[WARNING EST-0026] Missing route to pin _2381_/D in net _0025_.
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[26\].lat/Q in net q\[24\]\[26\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[12\].lat/Q in net q\[51\]\[12\].
+[WARNING EST-0026] Missing route to pin _1689_/A1 in net q\[51\]\[12\].
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[15\].lat/GATE in net splitnet_g_w\[32\].icg_1026.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1026/GCLK in net splitnet_g_w\[32\].icg_1026.
+[WARNING EST-0026] Missing route to pin _1562_/Y in net _0025_.
+[WARNING EST-0026] Missing route to pin _2382_/D in net _0026_.
+[WARNING EST-0026] Missing route to pin _1326_/Y in net _0026_.
+[WARNING EST-0026] Missing route to pin _2383_/D in net _0027_.
+[WARNING EST-0026] Missing route to pin _2246_/Y in net _0027_.
+[WARNING EST-0026] Missing route to pin g_w\[32\].g_b\[31\].lat/GATE in net splitnet_g_w\[32\].icg_1027.
+[WARNING EST-0026] Missing route to pin _2230_/Y in net _0876_.
+[WARNING EST-0026] Missing route to pin _1972_/B2 in net q\[24\]\[26\].
+[WARNING EST-0026] Missing route to pin _2232_/C in net _0877_.
+[WARNING EST-0026] Missing route to pin _2391_/CLK in net splitnet_icg_r_155.
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[13\].lat/Q in net q\[51\]\[13\].
+[WARNING EST-0026] Missing route to pin _1578_/B2 in net q\[51\]\[13\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[14\].lat/Q in net q\[51\]\[14\].
+[WARNING EST-0026] Missing route to pin _1807_/B2 in net q\[51\]\[14\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[15\].lat/Q in net q\[51\]\[15\].
+[WARNING EST-0026] Missing route to pin _1859_/B2 in net q\[51\]\[15\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[16\].lat/Q in net q\[51\]\[16\].
+[WARNING EST-0026] Missing route to pin _1777_/C2 in net q\[51\]\[16\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[17\].lat/Q in net q\[51\]\[17\].
+[WARNING EST-0026] Missing route to pin _2047_/A1 in net q\[51\]\[17\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[19\].lat/Q in net q\[51\]\[19\].
+[WARNING EST-0026] Missing route to pin _1980_/A1 in net q\[51\]\[19\].
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[1\].lat/Q in net q\[51\]\[1\].
+[WARNING EST-0026] Missing route to pin _2250_/B2 in net q\[51\]\[1\].
+[WARNING EST-0026] Missing route to pin _2395_/CLK in net splitnet_icg_r_155.
+[WARNING EST-0026] Missing route to pin _2389_/CLK in net splitnet_icg_r_155.
+[WARNING EST-0026] Missing route to pin _2390_/CLK in net splitnet_icg_r_155.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_155/GCLK in net splitnet_icg_r_155.
+[WARNING EST-0026] Missing route to pin _2383_/CLK in net splitnet_icg_r_156.
+[WARNING EST-0026] Missing route to pin _2387_/CLK in net splitnet_icg_r_156.
+[WARNING EST-0026] Missing route to pin _2405_/CLK in net splitnet_icg_r_156.
+[WARNING EST-0026] Missing route to pin _2384_/CLK in net splitnet_icg_r_156.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_156/GCLK in net splitnet_icg_r_156.
+[WARNING EST-0026] Missing route to pin _2378_/CLK in net splitnet_icg_r_157.
+[WARNING EST-0026] Missing route to pin _2407_/CLK in net splitnet_icg_r_157.
+[WARNING EST-0026] Missing route to pin _2401_/CLK in net splitnet_icg_r_157.
+[WARNING EST-0026] Missing route to pin _2399_/CLK in net splitnet_icg_r_157.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_157/GCLK in net splitnet_icg_r_157.
+[WARNING EST-0026] Missing route to pin _2380_/CLK in net splitnet_icg_r_158.
+[WARNING EST-0026] Missing route to pin _2392_/CLK in net splitnet_icg_r_158.
+[WARNING EST-0026] Missing route to pin _2409_/CLK in net splitnet_icg_r_158.
+[WARNING EST-0026] Missing route to pin _2393_/CLK in net splitnet_icg_r_158.
+[WARNING EST-0026] Missing route to pin splitgate_icg_r_158/GCLK in net splitnet_icg_r_158.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[3\].lat/GATE in net splitnet_g_w\[9\].icg_159.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[28\].lat/GATE in net splitnet_g_w\[9\].icg_159.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_159/GCLK in net splitnet_g_w\[9\].icg_159.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[25\].lat/GATE in net splitnet_g_w\[9\].icg_160.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_160/GCLK in net splitnet_g_w\[9\].icg_160.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[20\].lat/GATE in net splitnet_g_w\[9\].icg_161.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_161/GCLK in net splitnet_g_w\[9\].icg_161.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[7\].lat/GATE in net splitnet_g_w\[9\].icg_162.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_162/GCLK in net splitnet_g_w\[9\].icg_162.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[4\].lat/GATE in net splitnet_g_w\[9\].icg_163.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_163/GCLK in net splitnet_g_w\[9\].icg_163.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[18\].lat/GATE in net splitnet_g_w\[9\].icg_164.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_164/GCLK in net splitnet_g_w\[9\].icg_164.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[17\].lat/GATE in net splitnet_g_w\[9\].icg_165.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_165/GCLK in net splitnet_g_w\[9\].icg_165.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[22\].lat/GATE in net splitnet_g_w\[9\].icg_166.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[26\].lat/GATE in net splitnet_g_w\[9\].icg_166.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_166/GCLK in net splitnet_g_w\[9\].icg_166.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[8\].lat/GATE in net splitnet_g_w\[9\].icg_167.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[24\].lat/GATE in net splitnet_g_w\[9\].icg_167.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_167/GCLK in net splitnet_g_w\[9\].icg_167.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[19\].lat/GATE in net splitnet_g_w\[9\].icg_168.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[13\].lat/GATE in net splitnet_g_w\[9\].icg_168.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_168/GCLK in net splitnet_g_w\[9\].icg_168.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[1\].lat/GATE in net splitnet_g_w\[9\].icg_169.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[10\].lat/GATE in net splitnet_g_w\[9\].icg_169.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_169/GCLK in net splitnet_g_w\[9\].icg_169.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[6\].lat/GATE in net splitnet_g_w\[9\].icg_170.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_170/GCLK in net splitnet_g_w\[9\].icg_170.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[11\].lat/GATE in net splitnet_g_w\[9\].icg_171.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_171/GCLK in net splitnet_g_w\[9\].icg_171.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[12\].lat/GATE in net splitnet_g_w\[9\].icg_172.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_172/GCLK in net splitnet_g_w\[9\].icg_172.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[30\].lat/GATE in net splitnet_g_w\[9\].icg_173.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_173/GCLK in net splitnet_g_w\[9\].icg_173.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[21\].lat/GATE in net splitnet_g_w\[9\].icg_174.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_174/GCLK in net splitnet_g_w\[9\].icg_174.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[23\].lat/GATE in net splitnet_g_w\[9\].icg_175.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_175/GCLK in net splitnet_g_w\[9\].icg_175.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[15\].lat/GATE in net splitnet_g_w\[9\].icg_176.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[31\].lat/GATE in net splitnet_g_w\[9\].icg_176.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_176/GCLK in net splitnet_g_w\[9\].icg_176.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[2\].lat/GATE in net splitnet_g_w\[9\].icg_177.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_177/GCLK in net splitnet_g_w\[9\].icg_177.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[16\].lat/GATE in net splitnet_g_w\[9\].icg_178.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_178/GCLK in net splitnet_g_w\[9\].icg_178.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[27\].lat/GATE in net splitnet_g_w\[9\].icg_179.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_179/GCLK in net splitnet_g_w\[9\].icg_179.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[29\].lat/GATE in net splitnet_g_w\[9\].icg_180.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[0\].lat/GATE in net splitnet_g_w\[9\].icg_180.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_180/GCLK in net splitnet_g_w\[9\].icg_180.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[9\].lat/GATE in net splitnet_g_w\[9\].icg_181.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_181/GCLK in net splitnet_g_w\[9\].icg_181.
+[WARNING EST-0026] Missing route to pin g_w\[9\].g_b\[14\].lat/GATE in net splitnet_g_w\[9\].icg_182.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[9\].icg_182/GCLK in net splitnet_g_w\[9\].icg_182.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[28\].lat/GATE in net splitnet_g_w\[8\].icg_183.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[25\].lat/GATE in net splitnet_g_w\[8\].icg_183.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_183/GCLK in net splitnet_g_w\[8\].icg_183.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[3\].lat/GATE in net splitnet_g_w\[8\].icg_184.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[7\].lat/GATE in net splitnet_g_w\[8\].icg_184.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_184/GCLK in net splitnet_g_w\[8\].icg_184.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[18\].lat/GATE in net splitnet_g_w\[8\].icg_185.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[20\].lat/GATE in net splitnet_g_w\[8\].icg_185.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_185/GCLK in net splitnet_g_w\[8\].icg_185.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[17\].lat/GATE in net splitnet_g_w\[8\].icg_186.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_186/GCLK in net splitnet_g_w\[8\].icg_186.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[12\].lat/GATE in net splitnet_g_w\[8\].icg_187.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_187/GCLK in net splitnet_g_w\[8\].icg_187.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[4\].lat/GATE in net splitnet_g_w\[8\].icg_188.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[22\].lat/GATE in net splitnet_g_w\[8\].icg_188.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_188/GCLK in net splitnet_g_w\[8\].icg_188.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[8\].lat/GATE in net splitnet_g_w\[8\].icg_189.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[24\].lat/GATE in net splitnet_g_w\[8\].icg_189.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_189/GCLK in net splitnet_g_w\[8\].icg_189.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[26\].lat/GATE in net splitnet_g_w\[8\].icg_191.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_191/GCLK in net splitnet_g_w\[8\].icg_191.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[13\].lat/GATE in net splitnet_g_w\[8\].icg_192.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_192/GCLK in net splitnet_g_w\[8\].icg_192.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[1\].lat/GATE in net splitnet_g_w\[8\].icg_193.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_193/GCLK in net splitnet_g_w\[8\].icg_193.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[11\].lat/GATE in net splitnet_g_w\[8\].icg_194.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_194/GCLK in net splitnet_g_w\[8\].icg_194.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[6\].lat/GATE in net splitnet_g_w\[8\].icg_195.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_195/GCLK in net splitnet_g_w\[8\].icg_195.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[30\].lat/GATE in net splitnet_g_w\[8\].icg_196.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_196/GCLK in net splitnet_g_w\[8\].icg_196.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[21\].lat/GATE in net splitnet_g_w\[8\].icg_197.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[23\].lat/GATE in net splitnet_g_w\[8\].icg_197.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_197/GCLK in net splitnet_g_w\[8\].icg_197.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[15\].lat/GATE in net splitnet_g_w\[8\].icg_198.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[31\].lat/GATE in net splitnet_g_w\[8\].icg_198.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_198/GCLK in net splitnet_g_w\[8\].icg_198.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[5\].lat/GATE in net splitnet_g_w\[8\].icg_199.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_199/GCLK in net splitnet_g_w\[8\].icg_199.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[27\].lat/GATE in net splitnet_g_w\[8\].icg_200.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_200/GCLK in net splitnet_g_w\[8\].icg_200.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[16\].lat/GATE in net splitnet_g_w\[8\].icg_201.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_201/GCLK in net splitnet_g_w\[8\].icg_201.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[9\].lat/GATE in net splitnet_g_w\[8\].icg_202.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_202/GCLK in net splitnet_g_w\[8\].icg_202.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[29\].lat/GATE in net splitnet_g_w\[8\].icg_203.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_203/GCLK in net splitnet_g_w\[8\].icg_203.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[0\].lat/GATE in net splitnet_g_w\[8\].icg_204.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_204/GCLK in net splitnet_g_w\[8\].icg_204.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[2\].lat/GATE in net splitnet_g_w\[8\].icg_205.
+[WARNING EST-0026] Missing route to pin g_w\[8\].g_b\[14\].lat/GATE in net splitnet_g_w\[8\].icg_205.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[8\].icg_205/GCLK in net splitnet_g_w\[8\].icg_205.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[28\].lat/GATE in net splitnet_g_w\[7\].icg_206.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_206/GCLK in net splitnet_g_w\[7\].icg_206.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[3\].lat/GATE in net splitnet_g_w\[7\].icg_207.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_207/GCLK in net splitnet_g_w\[7\].icg_207.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[7\].lat/GATE in net splitnet_g_w\[7\].icg_208.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_208/GCLK in net splitnet_g_w\[7\].icg_208.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[4\].lat/GATE in net splitnet_g_w\[7\].icg_209.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_209/GCLK in net splitnet_g_w\[7\].icg_209.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[25\].lat/GATE in net splitnet_g_w\[7\].icg_210.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[18\].lat/GATE in net splitnet_g_w\[7\].icg_210.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_210/GCLK in net splitnet_g_w\[7\].icg_210.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[20\].lat/GATE in net splitnet_g_w\[7\].icg_211.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[12\].lat/GATE in net splitnet_g_w\[7\].icg_211.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_211/GCLK in net splitnet_g_w\[7\].icg_211.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[22\].lat/GATE in net splitnet_g_w\[7\].icg_212.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_212/GCLK in net splitnet_g_w\[7\].icg_212.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[24\].lat/GATE in net splitnet_g_w\[7\].icg_213.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_213/GCLK in net splitnet_g_w\[7\].icg_213.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[8\].lat/GATE in net splitnet_g_w\[7\].icg_214.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_214/GCLK in net splitnet_g_w\[7\].icg_214.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[26\].lat/GATE in net splitnet_g_w\[7\].icg_215.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_215/GCLK in net splitnet_g_w\[7\].icg_215.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[17\].lat/GATE in net splitnet_g_w\[7\].icg_216.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_216/GCLK in net splitnet_g_w\[7\].icg_216.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[10\].lat/GATE in net splitnet_g_w\[7\].icg_217.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_217/GCLK in net splitnet_g_w\[7\].icg_217.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[1\].lat/GATE in net splitnet_g_w\[7\].icg_218.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_218/GCLK in net splitnet_g_w\[7\].icg_218.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[11\].lat/GATE in net splitnet_g_w\[7\].icg_219.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[30\].lat/GATE in net splitnet_g_w\[7\].icg_219.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_219/GCLK in net splitnet_g_w\[7\].icg_219.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[21\].lat/GATE in net splitnet_g_w\[7\].icg_220.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[23\].lat/GATE in net splitnet_g_w\[7\].icg_220.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_220/GCLK in net splitnet_g_w\[7\].icg_220.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[15\].lat/GATE in net splitnet_g_w\[7\].icg_222.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_222/GCLK in net splitnet_g_w\[7\].icg_222.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[31\].lat/GATE in net splitnet_g_w\[7\].icg_223.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[29\].lat/GATE in net splitnet_g_w\[7\].icg_223.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_223/GCLK in net splitnet_g_w\[7\].icg_223.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[19\].lat/GATE in net splitnet_g_w\[7\].icg_224.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_224/GCLK in net splitnet_g_w\[7\].icg_224.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[5\].lat/GATE in net splitnet_g_w\[7\].icg_225.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_225/GCLK in net splitnet_g_w\[7\].icg_225.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[2\].lat/GATE in net splitnet_g_w\[7\].icg_226.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[0\].lat/GATE in net splitnet_g_w\[7\].icg_226.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_226/GCLK in net splitnet_g_w\[7\].icg_226.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[27\].lat/GATE in net splitnet_g_w\[7\].icg_227.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_227/GCLK in net splitnet_g_w\[7\].icg_227.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[16\].lat/GATE in net splitnet_g_w\[7\].icg_228.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_228/GCLK in net splitnet_g_w\[7\].icg_228.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[9\].lat/GATE in net splitnet_g_w\[7\].icg_229.
+[WARNING EST-0026] Missing route to pin g_w\[7\].g_b\[14\].lat/GATE in net splitnet_g_w\[7\].icg_229.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[7\].icg_229/GCLK in net splitnet_g_w\[7\].icg_229.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[28\].lat/GATE in net splitnet_g_w\[6\].icg_230.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[3\].lat/GATE in net splitnet_g_w\[6\].icg_230.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_230/GCLK in net splitnet_g_w\[6\].icg_230.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[25\].lat/GATE in net splitnet_g_w\[6\].icg_231.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[7\].lat/GATE in net splitnet_g_w\[6\].icg_231.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_231/GCLK in net splitnet_g_w\[6\].icg_231.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[12\].lat/GATE in net splitnet_g_w\[6\].icg_233.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_233/GCLK in net splitnet_g_w\[6\].icg_233.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[18\].lat/GATE in net splitnet_g_w\[6\].icg_234.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_234/GCLK in net splitnet_g_w\[6\].icg_234.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[17\].lat/GATE in net splitnet_g_w\[6\].icg_235.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_235/GCLK in net splitnet_g_w\[6\].icg_235.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[4\].lat/GATE in net splitnet_g_w\[6\].icg_236.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_236/GCLK in net splitnet_g_w\[6\].icg_236.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[26\].lat/GATE in net splitnet_g_w\[6\].icg_237.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_237/GCLK in net splitnet_g_w\[6\].icg_237.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[24\].lat/GATE in net splitnet_g_w\[6\].icg_238.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[8\].lat/GATE in net splitnet_g_w\[6\].icg_238.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_238/GCLK in net splitnet_g_w\[6\].icg_238.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[22\].lat/GATE in net splitnet_g_w\[6\].icg_239.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_239/GCLK in net splitnet_g_w\[6\].icg_239.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[10\].lat/GATE in net splitnet_g_w\[6\].icg_240.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_240/GCLK in net splitnet_g_w\[6\].icg_240.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[6\].lat/GATE in net splitnet_g_w\[6\].icg_242.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_242/GCLK in net splitnet_g_w\[6\].icg_242.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[30\].lat/GATE in net splitnet_g_w\[6\].icg_243.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[5\].lat/GATE in net splitnet_g_w\[6\].icg_243.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_243/GCLK in net splitnet_g_w\[6\].icg_243.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[21\].lat/GATE in net splitnet_g_w\[6\].icg_244.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[23\].lat/GATE in net splitnet_g_w\[6\].icg_244.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_244/GCLK in net splitnet_g_w\[6\].icg_244.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[15\].lat/GATE in net splitnet_g_w\[6\].icg_245.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_245/GCLK in net splitnet_g_w\[6\].icg_245.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[31\].lat/GATE in net splitnet_g_w\[6\].icg_246.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_246/GCLK in net splitnet_g_w\[6\].icg_246.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[1\].lat/GATE in net splitnet_g_w\[6\].icg_247.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[2\].lat/GATE in net splitnet_g_w\[6\].icg_247.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_247/GCLK in net splitnet_g_w\[6\].icg_247.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[16\].lat/GATE in net splitnet_g_w\[6\].icg_249.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_249/GCLK in net splitnet_g_w\[6\].icg_249.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[29\].lat/GATE in net splitnet_g_w\[6\].icg_250.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[0\].lat/GATE in net splitnet_g_w\[6\].icg_250.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_250/GCLK in net splitnet_g_w\[6\].icg_250.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[9\].lat/GATE in net splitnet_g_w\[6\].icg_251.
+[WARNING EST-0026] Missing route to pin g_w\[6\].g_b\[14\].lat/GATE in net splitnet_g_w\[6\].icg_251.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[6\].icg_251/GCLK in net splitnet_g_w\[6\].icg_251.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[3\].lat/GATE in net splitnet_g_w\[63\].icg_252.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[28\].lat/GATE in net splitnet_g_w\[63\].icg_252.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_252/GCLK in net splitnet_g_w\[63\].icg_252.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[25\].lat/GATE in net splitnet_g_w\[63\].icg_253.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_253/GCLK in net splitnet_g_w\[63\].icg_253.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[7\].lat/GATE in net splitnet_g_w\[63\].icg_254.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_254/GCLK in net splitnet_g_w\[63\].icg_254.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[20\].lat/GATE in net splitnet_g_w\[63\].icg_255.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_255/GCLK in net splitnet_g_w\[63\].icg_255.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[12\].lat/GATE in net splitnet_g_w\[63\].icg_256.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_256/GCLK in net splitnet_g_w\[63\].icg_256.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[18\].lat/GATE in net splitnet_g_w\[63\].icg_257.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[17\].lat/GATE in net splitnet_g_w\[63\].icg_257.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_257/GCLK in net splitnet_g_w\[63\].icg_257.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[4\].lat/GATE in net splitnet_g_w\[63\].icg_258.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_258/GCLK in net splitnet_g_w\[63\].icg_258.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[24\].lat/GATE in net splitnet_g_w\[63\].icg_259.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_259/GCLK in net splitnet_g_w\[63\].icg_259.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[26\].lat/GATE in net splitnet_g_w\[63\].icg_260.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[8\].lat/GATE in net splitnet_g_w\[63\].icg_260.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_260/GCLK in net splitnet_g_w\[63\].icg_260.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[10\].lat/GATE in net splitnet_g_w\[63\].icg_262.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_262/GCLK in net splitnet_g_w\[63\].icg_262.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[1\].lat/GATE in net splitnet_g_w\[63\].icg_263.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_263/GCLK in net splitnet_g_w\[63\].icg_263.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[11\].lat/GATE in net splitnet_g_w\[63\].icg_264.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_264/GCLK in net splitnet_g_w\[63\].icg_264.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[6\].lat/GATE in net splitnet_g_w\[63\].icg_265.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_265/GCLK in net splitnet_g_w\[63\].icg_265.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[5\].lat/GATE in net splitnet_g_w\[63\].icg_267.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_267/GCLK in net splitnet_g_w\[63\].icg_267.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[21\].lat/GATE in net splitnet_g_w\[63\].icg_268.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[23\].lat/GATE in net splitnet_g_w\[63\].icg_268.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_268/GCLK in net splitnet_g_w\[63\].icg_268.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[15\].lat/GATE in net splitnet_g_w\[63\].icg_269.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[31\].lat/GATE in net splitnet_g_w\[63\].icg_269.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_269/GCLK in net splitnet_g_w\[63\].icg_269.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[19\].lat/GATE in net splitnet_g_w\[63\].icg_270.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_270/GCLK in net splitnet_g_w\[63\].icg_270.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[2\].lat/GATE in net splitnet_g_w\[63\].icg_271.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_271/GCLK in net splitnet_g_w\[63\].icg_271.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[29\].lat/GATE in net splitnet_g_w\[63\].icg_272.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[0\].lat/GATE in net splitnet_g_w\[63\].icg_272.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_272/GCLK in net splitnet_g_w\[63\].icg_272.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[16\].lat/GATE in net splitnet_g_w\[63\].icg_273.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[27\].lat/GATE in net splitnet_g_w\[63\].icg_273.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_273/GCLK in net splitnet_g_w\[63\].icg_273.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[9\].lat/GATE in net splitnet_g_w\[63\].icg_274.
+[WARNING EST-0026] Missing route to pin g_w\[63\].g_b\[14\].lat/GATE in net splitnet_g_w\[63\].icg_274.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[63\].icg_274/GCLK in net splitnet_g_w\[63\].icg_274.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[3\].lat/GATE in net splitnet_g_w\[62\].icg_275.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[25\].lat/GATE in net splitnet_g_w\[62\].icg_275.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_275/GCLK in net splitnet_g_w\[62\].icg_275.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[18\].lat/GATE in net splitnet_g_w\[62\].icg_276.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_276/GCLK in net splitnet_g_w\[62\].icg_276.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[20\].lat/GATE in net splitnet_g_w\[62\].icg_277.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_277/GCLK in net splitnet_g_w\[62\].icg_277.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[7\].lat/GATE in net splitnet_g_w\[62\].icg_278.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[28\].lat/GATE in net splitnet_g_w\[62\].icg_278.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_278/GCLK in net splitnet_g_w\[62\].icg_278.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[17\].lat/GATE in net splitnet_g_w\[62\].icg_279.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[19\].lat/GATE in net splitnet_g_w\[62\].icg_279.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_279/GCLK in net splitnet_g_w\[62\].icg_279.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[11\].lat/GATE in net splitnet_g_w\[62\].icg_280.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[12\].lat/GATE in net splitnet_g_w\[62\].icg_280.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_280/GCLK in net splitnet_g_w\[62\].icg_280.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[30\].lat/GATE in net splitnet_g_w\[62\].icg_281.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_281/GCLK in net splitnet_g_w\[62\].icg_281.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[23\].lat/GATE in net splitnet_g_w\[62\].icg_283.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[21\].lat/GATE in net splitnet_g_w\[62\].icg_283.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_283/GCLK in net splitnet_g_w\[62\].icg_283.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[31\].lat/GATE in net splitnet_g_w\[62\].icg_284.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[15\].lat/GATE in net splitnet_g_w\[62\].icg_284.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_284/GCLK in net splitnet_g_w\[62\].icg_284.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[4\].lat/GATE in net splitnet_g_w\[62\].icg_285.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[22\].lat/GATE in net splitnet_g_w\[62\].icg_285.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_285/GCLK in net splitnet_g_w\[62\].icg_285.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[1\].lat/GATE in net splitnet_g_w\[62\].icg_286.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_286/GCLK in net splitnet_g_w\[62\].icg_286.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[24\].lat/GATE in net splitnet_g_w\[62\].icg_287.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[26\].lat/GATE in net splitnet_g_w\[62\].icg_287.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_287/GCLK in net splitnet_g_w\[62\].icg_287.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[8\].lat/GATE in net splitnet_g_w\[62\].icg_288.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[10\].lat/GATE in net splitnet_g_w\[62\].icg_288.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_288/GCLK in net splitnet_g_w\[62\].icg_288.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[5\].lat/GATE in net splitnet_g_w\[62\].icg_289.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_289/GCLK in net splitnet_g_w\[62\].icg_289.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[29\].lat/GATE in net splitnet_g_w\[62\].icg_290.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_290/GCLK in net splitnet_g_w\[62\].icg_290.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[0\].lat/GATE in net splitnet_g_w\[62\].icg_291.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[2\].lat/GATE in net splitnet_g_w\[62\].icg_291.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_291/GCLK in net splitnet_g_w\[62\].icg_291.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[16\].lat/GATE in net splitnet_g_w\[62\].icg_292.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[27\].lat/GATE in net splitnet_g_w\[62\].icg_292.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_292/GCLK in net splitnet_g_w\[62\].icg_292.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[9\].lat/GATE in net splitnet_g_w\[62\].icg_293.
+[WARNING EST-0026] Missing route to pin g_w\[62\].g_b\[14\].lat/GATE in net splitnet_g_w\[62\].icg_293.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[62\].icg_293/GCLK in net splitnet_g_w\[62\].icg_293.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[3\].lat/GATE in net splitnet_g_w\[61\].icg_294.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[28\].lat/GATE in net splitnet_g_w\[61\].icg_294.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_294/GCLK in net splitnet_g_w\[61\].icg_294.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[7\].lat/GATE in net splitnet_g_w\[61\].icg_295.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_295/GCLK in net splitnet_g_w\[61\].icg_295.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[25\].lat/GATE in net splitnet_g_w\[61\].icg_296.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_296/GCLK in net splitnet_g_w\[61\].icg_296.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[20\].lat/GATE in net splitnet_g_w\[61\].icg_297.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_297/GCLK in net splitnet_g_w\[61\].icg_297.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[19\].lat/GATE in net splitnet_g_w\[61\].icg_300.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_300/GCLK in net splitnet_g_w\[61\].icg_300.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[4\].lat/GATE in net splitnet_g_w\[61\].icg_301.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[8\].lat/GATE in net splitnet_g_w\[61\].icg_301.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_301/GCLK in net splitnet_g_w\[61\].icg_301.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[24\].lat/GATE in net splitnet_g_w\[61\].icg_302.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[26\].lat/GATE in net splitnet_g_w\[61\].icg_302.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_302/GCLK in net splitnet_g_w\[61\].icg_302.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[17\].lat/GATE in net splitnet_g_w\[61\].icg_303.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_303/GCLK in net splitnet_g_w\[61\].icg_303.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[22\].lat/GATE in net splitnet_g_w\[61\].icg_304.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[10\].lat/GATE in net splitnet_g_w\[61\].icg_304.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_304/GCLK in net splitnet_g_w\[61\].icg_304.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[11\].lat/GATE in net splitnet_g_w\[61\].icg_305.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[6\].lat/GATE in net splitnet_g_w\[61\].icg_305.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_305/GCLK in net splitnet_g_w\[61\].icg_305.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[23\].lat/GATE in net splitnet_g_w\[61\].icg_306.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[21\].lat/GATE in net splitnet_g_w\[61\].icg_306.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_306/GCLK in net splitnet_g_w\[61\].icg_306.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[30\].lat/GATE in net splitnet_g_w\[61\].icg_307.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[15\].lat/GATE in net splitnet_g_w\[61\].icg_307.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_307/GCLK in net splitnet_g_w\[61\].icg_307.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[29\].lat/GATE in net splitnet_g_w\[61\].icg_308.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[31\].lat/GATE in net splitnet_g_w\[61\].icg_308.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_308/GCLK in net splitnet_g_w\[61\].icg_308.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[5\].lat/GATE in net splitnet_g_w\[61\].icg_309.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_309/GCLK in net splitnet_g_w\[61\].icg_309.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[1\].lat/GATE in net splitnet_g_w\[61\].icg_310.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_310/GCLK in net splitnet_g_w\[61\].icg_310.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[0\].lat/GATE in net splitnet_g_w\[61\].icg_311.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[14\].lat/GATE in net splitnet_g_w\[61\].icg_311.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_311/GCLK in net splitnet_g_w\[61\].icg_311.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[2\].lat/GATE in net splitnet_g_w\[61\].icg_312.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[16\].lat/GATE in net splitnet_g_w\[61\].icg_312.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_312/GCLK in net splitnet_g_w\[61\].icg_312.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[27\].lat/GATE in net splitnet_g_w\[61\].icg_313.
+[WARNING EST-0026] Missing route to pin g_w\[61\].g_b\[9\].lat/GATE in net splitnet_g_w\[61\].icg_313.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[61\].icg_313/GCLK in net splitnet_g_w\[61\].icg_313.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[3\].lat/GATE in net splitnet_g_w\[60\].icg_314.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[28\].lat/GATE in net splitnet_g_w\[60\].icg_314.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_314/GCLK in net splitnet_g_w\[60\].icg_314.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[25\].lat/GATE in net splitnet_g_w\[60\].icg_315.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_315/GCLK in net splitnet_g_w\[60\].icg_315.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[18\].lat/GATE in net splitnet_g_w\[60\].icg_317.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_317/GCLK in net splitnet_g_w\[60\].icg_317.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[7\].lat/GATE in net splitnet_g_w\[60\].icg_318.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_318/GCLK in net splitnet_g_w\[60\].icg_318.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[20\].lat/GATE in net splitnet_g_w\[60\].icg_319.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_319/GCLK in net splitnet_g_w\[60\].icg_319.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[19\].lat/GATE in net splitnet_g_w\[60\].icg_320.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_320/GCLK in net splitnet_g_w\[60\].icg_320.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[4\].lat/GATE in net splitnet_g_w\[60\].icg_321.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_321/GCLK in net splitnet_g_w\[60\].icg_321.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[22\].lat/GATE in net splitnet_g_w\[60\].icg_322.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_322/GCLK in net splitnet_g_w\[60\].icg_322.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[17\].lat/GATE in net splitnet_g_w\[60\].icg_323.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_323/GCLK in net splitnet_g_w\[60\].icg_323.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[13\].lat/GATE in net splitnet_g_w\[60\].icg_324.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_324/GCLK in net splitnet_g_w\[60\].icg_324.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[24\].lat/GATE in net splitnet_g_w\[60\].icg_325.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[26\].lat/GATE in net splitnet_g_w\[60\].icg_325.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_325/GCLK in net splitnet_g_w\[60\].icg_325.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[8\].lat/GATE in net splitnet_g_w\[60\].icg_326.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[10\].lat/GATE in net splitnet_g_w\[60\].icg_326.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_326/GCLK in net splitnet_g_w\[60\].icg_326.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[6\].lat/GATE in net splitnet_g_w\[60\].icg_328.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_328/GCLK in net splitnet_g_w\[60\].icg_328.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[30\].lat/GATE in net splitnet_g_w\[60\].icg_329.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_329/GCLK in net splitnet_g_w\[60\].icg_329.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[23\].lat/GATE in net splitnet_g_w\[60\].icg_330.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[21\].lat/GATE in net splitnet_g_w\[60\].icg_330.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_330/GCLK in net splitnet_g_w\[60\].icg_330.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[15\].lat/GATE in net splitnet_g_w\[60\].icg_331.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[31\].lat/GATE in net splitnet_g_w\[60\].icg_331.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_331/GCLK in net splitnet_g_w\[60\].icg_331.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[1\].lat/GATE in net splitnet_g_w\[60\].icg_332.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_332/GCLK in net splitnet_g_w\[60\].icg_332.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[16\].lat/GATE in net splitnet_g_w\[60\].icg_333.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_333/GCLK in net splitnet_g_w\[60\].icg_333.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[2\].lat/GATE in net splitnet_g_w\[60\].icg_334.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_334/GCLK in net splitnet_g_w\[60\].icg_334.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[27\].lat/GATE in net splitnet_g_w\[60\].icg_335.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_335/GCLK in net splitnet_g_w\[60\].icg_335.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[29\].lat/GATE in net splitnet_g_w\[60\].icg_336.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[0\].lat/GATE in net splitnet_g_w\[60\].icg_336.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_336/GCLK in net splitnet_g_w\[60\].icg_336.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[14\].lat/GATE in net splitnet_g_w\[60\].icg_337.
+[WARNING EST-0026] Missing route to pin g_w\[60\].g_b\[9\].lat/GATE in net splitnet_g_w\[60\].icg_337.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[60\].icg_337/GCLK in net splitnet_g_w\[60\].icg_337.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[3\].lat/GATE in net splitnet_g_w\[5\].icg_338.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[28\].lat/GATE in net splitnet_g_w\[5\].icg_338.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_338/GCLK in net splitnet_g_w\[5\].icg_338.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[25\].lat/GATE in net splitnet_g_w\[5\].icg_339.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_339/GCLK in net splitnet_g_w\[5\].icg_339.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[7\].lat/GATE in net splitnet_g_w\[5\].icg_340.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_340/GCLK in net splitnet_g_w\[5\].icg_340.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[18\].lat/GATE in net splitnet_g_w\[5\].icg_342.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_342/GCLK in net splitnet_g_w\[5\].icg_342.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[17\].lat/GATE in net splitnet_g_w\[5\].icg_343.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_343/GCLK in net splitnet_g_w\[5\].icg_343.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[4\].lat/GATE in net splitnet_g_w\[5\].icg_344.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[22\].lat/GATE in net splitnet_g_w\[5\].icg_344.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_344/GCLK in net splitnet_g_w\[5\].icg_344.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[24\].lat/GATE in net splitnet_g_w\[5\].icg_345.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[8\].lat/GATE in net splitnet_g_w\[5\].icg_345.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_345/GCLK in net splitnet_g_w\[5\].icg_345.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[26\].lat/GATE in net splitnet_g_w\[5\].icg_346.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_346/GCLK in net splitnet_g_w\[5\].icg_346.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[13\].lat/GATE in net splitnet_g_w\[5\].icg_347.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_347/GCLK in net splitnet_g_w\[5\].icg_347.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[10\].lat/GATE in net splitnet_g_w\[5\].icg_348.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[1\].lat/GATE in net splitnet_g_w\[5\].icg_348.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_348/GCLK in net splitnet_g_w\[5\].icg_348.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[12\].lat/GATE in net splitnet_g_w\[5\].icg_349.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[11\].lat/GATE in net splitnet_g_w\[5\].icg_349.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_349/GCLK in net splitnet_g_w\[5\].icg_349.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[30\].lat/GATE in net splitnet_g_w\[5\].icg_350.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[6\].lat/GATE in net splitnet_g_w\[5\].icg_350.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_350/GCLK in net splitnet_g_w\[5\].icg_350.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[21\].lat/GATE in net splitnet_g_w\[5\].icg_351.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_351/GCLK in net splitnet_g_w\[5\].icg_351.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[23\].lat/GATE in net splitnet_g_w\[5\].icg_352.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_352/GCLK in net splitnet_g_w\[5\].icg_352.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[15\].lat/GATE in net splitnet_g_w\[5\].icg_353.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_353/GCLK in net splitnet_g_w\[5\].icg_353.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[31\].lat/GATE in net splitnet_g_w\[5\].icg_354.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_354/GCLK in net splitnet_g_w\[5\].icg_354.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[5\].lat/GATE in net splitnet_g_w\[5\].icg_355.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[2\].lat/GATE in net splitnet_g_w\[5\].icg_355.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_355/GCLK in net splitnet_g_w\[5\].icg_355.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[16\].lat/GATE in net splitnet_g_w\[5\].icg_356.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_356/GCLK in net splitnet_g_w\[5\].icg_356.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[27\].lat/GATE in net splitnet_g_w\[5\].icg_357.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_357/GCLK in net splitnet_g_w\[5\].icg_357.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[29\].lat/GATE in net splitnet_g_w\[5\].icg_358.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_358/GCLK in net splitnet_g_w\[5\].icg_358.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[0\].lat/GATE in net splitnet_g_w\[5\].icg_359.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_359/GCLK in net splitnet_g_w\[5\].icg_359.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[9\].lat/GATE in net splitnet_g_w\[5\].icg_360.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_360/GCLK in net splitnet_g_w\[5\].icg_360.
+[WARNING EST-0026] Missing route to pin g_w\[5\].g_b\[14\].lat/GATE in net splitnet_g_w\[5\].icg_361.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[5\].icg_361/GCLK in net splitnet_g_w\[5\].icg_361.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[28\].lat/GATE in net splitnet_g_w\[59\].icg_362.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_362/GCLK in net splitnet_g_w\[59\].icg_362.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[3\].lat/GATE in net splitnet_g_w\[59\].icg_363.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_363/GCLK in net splitnet_g_w\[59\].icg_363.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[7\].lat/GATE in net splitnet_g_w\[59\].icg_364.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[4\].lat/GATE in net splitnet_g_w\[59\].icg_364.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_364/GCLK in net splitnet_g_w\[59\].icg_364.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[25\].lat/GATE in net splitnet_g_w\[59\].icg_365.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[18\].lat/GATE in net splitnet_g_w\[59\].icg_365.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_365/GCLK in net splitnet_g_w\[59\].icg_365.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[20\].lat/GATE in net splitnet_g_w\[59\].icg_366.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_366/GCLK in net splitnet_g_w\[59\].icg_366.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[12\].lat/GATE in net splitnet_g_w\[59\].icg_367.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_367/GCLK in net splitnet_g_w\[59\].icg_367.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[24\].lat/GATE in net splitnet_g_w\[59\].icg_368.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[8\].lat/GATE in net splitnet_g_w\[59\].icg_368.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_368/GCLK in net splitnet_g_w\[59\].icg_368.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[26\].lat/GATE in net splitnet_g_w\[59\].icg_369.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[22\].lat/GATE in net splitnet_g_w\[59\].icg_369.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_369/GCLK in net splitnet_g_w\[59\].icg_369.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[13\].lat/GATE in net splitnet_g_w\[59\].icg_370.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[17\].lat/GATE in net splitnet_g_w\[59\].icg_370.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_370/GCLK in net splitnet_g_w\[59\].icg_370.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[10\].lat/GATE in net splitnet_g_w\[59\].icg_371.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_371/GCLK in net splitnet_g_w\[59\].icg_371.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[1\].lat/GATE in net splitnet_g_w\[59\].icg_372.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_372/GCLK in net splitnet_g_w\[59\].icg_372.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[11\].lat/GATE in net splitnet_g_w\[59\].icg_373.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[30\].lat/GATE in net splitnet_g_w\[59\].icg_373.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_373/GCLK in net splitnet_g_w\[59\].icg_373.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[6\].lat/GATE in net splitnet_g_w\[59\].icg_374.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_374/GCLK in net splitnet_g_w\[59\].icg_374.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[5\].lat/GATE in net splitnet_g_w\[59\].icg_375.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_375/GCLK in net splitnet_g_w\[59\].icg_375.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[21\].lat/GATE in net splitnet_g_w\[59\].icg_376.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[23\].lat/GATE in net splitnet_g_w\[59\].icg_376.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_376/GCLK in net splitnet_g_w\[59\].icg_376.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[31\].lat/GATE in net splitnet_g_w\[59\].icg_377.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[15\].lat/GATE in net splitnet_g_w\[59\].icg_377.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_377/GCLK in net splitnet_g_w\[59\].icg_377.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[2\].lat/GATE in net splitnet_g_w\[59\].icg_378.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_378/GCLK in net splitnet_g_w\[59\].icg_378.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[16\].lat/GATE in net splitnet_g_w\[59\].icg_379.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_379/GCLK in net splitnet_g_w\[59\].icg_379.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[27\].lat/GATE in net splitnet_g_w\[59\].icg_380.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_380/GCLK in net splitnet_g_w\[59\].icg_380.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[29\].lat/GATE in net splitnet_g_w\[59\].icg_381.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[0\].lat/GATE in net splitnet_g_w\[59\].icg_381.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_381/GCLK in net splitnet_g_w\[59\].icg_381.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[14\].lat/GATE in net splitnet_g_w\[59\].icg_382.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_382/GCLK in net splitnet_g_w\[59\].icg_382.
+[WARNING EST-0026] Missing route to pin g_w\[59\].g_b\[9\].lat/GATE in net splitnet_g_w\[59\].icg_383.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[59\].icg_383/GCLK in net splitnet_g_w\[59\].icg_383.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[28\].lat/GATE in net splitnet_g_w\[58\].icg_384.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[3\].lat/GATE in net splitnet_g_w\[58\].icg_384.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_384/GCLK in net splitnet_g_w\[58\].icg_384.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[7\].lat/GATE in net splitnet_g_w\[58\].icg_385.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[4\].lat/GATE in net splitnet_g_w\[58\].icg_385.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_385/GCLK in net splitnet_g_w\[58\].icg_385.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[25\].lat/GATE in net splitnet_g_w\[58\].icg_386.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_386/GCLK in net splitnet_g_w\[58\].icg_386.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[20\].lat/GATE in net splitnet_g_w\[58\].icg_388.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_388/GCLK in net splitnet_g_w\[58\].icg_388.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[12\].lat/GATE in net splitnet_g_w\[58\].icg_389.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_389/GCLK in net splitnet_g_w\[58\].icg_389.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[8\].lat/GATE in net splitnet_g_w\[58\].icg_390.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_390/GCLK in net splitnet_g_w\[58\].icg_390.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[24\].lat/GATE in net splitnet_g_w\[58\].icg_391.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_391/GCLK in net splitnet_g_w\[58\].icg_391.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[22\].lat/GATE in net splitnet_g_w\[58\].icg_392.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_392/GCLK in net splitnet_g_w\[58\].icg_392.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[17\].lat/GATE in net splitnet_g_w\[58\].icg_394.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_394/GCLK in net splitnet_g_w\[58\].icg_394.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[1\].lat/GATE in net splitnet_g_w\[58\].icg_395.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[10\].lat/GATE in net splitnet_g_w\[58\].icg_395.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_395/GCLK in net splitnet_g_w\[58\].icg_395.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[11\].lat/GATE in net splitnet_g_w\[58\].icg_396.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_396/GCLK in net splitnet_g_w\[58\].icg_396.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[6\].lat/GATE in net splitnet_g_w\[58\].icg_398.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_398/GCLK in net splitnet_g_w\[58\].icg_398.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[31\].lat/GATE in net splitnet_g_w\[58\].icg_399.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_399/GCLK in net splitnet_g_w\[58\].icg_399.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[21\].lat/GATE in net splitnet_g_w\[58\].icg_400.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[23\].lat/GATE in net splitnet_g_w\[58\].icg_400.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_400/GCLK in net splitnet_g_w\[58\].icg_400.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[29\].lat/GATE in net splitnet_g_w\[58\].icg_402.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_402/GCLK in net splitnet_g_w\[58\].icg_402.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[5\].lat/GATE in net splitnet_g_w\[58\].icg_403.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[19\].lat/GATE in net splitnet_g_w\[58\].icg_403.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_403/GCLK in net splitnet_g_w\[58\].icg_403.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[16\].lat/GATE in net splitnet_g_w\[58\].icg_404.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_404/GCLK in net splitnet_g_w\[58\].icg_404.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[27\].lat/GATE in net splitnet_g_w\[58\].icg_405.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_405/GCLK in net splitnet_g_w\[58\].icg_405.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[0\].lat/GATE in net splitnet_g_w\[58\].icg_406.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[2\].lat/GATE in net splitnet_g_w\[58\].icg_406.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_406/GCLK in net splitnet_g_w\[58\].icg_406.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[9\].lat/GATE in net splitnet_g_w\[58\].icg_407.
+[WARNING EST-0026] Missing route to pin g_w\[58\].g_b\[14\].lat/GATE in net splitnet_g_w\[58\].icg_407.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[58\].icg_407/GCLK in net splitnet_g_w\[58\].icg_407.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[28\].lat/GATE in net splitnet_g_w\[57\].icg_408.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_408/GCLK in net splitnet_g_w\[57\].icg_408.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[25\].lat/GATE in net splitnet_g_w\[57\].icg_409.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_409/GCLK in net splitnet_g_w\[57\].icg_409.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[12\].lat/GATE in net splitnet_g_w\[57\].icg_411.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_411/GCLK in net splitnet_g_w\[57\].icg_411.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[3\].lat/GATE in net splitnet_g_w\[57\].icg_412.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[7\].lat/GATE in net splitnet_g_w\[57\].icg_412.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_412/GCLK in net splitnet_g_w\[57\].icg_412.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[17\].lat/GATE in net splitnet_g_w\[57\].icg_414.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_414/GCLK in net splitnet_g_w\[57\].icg_414.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[11\].lat/GATE in net splitnet_g_w\[57\].icg_415.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_415/GCLK in net splitnet_g_w\[57\].icg_415.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[6\].lat/GATE in net splitnet_g_w\[57\].icg_416.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_416/GCLK in net splitnet_g_w\[57\].icg_416.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[23\].lat/GATE in net splitnet_g_w\[57\].icg_417.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_417/GCLK in net splitnet_g_w\[57\].icg_417.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[21\].lat/GATE in net splitnet_g_w\[57\].icg_418.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_418/GCLK in net splitnet_g_w\[57\].icg_418.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[31\].lat/GATE in net splitnet_g_w\[57\].icg_419.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[15\].lat/GATE in net splitnet_g_w\[57\].icg_419.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_419/GCLK in net splitnet_g_w\[57\].icg_419.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[8\].lat/GATE in net splitnet_g_w\[57\].icg_420.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[22\].lat/GATE in net splitnet_g_w\[57\].icg_420.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_420/GCLK in net splitnet_g_w\[57\].icg_420.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[13\].lat/GATE in net splitnet_g_w\[57\].icg_422.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_422/GCLK in net splitnet_g_w\[57\].icg_422.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[24\].lat/GATE in net splitnet_g_w\[57\].icg_423.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[26\].lat/GATE in net splitnet_g_w\[57\].icg_423.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_423/GCLK in net splitnet_g_w\[57\].icg_423.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[10\].lat/GATE in net splitnet_g_w\[57\].icg_424.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_424/GCLK in net splitnet_g_w\[57\].icg_424.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[1\].lat/GATE in net splitnet_g_w\[57\].icg_425.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_425/GCLK in net splitnet_g_w\[57\].icg_425.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[2\].lat/GATE in net splitnet_g_w\[57\].icg_426.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[5\].lat/GATE in net splitnet_g_w\[57\].icg_426.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_426/GCLK in net splitnet_g_w\[57\].icg_426.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[29\].lat/GATE in net splitnet_g_w\[57\].icg_427.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_427/GCLK in net splitnet_g_w\[57\].icg_427.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[0\].lat/GATE in net splitnet_g_w\[57\].icg_428.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_428/GCLK in net splitnet_g_w\[57\].icg_428.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[16\].lat/GATE in net splitnet_g_w\[57\].icg_429.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_429/GCLK in net splitnet_g_w\[57\].icg_429.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[27\].lat/GATE in net splitnet_g_w\[57\].icg_430.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_430/GCLK in net splitnet_g_w\[57\].icg_430.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[9\].lat/GATE in net splitnet_g_w\[57\].icg_431.
+[WARNING EST-0026] Missing route to pin g_w\[57\].g_b\[14\].lat/GATE in net splitnet_g_w\[57\].icg_431.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[57\].icg_431/GCLK in net splitnet_g_w\[57\].icg_431.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[25\].lat/GATE in net splitnet_g_w\[56\].icg_432.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[3\].lat/GATE in net splitnet_g_w\[56\].icg_432.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_432/GCLK in net splitnet_g_w\[56\].icg_432.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[18\].lat/GATE in net splitnet_g_w\[56\].icg_433.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[20\].lat/GATE in net splitnet_g_w\[56\].icg_433.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_433/GCLK in net splitnet_g_w\[56\].icg_433.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[28\].lat/GATE in net splitnet_g_w\[56\].icg_434.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[7\].lat/GATE in net splitnet_g_w\[56\].icg_434.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_434/GCLK in net splitnet_g_w\[56\].icg_434.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[4\].lat/GATE in net splitnet_g_w\[56\].icg_435.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[17\].lat/GATE in net splitnet_g_w\[56\].icg_435.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_435/GCLK in net splitnet_g_w\[56\].icg_435.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[8\].lat/GATE in net splitnet_g_w\[56\].icg_436.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_436/GCLK in net splitnet_g_w\[56\].icg_436.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[26\].lat/GATE in net splitnet_g_w\[56\].icg_438.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[24\].lat/GATE in net splitnet_g_w\[56\].icg_438.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_438/GCLK in net splitnet_g_w\[56\].icg_438.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[13\].lat/GATE in net splitnet_g_w\[56\].icg_439.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_439/GCLK in net splitnet_g_w\[56\].icg_439.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[10\].lat/GATE in net splitnet_g_w\[56\].icg_440.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[1\].lat/GATE in net splitnet_g_w\[56\].icg_440.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_440/GCLK in net splitnet_g_w\[56\].icg_440.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[12\].lat/GATE in net splitnet_g_w\[56\].icg_441.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[11\].lat/GATE in net splitnet_g_w\[56\].icg_441.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_441/GCLK in net splitnet_g_w\[56\].icg_441.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[30\].lat/GATE in net splitnet_g_w\[56\].icg_442.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[6\].lat/GATE in net splitnet_g_w\[56\].icg_442.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_442/GCLK in net splitnet_g_w\[56\].icg_442.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[21\].lat/GATE in net splitnet_g_w\[56\].icg_443.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_443/GCLK in net splitnet_g_w\[56\].icg_443.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[15\].lat/GATE in net splitnet_g_w\[56\].icg_445.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[31\].lat/GATE in net splitnet_g_w\[56\].icg_445.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_445/GCLK in net splitnet_g_w\[56\].icg_445.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[5\].lat/GATE in net splitnet_g_w\[56\].icg_446.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_446/GCLK in net splitnet_g_w\[56\].icg_446.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[2\].lat/GATE in net splitnet_g_w\[56\].icg_447.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_447/GCLK in net splitnet_g_w\[56\].icg_447.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[16\].lat/GATE in net splitnet_g_w\[56\].icg_448.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[27\].lat/GATE in net splitnet_g_w\[56\].icg_448.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_448/GCLK in net splitnet_g_w\[56\].icg_448.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[0\].lat/GATE in net splitnet_g_w\[56\].icg_450.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_450/GCLK in net splitnet_g_w\[56\].icg_450.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[9\].lat/GATE in net splitnet_g_w\[56\].icg_451.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_451/GCLK in net splitnet_g_w\[56\].icg_451.
+[WARNING EST-0026] Missing route to pin g_w\[56\].g_b\[14\].lat/GATE in net splitnet_g_w\[56\].icg_452.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[56\].icg_452/GCLK in net splitnet_g_w\[56\].icg_452.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[7\].lat/GATE in net splitnet_g_w\[55\].icg_453.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[3\].lat/GATE in net splitnet_g_w\[55\].icg_453.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_453/GCLK in net splitnet_g_w\[55\].icg_453.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[28\].lat/GATE in net splitnet_g_w\[55\].icg_454.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[25\].lat/GATE in net splitnet_g_w\[55\].icg_454.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_454/GCLK in net splitnet_g_w\[55\].icg_454.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[20\].lat/GATE in net splitnet_g_w\[55\].icg_455.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[12\].lat/GATE in net splitnet_g_w\[55\].icg_455.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_455/GCLK in net splitnet_g_w\[55\].icg_455.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[18\].lat/GATE in net splitnet_g_w\[55\].icg_456.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_456/GCLK in net splitnet_g_w\[55\].icg_456.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[19\].lat/GATE in net splitnet_g_w\[55\].icg_457.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_457/GCLK in net splitnet_g_w\[55\].icg_457.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[22\].lat/GATE in net splitnet_g_w\[55\].icg_458.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_458/GCLK in net splitnet_g_w\[55\].icg_458.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[4\].lat/GATE in net splitnet_g_w\[55\].icg_459.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_459/GCLK in net splitnet_g_w\[55\].icg_459.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[8\].lat/GATE in net splitnet_g_w\[55\].icg_460.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_460/GCLK in net splitnet_g_w\[55\].icg_460.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[24\].lat/GATE in net splitnet_g_w\[55\].icg_461.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_461/GCLK in net splitnet_g_w\[55\].icg_461.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[26\].lat/GATE in net splitnet_g_w\[55\].icg_463.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_463/GCLK in net splitnet_g_w\[55\].icg_463.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[10\].lat/GATE in net splitnet_g_w\[55\].icg_464.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_464/GCLK in net splitnet_g_w\[55\].icg_464.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[11\].lat/GATE in net splitnet_g_w\[55\].icg_465.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_465/GCLK in net splitnet_g_w\[55\].icg_465.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[6\].lat/GATE in net splitnet_g_w\[55\].icg_466.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_466/GCLK in net splitnet_g_w\[55\].icg_466.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[30\].lat/GATE in net splitnet_g_w\[55\].icg_467.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[5\].lat/GATE in net splitnet_g_w\[55\].icg_467.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_467/GCLK in net splitnet_g_w\[55\].icg_467.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[21\].lat/GATE in net splitnet_g_w\[55\].icg_468.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_468/GCLK in net splitnet_g_w\[55\].icg_468.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[23\].lat/GATE in net splitnet_g_w\[55\].icg_469.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_469/GCLK in net splitnet_g_w\[55\].icg_469.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[15\].lat/GATE in net splitnet_g_w\[55\].icg_470.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[31\].lat/GATE in net splitnet_g_w\[55\].icg_470.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_470/GCLK in net splitnet_g_w\[55\].icg_470.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[16\].lat/GATE in net splitnet_g_w\[55\].icg_471.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_471/GCLK in net splitnet_g_w\[55\].icg_471.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[1\].lat/GATE in net splitnet_g_w\[55\].icg_472.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_472/GCLK in net splitnet_g_w\[55\].icg_472.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[27\].lat/GATE in net splitnet_g_w\[55\].icg_473.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_473/GCLK in net splitnet_g_w\[55\].icg_473.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[9\].lat/GATE in net splitnet_g_w\[55\].icg_474.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_474/GCLK in net splitnet_g_w\[55\].icg_474.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[29\].lat/GATE in net splitnet_g_w\[55\].icg_475.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[0\].lat/GATE in net splitnet_g_w\[55\].icg_475.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_475/GCLK in net splitnet_g_w\[55\].icg_475.
+[WARNING EST-0026] Missing route to pin g_w\[55\].g_b\[2\].lat/GATE in net splitnet_g_w\[55\].icg_476.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[55\].icg_476/GCLK in net splitnet_g_w\[55\].icg_476.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[3\].lat/GATE in net splitnet_g_w\[54\].icg_478.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_478/GCLK in net splitnet_g_w\[54\].icg_478.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[18\].lat/GATE in net splitnet_g_w\[54\].icg_479.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_479/GCLK in net splitnet_g_w\[54\].icg_479.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[12\].lat/GATE in net splitnet_g_w\[54\].icg_480.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[20\].lat/GATE in net splitnet_g_w\[54\].icg_480.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_480/GCLK in net splitnet_g_w\[54\].icg_480.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[28\].lat/GATE in net splitnet_g_w\[54\].icg_481.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[25\].lat/GATE in net splitnet_g_w\[54\].icg_481.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_481/GCLK in net splitnet_g_w\[54\].icg_481.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[4\].lat/GATE in net splitnet_g_w\[54\].icg_483.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_483/GCLK in net splitnet_g_w\[54\].icg_483.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[26\].lat/GATE in net splitnet_g_w\[54\].icg_484.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[22\].lat/GATE in net splitnet_g_w\[54\].icg_484.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_484/GCLK in net splitnet_g_w\[54\].icg_484.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[13\].lat/GATE in net splitnet_g_w\[54\].icg_486.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_486/GCLK in net splitnet_g_w\[54\].icg_486.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[24\].lat/GATE in net splitnet_g_w\[54\].icg_487.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[8\].lat/GATE in net splitnet_g_w\[54\].icg_487.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_487/GCLK in net splitnet_g_w\[54\].icg_487.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[10\].lat/GATE in net splitnet_g_w\[54\].icg_488.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_488/GCLK in net splitnet_g_w\[54\].icg_488.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[1\].lat/GATE in net splitnet_g_w\[54\].icg_489.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_489/GCLK in net splitnet_g_w\[54\].icg_489.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[6\].lat/GATE in net splitnet_g_w\[54\].icg_490.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[11\].lat/GATE in net splitnet_g_w\[54\].icg_490.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_490/GCLK in net splitnet_g_w\[54\].icg_490.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[30\].lat/GATE in net splitnet_g_w\[54\].icg_491.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[19\].lat/GATE in net splitnet_g_w\[54\].icg_491.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_491/GCLK in net splitnet_g_w\[54\].icg_491.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[21\].lat/GATE in net splitnet_g_w\[54\].icg_492.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[23\].lat/GATE in net splitnet_g_w\[54\].icg_492.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_492/GCLK in net splitnet_g_w\[54\].icg_492.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[15\].lat/GATE in net splitnet_g_w\[54\].icg_493.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_493/GCLK in net splitnet_g_w\[54\].icg_493.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[31\].lat/GATE in net splitnet_g_w\[54\].icg_494.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_494/GCLK in net splitnet_g_w\[54\].icg_494.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[29\].lat/GATE in net splitnet_g_w\[54\].icg_495.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_495/GCLK in net splitnet_g_w\[54\].icg_495.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[27\].lat/GATE in net splitnet_g_w\[54\].icg_496.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[16\].lat/GATE in net splitnet_g_w\[54\].icg_496.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_496/GCLK in net splitnet_g_w\[54\].icg_496.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[0\].lat/GATE in net splitnet_g_w\[54\].icg_497.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[2\].lat/GATE in net splitnet_g_w\[54\].icg_497.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_497/GCLK in net splitnet_g_w\[54\].icg_497.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[9\].lat/GATE in net splitnet_g_w\[54\].icg_498.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_498/GCLK in net splitnet_g_w\[54\].icg_498.
+[WARNING EST-0026] Missing route to pin g_w\[54\].g_b\[14\].lat/GATE in net splitnet_g_w\[54\].icg_499.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[54\].icg_499/GCLK in net splitnet_g_w\[54\].icg_499.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[3\].lat/GATE in net splitnet_g_w\[53\].icg_500.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[28\].lat/GATE in net splitnet_g_w\[53\].icg_500.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_500/GCLK in net splitnet_g_w\[53\].icg_500.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[25\].lat/GATE in net splitnet_g_w\[53\].icg_501.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_501/GCLK in net splitnet_g_w\[53\].icg_501.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[20\].lat/GATE in net splitnet_g_w\[53\].icg_502.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_502/GCLK in net splitnet_g_w\[53\].icg_502.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[7\].lat/GATE in net splitnet_g_w\[53\].icg_503.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_503/GCLK in net splitnet_g_w\[53\].icg_503.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[18\].lat/GATE in net splitnet_g_w\[53\].icg_504.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_504/GCLK in net splitnet_g_w\[53\].icg_504.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[17\].lat/GATE in net splitnet_g_w\[53\].icg_505.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[19\].lat/GATE in net splitnet_g_w\[53\].icg_505.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_505/GCLK in net splitnet_g_w\[53\].icg_505.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[22\].lat/GATE in net splitnet_g_w\[53\].icg_506.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[8\].lat/GATE in net splitnet_g_w\[53\].icg_506.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_506/GCLK in net splitnet_g_w\[53\].icg_506.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[4\].lat/GATE in net splitnet_g_w\[53\].icg_507.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_507/GCLK in net splitnet_g_w\[53\].icg_507.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[24\].lat/GATE in net splitnet_g_w\[53\].icg_509.
+[WARNING EST-0026] Missing route to pin g_w\[53\].g_b\[26\].lat/GATE in net splitnet_g_w\[53\].icg_509.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[53\].icg_509/GCLK in net splitnet_g_w\[53\].icg_509.
+[WARNING EST-0026] message limit (1000) reached. This message will no longer print.
+[WARNING EST-0026] Missing route to pin splitgate_g_w\[32\].icg_1027/GCLK in net splitnet_g_w\[32\].icg_1027.
+[WARNING EST-0026] Missing route to pin g_w\[24\].g_b\[27\].lat/Q in net q\[24\]\[27\].
+[WARNING EST-0026] Missing route to pin _2231_/Y in net _0877_.
+[WARNING EST-0026] Missing route to pin _2384_/D in net _0028_.
+[WARNING EST-0026] Missing route to pin g_w\[51\].g_b\[20\].lat/Q in net q\[51\]\[20\].
+[INFO DPL-0001] Placed 4300 filler instances.
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   latch_bank_slice
+Die area:                 ( 0 0 ) ( 345655 345655 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     11171
+Number of terminals:      73
+Number of snets:          2
+Number of nets:           5172
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 78.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 243640.
+[INFO DRT-0033] mcon shape region query size = 179712.
+[INFO DRT-0033] met1 shape region query size = 44372.
+[INFO DRT-0033] via shape region query size = 6900.
+[INFO DRT-0033] met2 shape region query size = 4140.
+[INFO DRT-0033] via2 shape region query size = 5520.
+[INFO DRT-0033] met3 shape region query size = 4213.
+[INFO DRT-0033] via3 shape region query size = 5520.
+[INFO DRT-0033] met4 shape region query size = 1668.
+[INFO DRT-0033] via4 shape region query size = 265.
+[INFO DRT-0033] met5 shape region query size = 288.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 522 pins.
+[INFO DRT-0081]   Complete 78 unique inst patterns.
+[INFO DRT-0084]   Complete 2104 groups.
+#scanned instances     = 11171
+#unique  instances     = 78
+#stdCellGenAp          = 2024
+#stdCellValidPlanarAp  = 86
+#stdCellValidViaAp     = 1375
+#stdCellPinNoAp        = 4
+#stdCellPinCnt         = 18161
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:42, elapsed time = 00:00:09, memory = 327.16 (MB), peak = 326.35 (MB)
+
+[INFO DRT-0157] Number of guides:     57113
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 50 STEP 6900 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 50 STEP 6900 ;
+[INFO DRT-0028]   Complete FR_MASTERSLICE.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete li1.
+[INFO DRT-0028]   Complete mcon.
+[INFO DRT-0028]   Complete met1.
+[INFO DRT-0028]   Complete via.
+[INFO DRT-0028]   Complete met2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete met3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete met4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete met5.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete li1 (guide).
+[INFO DRT-0035]   Complete mcon (guide).
+[INFO DRT-0035]   Complete met1 (guide).
+[INFO DRT-0035]   Complete via (guide).
+[INFO DRT-0035]   Complete met2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete met3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete met4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete met5 (guide).
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] li1 guide region query size = 15531.
+[INFO DRT-0036] mcon guide region query size = 0.
+[INFO DRT-0036] met1 guide region query size = 16416.
+[INFO DRT-0036] via guide region query size = 0.
+[INFO DRT-0036] met2 guide region query size = 9610.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] met3 guide region query size = 2540.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] met4 guide region query size = 1055.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] met5 guide region query size = 31.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 337.49 (MB), peak = 336.60 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 26196 vertical wires in 1 frboxes and 18987 horizontal wires in 1 frboxes.
+[INFO DRT-0186] Done with 4935 vertical wires in 1 frboxes and 7541 horizontal wires in 1 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:02, memory = 411.12 (MB), peak = 412.98 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 412.07 (MB), peak = 412.98 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+[INFO DRT-0199]   Number of violations = 17023.
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4   met5
+Cut Spacing          0     65      0      0      0      1      0      0      0      0
+Metal Spacing        0      0   2944      0    758      0    142      0      6      5
+Min Hole             0      0      5      0      0      0      0      0      0      0
+NS Metal             0      0      5      0      0      0      0      0      0      0
+Recheck              1      0    547      0    263      0     84      0     33      7
+Short                0      0   9888      8   2126      0    115      1     17      2
+[INFO DRT-0267] cpu time = 00:05:19, elapsed time = 00:01:27, memory = 701.51 (MB), peak = 972.62 (MB)
+Total wire length = 300424 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 109462 um.
+Total wire length on LAYER met2 = 115696 um.
+Total wire length on LAYER met3 = 50494 um.
+Total wire length on LAYER met4 = 22718 um.
+Total wire length on LAYER met5 = 2053 um.
+Total number of vias = 49665.
+Up-via summary (total 49665):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16845
+           met1    25617
+           met2     5333
+           met3     1828
+           met4       42
+------------------------
+               49665
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+[INFO DRT-0199]   Number of violations = 14107.
+Viol/Layer        mcon   met1    via   met2   met3   met4
+Cut Spacing         87      0      1      0      0      0
+Metal Spacing        0   3302      0    683     74     10
+Min Hole             0      1      0      0      0      0
+NS Metal             0      1      0      0      0      0
+Short                0   8250      2   1630     58      8
+[INFO DRT-0267] cpu time = 00:05:50, elapsed time = 00:02:09, memory = 718.44 (MB), peak = 1042.65 (MB)
+Total wire length = 297556 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 107288 um.
+Total wire length on LAYER met2 = 114362 um.
+Total wire length on LAYER met3 = 51137 um.
+Total wire length on LAYER met4 = 22751 um.
+Total wire length on LAYER met5 = 2016 um.
+Total number of vias = 48980.
+Up-via summary (total 48980):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16854
+           met1    25007
+           met2     5283
+           met3     1796
+           met4       40
+------------------------
+               48980
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+[INFO DRT-0199]   Number of violations = 12898.
+Viol/Layer        mcon   met1    via   met2   via2   met3   met4
+Cut Spacing         90      0      1      0      1      0      0
+Metal Spacing        0   3112      0    516      0     65      2
+Min Hole             0      2      0      0      0      0      0
+NS Metal             0      2      0      0      0      0      0
+Short                0   7734      2   1337      0     32      2
+[INFO DRT-0267] cpu time = 00:05:54, elapsed time = 00:02:21, memory = 732.17 (MB), peak = 1047.48 (MB)
+Total wire length = 296175 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 106286 um.
+Total wire length on LAYER met2 = 114130 um.
+Total wire length on LAYER met3 = 51136 um.
+Total wire length on LAYER met4 = 22659 um.
+Total wire length on LAYER met5 = 1963 um.
+Total number of vias = 48697.
+Up-via summary (total 48697):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16879
+           met1    24879
+           met2     5182
+           met3     1721
+           met4       36
+------------------------
+               48697
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+[INFO DRT-0199]   Number of violations = 3871.
+Viol/Layer        mcon   met1    via   met2   met3
+Cut Spacing         10      0      0      0      0
+Metal Spacing        0   1242      0    159     30
+Short                0   2187      1    238      4
+[INFO DRT-0267] cpu time = 00:09:47, elapsed time = 00:03:24, memory = 808.01 (MB), peak = 1106.34 (MB)
+Total wire length = 295842 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 93409 um.
+Total wire length on LAYER met2 = 109452 um.
+Total wire length on LAYER met3 = 62736 um.
+Total wire length on LAYER met4 = 28179 um.
+Total wire length on LAYER met5 = 2063 um.
+Total number of vias = 51846.
+Up-via summary (total 51846):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16916
+           met1    25330
+           met2     7178
+           met3     2380
+           met4       42
+------------------------
+               51846
+
+
+[INFO DRT-0195] Start 4th optimization iteration.
+[INFO DRT-0199]   Number of violations = 1824.
+Viol/Layer        mcon   met1    via   met2   met3
+Cut Spacing          6      0      0      0      0
+Metal Spacing        0    655      0    112      5
+Min Hole             0      1      0      0      0
+NS Metal             0      1      0      0      0
+Short                0    938      1    105      0
+[INFO DRT-0267] cpu time = 00:04:26, elapsed time = 00:01:58, memory = 749.88 (MB), peak = 1117.72 (MB)
+Total wire length = 295840 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 92520 um.
+Total wire length on LAYER met2 = 108948 um.
+Total wire length on LAYER met3 = 63511 um.
+Total wire length on LAYER met4 = 28879 um.
+Total wire length on LAYER met5 = 1980 um.
+Total number of vias = 52127.
+Up-via summary (total 52127):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16908
+           met1    25416
+           met2     7298
+           met3     2469
+           met4       36
+------------------------
+               52127
+
+
+[INFO DRT-0195] Start 5th optimization iteration.
+[INFO DRT-0199]   Number of violations = 1203.
+Viol/Layer        mcon   met1   met2   met3
+Cut Spacing          5      0      0      0
+Metal Spacing        0    458     78      3
+Short                0    576     83      0
+[INFO DRT-0267] cpu time = 00:03:22, elapsed time = 00:01:52, memory = 475.45 (MB), peak = 1117.72 (MB)
+Total wire length = 295778 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91953 um.
+Total wire length on LAYER met2 = 108400 um.
+Total wire length on LAYER met3 = 64051 um.
+Total wire length on LAYER met4 = 29392 um.
+Total wire length on LAYER met5 = 1980 um.
+Total number of vias = 52159.
+Up-via summary (total 52159):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16912
+           met1    25343
+           met2     7371
+           met3     2497
+           met4       36
+------------------------
+               52159
+
+
+[INFO DRT-0195] Start 6th optimization iteration.
+[INFO DRT-0199]   Number of violations = 784.
+Viol/Layer        mcon   met1   met2   met3
+Cut Spacing          5      0      0      0
+Metal Spacing        0    344     27     25
+Short                0    307     68      8
+[INFO DRT-0267] cpu time = 00:02:22, elapsed time = 00:01:21, memory = 469.93 (MB), peak = 1117.72 (MB)
+Total wire length = 295825 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91519 um.
+Total wire length on LAYER met2 = 108100 um.
+Total wire length on LAYER met3 = 64369 um.
+Total wire length on LAYER met4 = 29820 um.
+Total wire length on LAYER met5 = 2015 um.
+Total number of vias = 52155.
+Up-via summary (total 52155):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16912
+           met1    25318
+           met2     7367
+           met3     2520
+           met4       38
+------------------------
+               52155
+
+
+[INFO DRT-0195] Start 7th optimization iteration.
+[INFO DRT-0199]   Number of violations = 625.
+Viol/Layer        mcon   met1   met2   met3
+Cut Spacing          3      0      0      0
+Metal Spacing        0    269     32      7
+Short                0    264     50      0
+[INFO DRT-0267] cpu time = 00:02:17, elapsed time = 00:01:15, memory = 552.09 (MB), peak = 1117.72 (MB)
+Total wire length = 295856 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91503 um.
+Total wire length on LAYER met2 = 108031 um.
+Total wire length on LAYER met3 = 64387 um.
+Total wire length on LAYER met4 = 29939 um.
+Total wire length on LAYER met5 = 1994 um.
+Total number of vias = 52174.
+Up-via summary (total 52174):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25333
+           met2     7363
+           met3     2526
+           met4       38
+------------------------
+               52174
+
+
+[INFO DRT-0195] Start 8th optimization iteration.
+[INFO DRT-0199]   Number of violations = 556.
+Viol/Layer        met1   met2   met3   met4
+Metal Spacing      232     23     10      1
+Short              235     55      0      0
+[INFO DRT-0267] cpu time = 00:02:44, elapsed time = 00:01:42, memory = 502.46 (MB), peak = 1117.72 (MB)
+Total wire length = 295827 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91488 um.
+Total wire length on LAYER met2 = 108002 um.
+Total wire length on LAYER met3 = 64417 um.
+Total wire length on LAYER met4 = 29925 um.
+Total wire length on LAYER met5 = 1994 um.
+Total number of vias = 52187.
+Up-via summary (total 52187):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16912
+           met1    25363
+           met2     7357
+           met3     2517
+           met4       38
+------------------------
+               52187
+
+
+[INFO DRT-0195] Start 9th optimization iteration.
+[INFO DRT-0199]   Number of violations = 334.
+Viol/Layer        mcon   met1   met2   met3   met4
+Cut Spacing          2      0      0      0      0
+Metal Spacing        0    165      7      7      3
+Short                0    134     16      0      0
+[INFO DRT-0267] cpu time = 00:01:59, elapsed time = 00:01:11, memory = 475.57 (MB), peak = 1117.72 (MB)
+Total wire length = 295840 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91349 um.
+Total wire length on LAYER met2 = 107945 um.
+Total wire length on LAYER met3 = 64433 um.
+Total wire length on LAYER met4 = 30119 um.
+Total wire length on LAYER met5 = 1993 um.
+Total number of vias = 52191.
+Up-via summary (total 52191):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16915
+           met1    25355
+           met2     7357
+           met3     2526
+           met4       38
+------------------------
+               52191
+
+
+[INFO DRT-0195] Start 10th optimization iteration.
+[INFO DRT-0199]   Number of violations = 204.
+Viol/Layer        met1   met2   met3   met4
+Metal Spacing      106      0     11      2
+Short               83      2      0      0
+[INFO DRT-0267] cpu time = 00:01:44, elapsed time = 00:00:57, memory = 541.85 (MB), peak = 1117.72 (MB)
+Total wire length = 295900 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91305 um.
+Total wire length on LAYER met2 = 107872 um.
+Total wire length on LAYER met3 = 64428 um.
+Total wire length on LAYER met4 = 30300 um.
+Total wire length on LAYER met5 = 1993 um.
+Total number of vias = 52217.
+Up-via summary (total 52217):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16916
+           met1    25364
+           met2     7353
+           met3     2546
+           met4       38
+------------------------
+               52217
+
+
+[INFO DRT-0195] Start 11th optimization iteration.
+[INFO DRT-0199]   Number of violations = 69.
+Viol/Layer        met1   met2
+Metal Spacing       48      2
+Short               19      0
+[INFO DRT-0267] cpu time = 00:01:40, elapsed time = 00:01:19, memory = 533.45 (MB), peak = 1117.72 (MB)
+Total wire length = 295814 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91128 um.
+Total wire length on LAYER met2 = 107731 um.
+Total wire length on LAYER met3 = 64441 um.
+Total wire length on LAYER met4 = 30441 um.
+Total wire length on LAYER met5 = 2071 um.
+Total number of vias = 52263.
+Up-via summary (total 52263):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25380
+           met2     7371
+           met3     2558
+           met4       40
+------------------------
+               52263
+
+
+[INFO DRT-0195] Start 12th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 33.
+Viol/Layer        met1   met2
+Metal Spacing       14      0
+Short               16      3
+[INFO DRT-0267] cpu time = 00:00:19, elapsed time = 00:00:16, memory = 501.29 (MB), peak = 1117.72 (MB)
+Total wire length = 295871 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91158 um.
+Total wire length on LAYER met2 = 107731 um.
+Total wire length on LAYER met3 = 64459 um.
+Total wire length on LAYER met4 = 30472 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52288.
+Up-via summary (total 52288):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25396
+           met2     7375
+           met3     2565
+           met4       38
+------------------------
+               52288
+
+
+[INFO DRT-0195] Start 13th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 26.
+Viol/Layer        met1
+Metal Spacing       12
+Short               14
+[INFO DRT-0267] cpu time = 00:00:17, elapsed time = 00:00:16, memory = 495.73 (MB), peak = 1117.72 (MB)
+Total wire length = 295871 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91156 um.
+Total wire length on LAYER met2 = 107733 um.
+Total wire length on LAYER met3 = 64459 um.
+Total wire length on LAYER met4 = 30472 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52288.
+Up-via summary (total 52288):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25396
+           met2     7375
+           met3     2565
+           met4       38
+------------------------
+               52288
+
+
+[INFO DRT-0195] Start 14th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 26.
+Viol/Layer        met1
+Metal Spacing       12
+Short               14
+[INFO DRT-0267] cpu time = 00:00:16, elapsed time = 00:00:15, memory = 476.26 (MB), peak = 1117.72 (MB)
+Total wire length = 295871 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91156 um.
+Total wire length on LAYER met2 = 107733 um.
+Total wire length on LAYER met3 = 64459 um.
+Total wire length on LAYER met4 = 30472 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52288.
+Up-via summary (total 52288):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25396
+           met2     7375
+           met3     2565
+           met4       38
+------------------------
+               52288
+
+
+[INFO DRT-0195] Start 15th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 26.
+Viol/Layer        met1
+Metal Spacing       12
+Short               14
+[INFO DRT-0267] cpu time = 00:00:14, elapsed time = 00:00:13, memory = 468.42 (MB), peak = 1117.72 (MB)
+Total wire length = 295871 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91156 um.
+Total wire length on LAYER met2 = 107733 um.
+Total wire length on LAYER met3 = 64459 um.
+Total wire length on LAYER met4 = 30472 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52288.
+Up-via summary (total 52288):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25396
+           met2     7375
+           met3     2565
+           met4       38
+------------------------
+               52288
+
+
+[INFO DRT-0195] Start 16th stubborn tiles iteration.
+[INFO DRT-0199]   Number of violations = 4.
+Viol/Layer        met1
+Metal Spacing        4
+[INFO DRT-0267] cpu time = 00:07:23, elapsed time = 00:03:05, memory = 1581.67 (MB), peak = 1680.00 (MB)
+Total wire length = 295897 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91180 um.
+Total wire length on LAYER met2 = 107725 um.
+Total wire length on LAYER met3 = 64445 um.
+Total wire length on LAYER met4 = 30496 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52299.
+Up-via summary (total 52299):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25409
+           met2     7373
+           met3     2565
+           met4       38
+------------------------
+               52299
+
+
+[INFO DRT-0195] Start 17th optimization iteration.
+[INFO DRT-0199]   Number of violations = 4.
+Viol/Layer        met1
+Metal Spacing        4
+[INFO DRT-0267] cpu time = 00:00:28, elapsed time = 00:00:28, memory = 1563.21 (MB), peak = 1680.00 (MB)
+Total wire length = 295897 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91180 um.
+Total wire length on LAYER met2 = 107725 um.
+Total wire length on LAYER met3 = 64445 um.
+Total wire length on LAYER met4 = 30496 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52299.
+Up-via summary (total 52299):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25409
+           met2     7373
+           met3     2565
+           met4       38
+------------------------
+               52299
+
+
+[INFO DRT-0195] Start 18th guides tiles iteration.
+[INFO DRT-0199]   Number of violations = 4.
+Viol/Layer        met1
+Metal Spacing        4
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1551.22 (MB), peak = 1680.00 (MB)
+Total wire length = 295897 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91180 um.
+Total wire length on LAYER met2 = 107725 um.
+Total wire length on LAYER met3 = 64445 um.
+Total wire length on LAYER met4 = 30496 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52299.
+Up-via summary (total 52299):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25409
+           met2     7373
+           met3     2565
+           met4       38
+------------------------
+               52299
+
+
+[INFO DRT-0195] Start 19th stubborn tiles iteration.
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:05:52, elapsed time = 00:02:28, memory = 1731.03 (MB), peak = 1940.49 (MB)
+Total wire length = 295977 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91187 um.
+Total wire length on LAYER met2 = 107761 um.
+Total wire length on LAYER met3 = 64456 um.
+Total wire length on LAYER met4 = 30523 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52319.
+Up-via summary (total 52319):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25419
+           met2     7379
+           met3     2569
+           met4       38
+------------------------
+               52319
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 295977 um.
+Total wire length on LAYER li1 = 0 um.
+Total wire length on LAYER met1 = 91187 um.
+Total wire length on LAYER met2 = 107761 um.
+Total wire length on LAYER met3 = 64456 um.
+Total wire length on LAYER met4 = 30523 um.
+Total wire length on LAYER met5 = 2049 um.
+Total number of vias = 52319.
+Up-via summary (total 52319):
+
+------------------------
+ FR_MASTERSLICE        0
+            li1    16914
+           met1    25419
+           met2     7379
+           met3     2569
+           met4       38
+------------------------
+               52319
+
+
+[INFO DRT-0267] cpu time = 01:02:22, elapsed time = 00:28:07, memory = 1731.77 (MB), peak = 1940.49 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 1699.85s
+=== DETAILED ROUTE DONE ===
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file ~/pdk/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation latch_bank_slice (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 23564 rc segments
+[INFO RCX-0439] Coupling Cap extraction latch_bank_slice ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 68277 wires extracted
+[INFO RCX-0442] 100% of 68277 wires extracted
+[INFO RCX-0045] Extract 5172 nets, 28736 rsegs, 28736 caps, 87166 ccs
+[INFO RCX-0443] 5172 nets finished
+=== POST-ROUTE (OpenRCX SPEF, propagated clock) ===
+Clock clk
+Signal 11 received
+Stack trace:
+[symbolize_elf.inc : 379] RAW: Unable to get high fd: rc=0, limit=1024
+ 0# 0x22394ef in handler()
+ 1# 0x7ff5e2294cb0 in ??
+ 2# 0x2311667 in _wrap_report_clk_skew()
+ 3# 0x696dcc3 in Tcl_EvalObjv
+ 4# 0x696f2ce in TclEvalEx
+ 5# 0x6a60582 in Tcl_FSEvalFileEx
+ 6# 0x223bda3 in evalTclFile()
+ 7# 0x223b16f in ord::tclInit()
+ 8# 0x2239812 in ord::tclAppInit()
+ 9# 0x6a7b95c in Tcl_MainEx
+10# 0x2239457 in main
+11# 0x7ff5e2279601 in ??
+12# 0x7ff5e2279718 in __libc_start_main
+13# 0x2238c2a in _start
+
+=== POST-ROUTE (finish_from_odb) ===
+OpenROAD 26Q4-2853-g93e80ffb10 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+=== RESUMED FROM slice.droute.odb ===
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[WARNING RCX-0514] The ext_model_file option is deprecated. Use set_extraction_rules_file command instead.
+[INFO RCX-0435] Reading extraction model file ~/pdk/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation latch_bank_slice (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 23564 rc segments
+[INFO RCX-0439] Coupling Cap extraction latch_bank_slice ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 68277 wires extracted
+[INFO RCX-0442] 100% of 68277 wires extracted
+[INFO RCX-0045] Extract 5172 nets, 28736 rsegs, 28736 caps, 87166 ccs
+[INFO RCX-0443] 5172 nets finished
+=== POST-ROUTE (OpenRCX SPEF, propagated clock) ===
+wns max 0.00
+tns max 0.00
+worst slack max 0.00
+worst slack min 0.32
+Startpoint: _2411_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: g_w[52].g_b[1].lat (positive level-sensitive latch clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+                     0.000    0.000   clock clk (rise edge)
+                     1.487    1.487   clock network delay (propagated)
+            0.054    0.000    1.487 ^ _2411_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.092    0.852    0.868    2.355 ^ _2411_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.183    0.876    0.823    3.178 ^ fanout142/X (sky130_fd_sc_hd__buf_2)
+            0.876    0.020    3.198 ^ g_w[52].g_b[1].lat/D (sky130_fd_sc_hd__dlxtp_1)
+                              3.198   data arrival time
+
+                     0.000    0.000   clock clk (rise edge)
+                     1.466    1.466   clock network delay (propagated)
+                    -0.250    1.216   clock uncertainty
+                     0.000    1.216   clock reconvergence pessimism
+                              1.216 ^ g_w[52].g_b[1].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+                     1.982    3.198   time borrowed from endpoint
+                              3.198   data required time
+---------------------------------------------------------------------------
+                              3.198   data required time
+                             -3.198   data arrival time
+---------------------------------------------------------------------------
+                              0.000   slack (MET)
+
+Time Borrowing Information
+---------------------------------------------
+clk nominal pulse width                20.000
+clock latency difference               -0.141
+library setup time                     -0.289
+---------------------------------------------
+max time borrow                        19.570
+---------------------------------------------
+actual time borrow                      1.982
+open edge uncertainty                  -0.250
+---------------------------------------------
+time given to startpoint                1.732
+---------------------------------------------
+
+
+Startpoint: g_w[2].g_b[27].lat (positive level-sensitive latch clocked by clk)
+Endpoint: _2405_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   1.517    1.517   clock network delay (propagated)
+   0.000    1.517 ^ g_w[2].g_b[27].lat/GATE (sky130_fd_sc_hd__dlxtp_1)
+   0.331    1.848 ^ g_w[2].g_b[27].lat/Q (sky130_fd_sc_hd__dlxtp_1)
+   0.094    1.942 v _1883_/Y (sky130_fd_sc_hd__a222oi_1)
+   0.083    2.025 ^ _1897_/Y (sky130_fd_sc_hd__nand4_1)
+   0.000    2.025 ^ _2405_/D (sky130_fd_sc_hd__dfxtp_1)
+            2.025   data arrival time
+
+   0.000    0.000   clock clk (rise edge)
+   1.478    1.478   clock network delay (propagated)
+   0.250    1.728   clock uncertainty
+   0.000    1.728   clock reconvergence pessimism
+            1.728 ^ _2405_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.020    1.708   library hold time
+            1.708   data required time
+-----------------------------------------------------------
+            1.708   data required time
+           -2.025   data arrival time
+-----------------------------------------------------------
+            0.317   slack (MET)
+
+
+Design area 80077 um^2 76% utilization.
+Cell type report:                       Count        Area
+  Fill cell                              4300    25190.41
+  Tap cell                               1391     1740.42
+  Other                                   238     1191.14
+  Clock buffer                            172     3874.97
+  Timing Repair Buffer                    151     2542.44
+  Clock inverter                          106     2129.54
+  Clock gate cell                        1512    26848.25
+  Sequential cell                        2112    32030.72
+  Multi-Input combinational cell         1189     9719.32
+  Total                                 11171   105267.21
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             5.45e-05   1.39e-05   1.68e-08   6.84e-05   7.2%
+Combinational          1.55e-05   7.40e-05   3.65e-09   8.95e-05   9.4%
+Clock                  4.97e-04   2.96e-04   1.98e-08   7.93e-04  83.4%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.67e-04   3.84e-04   4.02e-08   9.50e-04 100.0%
+                          59.6%      40.4%       0.0%
+DIE_AREA_UM2 119477.379025
+CORE_AREA_UM2 105267.2096
+ROUTE_DONE
+post slice rc=0

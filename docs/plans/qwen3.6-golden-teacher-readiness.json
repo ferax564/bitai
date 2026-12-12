@@ -1,0 +1,130 @@
+{
+  "blocked_local_action": "Do not load the full official 35B teacher on this 8GB-local path; bring back the golden/qwen3.6-official artifact from a larger official runtime instead.",
+  "external_cache_parity_command": "python3 tools/qwen_cache_parity.py --model Qwen/Qwen3.6-35B-A3B --prompt-ids-dir docs/plans/qwen3.6-golden-prompt-ids --all-cases --modes full,chunked,decode --check hidden,last_logits,routes --chunk-size 8 --tolerance 1e-3 --out docs/plans/qwen3.6-official-cache-parity.json --enforce",
+  "external_dump_command": "python3 tools/qwen_dump_golden_teacher.py --model Qwen/Qwen3.6-35B-A3B --prompt-ids-dir docs/plans/qwen3.6-golden-prompt-ids --out-dir golden/qwen3.6-official --topk 1024 --dump-traces --dtype bfloat16 --device-map auto",
+  "external_return_command": "tar -czf qwen3.6-official-golden-return.tar.gz golden/qwen3.6-official docs/plans/qwen3.6-official-cache-parity.json",
+  "external_setup_command": "python3 -m pip install -U torch transformers accelerate numpy tokenizers",
+  "handoff_bundle": {
+    "bytes": 258148,
+    "path": "docs/plans/qwen3.6-golden-teacher-handoff.tar.gz",
+    "sha256": "ffe8bb2ae6361a058ca8c5b18ba8b4f54af37720e33284417c130958047f1e10"
+  },
+  "handoff_project_status_artifact": "docs/plans/qwen3.6-project-status.md",
+  "handoff_current_assessment_artifact": "docs/plans/qwen3.6-current-assessment-2026-07-03.md",
+  "handoff_current_status_artifact": "docs/plans/qwen3.6-current-plain-status.json",
+  "handoff_arithmetic_source_quality_artifact": "docs/plans/qwen3.6-arithmetic-source-failure-current-summary.json",
+  "handoff_current_circuit_ledger_artifact": "docs/plans/qwen3.6-current-circuit-ledger.json",
+  "handoff_goal_gap_audit_artifact": "docs/plans/qwen3.6-goal-gap-audit.json",
+  "handoff_standard_runtime_matrix_coverage_artifact": "docs/plans/qwen3.6-standard-runtime-matrix-coverage.json",
+  "handoff_standard_runtime_cache_policy_selector_artifact": "docs/plans/qwen3.6-standard-runtime-cache-policy-selector-smoke.json",
+  "handoff_matrix_auto_cache_policy_runtime_smoke_artifact": "docs/plans/qwen3.6-matrix-auto-cache-policy-runtime-smoke-summary.json",
+  "handoff_lowbit_linear_cache_summary_artifact": "docs/plans/qwen3.6-auto-schedule-cache-policy-lowbit-linear-cache1536-summary.json",
+  "handoff_current_status_dependency_artifacts": [
+    "docs/plans/qwen3.6-runtime-benchmark-prompts.jsonl",
+    "docs/plans/qwen3.6-runtime-benchmark-7prompt-32tok-autoextension-lowbitlinear1428.json",
+    "docs/plans/qwen3.6-current-candidate-action-gate.json",
+    "docs/plans/qwen3.6-extension-pack-profile-gate.json",
+    "docs/plans/qwen3.6-runtime-raw-france-8tok-native-q4-vs-moe-layer-accumdown-compare.json",
+    "docs/plans/qwen3.6-prompt-behavior-current.json",
+    "docs/plans/qwen3.6-q4-native-stage-probe-summary.json",
+    "docs/plans/qwen3.6-runtime-benchmark-7prompt-last-token-route-overlap.json"
+  ],
+  "handoff_stale_ablation_audit_artifact": "docs/plans/qwen3.6-stale-ablation-metadata-audit.json",
+  "handoff_thinking_map_artifact": "docs/plans/qwen3.6-thinking-map-current.md",
+  "kind": "qwen_golden_teacher_readiness",
+  "local_dir": "/Users/<user>/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-UD-MLX-4bit/snapshots/6700c3e5bdeb050a379c8d2a4133f43f3647f20f",
+  "local_import_command": "python3 tools/qwen_import_golden_return.py --archive qwen3.6-official-golden-return.tar.gz",
+  "local_status_fidelity_artifact": "docs/plans/qwen3.6-rmsnorm-plain-k192-load-missing-fidelity.json",
+  "official_golden_dir": "golden/qwen3.6-official",
+  "official_golden_present_locally": false,
+  "post_dump_commands": [
+    "tar -czf qwen3.6-official-golden-return.tar.gz golden/qwen3.6-official docs/plans/qwen3.6-official-cache-parity.json"
+  ],
+  "prompt_files": {
+    "attention_mask.npy": {
+      "bytes": 2448,
+      "sha256": "e7f1cabeef8a6fdc78d32404ecaacc9990808b16b91636990cf2fcd44ab27b97"
+    },
+    "cache_position.npy": {
+      "bytes": 2448,
+      "sha256": "1e184a977ae748718bfa25d04730c15d3257d383df4511c3d56226135684bc3a"
+    },
+    "input_ids.npy": {
+      "bytes": 2448,
+      "sha256": "da9771ad867e44c0ff23b89111c565cc7d1de7f0f30ab8bd112af9787e0ceac1"
+    },
+    "lengths.npy": {
+      "bytes": 208,
+      "sha256": "f4c9be244e2ad70a77ba228be69ac8dfc1642db7e8f51fdbe4dfcabb6a7a3c4a"
+    },
+    "prompt_tokens.json": {
+      "bytes": 5965,
+      "sha256": "f13dc6a9913966ae524ae556770561147d3c81b0a3a62cbec63ef9669123c853"
+    },
+    "prompts.jsonl": {
+      "bytes": 1332,
+      "sha256": "d9b6565cd9844c49e854a21a48a846111e9fac2db2fa35715ce811aeccd80a4f"
+    }
+  },
+  "prompt_ids_dir": "docs/plans/qwen3.6-golden-prompt-ids",
+  "prompt_manifest": {
+    "add_special_tokens": false,
+    "case_count": 10,
+    "enable_thinking_for_messages": false,
+    "lengths": [
+      5,
+      4,
+      5,
+      9,
+      12,
+      19,
+      17,
+      29,
+      23,
+      5
+    ],
+    "max_length": 29,
+    "pad_token_id": 248055,
+    "padding_side": "left"
+  },
+  "returned_cache_parity_artifact": "docs/plans/qwen3.6-official-cache-parity.json",
+  "sanity_requires_traces": true,
+  "status": "READY_FOR_EXTERNAL_OFFICIAL_DUMP",
+  "validated_locally_without_loading_35b": [
+    "python3 tools/qwen_dump_prompt_ids.py --self-test",
+    "python3 tools/qwen_dump_golden_teacher.py --self-test",
+    "python3 tools/qwen_inspect_wrapper.py --self-test",
+    "python3 tools/qwen_check_golden_sanity.py --self-test",
+    "python3 tools/qwen_compare_source_to_golden.py --self-test",
+    "python3 tools/qwen_cache_parity.py --self-test",
+    "python3 tools/qwen_current_status.py --self-test",
+    "python3 tools/qwen_import_golden_return.py --self-test",
+    "python3 tools/qwen_goal_gap_audit.py --self-test",
+    "python3 tools/qwen_standard_runtime_matrix_coverage.py --self-test",
+    "python3 tools/qwen_cache_policy_select.py --self-test",
+    "python3 tools/qwen_matrix_extension_policy_consistency.py --self-test",
+    "python3 tools/qwen_sparse_cached_generate.py --self-test",
+    "python3 tools/qwen_stale_ablation_metadata_audit.py --self-test",
+    "python3 tools/qwen_current_status.py --golden-teacher-readiness docs/plans/qwen3.6-golden-teacher-readiness.json --out /tmp/qwen-readiness-check.json",
+    "python3 -m py_compile tools/qwen_dump_prompt_ids.py tools/qwen_dump_golden_teacher.py tools/qwen_check_golden_sanity.py tools/qwen_compare_source_to_golden.py tools/qwen_inspect_wrapper.py tools/qwen_cache_parity.py tools/qwen_current_status.py tools/qwen_import_golden_return.py tools/qwen_goal_gap_audit.py tools/qwen_standard_runtime_matrix_coverage.py tools/qwen_cache_policy_select.py tools/qwen_sparse_cached_generate.py tools/qwen_stale_ablation_metadata_audit.py tools/qwen_matrix_extension_policy_consistency.py"
+  ],
+  "wrapper_inspection": {
+    "architectures": [
+      "Qwen3_5MoeForConditionalGeneration"
+    ],
+    "model_type": "qwen3_5_moe",
+    "pass": true,
+    "root_lm_head_present": true,
+    "text_config": {
+      "hidden_size": 2048,
+      "num_experts": 256,
+      "num_experts_per_tok": 8,
+      "num_hidden_layers": 40,
+      "num_shared_experts": null,
+      "vocab_size": 248320
+    },
+    "tie_word_embeddings": false
+  },
+  "handoff_matrix_extension_policy_consistency_artifact": "docs/plans/qwen3.6-matrix-extension-policy-consistency.json",
+  "handoff_combined_auto_cache_extension_runtime_smoke_artifact": "docs/plans/qwen3.6-combined-auto-cache-extension-runtime-smoke-summary.json"
+}

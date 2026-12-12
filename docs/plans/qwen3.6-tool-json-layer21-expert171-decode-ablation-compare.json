@@ -1,0 +1,195 @@
+{
+  "ablation": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-ablate-layer21-expert171-rssguard.json",
+  "ablation_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "ablation_max_rss_bytes": 2057732096,
+  "ablation_max_rss_within_limit": true,
+  "ablation_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 429,
+    "hits": 1385,
+    "loaded_bytes": 1295253504,
+    "loaded_entries": 732,
+    "misses": 732,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "ablation_scope": "feedback token processing, all generated steps; expert skipped only if selected in layer route",
+  "ablation_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "ablation_wall_s": 172.77857487497386,
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "baseline_ids": [
+    90,
+    198,
+    220,
+    328,
+    2447,
+    763,
+    328,
+    57590,
+    487,
+    198,
+    220,
+    328
+  ],
+  "baseline_max_rss_bytes": 1981644800,
+  "baseline_q4_cache": {
+    "budget_bytes": 536870912,
+    "enabled": true,
+    "entries": 303,
+    "evictions": 432,
+    "hits": 1390,
+    "loaded_bytes": 1300561920,
+    "loaded_entries": 735,
+    "misses": 735,
+    "native_q4": {
+      "compiled": true,
+      "enabled": true
+    },
+    "packed_cache": {
+      "enabled": false
+    },
+    "pinned_bytes": 0,
+    "pinned_entries": 0,
+    "resident_bytes": 536150016,
+    "skipped_insertions": 0
+  },
+  "baseline_text": "{\n  \"location\": \"Paris\",\n  \"",
+  "baseline_wall_s": 167.05549337505363,
+  "caveat": "Causal local-source interpretability probe only; unchanged greedy prefix does not make the expert prunable or compressed.",
+  "expert": 171,
+  "first_diff_step": null,
+  "kind": "qwen_tool_json_layer21_expert171_decode_ablation_compare",
+  "layer": 21,
+  "max_abs_selected_token_score_delta": 0.8604373931884766,
+  "selected_and_skipped_steps": [
+    {
+      "rank": 7,
+      "skipped": true,
+      "skipped_weight_mass": 0.07383831590414047,
+      "step": 1,
+      "text": "{",
+      "token_id": 90
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.3111691176891327,
+      "step": 3,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.38395029306411743,
+      "step": 4,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.8429099321365356,
+      "step": 5,
+      "text": "location",
+      "token_id": 2447
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.34428712725639343,
+      "step": 6,
+      "text": "\":",
+      "token_id": 763
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.6292529702186584,
+      "step": 7,
+      "text": " \"",
+      "token_id": 328
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.34844958782196045,
+      "step": 8,
+      "text": "Paris",
+      "token_id": 57590
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.6061903238296509,
+      "step": 9,
+      "text": "\",",
+      "token_id": 487
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.2922731041908264,
+      "step": 10,
+      "text": "\n",
+      "token_id": 198
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.2775380611419678,
+      "step": 11,
+      "text": " ",
+      "token_id": 220
+    },
+    {
+      "rank": 1,
+      "skipped": true,
+      "skipped_weight_mass": 0.6458448171615601,
+      "step": 12,
+      "text": " \"",
+      "token_id": 328
+    }
+  ],
+  "selected_token_score_deltas": [
+    0.0,
+    -0.019779205322265625,
+    -0.009965896606445312,
+    0.0704498291015625,
+    -0.06525802612304688,
+    0.027559280395507812,
+    0.8604373931884766,
+    -0.7139129638671875,
+    -0.17462539672851562,
+    -0.5616416931152344,
+    -0.20460128784179688,
+    0.048065185546875
+  ],
+  "skipped_count": 11,
+  "skipped_weight_sum": 4.755703650414944,
+  "token_ids_match": true
+}

@@ -1,0 +1,91 @@
+{
+  "baseline": "baseline_prefetch192_pin",
+  "interpretation": "Scheduled source-cache load/evict preserves exact local trajectory. Pinning scheduled source slots guarantees planned evictions, but the shared 256 MiB q4 cache still churns packed experts; this is exact cache mechanics, not compression acceptance.",
+  "kind": "qwen_scheduled_source_cache_compare",
+  "prompt": "The capital of France is",
+  "rows": [
+    {
+      "max_rss_bytes": 1713700864,
+      "max_rss_within_limit": true,
+      "name": "baseline_prefetch192_pin",
+      "path": "docs/plans/qwen3.6-nativeq4-route-timeline-raw-france-8tok-q4cache256-prefetch192-pin-rssguard.json",
+      "q4_entries": 151,
+      "q4_evictions": 190,
+      "q4_hits": 660,
+      "q4_loaded_bytes": 603389952,
+      "q4_loaded_entries": 341,
+      "q4_misses": 341,
+      "q4_pinned_entries": 113,
+      "q4_resident_bytes": 267190272,
+      "route_timeline_match_baseline": true,
+      "source_cache_schedule": {
+        "enabled": false
+      },
+      "text": "The capital of France is Paris, a city renowned for its iconic",
+      "tokens_match_baseline": true
+    },
+    {
+      "max_rss_bytes": 2018869248,
+      "max_rss_within_limit": true,
+      "name": "scheduled_unpinned",
+      "path": "docs/plans/qwen3.6-nativeq4-scheduled-source-cache-raw-france-8tok-rssguard.json",
+      "q4_entries": 108,
+      "q4_evictions": 4252,
+      "q4_hits": 126,
+      "q4_loaded_bytes": 7714897920,
+      "q4_loaded_entries": 4360,
+      "q4_misses": 4360,
+      "q4_pinned_entries": 0,
+      "q4_resident_bytes": 191102976,
+      "route_timeline_match_baseline": true,
+      "source_cache_schedule": {
+        "enabled": true,
+        "evict_misses": 156,
+        "evict_requests": 326,
+        "evicted": 170,
+        "load_disabled": 0,
+        "load_hits": 0,
+        "load_inserted": 326,
+        "load_requests": 326,
+        "load_skipped": 0,
+        "path": "docs/plans/qwen3.6-route-timeline-cache-floor-tool-summary.json",
+        "rows": 13,
+        "trace_name": "raw_france_8tok"
+      },
+      "text": "The capital of France is Paris, a city renowned for its iconic",
+      "tokens_match_baseline": true
+    },
+    {
+      "max_rss_bytes": 1737768960,
+      "max_rss_within_limit": true,
+      "name": "scheduled_pinned",
+      "path": "docs/plans/qwen3.6-nativeq4-scheduled-source-cache-pinned-raw-france-8tok-rssguard.json",
+      "q4_entries": 72,
+      "q4_evictions": 3526,
+      "q4_hits": 888,
+      "q4_loaded_bytes": 6366560256,
+      "q4_loaded_entries": 3598,
+      "q4_misses": 3598,
+      "q4_pinned_entries": 0,
+      "q4_resident_bytes": 127401984,
+      "route_timeline_match_baseline": true,
+      "source_cache_schedule": {
+        "enabled": true,
+        "evict_misses": 0,
+        "evict_requests": 326,
+        "evicted": 326,
+        "load_disabled": 0,
+        "load_hits": 0,
+        "load_inserted": 326,
+        "load_requests": 326,
+        "load_skipped": 0,
+        "path": "docs/plans/qwen3.6-route-timeline-cache-floor-tool-summary.json",
+        "pin_loads": true,
+        "rows": 13,
+        "trace_name": "raw_france_8tok"
+      },
+      "text": "The capital of France is Paris, a city renowned for its iconic",
+      "tokens_match_baseline": true
+    }
+  ]
+}

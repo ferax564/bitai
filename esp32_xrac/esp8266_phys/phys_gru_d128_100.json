@@ -1,0 +1,1084 @@
+{
+ "summary": {
+  "banner": "READY ENGINE=INT8-GRU-d128 CPU_MHZ=160 FREE_HEAP=46480 STATE_B=4608",
+  "n_prompts": 100,
+  "exact_vs_xrac_golden": 90,
+  "valid_json": 100,
+  "prompt_tokens": 3634,
+  "gen_tokens": 4641,
+  "total_tokens": 8275,
+  "total_cycles": 89233348866,
+  "total_us": 557685486,
+  "wall_s": 559.89,
+  "cycles_per_token": 10783486.3,
+  "us_per_token": 67394.02,
+  "min_us_per_token": 64448,
+  "max_us_per_token": 67760,
+  "tok_per_sec": 14.84,
+  "ms_per_command": 5576.85,
+  "mismatches_sample": [
+   {
+    "i": 26,
+    "prompt": "kitchen fan speed 86%",
+    "got": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":88}",
+    "exp": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":86}"
+   },
+   {
+    "i": 46,
+    "prompt": "pls brightness 86 for hallway lamps",
+    "got": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":88}",
+    "exp": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":86}"
+   },
+   {
+    "i": 53,
+    "prompt": "pls power down the tv in the garage at 11:00",
+    "got": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\",\"at\":\"11:00\"}",
+    "exp": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\",\"at\":\"11:00\"}"
+   },
+   {
+    "i": 55,
+    "prompt": "plz please dim the hallway lamps to 36% now",
+    "got": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":39}",
+    "exp": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":36}"
+   },
+   {
+    "i": 69,
+    "prompt": "ok turn the television in the garage to volume 71 please",
+    "got": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":51}",
+    "exp": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":71}"
+   },
+   {
+    "i": 71,
+    "prompt": "hey set the kitchen fan speed to 74 now",
+    "got": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":59}",
+    "exp": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":74}"
+   },
+   {
+    "i": 72,
+    "prompt": "volume 68 on the garage tv pls",
+    "got": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":88}",
+    "exp": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":68}"
+   },
+   {
+    "i": 79,
+    "prompt": "hey bathroom shades to 68%",
+    "got": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":88}",
+    "exp": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":68}"
+   },
+   {
+    "i": 80,
+    "prompt": "hey please dim the hallway lamps to 81% now",
+    "got": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":5}",
+    "exp": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":81}"
+   },
+   {
+    "i": 91,
+    "prompt": "ok run the fan in the kitchen at 67 percent",
+    "got": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":97}",
+    "exp": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":67}"
+   }
+  ]
+ },
+ "rows": [
+  {
+   "i": 0,
+   "ptok": 50,
+   "gtok": 53,
+   "cyc": 1110782861,
+   "us": 6942132,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"on\",\"at\":\"07:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 1,
+   "ptok": 32,
+   "gtok": 57,
+   "cyc": 959374233,
+   "us": 5995818,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"unlock\",\"at\":\"11:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 2,
+   "ptok": 32,
+   "gtok": 40,
+   "cyc": 776227293,
+   "us": 4851219,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 3,
+   "ptok": 24,
+   "gtok": 40,
+   "cyc": 690209991,
+   "us": 4313620,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 4,
+   "ptok": 29,
+   "gtok": 51,
+   "cyc": 862564557,
+   "us": 5390781,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"off\",\"at\":\"08:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 5,
+   "ptok": 39,
+   "gtok": 48,
+   "cyc": 937743457,
+   "us": 5860660,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":39}",
+   "lhash": 0
+  },
+  {
+   "i": 6,
+   "ptok": 43,
+   "gtok": 39,
+   "cyc": 884547007,
+   "us": 5528223,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 7,
+   "ptok": 47,
+   "gtok": 41,
+   "cyc": 948585081,
+   "us": 5928451,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 8,
+   "ptok": 36,
+   "gtok": 39,
+   "cyc": 808763689,
+   "us": 5054575,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 9,
+   "ptok": 40,
+   "gtok": 40,
+   "cyc": 863023829,
+   "us": 5393695,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 10,
+   "ptok": 46,
+   "gtok": 56,
+   "cyc": 1099794457,
+   "us": 6873443,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"close\",\"at\":\"15:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 11,
+   "ptok": 41,
+   "gtok": 50,
+   "cyc": 980842141,
+   "us": 6130011,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":32}",
+   "lhash": 0
+  },
+  {
+   "i": 12,
+   "ptok": 49,
+   "gtok": 50,
+   "cyc": 1067448579,
+   "us": 6671305,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":30}",
+   "lhash": 0
+  },
+  {
+   "i": 13,
+   "ptok": 39,
+   "gtok": 50,
+   "cyc": 959855701,
+   "us": 5998854,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":19}",
+   "lhash": 0
+  },
+  {
+   "i": 14,
+   "ptok": 23,
+   "gtok": 50,
+   "cyc": 786834489,
+   "us": 4917479,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":41}",
+   "lhash": 0
+  },
+  {
+   "i": 15,
+   "ptok": 33,
+   "gtok": 43,
+   "cyc": 819854117,
+   "us": 5123881,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"close\"}",
+   "lhash": 0
+  },
+  {
+   "i": 16,
+   "ptok": 39,
+   "gtok": 42,
+   "cyc": 873901543,
+   "us": 5461674,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"lock\"}",
+   "lhash": 0
+  },
+  {
+   "i": 17,
+   "ptok": 30,
+   "gtok": 40,
+   "cyc": 754936969,
+   "us": 4718158,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 18,
+   "ptok": 52,
+   "gtok": 40,
+   "cyc": 992236869,
+   "us": 6201278,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 19,
+   "ptok": 43,
+   "gtok": 40,
+   "cyc": 895033625,
+   "us": 5593761,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 20,
+   "ptok": 32,
+   "gtok": 44,
+   "cyc": 819606697,
+   "us": 5122330,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"unlock\"}",
+   "lhash": 0
+  },
+  {
+   "i": 21,
+   "ptok": 24,
+   "gtok": 41,
+   "cyc": 700953039,
+   "us": 4380761,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 22,
+   "ptok": 39,
+   "gtok": 38,
+   "cyc": 830328295,
+   "us": 5189364,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 23,
+   "ptok": 36,
+   "gtok": 50,
+   "cyc": 927449739,
+   "us": 5796318,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":75}",
+   "lhash": 0
+  },
+  {
+   "i": 24,
+   "ptok": 36,
+   "gtok": 42,
+   "cyc": 840999617,
+   "us": 5256030,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"open\"}",
+   "lhash": 0
+  },
+  {
+   "i": 25,
+   "ptok": 45,
+   "gtok": 50,
+   "cyc": 1024493221,
+   "us": 6402833,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":28}",
+   "lhash": 0
+  },
+  {
+   "i": 26,
+   "ptok": 22,
+   "gtok": 50,
+   "cyc": 776113737,
+   "us": 4850467,
+   "match": false,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":88}",
+   "lhash": 0
+  },
+  {
+   "i": 27,
+   "ptok": 50,
+   "gtok": 57,
+   "cyc": 1154029531,
+   "us": 7212404,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"unlock\",\"at\":\"23:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 28,
+   "ptok": 39,
+   "gtok": 55,
+   "cyc": 1013864153,
+   "us": 6336376,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"lock\",\"at\":\"12:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 29,
+   "ptok": 22,
+   "gtok": 40,
+   "cyc": 668228143,
+   "us": 4176230,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 30,
+   "ptok": 45,
+   "gtok": 50,
+   "cyc": 1024415567,
+   "us": 6402343,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":59}",
+   "lhash": 0
+  },
+  {
+   "i": 31,
+   "ptok": 19,
+   "gtok": 39,
+   "cyc": 625304929,
+   "us": 3907968,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 32,
+   "ptok": 36,
+   "gtok": 44,
+   "cyc": 862885677,
+   "us": 5392812,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"unlock\"}",
+   "lhash": 0
+  },
+  {
+   "i": 33,
+   "ptok": 53,
+   "gtok": 51,
+   "cyc": 1121937715,
+   "us": 7011857,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\",\"at\":\"20:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 34,
+   "ptok": 54,
+   "gtok": 55,
+   "cyc": 1175796997,
+   "us": 7348456,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"lock\",\"at\":\"08:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 35,
+   "ptok": 38,
+   "gtok": 48,
+   "cyc": 927265923,
+   "us": 5795174,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":60}",
+   "lhash": 0
+  },
+  {
+   "i": 36,
+   "ptok": 46,
+   "gtok": 53,
+   "cyc": 1068111333,
+   "us": 6675430,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\",\"at\":\"12:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 37,
+   "ptok": 38,
+   "gtok": 41,
+   "cyc": 852021153,
+   "us": 5324923,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 38,
+   "ptok": 26,
+   "gtok": 50,
+   "cyc": 819248625,
+   "us": 5120057,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":40}",
+   "lhash": 0
+  },
+  {
+   "i": 39,
+   "ptok": 36,
+   "gtok": 50,
+   "cyc": 927122843,
+   "us": 5794268,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":34}",
+   "lhash": 0
+  },
+  {
+   "i": 40,
+   "ptok": 38,
+   "gtok": 40,
+   "cyc": 841483255,
+   "us": 5259076,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 41,
+   "ptok": 33,
+   "gtok": 48,
+   "cyc": 873097349,
+   "us": 5456627,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":38}",
+   "lhash": 0
+  },
+  {
+   "i": 42,
+   "ptok": 27,
+   "gtok": 50,
+   "cyc": 830360899,
+   "us": 5189510,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":23}",
+   "lhash": 0
+  },
+  {
+   "i": 43,
+   "ptok": 35,
+   "gtok": 40,
+   "cyc": 808924279,
+   "us": 5055577,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 44,
+   "ptok": 22,
+   "gtok": 40,
+   "cyc": 668715653,
+   "us": 4179279,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 45,
+   "ptok": 19,
+   "gtok": 47,
+   "cyc": 711600619,
+   "us": 4447275,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"set\",\"val\":20}",
+   "lhash": 0
+  },
+  {
+   "i": 46,
+   "ptok": 36,
+   "gtok": 50,
+   "cyc": 927591791,
+   "us": 5797207,
+   "match": false,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":88}",
+   "lhash": 0
+  },
+  {
+   "i": 47,
+   "ptok": 30,
+   "gtok": 42,
+   "cyc": 776389543,
+   "us": 4852230,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"lock\"}",
+   "lhash": 0
+  },
+  {
+   "i": 48,
+   "ptok": 32,
+   "gtok": 41,
+   "cyc": 786781553,
+   "us": 4917185,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 49,
+   "ptok": 30,
+   "gtok": 50,
+   "cyc": 862497557,
+   "us": 5390360,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":97}",
+   "lhash": 0
+  },
+  {
+   "i": 50,
+   "ptok": 29,
+   "gtok": 43,
+   "cyc": 776441455,
+   "us": 4852544,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"close\"}",
+   "lhash": 0
+  },
+  {
+   "i": 51,
+   "ptok": 35,
+   "gtok": 57,
+   "cyc": 992692457,
+   "us": 6204050,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"unlock\",\"at\":\"22:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 52,
+   "ptok": 24,
+   "gtok": 41,
+   "cyc": 700498001,
+   "us": 4377914,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 53,
+   "ptok": 45,
+   "gtok": 52,
+   "cyc": 1046023821,
+   "us": 6537396,
+   "match": false,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\",\"at\":\"11:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 54,
+   "ptok": 25,
+   "gtok": 37,
+   "cyc": 668361219,
+   "us": 4177073,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 55,
+   "ptok": 44,
+   "gtok": 50,
+   "cyc": 1013810867,
+   "us": 6336074,
+   "match": false,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":39}",
+   "lhash": 0
+  },
+  {
+   "i": 56,
+   "ptok": 46,
+   "gtok": 47,
+   "cyc": 1002636547,
+   "us": 6266251,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"set\",\"val\":16}",
+   "lhash": 0
+  },
+  {
+   "i": 57,
+   "ptok": 26,
+   "gtok": 44,
+   "cyc": 754702787,
+   "us": 4716679,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"unlock\"}",
+   "lhash": 0
+  },
+  {
+   "i": 58,
+   "ptok": 53,
+   "gtok": 47,
+   "cyc": 1078610483,
+   "us": 6741074,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"set\",\"val\":22}",
+   "lhash": 0
+  },
+  {
+   "i": 59,
+   "ptok": 45,
+   "gtok": 55,
+   "cyc": 1077972395,
+   "us": 6737048,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"open\",\"at\":\"15:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 60,
+   "ptok": 30,
+   "gtok": 38,
+   "cyc": 733103767,
+   "us": 4581710,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 61,
+   "ptok": 47,
+   "gtok": 51,
+   "cyc": 1056599289,
+   "us": 6603497,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\",\"at\":\"11:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 62,
+   "ptok": 48,
+   "gtok": 37,
+   "cyc": 916876211,
+   "us": 5730285,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 63,
+   "ptok": 44,
+   "gtok": 52,
+   "cyc": 1035357511,
+   "us": 6470724,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\",\"at\":\"20:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 64,
+   "ptok": 35,
+   "gtok": 50,
+   "cyc": 916259709,
+   "us": 5726371,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"on\",\"at\":\"15:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 65,
+   "ptok": 51,
+   "gtok": 57,
+   "cyc": 1165077191,
+   "us": 7281452,
+   "match": true,
+   "json": "{\"room\":\"office\",\"dev\":\"lock\",\"op\":\"unlock\",\"at\":\"20:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 66,
+   "ptok": 36,
+   "gtok": 50,
+   "cyc": 927907693,
+   "us": 5799173,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":77}",
+   "lhash": 0
+  },
+  {
+   "i": 67,
+   "ptok": 31,
+   "gtok": 38,
+   "cyc": 744120577,
+   "us": 4650562,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 68,
+   "ptok": 34,
+   "gtok": 50,
+   "cyc": 905395297,
+   "us": 5658472,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":32}",
+   "lhash": 0
+  },
+  {
+   "i": 69,
+   "ptok": 57,
+   "gtok": 48,
+   "cyc": 1132467063,
+   "us": 7077683,
+   "match": false,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":51}",
+   "lhash": 0
+  },
+  {
+   "i": 70,
+   "ptok": 30,
+   "gtok": 40,
+   "cyc": 754499183,
+   "us": 4715423,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 71,
+   "ptok": 40,
+   "gtok": 50,
+   "cyc": 970476961,
+   "us": 6065239,
+   "match": false,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":59}",
+   "lhash": 0
+  },
+  {
+   "i": 72,
+   "ptok": 31,
+   "gtok": 48,
+   "cyc": 851761345,
+   "us": 5323276,
+   "match": false,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":88}",
+   "lhash": 0
+  },
+  {
+   "i": 73,
+   "ptok": 44,
+   "gtok": 55,
+   "cyc": 1067494329,
+   "us": 6671565,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"open\",\"at\":\"10:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 74,
+   "ptok": 37,
+   "gtok": 50,
+   "cyc": 938108091,
+   "us": 5862929,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":93}",
+   "lhash": 0
+  },
+  {
+   "i": 75,
+   "ptok": 32,
+   "gtok": 40,
+   "cyc": 776493773,
+   "us": 4852889,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 76,
+   "ptok": 42,
+   "gtok": 37,
+   "cyc": 851822565,
+   "us": 5323706,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 77,
+   "ptok": 22,
+   "gtok": 43,
+   "cyc": 700919565,
+   "us": 4380530,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"close\"}",
+   "lhash": 0
+  },
+  {
+   "i": 78,
+   "ptok": 36,
+   "gtok": 41,
+   "cyc": 830542091,
+   "us": 5190681,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 79,
+   "ptok": 27,
+   "gtok": 50,
+   "cyc": 830444665,
+   "us": 5190031,
+   "match": false,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":88}",
+   "lhash": 0
+  },
+  {
+   "i": 80,
+   "ptok": 44,
+   "gtok": 49,
+   "cyc": 1003463945,
+   "us": 6271403,
+   "match": false,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"dim\",\"val\":5}",
+   "lhash": 0
+  },
+  {
+   "i": 81,
+   "ptok": 28,
+   "gtok": 41,
+   "cyc": 744166275,
+   "us": 4650838,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 82,
+   "ptok": 47,
+   "gtok": 39,
+   "cyc": 927500683,
+   "us": 5796678,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 83,
+   "ptok": 23,
+   "gtok": 49,
+   "cyc": 776343641,
+   "us": 4851909,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"set\",\"val\":6}",
+   "lhash": 0
+  },
+  {
+   "i": 84,
+   "ptok": 27,
+   "gtok": 47,
+   "cyc": 797733655,
+   "us": 4985611,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"set\",\"val\":4}",
+   "lhash": 0
+  },
+  {
+   "i": 85,
+   "ptok": 43,
+   "gtok": 54,
+   "cyc": 1045961347,
+   "us": 6536995,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"off\",\"at\":\"10:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 86,
+   "ptok": 37,
+   "gtok": 50,
+   "cyc": 938085103,
+   "us": 5862781,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":28}",
+   "lhash": 0
+  },
+  {
+   "i": 87,
+   "ptok": 28,
+   "gtok": 43,
+   "cyc": 765772081,
+   "us": 4785864,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"close\"}",
+   "lhash": 0
+  },
+  {
+   "i": 88,
+   "ptok": 24,
+   "gtok": 38,
+   "cyc": 668378185,
+   "us": 4177177,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 89,
+   "ptok": 36,
+   "gtok": 42,
+   "cyc": 841316437,
+   "us": 5258017,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"open\"}",
+   "lhash": 0
+  },
+  {
+   "i": 90,
+   "ptok": 22,
+   "gtok": 41,
+   "cyc": 679371091,
+   "us": 4245868,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"off\"}",
+   "lhash": 0
+  },
+  {
+   "i": 91,
+   "ptok": 44,
+   "gtok": 50,
+   "cyc": 1013638543,
+   "us": 6334992,
+   "match": false,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"set\",\"val\":97}",
+   "lhash": 0
+  },
+  {
+   "i": 92,
+   "ptok": 30,
+   "gtok": 55,
+   "cyc": 916144607,
+   "us": 5725635,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"open\",\"at\":\"18:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 93,
+   "ptok": 35,
+   "gtok": 38,
+   "cyc": 787171255,
+   "us": 4919636,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\"}",
+   "lhash": 0
+  },
+  {
+   "i": 94,
+   "ptok": 35,
+   "gtok": 51,
+   "cyc": 927433511,
+   "us": 5796209,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"off\",\"at\":\"10:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 95,
+   "ptok": 37,
+   "gtok": 51,
+   "cyc": 948851439,
+   "us": 5930068,
+   "match": true,
+   "json": "{\"room\":\"garage\",\"dev\":\"tv\",\"op\":\"on\",\"at\":\"17:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 96,
+   "ptok": 39,
+   "gtok": 51,
+   "cyc": 970338361,
+   "us": 6064352,
+   "match": true,
+   "json": "{\"room\":\"patio\",\"dev\":\"ac\",\"op\":\"off\",\"at\":\"17:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 97,
+   "ptok": 51,
+   "gtok": 54,
+   "cyc": 1132419543,
+   "us": 7077362,
+   "match": true,
+   "json": "{\"room\":\"kitchen\",\"dev\":\"fan\",\"op\":\"off\",\"at\":\"18:30\"}",
+   "lhash": 0
+  },
+  {
+   "i": 98,
+   "ptok": 45,
+   "gtok": 53,
+   "cyc": 1057213807,
+   "us": 6607316,
+   "match": true,
+   "json": "{\"room\":\"hall\",\"dev\":\"lights\",\"op\":\"on\",\"at\":\"08:00\"}",
+   "lhash": 0
+  },
+  {
+   "i": 99,
+   "ptok": 28,
+   "gtok": 42,
+   "cyc": 754388529,
+   "us": 4714729,
+   "match": true,
+   "json": "{\"room\":\"bath\",\"dev\":\"blinds\",\"op\":\"open\"}",
+   "lhash": 0
+  }
+ ]
+}

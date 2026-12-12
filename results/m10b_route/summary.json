@@ -1,0 +1,107 @@
+{
+ "milestone": "M10b-route",
+ "R1": {
+  "rtl_runs": 9,
+  "gl_runs": 9,
+  "expected_archives_present": true,
+  "rtl_mismatches": 0,
+  "gl_mismatches": 0,
+  "rtl_width_audit_lines": 0,
+  "gl_width_audit_lines": 0,
+  "dn_coarse_ops": {
+   "mul": 0,
+   "macc": 0,
+   "div": 0,
+   "mod": 0,
+   "divfloor": 0,
+   "modfloor": 0,
+   "pow": 0
+  },
+  "gdn40_coarse_mul": 40,
+  "gdn8_coarse_mul": 8,
+  "dn_routed_generic_mul_div_cells": 0,
+  "replayed_checks_pass": true,
+  "gate_level_sampled_windows": {
+   "gdn40|H128_s0_P64": {
+    "gl_head_steps": 256,
+    "rtl_head_steps": 8192,
+    "steps_per_trace": 8
+   },
+   "gdn40|H128_s0_P128": {
+    "gl_head_steps": 256,
+    "rtl_head_steps": 12288,
+    "steps_per_trace": 8
+   },
+   "gdn8|H128_s0_P64": {
+    "gl_head_steps": 256,
+    "rtl_head_steps": 8192,
+    "steps_per_trace": 8
+   },
+   "gdn8|H128_s0_P128": {
+    "gl_head_steps": 256,
+    "rtl_head_steps": 12288,
+    "steps_per_trace": 8
+   }
+  },
+  "frozen_full_window_gate_level_met": false,
+  "truncated_gdn_drain_flush_comparisons": "SKIPPED (0 comparisons performed on truncated trained GDN traces; covered on directed_gdn_edge + full RTL)",
+  "provenance_defects_v1": [
+   "results/m10b_route/logs/gl_gdn8_P64.log ended in StopIteration during shard merge; gdn8|H128_s0_P64 summary record lacks a logged merge transcript and must be regenerated cleanly in M10b-route-v2."
+  ],
+  "pass": false
+ },
+ "R1_verdict": "PARTIAL: 0 mismatches on every replayed vector (all RTL; gate-level DN full windows + GDN directed full); GDN trained windows replayed at gate level only as 32-trace x 8-step samples (drain/flush comparisons skipped; gdn8 P64 shard-merge log had StopIteration) -> frozen full-window clause NOT met",
+ "R2": {
+  "dn": {
+   "droute_violations": 0,
+   "setup_wns_25MHz_ns": -0.8169,
+   "hold_wns_25MHz_ns": 0.0996,
+   "fmax_MHz": 24.499,
+   "spef_in_excluded_inventory": true,
+   "saif_coverage_pct": [
+    99.74056198851605,
+    99.74056198851605
+   ],
+   "pass": false
+  },
+  "gdn40": {
+   "droute_violations": 2,
+   "setup_wns_25MHz_ns": 1.3023,
+   "hold_wns_25MHz_ns": 0.0977,
+   "fmax_MHz": 25.84,
+   "spef_in_excluded_inventory": true,
+   "saif_coverage_pct": [
+    99.80099462538276,
+    99.80099462538276
+   ],
+   "pass": false
+  },
+  "gdn8": {
+   "droute_violations": 4,
+   "setup_wns_25MHz_ns": -1.5625,
+   "hold_wns_25MHz_ns": 0.107,
+   "fmax_MHz": 24.06,
+   "spef_in_excluded_inventory": true,
+   "saif_coverage_pct": [
+    99.70660179048986,
+    99.70660179048986
+   ],
+   "pass": false
+  }
+ },
+ "R2_verdict": "FAIL",
+ "R3": {
+  "P64": {
+   "gdn40/dn": 22.916685085207924,
+   "gdn8/dn": 47.440974027151306
+  },
+  "P128": {
+   "gdn40/dn": 22.308142964896977,
+   "gdn8/dn": 46.12369679946824
+  }
+ },
+ "R3_verdict": "PASS",
+ "R4_min_robust_10ms_CG_RET": 4.047911177579073,
+ "R4_verdict": "HEADLINE PASS",
+ "x_propagation": "4-state X-propagation: UNTESTED. Verilator is 2-state; gate-level replays ran with +verilator+rand+reset+2 (concrete random initial flop/latch values) and matched frozen hashes, which does not prove absence of 4-state X propagation."
+}

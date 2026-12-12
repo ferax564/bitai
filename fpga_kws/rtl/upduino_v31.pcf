@@ -1,0 +1,15 @@
+# UPduino v3.1 (iCE40UP5K-SG48). SPI flash pins are the dedicated configuration SPI (shared with the bitstream).
+set_io spi_sck   15
+set_io spi_ss_n  16
+set_io spi_mosi  14
+set_io spi_miso  17
+# PDM microphone (e.g. MP34DT01 / SPH0641 breakout): clock out, data in (header pins)
+set_io mic_clk   2
+set_io mic_data  3
+# keyword index (argmax of the 1 s window) + strobe + error LED (header pins)
+set_io kw_class[0] 4
+set_io kw_class[1] 6
+set_io kw_class[2] 9
+set_io kw_class[3] 10
+set_io kw_valid  11
+set_io led_err   12

@@ -1,0 +1,43 @@
+{
+  "baseline": "docs/plans/qwen3.6-sparse-cached-tool-json-no-thinking-12tok-nativeq4-q4cache512-rssguard.json",
+  "compression_status": "not accepted; local-source interpretability evidence only, golden teacher gate still closed",
+  "date": "2026-07-02",
+  "finding": "Both the highest route-mass slot and the most repeated slot preserved the 12-token greedy prefix when ablated on feedback steps.",
+  "interpretation": "Route mass and route frequency are useful cache signals, but they are not sufficient pruning/compression criteria for this local-source prefix.",
+  "kind": "qwen_tool_json_hotspot_ablation_summary",
+  "rows": [
+    {
+      "ablation_max_rss_bytes": 2057732096,
+      "artifact": "docs/plans/qwen3.6-tool-json-layer21-expert171-decode-ablation-compare.json",
+      "expert": 171,
+      "first_diff_step": null,
+      "layer": 21,
+      "max_abs_selected_token_score_delta": 0.8604373931884766,
+      "mean_skipped_weight": 0.4323366954922676,
+      "name": "layer21_expert171",
+      "q4_cache_evictions": 429,
+      "q4_cache_hits": 1385,
+      "q4_cache_misses": 732,
+      "skipped_count": 11,
+      "skipped_weight_sum": 4.755703650414944,
+      "token_ids_match": true
+    },
+    {
+      "ablation_max_rss_bytes": 1969913856,
+      "artifact": "docs/plans/qwen3.6-tool-json-layer30-expert223-decode-ablation-compare.json",
+      "expert": 223,
+      "first_diff_step": null,
+      "layer": 30,
+      "max_abs_selected_token_score_delta": 0.6961193084716797,
+      "mean_skipped_weight": 0.18219609496494135,
+      "name": "layer30_expert223",
+      "q4_cache_evictions": 432,
+      "q4_cache_hits": 1379,
+      "q4_cache_misses": 735,
+      "skipped_count": 12,
+      "skipped_weight_sum": 2.186353139579296,
+      "token_ids_match": true
+    }
+  ],
+  "trace_family": "structured no-thinking tool JSON, native q4, 512 MiB exact q4 cache, exact missing-expert fallback"
+}

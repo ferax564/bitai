@@ -1,0 +1,28 @@
+train chain start 2026-12-02T12:31:48Z
+prep rc=0 2026-12-02T12:32:57Z
+pilot done -> LM steps N=4000 2026-12-02T12:33:14Z
+train lm DN4 rc=143 2026-12-02T12:36:18Z
+NOTE: rc=143 above = deliberate kill; DN4 LM lane relaunched 12:36:18Z with original M4 tern_topk (first launch had imported M10a zero-safe STE swap)
+selftest rc=0 2026-12-02T12:42:29Z
+eval chain start 2026-12-02T12:42:38Z
+train H128 s0 rc=0 2026-12-02T13:12:38Z
+train C128 s0 rc=0 2026-12-02T13:26:33Z
+eval H128 s0 rc=0 2026-12-02T13:26:47Z
+eval C128 s0 rc=0 2026-12-02T13:36:35Z
+train H128 s1 rc=0 2026-12-02T14:04:03Z
+train C128 s1 rc=0 2026-12-02T14:04:19Z
+eval H128 s1 rc=0 2026-12-02T14:14:53Z
+eval C128 s1 rc=0 2026-12-02T14:15:07Z
+train H128 s2 rc=0 2026-12-02T14:41:45Z
+train lm A4 rc=0 2026-12-02T14:47:39Z
+train lm DN4 (restart) rc=0 2026-12-02T14:49:11Z
+eval H128 s2 rc=0 2026-12-02T14:49:28Z
+train C128 s2 rc=0 2026-12-02T14:49:37Z
+train chain done 2026-12-02T14:49:37Z
+eval C128 s2 rc=0 2026-12-02T14:54:06Z
+eval lm A4 rc=0 2026-12-02T14:55:54Z
+eval lm DN4 rc=0 2026-12-02T15:02:36Z
+report rc=0 2026-12-02T15:02:37Z
+eval chain done 2026-12-02T15:02:37Z
+report regenerated (FORMAT.md added to manifest) rc=0 2026-12-02T15:03:47Z
+post-audit local verification (selftest_v2, augment-rtl, strict report + live replay of 6 NPZs) rc=0 2026-12-02T16:18:00Z

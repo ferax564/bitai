@@ -1,0 +1,307 @@
+{
+  "conclusion": "At the ** answer state, Paris is already rank 1 after the layer-39 mixer. The final shared/routed MoE keeps Paris rank 1; routed experts mostly make small adjustments rather than creating Paris from scratch.",
+  "final_top_logits": [
+    {
+      "score": 35.0791015625,
+      "text": "Paris",
+      "token": "Paris",
+      "token_id": 57590
+    },
+    {
+      "score": 22.50749969482422,
+      "text": " Paris",
+      "token": "\u0120Paris",
+      "token_id": 11751
+    },
+    {
+      "score": 22.09333038330078,
+      "text": "Par",
+      "token": "Par",
+      "token_id": 4132
+    },
+    {
+      "score": 21.105133056640625,
+      "text": "\u5df4\u9ece",
+      "token": "\u00e5\u00b7\u00b4\u00e9\u00bb\u0130",
+      "token_id": 109705
+    },
+    {
+      "score": 18.993896484375,
+      "text": "France",
+      "token": "France",
+      "token_id": 47358
+    }
+  ],
+  "kind": "qwen_answer_paris_circuit_summary",
+  "last_layer_route": {
+    "expert_out_norms": [
+      4.688419342041016,
+      17.166584014892578,
+      2.649176597595215,
+      4.097827434539795,
+      7.178924560546875,
+      10.74680233001709,
+      6.655080795288086,
+      3.4634335041046143
+    ],
+    "token_index": 24,
+    "top_experts": [
+      146,
+      110,
+      63,
+      46,
+      12,
+      182,
+      243,
+      114
+    ],
+    "weights": [
+      0.25795215368270874,
+      0.14305104315280914,
+      0.11734922230243683,
+      0.1044117882847786,
+      0.10405968874692917,
+      0.10376155376434326,
+      0.09677715599536896,
+      0.07263737171888351
+    ]
+  },
+  "paris_score": {
+    "rank": 1,
+    "score": 35.0791015625,
+    "text": "Paris",
+    "token": "Paris",
+    "token_id": 57590
+  },
+  "prompt_tail": "tart|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is **",
+  "source": "docs/plans/qwen3.6-answer-paris-layer39-circuit.json",
+  "stage_rows": [
+    {
+      "contrib_norm": null,
+      "expert": null,
+      "layer": 31,
+      "paris_rank": 8404,
+      "paris_score": 4.506317138671875,
+      "stage": "post_mixer",
+      "top_score": 11.189534187316895,
+      "top_text": "\u65b0\u52a0\u5761",
+      "weight": null
+    },
+    {
+      "contrib_norm": null,
+      "expert": null,
+      "layer": 31,
+      "paris_rank": 7810,
+      "paris_score": 4.077593803405762,
+      "stage": "post_layer",
+      "top_score": 11.336832046508789,
+      "top_text": "\u65b0\u52a0\u5761",
+      "weight": null
+    },
+    {
+      "contrib_norm": null,
+      "expert": null,
+      "layer": 35,
+      "paris_rank": 2,
+      "paris_score": 12.365564346313477,
+      "stage": "post_mixer",
+      "top_score": 14.084628105163574,
+      "top_text": " Paris",
+      "weight": null
+    },
+    {
+      "contrib_norm": null,
+      "expert": null,
+      "layer": 35,
+      "paris_rank": 2,
+      "paris_score": 16.989540100097656,
+      "stage": "post_layer",
+      "top_score": 19.145458221435547,
+      "top_text": " Paris",
+      "weight": null
+    },
+    {
+      "contrib_norm": null,
+      "expert": null,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 21.525543212890625,
+      "stage": "post_mixer",
+      "top_score": 21.525543212890625,
+      "top_text": "Paris",
+      "weight": null
+    },
+    {
+      "contrib_norm": null,
+      "expert": null,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 21.525543212890625,
+      "stage": "post_mixer",
+      "top_score": 21.525543212890625,
+      "top_text": "Paris",
+      "weight": null
+    },
+    {
+      "contrib_norm": 8.248017311096191,
+      "direct_paris_rank": 405,
+      "direct_paris_score": 1.0116546154022217,
+      "direct_top_score": 1.4428058862686157,
+      "direct_top_text": " pouc",
+      "expert": null,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 33.34275817871094,
+      "stage": "shared_only",
+      "top_score": 33.34275817871094,
+      "top_text": "Paris",
+      "weight": null
+    },
+    {
+      "contrib_norm": 1.2093878984451294,
+      "direct_paris_rank": 18093,
+      "direct_paris_score": 0.03369873762130737,
+      "direct_top_score": 0.10654596239328384,
+      "direct_top_text": "@c",
+      "expert": 146,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 33.44882583618164,
+      "stage": "expert_1",
+      "top_score": 33.44882583618164,
+      "top_text": "Paris",
+      "weight": 0.25795215368270874
+    },
+    {
+      "contrib_norm": 2.455697536468506,
+      "direct_paris_rank": 101,
+      "direct_paris_score": 0.19391286373138428,
+      "direct_top_score": 0.26603928208351135,
+      "direct_top_text": "W\u00fcrttemberg",
+      "expert": 110,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 34.9631233215332,
+      "stage": "expert_2",
+      "top_score": 34.96311950683594,
+      "top_text": "Paris",
+      "weight": 0.14305104315280914
+    },
+    {
+      "contrib_norm": 0.31087881326675415,
+      "direct_paris_rank": 225786,
+      "direct_paris_score": -0.005916473921388388,
+      "direct_top_score": 0.03428955748677254,
+      "direct_top_text": "ihu",
+      "expert": 63,
+      "layer": 39,
+      "paris_rank": 2,
+      "paris_score": 34.872188568115234,
+      "stage": "expert_3",
+      "top_score": 34.8721923828125,
+      "top_text": "Paris",
+      "weight": 0.11734922230243683
+    },
+    {
+      "contrib_norm": 0.42786145210266113,
+      "direct_paris_rank": 3303,
+      "direct_paris_score": 0.019959066063165665,
+      "direct_top_score": 0.057899359613657,
+      "direct_top_text": "\u041f",
+      "expert": 46,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 34.908843994140625,
+      "stage": "expert_4",
+      "top_score": 34.908843994140625,
+      "top_text": "Paris",
+      "weight": 0.1044117882847786
+    },
+    {
+      "contrib_norm": 0.7470366358757019,
+      "direct_paris_rank": 56,
+      "direct_paris_score": 0.06888198107481003,
+      "direct_top_score": 0.09048286825418472,
+      "direct_top_text": "Ngu",
+      "expert": 12,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 35.218902587890625,
+      "stage": "expert_5",
+      "top_score": 35.218902587890625,
+      "top_text": "Paris",
+      "weight": 0.10405968874692917
+    },
+    {
+      "contrib_norm": 1.1151049137115479,
+      "direct_paris_rank": 59443,
+      "direct_paris_score": 0.021654987707734108,
+      "direct_top_score": 0.11599097400903702,
+      "direct_top_text": "R",
+      "expert": 182,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 34.937278747558594,
+      "stage": "expert_6",
+      "top_score": 34.937278747558594,
+      "top_text": "Paris",
+      "weight": 0.10376155376434326
+    },
+    {
+      "contrib_norm": 0.6440597176551819,
+      "direct_paris_rank": 4711,
+      "direct_paris_score": 0.03238718956708908,
+      "direct_top_score": 0.06737016886472702,
+      "direct_top_text": " resize",
+      "expert": 243,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 35.0631103515625,
+      "stage": "expert_7",
+      "top_score": 35.063106536865234,
+      "top_text": "Paris",
+      "weight": 0.09677715599536896
+    },
+    {
+      "contrib_norm": 0.25157472491264343,
+      "direct_paris_rank": 47665,
+      "direct_paris_score": 0.0032451599836349487,
+      "direct_top_score": 0.03235377371311188,
+      "direct_top_text": " List",
+      "expert": 114,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 35.0791015625,
+      "stage": "expert_8",
+      "top_score": 35.0791015625,
+      "top_text": "Paris",
+      "weight": 0.07263737171888351
+    },
+    {
+      "contrib_norm": 1.2093878984451294,
+      "direct_paris_rank": 18093,
+      "direct_paris_score": 0.03369873762130737,
+      "direct_top_score": 0.10654596239328384,
+      "direct_top_text": "@c",
+      "expert": 146,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 35.23358154296875,
+      "stage": "without_expert_1",
+      "top_score": 35.23358154296875,
+      "top_text": "Paris",
+      "weight": 0.25795215368270874
+    },
+    {
+      "contrib_norm": null,
+      "expert": null,
+      "layer": 39,
+      "paris_rank": 1,
+      "paris_score": 35.0791015625,
+      "stage": "post_layer",
+      "top_score": 35.0791015625,
+      "top_text": "Paris",
+      "weight": null
+    }
+  ]
+}

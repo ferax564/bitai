@@ -1,0 +1,144 @@
+{
+  "kind": "qwen3.6_m3pro_mlx_sparse_10tps",
+  "date": "2026-07-16",
+  "status": "PASSED_NARROW_WARM_ROUTE_SCOPE",
+  "runner": "tools/qwen_mlx_sparse_generate.py",
+  "hardware": {
+    "machine": "MacBook Pro Mac15,6",
+    "soc": "Apple M3 Pro",
+    "memory_bytes": 19327352832,
+    "cpu_cores": 11,
+    "gpu_cores": 14
+  },
+  "runtime": {
+    "python": "3.14.3",
+    "mlx": "0.32.0",
+    "mlx_lm": "0.31.3",
+    "routed_experts": "source affine q4, group_size=64",
+    "resident_core": "source mixed quantization, mostly q8",
+    "activations_and_quant_metadata": "float32",
+    "expert_cache_mib": 4000,
+    "warmup_runs": 1
+  },
+  "reproduction": {
+    "setup": "python3 -m pip install -r requirements-mlx.txt && hf download unsloth/Qwen3.6-35B-A3B-UD-MLX-4bit",
+    "one_sample": "python3 tools/qwen_mlx_sparse_generate.py --expert-cache-mb 4000 --warmup-runs 1 --target-tps 10 --max-metal-memory-gb 8 --max-rss-gb 8 --out /tmp/qwen-mlx-sparse.json",
+    "three_fresh_processes": "run the one-sample command three times with distinct output paths"
+  },
+  "provenance": {
+    "aggregate": "manually consolidated from the three checked-in fresh-process outputs",
+    "raw_field_note": "raw files retain the runner's capture-time field names; the aggregate applies the audited metric and route-slot terminology",
+    "raw_outputs": [
+      {
+        "path": "docs/plans/qwen3.6-m3pro-mlx-sparse-10tps-run1.raw.json",
+        "sha256": "346f9e5477c0370c9763191f6409764a2d52ee05a3a521b1d6b82fe3d83464f1"
+      },
+      {
+        "path": "docs/plans/qwen3.6-m3pro-mlx-sparse-10tps-run2.raw.json",
+        "sha256": "f765d69428e196fd2e3994e2957ded20b6c80bb00def8284cd0a8f13257bad1c"
+      },
+      {
+        "path": "docs/plans/qwen3.6-m3pro-mlx-sparse-10tps-run3.raw.json",
+        "sha256": "cf7b5b6b1c6830cc46a4301e712a24cc79d8bf5dcaff091f837fbf9716b0e6ee"
+      }
+    ]
+  },
+  "case": {
+    "prompt": "The capital of France is",
+    "prompt_token_count": 5,
+    "generated_token_count": 8,
+    "expected_token_ids": [
+      11751,
+      11,
+      264,
+      3177,
+      34756,
+      364,
+      1141,
+      25438
+    ],
+    "generated_text": "Paris, a city renowned for its iconic",
+    "route_sha256": "5b9c003bf0b73dd878966d9e24414a9559e9b4c935f6549a737e68c809da6ac2",
+    "scheduled_selected_slots_including_final_lookahead": 4160,
+    "scheduled_source_q4_slots": 4160,
+    "user_visible_contributing_selected_slots": 3840,
+    "missing_source_q4_rows": 0,
+    "dropped_selected_experts": 0,
+    "route_slot_scope": "MLX-LM schedules one final feedback forward for an unreturned ninth token; its 320 selected slots are included in 4160 but not in the 3840 slots contributing to the eight visible outputs"
+  },
+  "samples": [
+    {
+      "model_load_s": 1.1375631659757346,
+      "tokenizer_load_s": 1.170613167108968,
+      "cold_fill_s": 13.370095833903179,
+      "warm_request_s": 0.652433207957074,
+      "mlx_reported_prompt_tps": 24.239491047223392,
+      "mlx_reported_generation_tps": 25.728260520970483,
+      "warm_same_route_inter_output_tps": 22.514538977781193,
+      "warm_same_route_request_tps": 12.26179155572098,
+      "peak_metal_bytes": 6712078460,
+      "peak_rss_bytes": 4987387904,
+      "measured_cache_hits": 3872,
+      "measured_cache_misses": 0,
+      "passed": true
+    },
+    {
+      "model_load_s": 0.699032082920894,
+      "tokenizer_load_s": 1.048275750130415,
+      "cold_fill_s": 10.852290124865249,
+      "warm_request_s": 0.6770715829916298,
+      "mlx_reported_prompt_tps": 22.71077293595582,
+      "mlx_reported_generation_tps": 25.144406772707192,
+      "warm_same_route_inter_output_tps": 22.003413367606253,
+      "warm_same_route_request_tps": 11.815589667272889,
+      "peak_metal_bytes": 6716366844,
+      "peak_rss_bytes": 7555006464,
+      "measured_cache_hits": 3872,
+      "measured_cache_misses": 0,
+      "passed": true
+    },
+    {
+      "model_load_s": 0.6747034578584135,
+      "tokenizer_load_s": 1.0346349580213428,
+      "cold_fill_s": 10.863731749821454,
+      "warm_request_s": 0.6751951249316335,
+      "mlx_reported_prompt_tps": 22.841267161379626,
+      "mlx_reported_generation_tps": 25.740177545934557,
+      "warm_same_route_inter_output_tps": 22.524322300538834,
+      "warm_same_route_request_tps": 11.848426780051227,
+      "peak_metal_bytes": 6713905148,
+      "peak_rss_bytes": 8435859456,
+      "measured_cache_hits": 3872,
+      "measured_cache_misses": 0,
+      "passed": true
+    }
+  ],
+  "summary": {
+    "sample_count": 3,
+    "median_warm_same_route_inter_output_tps": 22.514538977781193,
+    "median_warm_same_route_request_tps": 11.848426780051227,
+    "max_peak_metal_bytes": 6716366844,
+    "max_observed_peak_rss_bytes": 8435859456,
+    "target_tps": 10.0,
+    "target_metric": "warm_same_route_inter_output_tps",
+    "target_passed": true,
+    "known_prefix_token_parity_passed": true,
+    "route_hash_stable": true,
+    "top8_source_path_complete": true,
+    "metal_allocator_limit_bytes": 8589934592,
+    "metal_allocator_limit_passed": true,
+    "observed_process_rss_below_8_gib": true
+  },
+  "scope": {
+    "measurement": "persistent model and expert cache after one full same-prompt eight-token fill",
+    "warm_same_route_inter_output_tps": "(eight returned tokens - 1) divided by time from the first returned token to the eighth",
+    "warm_same_route_request_tps": "eight returned tokens divided by the timed stream_generate call; includes re-prefill but excludes startup and cold fill",
+    "cold_fill_is_included": false,
+    "unknown_prompt_throughput_claimed": false,
+    "memory_note": "peak Metal allocation and process RSS are reported separately; on unified memory they can overlap and must not be added as independent allocations",
+    "fidelity_note": "parity covers eight greedy token IDs against the saved LOCAL_SOURCE_OK_UNTRUSTED path and a stable within-run route hash; bit-exact logits, hidden states, trusted-teacher parity, and model quality are not established",
+    "conclusion": "the 10 token/s target is met only for the measured warm same-route case"
+  },
+  "compression_candidate": false,
+  "teacher_gate": "WAITING_FOR_GOLDEN_TEACHER"
+}

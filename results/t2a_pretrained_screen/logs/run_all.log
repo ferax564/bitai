@@ -1,0 +1,58 @@
+=== selftest 08:10:59
+selftest PASS
+wrote selftest.json
+=== inventory 08:10:59
+wrote host_and_provenance.json
+=== parity 08:11:42
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+wrote parity.json
+=== speed --rounds 8 08:13:06
+q8_0_4T 0 full 32.944
+q8_0_4T 0 skip_state 31.194
+q8_0_4T 0 skip_gdn 31.395
+q8_0_4T 0 skip_attn 31.222
+q8_0_4T 0 skip_head 25.004
+q8_0_4T 0 skip_proj 11.554
+q8_0_4T 1 skip_state 32.335
+q8_0_4T 1 skip_gdn 32.204
+q8_0_4T 1 skip_attn 32.57
+q8_0_4T 1 skip_head 25.836
+q8_0_4T 1 skip_proj 11.798
+q8_0_4T 1 full 34.361
+q8_0_4T 2 skip_gdn 33.383
+q8_0_4T 2 skip_attn 32.975
+q8_0_4T 2 skip_head 26.221
+q8_0_4T 2 skip_proj 11.845
+q8_0_4T 2 full 33.603
+q8_0_4T 2 skip_state 32.974
+q8_0_4T 3 skip_attn 31.828
+q8_0_4T 3 skip_head 26.365
+q8_0_4T 3 skip_proj 12.055
+q8_0_4T 3 full 33.799
+q8_0_4T 3 skip_state 34.085
+q8_0_4T 3 skip_gdn 33.176
+q8_0_4T 4 skip_head 26.625
+q8_0_4T 4 skip_proj 11.808
+q8_0_4T 4 full 34.684
+q8_0_4T 4 skip_state 33.766
+q8_0_4T 4 skip_gdn 34.016
+q8_0_4T 4 skip_attn 35.561
+q8_0_4T 5 skip_proj 12.54
+q8_0_4T 5 full 35.862
+q8_0_4T 5 skip_state 34.432
+q8_0_4T 5 skip_gdn 35.833
+q8_0_4T 5 skip_attn 34.38
+q8_0_4T 5 skip_head 28.207
+q8_0_4T 6 full 35.592
+q8_0_4T 6 skip_state 34.689
+q8_0_4T 6 skip_gdn 34.753
+q8_0_4T 6 skip_attn 33.615
+q8_0_4T 6 skip_head 27.135
+q8_0_4T 6 skip_proj 12.064
+q8_0_4T 7 skip_state 33.791
+q8_0_4T 7 skip_gdn 33.803
+q8_0_4T 7 skip_attn 33.512
+q8_0_4T 7 skip_head 28.924
+q8_0_4T 7 skip_proj 12.059
+q8_0_4T 7 full 34.738

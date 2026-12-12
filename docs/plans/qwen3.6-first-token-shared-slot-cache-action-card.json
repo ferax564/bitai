@@ -1,0 +1,147 @@
+{
+  "kind": "qwen_first_token_shared_slot_cache_action_card",
+  "manifest": "generated_packs/qwen3.6-k192-rolling-routed/routed-pack-manifest.json",
+  "matrix_card": "docs/plans/qwen3.6-first-token-shared-slot-route-matrix-card.json",
+  "policy_check": "docs/plans/qwen3.6-first-token-shared-slot-policy-check.json",
+  "route_overlap": "docs/plans/qwen3.6-first-token-route-overlap-lowbitlinear1428.json",
+  "rows": [
+    {
+      "compression_approved": false,
+      "expert": 130,
+      "layer": 16,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "packed_resident_in_k192": true,
+      "policy": "unknown",
+      "policy_decision": "unknown_requires_fidelity_gate",
+      "prompt_count": 7,
+      "q4_entropy_bits_range": [
+        3.6869943141937256,
+        3.6989760398864746
+      ],
+      "rank128_energy_range": [
+        0.5336695909500122,
+        0.5821664929389954
+      ],
+      "rank256_energy_range": [
+        0.7866287231445312,
+        0.805095911026001
+      ],
+      "runtime_action": "protect_packed_exact_when_selected",
+      "slot": "16:130",
+      "source_fallback_needed_for_current_pack": false,
+      "top_weight_sum_if_top10": 0.5494937002658844
+    },
+    {
+      "compression_approved": false,
+      "expert": 95,
+      "layer": 21,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "packed_resident_in_k192": true,
+      "policy": "unknown",
+      "policy_decision": "unknown_requires_fidelity_gate",
+      "prompt_count": 7,
+      "q4_entropy_bits_range": [
+        3.6785807609558105,
+        3.6981935501098633
+      ],
+      "rank128_energy_range": [
+        0.5152018666267395,
+        0.5816336870193481
+      ],
+      "rank256_energy_range": [
+        0.7775176763534546,
+        0.8005489110946655
+      ],
+      "runtime_action": "protect_packed_exact_when_selected",
+      "slot": "21:95",
+      "source_fallback_needed_for_current_pack": false,
+      "top_weight_sum_if_top10": 0.7391598224639893
+    },
+    {
+      "compression_approved": false,
+      "expert": 127,
+      "layer": 33,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "packed_resident_in_k192": true,
+      "policy": "unknown",
+      "policy_decision": "unknown_requires_fidelity_gate",
+      "prompt_count": 7,
+      "q4_entropy_bits_range": [
+        3.710461139678955,
+        3.7121338844299316
+      ],
+      "rank128_energy_range": [
+        0.46886491775512695,
+        0.5015271306037903
+      ],
+      "rank256_energy_range": [
+        0.739739716053009,
+        0.7566502690315247
+      ],
+      "runtime_action": "protect_packed_exact_when_selected",
+      "slot": "33:127",
+      "source_fallback_needed_for_current_pack": false,
+      "top_weight_sum_if_top10": 0.7675268948078156
+    },
+    {
+      "compression_approved": false,
+      "expert": 209,
+      "layer": 38,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "packed_resident_in_k192": true,
+      "policy": "unknown",
+      "policy_decision": "unknown_requires_fidelity_gate",
+      "prompt_count": 7,
+      "q4_entropy_bits_range": [
+        3.7018625736236572,
+        3.707249641418457
+      ],
+      "rank128_energy_range": [
+        0.5128644704818726,
+        0.5660801529884338
+      ],
+      "rank256_energy_range": [
+        0.765243411064148,
+        0.7922084927558899
+      ],
+      "runtime_action": "protect_packed_exact_when_selected",
+      "slot": "38:209",
+      "source_fallback_needed_for_current_pack": false,
+      "top_weight_sum_if_top10": 1.6855857074260712
+    },
+    {
+      "compression_approved": false,
+      "expert": 95,
+      "layer": 9,
+      "matrix_readout": "dense_q4_high_entropy_lowrank_weak; exact-cache/shared-route evidence only",
+      "packed_resident_in_k192": true,
+      "policy": "unknown",
+      "policy_decision": "unknown_requires_fidelity_gate",
+      "prompt_count": 7,
+      "q4_entropy_bits_range": [
+        3.6990504264831543,
+        3.7106199264526367
+      ],
+      "rank128_energy_range": [
+        0.5147957801818848,
+        0.5593522191047668
+      ],
+      "rank256_energy_range": [
+        0.770648717880249,
+        0.7904801368713379
+      ],
+      "runtime_action": "protect_packed_exact_when_selected",
+      "slot": "9:95",
+      "source_fallback_needed_for_current_pack": false,
+      "top_weight_sum_if_top10": 0.35949718952178955
+    }
+  ],
+  "summary": {
+    "compression_decision": "no compression approval; high entropy and weak low-rank energy keep these exact",
+    "packed_resident_count": 5,
+    "runtime_action": "all five are already packed exact in K192; protect exact, no source prefetch needed for this scaffold",
+    "slot_count": 5,
+    "source_fallback_needed_count": 0
+  },
+  "warning": "Exact runtime/cache action card only. The trusted-teacher and compression gates remain closed."
+}
